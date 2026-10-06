@@ -346,10 +346,10 @@ export default function EstimateCallout() {
               <p className="text-sm text-slate-300 leading-relaxed">
                 Tell us what needs cleaning and we'll
                 send a clear price breakdown with no
-                obligation. Because we're open 24 hours,
+                obligation. You can also reach us through
                 IQORA's phone, WhatsApp, and email
-                details work just as well at midnight as
-                at noon.
+                details, and we speak English, Spanish,
+                Hindi, and Punjabi.
               </p>
 
               <div className="space-y-2 pt-2 text-xs font-semibold text-slate-300">
@@ -495,7 +495,7 @@ export default function EstimateCallout() {
                     htmlFor="estimate-city"
                     className="text-xs font-bold text-slate-300"
                   >
-                    City *
+                    Area *
                   </label>
 
                   <input
@@ -508,7 +508,7 @@ export default function EstimateCallout() {
                         e.target.value
                       )
                     }
-                    placeholder="Los Angeles"
+                    placeholder="Enter your area"
                     className={`w-full px-4 py-3 rounded-xl bg-white/10 border ${
                       errors.city
                         ? 'border-red-400'
@@ -537,6 +537,7 @@ export default function EstimateCallout() {
                   <button
                     type="submit"
                     disabled={isSubmitting}
+                    style={{ display: 'none' }}
                     className="btn-primary-tw flex-1 justify-center text-sm py-4 disabled:opacity-60 disabled:cursor-not-allowed"
                   >
                     <span>

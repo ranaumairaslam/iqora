@@ -1,0 +1,686 @@
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "CollectionPage",
+      "@id": "https://iqoracleaningservices.com/areas-we-serve/#webpage",
+      "url": "https://iqoracleaningservices.com/areas-we-serve/",
+      "name": "Carpet & Upholstery Cleaning Service Areas in SoCal | IQORA",
+      "description": "Find IQORA carpet, upholstery, and tile cleaning in your city. We serve 20 cities across Los Angeles, Orange County, the Inland Empire, and in Thousand Oaks.",
+      "isPartOf": {
+        "@id": "https://iqoracleaningservices.com/#website"
+      },
+      "about": {
+        "@id": "https://iqoracleaningservices.com/#organization"
+      },
+      "breadcrumb": {
+        "@id": "https://iqoracleaningservices.com/areas-we-serve/#breadcrumb"
+      },
+      "mainEntity": {
+        "@id": "https://iqoracleaningservices.com/areas-we-serve/#city-list"
+      },
+      "inLanguage": "en-US"
+    },
+    {
+      "@type": "BreadcrumbList",
+      "@id": "https://iqoracleaningservices.com/areas-we-serve/#breadcrumb",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Home",
+          "item": "https://iqoracleaningservices.com/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "Areas We Serve",
+          "item": "https://iqoracleaningservices.com/areas-we-serve/"
+        }
+      ]
+    },
+    {
+      "@type": "ItemList",
+      "@id": "https://iqoracleaningservices.com/areas-we-serve/#city-list",
+      "name": "IQORA Cleaning Services service areas",
+      "numberOfItems": 20,
+      "itemListOrder": "https://schema.org/ItemListUnordered",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "item": {
+            "@type": "City",
+            "@id": "https://iqoracleaningservices.com/areas-we-serve/#los-angeles",
+            "name": "Los Angeles, CA",
+            "sameAs": "https://en.wikipedia.org/wiki/Los_Angeles",
+            "containedInPlace": {
+              "@type": "AdministrativeArea",
+              "name": "Los Angeles County, California",
+              "sameAs": "https://en.wikipedia.org/wiki/Los_Angeles_County,_California"
+            }
+          }
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "item": {
+            "@type": "City",
+            "@id": "https://iqoracleaningservices.com/areas-we-serve/#burbank",
+            "name": "Burbank, CA",
+            "sameAs": "https://en.wikipedia.org/wiki/Burbank,_California",
+            "containedInPlace": {
+              "@type": "AdministrativeArea",
+              "name": "Los Angeles County, California",
+              "sameAs": "https://en.wikipedia.org/wiki/Los_Angeles_County,_California"
+            }
+          }
+        },
+        {
+          "@type": "ListItem",
+          "position": 3,
+          "item": {
+            "@type": "City",
+            "@id": "https://iqoracleaningservices.com/areas-we-serve/#glendale",
+            "name": "Glendale, CA",
+            "sameAs": "https://en.wikipedia.org/wiki/Glendale,_California",
+            "containedInPlace": {
+              "@type": "AdministrativeArea",
+              "name": "Los Angeles County, California",
+              "sameAs": "https://en.wikipedia.org/wiki/Los_Angeles_County,_California"
+            }
+          }
+        },
+        {
+          "@type": "ListItem",
+          "position": 4,
+          "item": {
+            "@type": "City",
+            "@id": "https://iqoracleaningservices.com/areas-we-serve/#pasadena",
+            "name": "Pasadena, CA",
+            "sameAs": "https://en.wikipedia.org/wiki/Pasadena,_California",
+            "containedInPlace": {
+              "@type": "AdministrativeArea",
+              "name": "Los Angeles County, California",
+              "sameAs": "https://en.wikipedia.org/wiki/Los_Angeles_County,_California"
+            }
+          }
+        },
+        {
+          "@type": "ListItem",
+          "position": 5,
+          "item": {
+            "@type": "City",
+            "@id": "https://iqoracleaningservices.com/areas-we-serve/#west-hollywood",
+            "name": "West Hollywood, CA",
+            "sameAs": "https://en.wikipedia.org/wiki/West_Hollywood,_California",
+            "containedInPlace": {
+              "@type": "AdministrativeArea",
+              "name": "Los Angeles County, California",
+              "sameAs": "https://en.wikipedia.org/wiki/Los_Angeles_County,_California"
+            }
+          }
+        },
+        {
+          "@type": "ListItem",
+          "position": 6,
+          "item": {
+            "@type": "City",
+            "@id": "https://iqoracleaningservices.com/areas-we-serve/#beverly-hills",
+            "name": "Beverly Hills, CA",
+            "sameAs": "https://en.wikipedia.org/wiki/Beverly_Hills,_California",
+            "containedInPlace": {
+              "@type": "AdministrativeArea",
+              "name": "Los Angeles County, California",
+              "sameAs": "https://en.wikipedia.org/wiki/Los_Angeles_County,_California"
+            }
+          }
+        },
+        {
+          "@type": "ListItem",
+          "position": 7,
+          "item": {
+            "@type": "City",
+            "@id": "https://iqoracleaningservices.com/areas-we-serve/#santa-monica",
+            "name": "Santa Monica, CA",
+            "sameAs": "https://en.wikipedia.org/wiki/Santa_Monica,_California",
+            "containedInPlace": {
+              "@type": "AdministrativeArea",
+              "name": "Los Angeles County, California",
+              "sameAs": "https://en.wikipedia.org/wiki/Los_Angeles_County,_California"
+            }
+          }
+        },
+        {
+          "@type": "ListItem",
+          "position": 8,
+          "item": {
+            "@type": "City",
+            "@id": "https://iqoracleaningservices.com/areas-we-serve/#culver-city",
+            "name": "Culver City, CA",
+            "sameAs": "https://en.wikipedia.org/wiki/Culver_City,_California",
+            "containedInPlace": {
+              "@type": "AdministrativeArea",
+              "name": "Los Angeles County, California",
+              "sameAs": "https://en.wikipedia.org/wiki/Los_Angeles_County,_California"
+            }
+          }
+        },
+        {
+          "@type": "ListItem",
+          "position": 9,
+          "item": {
+            "@type": "City",
+            "@id": "https://iqoracleaningservices.com/areas-we-serve/#torrance",
+            "name": "Torrance, CA",
+            "sameAs": "https://en.wikipedia.org/wiki/Torrance,_California",
+            "containedInPlace": {
+              "@type": "AdministrativeArea",
+              "name": "Los Angeles County, California",
+              "sameAs": "https://en.wikipedia.org/wiki/Los_Angeles_County,_California"
+            }
+          }
+        },
+        {
+          "@type": "ListItem",
+          "position": 10,
+          "item": {
+            "@type": "City",
+            "@id": "https://iqoracleaningservices.com/areas-we-serve/#long-beach",
+            "name": "Long Beach, CA",
+            "sameAs": "https://en.wikipedia.org/wiki/Long_Beach,_California",
+            "containedInPlace": {
+              "@type": "AdministrativeArea",
+              "name": "Los Angeles County, California",
+              "sameAs": "https://en.wikipedia.org/wiki/Los_Angeles_County,_California"
+            }
+          }
+        },
+        {
+          "@type": "ListItem",
+          "position": 11,
+          "item": {
+            "@type": "City",
+            "@id": "https://iqoracleaningservices.com/areas-we-serve/#santa-clarita",
+            "name": "Santa Clarita, CA",
+            "sameAs": "https://en.wikipedia.org/wiki/Santa_Clarita,_California",
+            "containedInPlace": {
+              "@type": "AdministrativeArea",
+              "name": "Los Angeles County, California",
+              "sameAs": "https://en.wikipedia.org/wiki/Los_Angeles_County,_California"
+            }
+          }
+        },
+        {
+          "@type": "ListItem",
+          "position": 12,
+          "item": {
+            "@type": "City",
+            "@id": "https://iqoracleaningservices.com/areas-we-serve/#pomona",
+            "name": "Pomona, CA",
+            "sameAs": "https://en.wikipedia.org/wiki/Pomona,_California",
+            "containedInPlace": {
+              "@type": "AdministrativeArea",
+              "name": "Los Angeles County, California",
+              "sameAs": "https://en.wikipedia.org/wiki/Los_Angeles_County,_California"
+            }
+          }
+        },
+        {
+          "@type": "ListItem",
+          "position": 13,
+          "item": {
+            "@type": "City",
+            "@id": "https://iqoracleaningservices.com/areas-we-serve/#thousand-oaks",
+            "name": "Thousand Oaks, CA",
+            "sameAs": "https://en.wikipedia.org/wiki/Thousand_Oaks,_California",
+            "containedInPlace": {
+              "@type": "AdministrativeArea",
+              "name": "Ventura County, California",
+              "sameAs": "https://en.wikipedia.org/wiki/Ventura_County,_California"
+            }
+          }
+        },
+        {
+          "@type": "ListItem",
+          "position": 14,
+          "item": {
+            "@type": "City",
+            "@id": "https://iqoracleaningservices.com/areas-we-serve/#anaheim",
+            "name": "Anaheim, CA",
+            "sameAs": "https://en.wikipedia.org/wiki/Anaheim,_California",
+            "containedInPlace": {
+              "@type": "AdministrativeArea",
+              "name": "Orange County, California",
+              "sameAs": "https://en.wikipedia.org/wiki/Orange_County,_California"
+            }
+          }
+        },
+        {
+          "@type": "ListItem",
+          "position": 15,
+          "item": {
+            "@type": "City",
+            "@id": "https://iqoracleaningservices.com/areas-we-serve/#santa-ana",
+            "name": "Santa Ana, CA",
+            "sameAs": "https://en.wikipedia.org/wiki/Santa_Ana,_California",
+            "containedInPlace": {
+              "@type": "AdministrativeArea",
+              "name": "Orange County, California",
+              "sameAs": "https://en.wikipedia.org/wiki/Orange_County,_California"
+            }
+          }
+        },
+        {
+          "@type": "ListItem",
+          "position": 16,
+          "item": {
+            "@type": "City",
+            "@id": "https://iqoracleaningservices.com/areas-we-serve/#irvine",
+            "name": "Irvine, CA",
+            "sameAs": "https://en.wikipedia.org/wiki/Irvine,_California",
+            "containedInPlace": {
+              "@type": "AdministrativeArea",
+              "name": "Orange County, California",
+              "sameAs": "https://en.wikipedia.org/wiki/Orange_County,_California"
+            }
+          }
+        },
+        {
+          "@type": "ListItem",
+          "position": 17,
+          "item": {
+            "@type": "City",
+            "@id": "https://iqoracleaningservices.com/areas-we-serve/#huntington-beach",
+            "name": "Huntington Beach, CA",
+            "sameAs": "https://en.wikipedia.org/wiki/Huntington_Beach,_California",
+            "containedInPlace": {
+              "@type": "AdministrativeArea",
+              "name": "Orange County, California",
+              "sameAs": "https://en.wikipedia.org/wiki/Orange_County,_California"
+            }
+          }
+        },
+        {
+          "@type": "ListItem",
+          "position": 18,
+          "item": {
+            "@type": "City",
+            "@id": "https://iqoracleaningservices.com/areas-we-serve/#riverside",
+            "name": "Riverside, CA",
+            "sameAs": "https://en.wikipedia.org/wiki/Riverside,_California",
+            "containedInPlace": {
+              "@type": "AdministrativeArea",
+              "name": "Riverside County, California",
+              "sameAs": "https://en.wikipedia.org/wiki/Riverside_County,_California"
+            }
+          }
+        },
+        {
+          "@type": "ListItem",
+          "position": 19,
+          "item": {
+            "@type": "City",
+            "@id": "https://iqoracleaningservices.com/areas-we-serve/#san-bernardino",
+            "name": "San Bernardino, CA",
+            "sameAs": "https://en.wikipedia.org/wiki/San_Bernardino,_California",
+            "containedInPlace": {
+              "@type": "AdministrativeArea",
+              "name": "San Bernardino County, California",
+              "sameAs": "https://en.wikipedia.org/wiki/San_Bernardino_County,_California"
+            }
+          }
+        },
+        {
+          "@type": "ListItem",
+          "position": 20,
+          "item": {
+            "@type": "City",
+            "@id": "https://iqoracleaningservices.com/areas-we-serve/#ontario",
+            "name": "Ontario, CA",
+            "sameAs": "https://en.wikipedia.org/wiki/Ontario,_California",
+            "containedInPlace": {
+              "@type": "AdministrativeArea",
+              "name": "San Bernardino County, California",
+              "sameAs": "https://en.wikipedia.org/wiki/San_Bernardino_County,_California"
+            }
+          }
+        }
+      ]
+    },
+    {
+      "@type": [
+        "LocalBusiness",
+        "Organization"
+      ],
+      "@id": "https://iqoracleaningservices.com/#organization",
+      "name": "IQORA Cleaning Services",
+      "legalName": "IQORA Cleaning Services LLC",
+      "url": "https://iqoracleaningservices.com/",
+      "logo": "https://iqoracleaningservices.com/images/iqora-logo.png",
+      "telephone": "+1-559-824-0198",
+      "email": "iqoracleaningservices@gmail.com",
+      "priceRange": "$$",
+      "knowsLanguage": [
+        "English",
+        "Spanish",
+        "Hindi",
+        "Punjabi"
+      ],
+      "address": {
+        "@type": "PostalAddress",
+        "addressLocality": "North Hollywood",
+        "addressRegion": "CA",
+        "postalCode": "91605",
+        "addressCountry": "US"
+      },
+      "areaServed": [
+        {
+          "@id": "https://iqoracleaningservices.com/areas-we-serve/#los-angeles"
+        },
+        {
+          "@id": "https://iqoracleaningservices.com/areas-we-serve/#burbank"
+        },
+        {
+          "@id": "https://iqoracleaningservices.com/areas-we-serve/#glendale"
+        },
+        {
+          "@id": "https://iqoracleaningservices.com/areas-we-serve/#pasadena"
+        },
+        {
+          "@id": "https://iqoracleaningservices.com/areas-we-serve/#west-hollywood"
+        },
+        {
+          "@id": "https://iqoracleaningservices.com/areas-we-serve/#beverly-hills"
+        },
+        {
+          "@id": "https://iqoracleaningservices.com/areas-we-serve/#santa-monica"
+        },
+        {
+          "@id": "https://iqoracleaningservices.com/areas-we-serve/#culver-city"
+        },
+        {
+          "@id": "https://iqoracleaningservices.com/areas-we-serve/#torrance"
+        },
+        {
+          "@id": "https://iqoracleaningservices.com/areas-we-serve/#long-beach"
+        },
+        {
+          "@id": "https://iqoracleaningservices.com/areas-we-serve/#santa-clarita"
+        },
+        {
+          "@id": "https://iqoracleaningservices.com/areas-we-serve/#pomona"
+        },
+        {
+          "@id": "https://iqoracleaningservices.com/areas-we-serve/#thousand-oaks"
+        },
+        {
+          "@id": "https://iqoracleaningservices.com/areas-we-serve/#anaheim"
+        },
+        {
+          "@id": "https://iqoracleaningservices.com/areas-we-serve/#santa-ana"
+        },
+        {
+          "@id": "https://iqoracleaningservices.com/areas-we-serve/#irvine"
+        },
+        {
+          "@id": "https://iqoracleaningservices.com/areas-we-serve/#huntington-beach"
+        },
+        {
+          "@id": "https://iqoracleaningservices.com/areas-we-serve/#riverside"
+        },
+        {
+          "@id": "https://iqoracleaningservices.com/areas-we-serve/#san-bernardino"
+        },
+        {
+          "@id": "https://iqoracleaningservices.com/areas-we-serve/#ontario"
+        }
+      ],
+      "openingHoursSpecification": {
+        "@type": "OpeningHoursSpecification",
+        "dayOfWeek": [
+          "Monday",
+          "Tuesday",
+          "Wednesday",
+          "Thursday",
+          "Friday"
+        ],
+        "opens": "09:00",
+        "closes": "17:00"
+      },
+      "makesOffer": [
+        {
+          "@type": "Offer",
+          "itemOffered": {
+            "@type": "Service",
+            "@id": "https://iqoracleaningservices.com/carpet-cleaning-services-in-los-angeles/#service",
+            "name": "Carpet Cleaning",
+            "serviceType": "Carpet Cleaning",
+            "provider": {
+              "@id": "https://iqoracleaningservices.com/#organization"
+            },
+            "areaServed": [
+              {
+                "@id": "https://iqoracleaningservices.com/areas-we-serve/#los-angeles"
+              },
+              {
+                "@id": "https://iqoracleaningservices.com/areas-we-serve/#burbank"
+              },
+              {
+                "@id": "https://iqoracleaningservices.com/areas-we-serve/#glendale"
+              },
+              {
+                "@id": "https://iqoracleaningservices.com/areas-we-serve/#pasadena"
+              },
+              {
+                "@id": "https://iqoracleaningservices.com/areas-we-serve/#west-hollywood"
+              },
+              {
+                "@id": "https://iqoracleaningservices.com/areas-we-serve/#beverly-hills"
+              },
+              {
+                "@id": "https://iqoracleaningservices.com/areas-we-serve/#santa-monica"
+              },
+              {
+                "@id": "https://iqoracleaningservices.com/areas-we-serve/#culver-city"
+              },
+              {
+                "@id": "https://iqoracleaningservices.com/areas-we-serve/#torrance"
+              },
+              {
+                "@id": "https://iqoracleaningservices.com/areas-we-serve/#long-beach"
+              },
+              {
+                "@id": "https://iqoracleaningservices.com/areas-we-serve/#santa-clarita"
+              },
+              {
+                "@id": "https://iqoracleaningservices.com/areas-we-serve/#pomona"
+              },
+              {
+                "@id": "https://iqoracleaningservices.com/areas-we-serve/#thousand-oaks"
+              },
+              {
+                "@id": "https://iqoracleaningservices.com/areas-we-serve/#anaheim"
+              },
+              {
+                "@id": "https://iqoracleaningservices.com/areas-we-serve/#santa-ana"
+              },
+              {
+                "@id": "https://iqoracleaningservices.com/areas-we-serve/#irvine"
+              },
+              {
+                "@id": "https://iqoracleaningservices.com/areas-we-serve/#huntington-beach"
+              },
+              {
+                "@id": "https://iqoracleaningservices.com/areas-we-serve/#riverside"
+              },
+              {
+                "@id": "https://iqoracleaningservices.com/areas-we-serve/#san-bernardino"
+              },
+              {
+                "@id": "https://iqoracleaningservices.com/areas-we-serve/#ontario"
+              }
+            ]
+          }
+        },
+        {
+          "@type": "Offer",
+          "itemOffered": {
+            "@type": "Service",
+            "@id": "https://iqoracleaningservices.com/upholstery-cleaning-services-in-los-angeles/#service",
+            "name": "Upholstery Cleaning",
+            "serviceType": "Upholstery Cleaning",
+            "provider": {
+              "@id": "https://iqoracleaningservices.com/#organization"
+            },
+            "areaServed": [
+              {
+                "@id": "https://iqoracleaningservices.com/areas-we-serve/#los-angeles"
+              },
+              {
+                "@id": "https://iqoracleaningservices.com/areas-we-serve/#burbank"
+              },
+              {
+                "@id": "https://iqoracleaningservices.com/areas-we-serve/#glendale"
+              },
+              {
+                "@id": "https://iqoracleaningservices.com/areas-we-serve/#pasadena"
+              },
+              {
+                "@id": "https://iqoracleaningservices.com/areas-we-serve/#west-hollywood"
+              },
+              {
+                "@id": "https://iqoracleaningservices.com/areas-we-serve/#beverly-hills"
+              },
+              {
+                "@id": "https://iqoracleaningservices.com/areas-we-serve/#santa-monica"
+              },
+              {
+                "@id": "https://iqoracleaningservices.com/areas-we-serve/#culver-city"
+              },
+              {
+                "@id": "https://iqoracleaningservices.com/areas-we-serve/#torrance"
+              },
+              {
+                "@id": "https://iqoracleaningservices.com/areas-we-serve/#long-beach"
+              },
+              {
+                "@id": "https://iqoracleaningservices.com/areas-we-serve/#santa-clarita"
+              },
+              {
+                "@id": "https://iqoracleaningservices.com/areas-we-serve/#pomona"
+              },
+              {
+                "@id": "https://iqoracleaningservices.com/areas-we-serve/#thousand-oaks"
+              },
+              {
+                "@id": "https://iqoracleaningservices.com/areas-we-serve/#anaheim"
+              },
+              {
+                "@id": "https://iqoracleaningservices.com/areas-we-serve/#santa-ana"
+              },
+              {
+                "@id": "https://iqoracleaningservices.com/areas-we-serve/#irvine"
+              },
+              {
+                "@id": "https://iqoracleaningservices.com/areas-we-serve/#huntington-beach"
+              },
+              {
+                "@id": "https://iqoracleaningservices.com/areas-we-serve/#riverside"
+              },
+              {
+                "@id": "https://iqoracleaningservices.com/areas-we-serve/#san-bernardino"
+              },
+              {
+                "@id": "https://iqoracleaningservices.com/areas-we-serve/#ontario"
+              }
+            ]
+          }
+        },
+        {
+          "@type": "Offer",
+          "itemOffered": {
+            "@type": "Service",
+            "@id": "https://iqoracleaningservices.com/tile-and-grout-cleaning-services-in-los-angeles/#service",
+            "name": "Tile & Grout Cleaning",
+            "serviceType": "Tile & Grout Cleaning",
+            "provider": {
+              "@id": "https://iqoracleaningservices.com/#organization"
+            },
+            "areaServed": [
+              {
+                "@id": "https://iqoracleaningservices.com/areas-we-serve/#los-angeles"
+              },
+              {
+                "@id": "https://iqoracleaningservices.com/areas-we-serve/#burbank"
+              },
+              {
+                "@id": "https://iqoracleaningservices.com/areas-we-serve/#glendale"
+              },
+              {
+                "@id": "https://iqoracleaningservices.com/areas-we-serve/#pasadena"
+              },
+              {
+                "@id": "https://iqoracleaningservices.com/areas-we-serve/#west-hollywood"
+              },
+              {
+                "@id": "https://iqoracleaningservices.com/areas-we-serve/#beverly-hills"
+              },
+              {
+                "@id": "https://iqoracleaningservices.com/areas-we-serve/#santa-monica"
+              },
+              {
+                "@id": "https://iqoracleaningservices.com/areas-we-serve/#culver-city"
+              },
+              {
+                "@id": "https://iqoracleaningservices.com/areas-we-serve/#torrance"
+              },
+              {
+                "@id": "https://iqoracleaningservices.com/areas-we-serve/#long-beach"
+              },
+              {
+                "@id": "https://iqoracleaningservices.com/areas-we-serve/#santa-clarita"
+              },
+              {
+                "@id": "https://iqoracleaningservices.com/areas-we-serve/#pomona"
+              },
+              {
+                "@id": "https://iqoracleaningservices.com/areas-we-serve/#thousand-oaks"
+              },
+              {
+                "@id": "https://iqoracleaningservices.com/areas-we-serve/#anaheim"
+              },
+              {
+                "@id": "https://iqoracleaningservices.com/areas-we-serve/#santa-ana"
+              },
+              {
+                "@id": "https://iqoracleaningservices.com/areas-we-serve/#irvine"
+              },
+              {
+                "@id": "https://iqoracleaningservices.com/areas-we-serve/#huntington-beach"
+              },
+              {
+                "@id": "https://iqoracleaningservices.com/areas-we-serve/#riverside"
+              },
+              {
+                "@id": "https://iqoracleaningservices.com/areas-we-serve/#san-bernardino"
+              },
+              {
+                "@id": "https://iqoracleaningservices.com/areas-we-serve/#ontario"
+              }
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "@type": "WebSite",
+      "@id": "https://iqoracleaningservices.com/#website",
+      "url": "https://iqoracleaningservices.com/",
+      "name": "IQORA Cleaning Services",
+      "publisher": {
+        "@id": "https://iqoracleaningservices.com/#organization"
+      }
+    }
+  ]
+}

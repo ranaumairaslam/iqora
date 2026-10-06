@@ -93,7 +93,7 @@ export default function Footer({ onNavigate }) {
               <div className="space-y-3 text-xs sm:text-sm">
                 <div className="flex items-start gap-2.5">
                   <MapPin size={16} className="text-primary shrink-0 mt-0.5" />
-                  <span>{BRAND.address}</span>
+                  <span>North Hollywood, CA 91605, United States</span>
                 </div>
                 <div className="flex items-center gap-2.5">
                   <Phone size={16} className="text-primary shrink-0" />
@@ -106,11 +106,11 @@ export default function Footer({ onNavigate }) {
               </div>
               <div className="pt-2 space-y-2 text-xs sm:text-sm">
                 <div className="flex justify-between pb-2 border-b border-dashed border-slate-800">
-                  <span>Mon - Sat:</span>
-                  <strong className="text-white">{BRAND.hours.weekdays}</strong>
+                  <span>Mon – Fri:</span>
+                  <strong className="text-white">9:00 AM–5:00 PM</strong>
                 </div>
                 <div className="flex justify-between pb-2 border-b border-dashed border-slate-800">
-                  <span>Sunday:</span>
+                  <span>Sat – Sun:</span>
                   <strong className="text-primary font-bold">Closed</strong>
                 </div>
               </div>

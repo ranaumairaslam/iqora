@@ -1,6 +1,7 @@
 import React from 'react';
 import { ArrowRight } from 'lucide-react';
 import { BASE_URL } from '../../config';
+import WhatsAppQuoteButton from '../shared/WhatsAppQuoteButton';
 const services = [
   {
     id: 'carpet-cleaning',
@@ -25,7 +26,7 @@ const services = [
     name: 'Tile & Grout Cleaning',
     badge: 'Restore, don\'t replace',
     description: 'Deep cleaning that lifts the grime settled in grout lines and brings back your floor\'s original color.',
-    price: '$20 per room',
+    price: '$5 per sq ft',
     image: 'https://images.unsplash.com/photo-1584622781564-1d987f7333c1?q=80&w=1200&auto=format&fit=crop',
     link: `${BASE_URL}/tile-and-grout-cleaning-services-in-north-hollywood`,
   },
@@ -73,10 +74,11 @@ export default function ServiceShowcase({ onOpenQuote, onNavigate }) {
                     <span>{service.name} Details</span>
                     <ArrowRight size={14} />
                   </a>
-                  <button type="button" onClick={onOpenQuote} className="inline-flex items-center gap-2 text-xs font-extrabold text-primary transition-all">
-                    <span>Get a Quote</span>
-                    <ArrowRight size={14} />
-                  </button>
+                  <WhatsAppQuoteButton
+                    label="Get a Quote"
+                    className="inline-flex shrink-0 items-center justify-center gap-2 px-3 py-2 bg-green-600 hover:bg-green-500 text-white font-bold text-xs whitespace-nowrap rounded-xl transition-all duration-300"
+                    iconSize={16}
+                  />
                 </div>
               </div>
             </div>

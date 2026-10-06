@@ -54,7 +54,7 @@ export default function ContactSection({ onOpenQuote }) {
     name: '',
     phone: '',
     email: '',
-    city: 'Los Angeles',
+    city: '',
     service: [],
     details: '',
     photos: null,
@@ -257,7 +257,7 @@ export default function ContactSection({ onOpenQuote }) {
         name: '',
         phone: '',
         email: '',
-        city: 'Los Angeles',
+        city: '',
         service: [],
         details: '',
         photos: null,
@@ -365,7 +365,7 @@ export default function ContactSection({ onOpenQuote }) {
             </h2>
 
             <p className="text-slate-600 dark:text-slate-400 text-base sm:text-lg leading-relaxed">
-              Questions about carpet, upholstery, or tile cleaning? You'll talk directly with IQORA, not a call center, and get straight answers about your job with no pressure to book. If you're still comparing options, our carpet, upholstery, and specialty cleaning services are explained in detail, with each service's process and what it's best for.
+              Questions about carpet, upholstery, or tile cleaning? You'll talk directly with IQORA, not a call center, in English, Spanish, Hindi, or Punjabi, and get straight answers about your job with no pressure to book. If you're still comparing options, our carpet, upholstery, and specialty cleaning services are explained in detail, with each service's process and what it's best for.
             </p>
 
             <div className="bg-slate-100 dark:bg-dark-surface border-l-4 border-primary rounded-2xl p-6 flex flex-col sm:flex-row items-center justify-between gap-4 shadow-sm">
@@ -423,7 +423,7 @@ export default function ContactSection({ onOpenQuote }) {
                   className="text-primary shrink-0"
                 />
                 <span>
-                  Price confirmed before any work starts
+                  Price confirmed before any work starts · Same-day appointments available
                 </span>
               </div>
 
@@ -433,7 +433,7 @@ export default function ContactSection({ onOpenQuote }) {
                   className="text-primary shrink-0"
                 />
                 <span>
-                  Eco-friendly cleaning products
+                  We speak English, Spanish, Hindi & Punjabi
                 </span>
               </div>
 
@@ -443,7 +443,7 @@ export default function ContactSection({ onOpenQuote }) {
                   className="text-primary shrink-0"
                 />
                 <span>
-                  Serving 20 Southern California cities
+                  Serving 20 cities with no travel fees
                 </span>
               </div>
 
@@ -615,7 +615,7 @@ export default function ContactSection({ onOpenQuote }) {
               <div className="space-y-1.5">
 
                 <label className="text-xs font-bold text-slate-700 dark:text-slate-300">
-                  City *
+                  Area *
                 </label>
 
                 <select
@@ -633,6 +633,9 @@ export default function ContactSection({ onOpenQuote }) {
                   }}
                   className="w-full px-4 py-3 rounded-xl border border-slate-200 dark:border-slate-700 bg-slate-50 dark:bg-dark-bg text-slate-900 dark:text-white text-sm focus:outline-none focus:ring-2 focus:ring-primary focus:border-transparent transition-all cursor-pointer disabled:opacity-60"
                 >
+                  <option value="" disabled>
+                    Enter your area
+                  </option>
                   {CITY_OPTIONS.map((city) => (
                     <option
                       key={city}
@@ -774,6 +777,7 @@ export default function ContactSection({ onOpenQuote }) {
                 <button
                   type="submit"
                   disabled={isSubmitting}
+                  style={{ display: 'none' }}
                   className="btn-primary-tw flex-1 justify-center text-sm py-4 disabled:opacity-60 disabled:cursor-not-allowed"
                 >
                   <span>
@@ -819,7 +823,7 @@ export default function ContactSection({ onOpenQuote }) {
             </h3>
 
             <p className="text-slate-600 dark:text-slate-400">
-              Calling +1 (323) 916-8039 or sending a WhatsApp message to the same number is the quickest way to reach us. Email and the quote form work well too, especially if you want to include several photos or describe a larger job in more detail.
+              Calling or sending a WhatsApp message to {BRAND.phone}, Monday through Friday from 9 AM to 5 PM, is the quickest way to reach us. Email and the quote form work any time, especially if you want to send several photos or describe a larger job.
             </p>
 
           </div>

@@ -4,10 +4,105 @@ import Hero from '../components/Hero';
 import CTABand from '../components/shared/CTABand';
 import { SERVICES, SPECIALTY_SERVICES, getServicePath, getSpecialtyPath, BRAND } from '../data/siteData';
 import WhatsAppIcon from '../components/shared/WhatsAppIcon';
+import { BASE_URL } from '../config';
+
+const pricingPageUrl = `${BASE_URL}/cleaning-services-pricing/`;
+
+function makePricingOffer(row, serviceId, index) {
+  const amounts = row.price.match(/\d+(?:\.\d+)?/g)?.map(Number) || [];
+  const unit = row.price.match(/\bper\s+([a-z ]+?)(?:\s*\/|$)/i)?.[1]?.trim();
+  const offer = {
+    '@type': 'Offer',
+    '@id': `${pricingPageUrl}#offer-${serviceId}-${index + 1}`,
+    name: row.item,
+  };
+
+  if (amounts.length === 1 && unit) {
+    offer.priceSpecification = {
+      '@type': 'UnitPriceSpecification',
+      price: amounts[0],
+      priceCurrency: 'USD',
+      unitText: unit,
+    };
+  } else if (amounts.length === 2) {
+    offer.priceSpecification = {
+      '@type': unit ? 'UnitPriceSpecification' : 'PriceSpecification',
+      minPrice: amounts[0],
+      maxPrice: amounts[1],
+      priceCurrency: 'USD',
+      ...(unit ? { unitText: unit } : {}),
+    };
+  } else if (amounts.length === 1) {
+    offer.price = amounts[0];
+    offer.priceCurrency = 'USD';
+  } else {
+    offer.description = row.price;
+  }
+
+  return offer;
+}
+
+const pricingServices = [
+  ...SERVICES.map((service) => ({
+    ...service,
+    urlPath: getServicePath(service.id),
+  })),
+  ...SPECIALTY_SERVICES.map((service) => ({
+    ...service,
+    pricingRows: service.pricingRows.slice(0, 3),
+    urlPath: getSpecialtyPath(service.id),
+  })),
+];
+
+const pricingSchema = {
+  '@context': 'https://schema.org',
+  '@graph': [
+    {
+      '@type': 'WebPage',
+      '@id': `${pricingPageUrl}#webpage`,
+      url: pricingPageUrl,
+      name: 'Cleaning Services Pricing | IQORA',
+      description: 'Real price ranges for every IQORA service. Your exact quote is confirmed on-site before any work begins — never hourly, never a surprise. The same prices apply in all 20 cities we serve, with no travel fees.',
+      isPartOf: { '@id': `${BASE_URL}/#website` },
+      about: { '@id': `${BASE_URL}/#organization` },
+      breadcrumb: { '@id': `${pricingPageUrl}#breadcrumb` },
+      mainEntity: { '@id': `${pricingPageUrl}#offer-catalog` },
+      inLanguage: 'en-US',
+    },
+    {
+      '@type': 'BreadcrumbList',
+      '@id': `${pricingPageUrl}#breadcrumb`,
+      itemListElement: [
+        { '@type': 'ListItem', position: 1, name: 'Home', item: `${BASE_URL}/` },
+        { '@type': 'ListItem', position: 2, name: 'Pricing', item: pricingPageUrl },
+      ],
+    },
+    {
+      '@type': 'OfferCatalog',
+      '@id': `${pricingPageUrl}#offer-catalog`,
+      name: 'IQORA Cleaning Services Pricing',
+      itemListElement: pricingServices.map((service, serviceIndex) => ({
+        '@type': 'ListItem',
+        position: serviceIndex + 1,
+        item: {
+          '@type': 'Service',
+          '@id': `${BASE_URL}${service.urlPath.replace(/\/?$/, '/')}#service`,
+          name: service.name,
+          serviceType: service.name,
+          url: `${BASE_URL}${service.urlPath.replace(/\/?$/, '/')}`,
+          provider: { '@id': `${BASE_URL}/#organization` },
+          areaServed: { '@id': `${BASE_URL}/#service-area` },
+          offers: service.pricingRows.map((row, index) => makePricingOffer(row, service.id, index)),
+        },
+      })),
+    },
+  ],
+};
 
 export default function PricingPage({ onNavigate, onOpenQuote }) {
   return (
     <div>
+      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(pricingSchema) }} />
       <Hero
         badge="Transparent Pricing"
         title="Cleaning Services Pricing"
@@ -42,7 +137,7 @@ export default function PricingPage({ onNavigate, onOpenQuote }) {
 
       <p className="text-sm text-slate-600 dark:text-slate-300 leading-relaxed">
         The same transparent pricing applies in every city we serve —
-        North Hollywood, Burbank, Glendale, and beyond.
+        North Hollywood, Burbank, Glendale, and beyond. The same prices apply in all 20 cities we serve, with no travel fees.
       </p>
     </div>
 
@@ -301,7 +396,7 @@ export default function PricingPage({ onNavigate, onOpenQuote }) {
               that’s what you pay. If a spot returns within 7 days, we re-treat it free.
             </p>
             <ul className="space-y-2.5 mb-8">
-              {['Free on-site estimates', 'Firm quotes before work starts', 'No hidden fees or upsells', '7-day re-treat guarantee'].map((t) => (
+              {['Price confirmed before work starts', 'No hidden fees or travel fees', 'Bundle rates on every eligible item', '7-day re-treat guarantee'].map((t) => (
                 <li key={t} className="flex items-center gap-2.5 text-sm font-semibold text-slate-700 dark:text-slate-200">
                   <CheckCircle2 size={17} className="text-primary shrink-0" />
                   {t}
@@ -328,7 +423,10 @@ export default function PricingPage({ onNavigate, onOpenQuote }) {
         </div>
       </section>
 
-      <CTABand onOpenQuote={onOpenQuote} />
+      <CTABand
+        onOpenQuote={onOpenQuote}
+        trustBadgeTexts={['Same-day appointments', 'No travel fees', '20 cities served']}
+      />
     </div>
   );
 }

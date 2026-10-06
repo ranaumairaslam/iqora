@@ -34,25 +34,25 @@ export default function AboutSection({ onOpenQuote, onNavigate }) {
             </h2>
 
             <p className="text-slate-600 dark:text-slate-400 text-base leading-relaxed">
-              IQORA Cleaning Services is a <a href={`${BASE_URL}/about-us`} onClick={(e) => { e.preventDefault(); onNavigate?.('/about-us'); }} className="text-primary underline underline-offset-4">locally owned cleaning company in North Hollywood</a>, founded in 2025 by Gurbaj Singh. Gurbaj brings 5 years of hands-on cleaning experience to every job. The business runs on a simple idea: tell customers the price before starting, do careful work in their home, and leave every room fresher than we found it.
+              IQORA Cleaning Services is a <a href={`${BASE_URL}/about-us`} onClick={(e) => { e.preventDefault(); onNavigate?.('/about-us'); }} className="text-primary underline underline-offset-4">locally owned cleaning company in Los Angeles</a>, founded in 2025 by Gurbaj Singh, who brings 5 years of hands-on carpet and upholstery cleaning experience and more than 1,000 homes cleaned to every job. The business runs on a simple idea: tell customers the price before starting, do careful work in their home, and leave every room fresher than we found it. We speak English, Spanish, Hindi, and Punjabi, so you can explain exactly what you need in the language you're most comfortable with.
             </p>
 
             <div className="grid grid-cols-1 sm:grid-cols-2 gap-6 pt-2">
               <div className="flex items-center gap-4 bg-slate-50 dark:bg-dark-bg p-4 rounded-2xl border border-slate-200 dark:border-slate-800">
                 <div className="w-16 h-16 rounded-full border-4 border-primary flex items-center justify-center font-heading font-extrabold text-xl text-slate-900 dark:text-white shrink-0">
-                  2025
+                  5
                 </div>
                 <div>
-                  <p className="text-sm font-bold text-slate-900 dark:text-white">Founded in North Hollywood</p>
+                  <p className="text-sm font-bold text-slate-900 dark:text-white">Years of hands-on experience</p>
                 </div>
               </div>
 
               <div className="flex items-center gap-4 bg-slate-50 dark:bg-dark-bg p-4 rounded-2xl border border-slate-200 dark:border-slate-800">
                 <div className="w-16 h-16 rounded-full border-4 border-primary flex items-center justify-center font-heading font-extrabold text-xl text-slate-900 dark:text-white shrink-0">
-                  8
+                  1,000+
                 </div>
                 <div>
-                  <p className="text-sm font-bold text-slate-900 dark:text-white">Cleaning services under one roof</p>
+                  <p className="text-sm font-bold text-slate-900 dark:text-white">Homes cleaned</p>
                 </div>
               </div>
             </div>

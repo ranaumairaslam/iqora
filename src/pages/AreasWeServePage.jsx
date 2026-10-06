@@ -3,90 +3,17 @@ import { MapPin, ArrowRight, Phone, Star } from 'lucide-react';
 import Hero from '../components/Hero';
 import CTABand from '../components/shared/CTABand';
 import { SERVICES, CITIES, BRAND, getServiceCityPath, getAreaPath } from '../data/siteData';
-import { BASE_URL } from '../config';
-
-const areaSchema = {
-  '@context': 'https://schema.org',
-  '@graph': [
-    {
-      '@type': 'CollectionPage',
-      '@id': `${BASE_URL}/areas-we-serve/#webpage`,
-      url: `${BASE_URL}/areas-we-serve/`,
-      name: 'Areas We Serve | IQORA Cleaning Services',
-      description: 'IQORA Cleaning Services provides carpet, upholstery, and tile cleaning in Los Angeles, Orange County, the Inland Empire, and nearby communities.',
-      isPartOf: { '@id': `${BASE_URL}/#website` },
-      about: { '@id': `${BASE_URL}/#organization` },
-      breadcrumb: { '@id': `${BASE_URL}/areas-we-serve/#breadcrumb` },
-      inLanguage: 'en-US',
-      mainEntity: {
-        '@type': 'ItemList',
-        itemListElement: CITIES.map((city, index) => ({
-          '@type': 'ListItem',
-          position: index + 1,
-          item: {
-            '@type': 'Place',
-            name: city.name,
-            address: {
-              '@type': 'PostalAddress',
-              addressLocality: city.name,
-              addressRegion: 'CA',
-              addressCountry: 'US',
-            },
-            description: city.note,
-          },
-        })),
-      },
-    },
-    {
-      '@type': 'BreadcrumbList',
-      '@id': `${BASE_URL}/areas-we-serve/#breadcrumb`,
-      itemListElement: [
-        { '@type': 'ListItem', position: 1, name: 'Home', item: `${BASE_URL}/` },
-        { '@type': 'ListItem', position: 2, name: 'Areas We Serve', item: `${BASE_URL}/areas-we-serve/` },
-      ],
-    },
-    {
-      '@type': ['LocalBusiness', 'Organization'],
-      '@id': `${BASE_URL}/#organization`,
-      name: 'IQORA Cleaning Services',
-      legalName: 'IQORA Cleaning Services LLC',
-      url: `${BASE_URL}/`,
-      telephone: '+1-323-916-8039',
-      email: 'iqoracleaningservices@gmail.com',
-      address: {
-        '@type': 'PostalAddress',
-        addressLocality: 'North Hollywood',
-        addressRegion: 'CA',
-        addressCountry: 'US',
-      },
-      areaServed: CITIES.map((city) => city.name),
-      makesOffer: SERVICES.map((service) => ({
-        '@type': 'Offer',
-        itemOffered: {
-          '@type': 'Service',
-          name: service.name,
-        },
-      })),
-    },
-    {
-      '@type': 'WebSite',
-      '@id': `${BASE_URL}/#website`,
-      url: `${BASE_URL}/`,
-      name: 'IQORA Cleaning Services',
-      publisher: { '@id': `${BASE_URL}/#organization` },
-    },
-  ],
-};
+import areaSchema from '../data/areasPageSchema.json?raw';
 
 export default function AreasWeServePage({ onNavigate, onOpenQuote }) {
   return (
     <div>
-      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(areaSchema) }} />
+      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: areaSchema }} />
       <Hero
         badge="Service Area"
         title="Areas We Serve"
         currentPage="Areas We Serve"
-        subtitle={`IQORA Cleaning Services serves ${CITIES.length} areas across greater Los Angeles, Orange County, and the Inland Empire with carpet, upholstery, and tile & grout cleaning.`}
+        subtitle="Find your city below for carpet, upholstery, and tile and grout cleaning, with the same prices in every city and no travel fees."
         onOpenQuote={onOpenQuote}
         onNavigate={onNavigate}
         crumbs={[{ label: 'Areas We Serve' }]}

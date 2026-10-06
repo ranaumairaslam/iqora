@@ -49,7 +49,7 @@ const reviewSchema = {
       legalName: 'IQORA Cleaning Services LLC',
       url: `${BASE_URL}/`,
       logo: `${BASE_URL}/images/iqora-logo.png`,
-      telephone: '+1-323-916-8039',
+      telephone: BRAND.phone,
       email: 'iqoracleaningservices@gmail.com',
       priceRange: '$$',
       address: { '@type': 'PostalAddress', addressLocality: 'North Hollywood', addressRegion: 'CA', addressCountry: 'US' },
@@ -221,9 +221,9 @@ export default function ReviewsPage({ onNavigate, onOpenQuote }) {
           <div className="flex flex-col items-center justify-center gap-3 sm:flex-row">
             <button type="button" onClick={onOpenQuote} className="btn-primary-tw w-full sm:w-auto">Get My Free Quote</button>
             <WhatsAppButton />
-            <a href={BRAND.phoneHref} className="inline-flex w-full items-center justify-center gap-2 rounded-xl border border-white/20 bg-white/10 px-7 py-3.5 text-sm font-bold text-white transition-colors hover:bg-white/15 sm:w-auto"><Phone size={16} />+1 (323) 916-8039</a>
+            <a href={BRAND.phoneHref} className="inline-flex w-full items-center justify-center gap-2 rounded-xl border border-white/20 bg-white/10 px-7 py-3.5 text-sm font-bold text-white transition-colors hover:bg-white/15 sm:w-auto"><Phone size={16} />{BRAND.phone}</a>
           </div>
-          <p className="mt-8 text-sm font-semibold text-slate-300">Upfront, posted prices · No hidden fees · 20 cities served</p>
+          <p className="mt-8 text-sm font-semibold text-slate-300">Same-day appointments · Upfront, posted prices · 20 cities served</p>
         </div>
       </section>
     </div>

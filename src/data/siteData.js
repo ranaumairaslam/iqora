@@ -6,8 +6,8 @@ export const BRAND = {
   name: 'IQORA',
   fullName: 'IQORA Cleaning Services',
   tagline: 'Carpet, Upholstery & Tile Cleaning in North Hollywood and the San Fernando Valley',
-  phone: '+1 (323) 916-8039',
-  phoneHref: 'tel:+13239168039',
+  phone: '+1 (559) 824-0198',
+  phoneHref: 'tel:+15598240198',
   whatsapp: '+1 (559) 824-0198',
   whatsappHref: 'https://wa.me/15598240198?text=Hello%20IQORA%20Cleaning%20Services%2C%20I%20would%20like%20to%20get%20a%20quote%20for%20your%20cleaning%20services.%20Please%20share%20your%20availability%20and%20pricing.',
   email: 'iqoracleaningservices@gmail.com',
@@ -21,7 +21,7 @@ export const BRAND = {
   rating: '4.9',
   reviewCount: '320',
   legalName: 'IQORA Cleaning Services',
-  footerBlurb: 'IQORA is a family-run cleaning company serving North Hollywood and the San Fernando Valley with expert carpet, upholstery, and tile & grout cleaning — eco-friendly products, honest pricing, and a satisfaction guarantee on every job.',
+  footerBlurb: 'IQORA is a family-run cleaning company serving North Hollywood and the San Fernando Valley with expert carpet, upholstery, and tile & grout cleaning — eco-friendly products, honest pricing, and a satisfaction guarantee on every job. We speak English, Spanish, Hindi, and Punjabi.',
 };
 
 export const STATS = {
@@ -33,7 +33,7 @@ export const STATS = {
 
 export const HOME_PAGE_META = {
   title: 'Carpet & Upholstery Cleaning in Greater Los Angeles | IQORA',
-  description: 'IQORA cleans carpets, sofas, rugs, mattresses, and tile across Los Angeles, Orange County, and the Inland Empire. Upfront prices and open 24/7 for bookings.',
+  description: 'IQORA cleans carpets, sofas, rugs, mattresses, and tile across Los Angeles, Orange County, and the Inland Empire. Upfront prices and same-day appointments.',
 };
 
 export const HOME_FAQS = [
@@ -51,7 +51,7 @@ export const HOME_FAQS = [
   },
   {
     q: 'Can you remove pet stains and odors?',
-    a: 'Yes. We treat pet stains and odors in carpet, rugs, and upholstery. Fresh accidents usually come out completely, while older urine that has soaked into the padding can fade a lot but may not always disappear, and we\'ll tell you that before we start.',
+    a: 'Yes. We apply an enzyme treatment to pet urine that breaks down the source of the odor, then clean the carpet, rug, or upholstery. Fresh accidents usually come out completely, while older urine that has soaked into the padding may fade without fully disappearing.',
   },
   {
     q: 'Are your cleaning products safe for kids and pets?',
@@ -59,7 +59,7 @@ export const HOME_FAQS = [
   },
   {
     q: 'Which areas does IQORA serve?',
-    a: 'We\'re based in North Hollywood and serve 20 cities across Los Angeles County, Orange County, the Inland Empire, and Thousand Oaks, including Long Beach, Pasadena, Anaheim, Irvine, Riverside, and Santa Clarita. Call us to confirm your city.',
+    a: 'We\'re based in Los Angeles and serve 20 cities across Los Angeles County, Orange County, the Inland Empire, and Thousand Oaks, including Long Beach, Pasadena, Anaheim, Irvine, and Riverside, all at the same prices with no travel fees.',
   },
   {
     q: 'Do I need to move furniture before you arrive?',
@@ -71,7 +71,7 @@ export const HOME_FAQS = [
   },
   {
     q: 'When can I book a cleaning?',
-    a: 'IQORA is open 24 hours, so you can reach us for a quote or booking whenever it suits you. That makes a real difference for urgent spills, tight move-out deadlines, and busy households that can\'t fit a cleaning into regular business hours.',
+    a: 'We\'re open Monday through Friday, 9 AM to 5 PM, and same-day appointments are often available when you call early in the day. Calling or sending a WhatsApp message is the quickest way to find the next open time for an urgent spill or a move-out deadline.',
   },
   {
     q: 'How often should carpets be professionally cleaned?',
@@ -215,8 +215,8 @@ export const SERVICES = [
       { item: 'Living room / large room', price: '$99 – $149' },
       { item: 'Hallway', price: '$25 – $40' },
       { item: 'Stairs', price: '$5 – $8 per step' },
-      { item: 'Pet urine treatment', price: '$30 – $60 per area' },
-      { item: 'Carpet protector (optional)', price: '$20 – $35 per room' },
+      { item: 'Pet urine enzyme treatment', price: '$36 per room' },
+      { item: 'Carpet protector', price: '$27 per room' },
     ],
     faqs: [
       { q: 'How long will my carpets take to dry?', a: 'Most carpets dry in 4–6 hours with good airflow. We set up air movers after every job, and you can walk on the carpet in clean socks immediately.' },
@@ -254,7 +254,7 @@ export const SERVICES = [
     priceSummary: 'Sofas from $119',
     pricingRows: [
       { item: 'Sofa (3-seat)', price: '$119 – $179' },
-      { item: 'Loveseat', price: '$89 – $129' },
+      { item: 'Loveseat', price: '$149' },
       { item: 'Armchair / recliner', price: '$59 – $89' },
       { item: 'Dining chair (set of 4)', price: '$60 – $100' },
       { item: 'Ottoman', price: '$35 – $55' },
@@ -293,13 +293,13 @@ export const SERVICES = [
       { title: 'Pressure rinse & extraction', text: 'Up to 1,200 PSI heated rinsing inside a contained dome, vacuumed up instantly — no flooding.' },
       { title: 'Seal & final inspection', text: 'Grout is sealed (standard or color) and we walk the floor with you before wrapping up.' },
     ],
-    priceSummary: 'From $0.75 per sq ft',
+    priceSummary: '$5 per sq ft',
     pricingRows: [
-      { item: 'Floor tile & grout cleaning', price: '$0.75 – $1.50 / sq ft' },
-      { item: 'Grout sealing (clear)', price: '$0.50 – $1.00 / sq ft' },
-      { item: 'Grout color sealing', price: '$2.00 – $4.00 / sq ft' },
-      { item: 'Shower tile & grout', price: '$149 – $299' },
-      { item: 'Natural stone / travertine', price: '$1.00 – $2.00 / sq ft' },
+      { item: 'Floor tile & grout cleaning', price: '$5 per sq ft' },
+      { item: 'Grout sealing (clear)', price: '$0.90 per sq ft' },
+      { item: 'Grout color sealing', price: '$1.55 per sq ft' },
+      { item: 'Shower tile & grout', price: '$225 per shower' },
+      { item: 'Natural stone / travertine', price: '$5 per sq ft' },
       { item: 'Minimum service call', price: '$149' },
     ],
     faqs: [
@@ -332,9 +332,9 @@ export const SPECIALTY_SERVICES = [
     ],
     priceSummary: 'From $3 per sq ft',
     pricingRows: [
-      { item: 'Synthetic rugs', price: '$3 – $4 / sq ft' },
-      { item: 'Wool rugs', price: '$4 – $6 / sq ft' },
-      { item: 'Silk & fine rugs', price: '$6 – $9 / sq ft' },
+      { item: 'Medium rug (5×8 ft)', price: '$100' },
+      { item: 'Large rug (8×10 ft)', price: '$120' },
+      { item: 'Silk & fine rugs', price: '$5.85 per sq ft' },
       { item: 'Pet urine submersion treatment', price: 'quoted after inspection' },
       { item: 'Pickup & delivery', price: 'Free within our service area' },
     ],
@@ -364,9 +364,9 @@ export const SPECIALTY_SERVICES = [
     ],
     priceSummary: 'From $99 per mattress',
     pricingRows: [
-      { item: 'Twin / Full', price: '$99 – $119' },
+      { item: 'Full', price: '$95' },
       { item: 'Queen', price: '$119 – $139' },
-      { item: 'King / Cal-King', price: '$139 – $159' },
+      { item: 'California King', price: '$119' },
       { item: 'Dust mite anti-allergen treatment', price: '$25 per mattress' },
       { item: 'Both sides (flip & clean)', price: '+ 40%' },
     ],
@@ -426,11 +426,11 @@ export const SPECIALTY_SERVICES = [
       { title: 'Works on most fibers', text: 'Effective on nylon, wool blends, polyester, and most upholstery weaves — we confirm compatibility first.' },
       { title: 'Best-value add-on', text: 'A fraction of replacement cost, applied in minutes right after your cleaning.' },
     ],
-    priceSummary: 'From $20 per room / $25 per piece',
+    priceSummary: 'From $27 per room',
     pricingRows: [
-      { item: 'Carpet protection', price: '$20 – $35 / room' },
+      { item: 'Carpet protection', price: '$27 per room' },
       { item: 'Fabric sofa protection', price: '$25 – $45' },
-      { item: 'Area rug protection', price: '$0.50 – $1.00 / sq ft' },
+      { item: 'Area rug protection', price: '$1.80 per sq ft' },
       { item: 'Dining chair set', price: '$10 – $15 / chair' },
     ],
     faqs: [
@@ -457,12 +457,12 @@ export const SPECIALTY_SERVICES = [
       { title: 'Lined & blackout panels', text: 'We handle heavy, lined, and blackout drapes that home machines ruin.' },
       { title: 'Re-hanging included', text: 'For facility-cleaned drapery, we take down, clean, press, and re-hang everything ourselves.' },
     ],
-    priceSummary: 'From $89 per panel set',
+    priceSummary: 'From $80 per window',
     pricingRows: [
-      { item: 'Standard panel (on-site)', price: '$25 – $45 / panel' },
-      { item: 'Lined / blackout panel', price: '$40 – $70 / panel' },
-      { item: 'Pleated & delicate drapery', price: 'quoted after inspection' },
-      { item: 'Take-down & re-hang', price: '$15 – $25 / panel' },
+      { item: 'Small curtains', price: '$80 per window' },
+      { item: 'Standard or large curtains', price: '$120 per window' },
+      { item: 'Lined or blackout curtains', price: '$135 per window' },
+      { item: 'Pleated & delicate drapery', price: '$155 per window' },
     ],
     faqs: [
       { q: 'Can you clean curtains without taking them down?', a: 'Yes — most standard panels clean beautifully on-site while hanging, using low-moisture methods. Delicate or heavily lined drapes do better in our facility.' },

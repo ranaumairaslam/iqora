@@ -25,6 +25,7 @@ import {
   getSpecialtyPath,
   getAreaPath,
 } from '../data/siteData';
+import WhatsAppQuoteButton from './shared/WhatsAppQuoteButton';
 
 /*
 |--------------------------------------------------------------------------
@@ -819,14 +820,11 @@ export default function Header({
             {/* CTA + MOBILE BUTTON */}
             <div className="flex items-center gap-4 shrink-0">
               {/* Quote Button */}
-              <button
-                onClick={onOpenQuote}
-                className="hidden md:inline-flex btn-primary-tw !px-5 !py-2.5"
-              >
-                <span>Get a Quote</span>
-
-                <ArrowRight size={16} />
-              </button>
+              <WhatsAppQuoteButton
+                className="hidden md:inline-flex btn-primary-tw !px-5 !py-2.5 !bg-green-600 hover:!bg-green-500 !text-white gap-2.5 whitespace-nowrap"
+                iconSize={16}
+                label="Get a Quote"
+              />
 
               {/* Mobile Hamburger */}
               <button
@@ -1185,19 +1183,11 @@ export default function Header({
             </nav>
 
             {/* MOBILE QUOTE */}
-            <button
-              onClick={() => {
-                setMobileMenuOpen(false);
-                setMobileSection(null);
-                setMobileSubSection(null);
-                onOpenQuote();
-              }}
-              className="btn-primary-tw w-full justify-center mt-2"
-            >
-              <span>Get a Free Quote</span>
-
-              <ArrowRight size={16} />
-            </button>
+            <WhatsAppQuoteButton
+              className="btn-primary-tw w-full justify-center mt-2 !bg-green-600 hover:!bg-green-500 !text-white gap-2.5"
+              iconSize={16}
+              label="Get a Quote"
+            />
           </div>
         </>
       )}
