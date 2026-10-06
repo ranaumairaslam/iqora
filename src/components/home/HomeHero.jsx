@@ -1,9 +1,7 @@
 import React, { useEffect, useState } from 'react';
 import { Sparkles, ArrowRight, Clock3, ShieldCheck } from 'lucide-react';
 import { BRAND } from '../../data/siteData';
-import WhatsAppIcon from '../shared/WhatsAppIcon';
-
-const WHATSAPP_HREF = 'https://wa.me/13239168039?text=Hello%20IQORA%20Cleaning%20Services%2C%20I%20would%20like%20to%20get%20a%20cleaning%20quote.';
+import WhatsAppQuoteButton from '../shared/WhatsAppQuoteButton';
 
 export default function HomeHero({ onOpenQuote, onNavigate }) {
   const [activeSlide, setActiveSlide] = useState(0);
@@ -15,7 +13,7 @@ export default function HomeHero({ onOpenQuote, onNavigate }) {
       id: 'hero-main',
       badge: 'Los Angeles · Orange County · Inland Empire',
       heading: 'Carpet & Upholstery Cleaning Across Greater Los Angeles',
-      copy: 'IQORA Cleaning Services deep-cleans the carpets, furniture, and floors in homes across Los Angeles, Orange County, and the Inland Empire, from sofas and area rugs to mattresses, leather couches, curtains, and tile and grout. Based in North Hollywood, we use hot water extraction to pull out the dirt, allergens, and pet odors your vacuum leaves behind. Prices are posted before you book, and we\'re open 24 hours.',
+      copy: 'IQORA Cleaning Services deep-cleans the carpets, furniture, and floors in homes across Los Angeles, Orange County, and the Inland Empire, from sofas and area rugs to mattresses, leather couches, curtains, and tile and grout. Based in North Hollywood, we use hot water extraction to pull out the dirt, allergens, and pet odors your vacuum leaves behind. Prices are posted before you book, and same-day appointments are available.',
       image: 'https://images.unsplash.com/photo-1581578731548-c64695cc6952?q=80&w=1920&auto=format&fit=crop',
     },
     {
@@ -139,10 +137,7 @@ export default function HomeHero({ onOpenQuote, onNavigate }) {
               <span>Get a Free Quote</span>
               <ArrowRight size={18} />
             </button>
-            <a href={WHATSAPP_HREF} target="_blank" rel="noopener noreferrer" className="inline-flex items-center justify-center gap-2.5 px-8 py-4 bg-green-600 hover:bg-green-500 text-white font-bold text-base rounded-xl transition-all duration-300" aria-label="Get a Quote on WhatsApp">
-              <WhatsAppIcon size={18} />
-              <span>Get a Quote on WhatsApp</span>
-            </a>
+            <WhatsAppQuoteButton />
             <button type="button" onClick={scrollToPricing} className="btn-outline-tw text-white border-white/20 hover:border-primary hover:text-primary px-7 py-4">
               <span>See Our Prices</span>
             </button>
@@ -150,7 +145,7 @@ export default function HomeHero({ onOpenQuote, onNavigate }) {
           <div className="pt-6 flex items-center gap-6 text-xs sm:text-sm text-slate-400 border-t border-white/10 mt-8">
             <div className="flex items-center gap-2">
               <Clock3 size={18} className="text-primary" />
-              <span>Open 24 hours · Upfront, posted prices</span>
+              <span>Same-day appointments · Upfront, posted prices</span>
             </div>
           </div>
 

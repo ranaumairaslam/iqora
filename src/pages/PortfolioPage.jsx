@@ -10,7 +10,7 @@ const REVIEW_FAQS = [
   { question: 'Are these photos from real IQORA jobs?', answer: 'Yes. Every photo in this portfolio was taken at a real IQORA job, before we started and after we finished. We only share photos from customers who gave permission, and we never use stock images or photos from other companies to represent our work.' },
   { question: 'Are the photos edited?', answer: 'Only lightly. We may crop a photo or adjust brightness so details are visible, but any change is applied equally to the before and after shots. We never retouch stains, change colors, or edit out problems that were still there when we finished.' },
   { question: 'Will my carpet look like the photos?', answer: "Results depend on the fiber, the stain, how long it has been there, and what was used on it before. Fresh soil and most spills come out fully, while older or set-in stains often fade instead. We'll tell you what to expect after seeing your item." },
-  { question: 'Can old pet stains be removed completely?', answer: "Fresh pet accidents usually come out completely. Older urine that has soaked through to the carpet pad or subfloor can leave a mark or odor that cleaning alone can't fully remove. We'll check for that before starting and explain your options honestly." },
+  { question: 'Can old pet stains be removed completely?', answer: "Fresh pet accidents usually come out completely with our enzyme treatment and extraction. Older urine that has soaked through to the carpet pad or subfloor can leave a mark or odor that cleaning alone can't fully remove, and we'll explain that before starting." },
   { question: 'Why do some stains come back after cleaning?', answer: 'Some spills soak deep into the carpet backing or pad. As the carpet dries, moisture can pull that leftover residue back up to the surface, a process called wicking. It often shows within a day or two, and a quick follow-up treatment usually resolves it.' },
   { question: 'Can cleaning fix bleach spots or faded color?', answer: "No. Bleach, some acne creams, and certain cleaners remove the carpet's dye rather than adding a stain, so there's nothing left for cleaning to lift out. Color loss needs color repair or patching, and we'll point that out before you pay for a cleaning." },
   { question: 'Can worn or matted carpet be restored?', answer: "Partly. Deep cleaning lifts the soil that makes high-traffic lanes look dark and can help fibers stand up again. If the fibers themselves are crushed or frayed from years of wear, though, cleaning improves the look but can't make them brand new." },
@@ -49,15 +49,16 @@ const reviewSchema = {
       legalName: 'IQORA Cleaning Services LLC',
       url: `${BASE_URL}/`,
       logo: `${BASE_URL}/images/iqora-logo.png`,
-      telephone: '+1-323-916-8039',
+      telephone: BRAND.phone,
       email: 'iqoracleaningservices@gmail.com',
       priceRange: '$$',
-      address: { '@type': 'PostalAddress', addressLocality: 'North Hollywood', addressRegion: 'CA', addressCountry: 'US' },
+      knowsLanguage: ['English', 'Spanish', 'Hindi', 'Punjabi'],
+      address: { '@type': 'PostalAddress', addressLocality: 'North Hollywood', addressRegion: 'CA', postalCode: '91605', addressCountry: 'US' },
       openingHoursSpecification: {
         '@type': 'OpeningHoursSpecification',
-        dayOfWeek: ['Monday', 'Tuesday', 'Wednesday', 'Thursday', 'Friday', 'Saturday', 'Sunday'],
-        opens: '00:00',
-        closes: '23:59',
+        dayOfWeek: ['Monday', 'Tuesday', 'Wednesday', 'Thursday', 'Friday'],
+        opens: '09:00',
+        closes: '17:00',
       },
     },
     {
@@ -257,9 +258,9 @@ export default function PortfolioPage({ onNavigate, onOpenQuote }) {
           <div className="flex flex-col items-center justify-center gap-3 sm:flex-row">
             <button type="button" onClick={onOpenQuote} className="btn-primary-tw w-full sm:w-auto">Get My Free Quote</button>
             <WhatsAppButton />
-            <a href={BRAND.phoneHref} className="inline-flex w-full items-center justify-center gap-2 rounded-xl border border-white/20 bg-white/10 px-7 py-3.5 text-sm font-bold text-white transition-colors hover:bg-white/15 sm:w-auto"><Phone size={16} />+1 (323) 916-8039</a>
+            <a href={BRAND.phoneHref} className="inline-flex w-full items-center justify-center gap-2 rounded-xl border border-white/20 bg-white/10 px-7 py-3.5 text-sm font-bold text-white transition-colors hover:bg-white/15 sm:w-auto"><Phone size={16} />{BRAND.phone}</a>
           </div>
-          <p className="mt-8 text-sm font-semibold text-slate-300">Upfront, posted prices · No hidden fees · 20 cities served</p>
+          <p className="mt-8 text-sm font-semibold text-slate-300">Same-day appointments · Upfront, posted prices · 20 cities served</p>
         </div>
       </section>
     </div>

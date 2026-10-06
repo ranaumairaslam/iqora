@@ -11,7 +11,7 @@ import EstimateCallout from '../components/home/EstimateCallout';
 import FaqAccordion from '../components/shared/FaqAccordion';
 import { ArrowRight, MapPin } from 'lucide-react';
 import { getServiceCityPath, HOME_FAQS, HOME_PAGE_META } from '../data/siteData';
-import homeSchema from '../data/homeSchema';
+import homeSchema from '../data/homePageSchema.json?raw';
 import { BASE_URL } from '../config';
 
 export default function HomePage({ onOpenQuote, onNavigate }) {
@@ -55,7 +55,7 @@ export default function HomePage({ onOpenQuote, onNavigate }) {
 
   return (
     <div className="homepage-wrapper">
-      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(homeSchema) }} />
+      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: homeSchema }} />
       <HomeHero onOpenQuote={scrollToEstimate} onNavigate={onNavigate} />
       <FeatureHighlights />
       <WhyChooseUs onOpenQuote={scrollToEstimate} />
@@ -66,8 +66,8 @@ export default function HomePage({ onOpenQuote, onNavigate }) {
         <div className="mx-auto max-w-5xl px-4 sm:px-6 lg:px-8">
           <h2 className="mb-5 text-3xl font-heading font-extrabold text-slate-900 dark:text-white sm:text-4xl">Specialty Cleaning for Rugs, Mattresses, Leather, and More</h2>
           <div className="space-y-4 text-sm leading-relaxed text-slate-600 dark:text-slate-400 sm:text-base">
-            <p>Some items need their own approach. Wool and synthetic rugs get fiber-specific care through our area rug cleaning, which starts at $100, or just $60 when added to a carpet or couch cleaning. Beds collect dust mites, sweat, and body oils over time, and mattress cleaning clears them out starting at $89 for a single. Leather needs gentler products than fabric, so leather couch cleaning is handled as its own service at $40 per seat.</p>
-            <p>Freshly cleaned fabric stays cleaner longer with Scotchgard fabric protection, which helps sofas and chairs resist future spills for $30 per seat. Curtains hold onto dust and cooking smells too, and curtain cleaning at your home starts at $80 per curtain, with no taking them down and hauling them to a dry cleaner.</p>
+            <p>Some items need their own approach. Wool and synthetic rugs get fiber-specific care through our area rug cleaning, which starts at $100 for a 5×8 rug, or just $60 when added to a carpet or couch cleaning. Beds collect dust mites, sweat, and body oils over time, and mattress cleaning clears them out starting at $89 for a single. Leather needs gentler products than fabric, so leather couch cleaning is handled as its own service at $40 per seat.</p>
+            <p>Freshly cleaned fabric stays cleaner longer with Scotchgard fabric protection, which helps sofas and chairs resist future spills for $30 per seat. Curtains hold onto dust and cooking smells too, and curtain cleaning at your home starts at $80 per window, with no taking them down and hauling them to a dry cleaner.</p>
           </div>
         </div>
       </section>

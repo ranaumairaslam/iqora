@@ -1,5 +1,6 @@
 import React, { useState } from 'react';
 import { MapPin, Phone, Mail, ExternalLink } from 'lucide-react';
+import { BRAND } from '../data/siteData';
 
 const regionTabs = [
   {
@@ -66,7 +67,7 @@ export default function LocationMap() {
             <div className="space-y-2.5 text-xs text-slate-600 dark:text-slate-400">
               <div className="flex items-center gap-2.5">
                 <Phone size={16} className="text-primary shrink-0" />
-                <a href="tel:+13239168039" className="hover:text-primary">+1 (323) 916-8039</a>
+                <a href={BRAND.phoneHref} className="hover:text-primary">{BRAND.phone}</a>
               </div>
               <div className="flex items-center gap-2.5">
                 <Mail size={16} className="text-primary shrink-0" />

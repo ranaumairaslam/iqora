@@ -12,9 +12,9 @@ export default function FeatureHighlights() {
     },
     {
       type: 'highlight',
-      label: 'Always available',
-      number: '24/7',
-      text: 'Open around the clock for quotes, bookings, and spills that can\'t wait until morning.',
+      label: 'Fast scheduling',
+      number: 'Same-Day',
+      text: 'Same-day appointments are available, so spills and move-out deadlines don\'t have to wait.',
     },
     {
       type: 'standard',

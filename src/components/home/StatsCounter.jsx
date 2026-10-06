@@ -2,7 +2,7 @@ import React from 'react';
 
 export default function StatsCounter() {
   const stats = [
-    { value: '24/7', label: 'Open around the clock' },
+    { value: '4', label: 'Languages spoken' },
     { value: '20', label: 'Cities served' },
     { value: '$40', label: 'Per room carpet cleaning' },
     { value: '6–12 hrs', label: 'Typical carpet drying time' },

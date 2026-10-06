@@ -653,6 +653,7 @@ export default function QuoteModal({ isOpen, onClose }) {
               <button
                 type="submit"
                 disabled={isSending}
+                style={{ display: 'none' }}
                 className="btn-primary-tw w-full justify-center mt-2 disabled:opacity-60 disabled:cursor-not-allowed"
               >
                 <span>

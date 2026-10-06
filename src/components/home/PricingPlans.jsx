@@ -18,7 +18,7 @@ export default function PricingPlans({ onOpenQuote, onNavigate }) {
     },
     {
       title: 'Tile & Grout Cleaning Prices',
-      price: '$20 per room',
+      price: '$5 per sq ft',
       description: 'Deep grout-line cleaning · Restores original color · Kitchens, bathrooms, and entryways',
       featured: false,
     },
@@ -33,7 +33,7 @@ export default function PricingPlans({ onOpenQuote, onNavigate }) {
             Honest Cleaning Prices, Confirmed Before We Start
           </h2>
           <p className="text-slate-600 dark:text-slate-400 text-sm sm:text-base">
-            The three cards below cover our core services. Stairs, hallways, recliners, rugs, mattresses, and every other item have their own rates on the <a href={`${BASE_URL}/cleaning-services-pricing`} onClick={(e) => { e.preventDefault(); onNavigate('/cleaning-services-pricing'); }} className="text-primary underline underline-offset-4">complete IQORA cleaning price list</a>, and bundling services lowers the cost of added items.
+            The three cards below cover our core services. Stairs, hallways, recliners, rugs, mattresses, and every other item have their own rates on the <a href={`${BASE_URL}/cleaning-services-pricing`} onClick={(e) => { e.preventDefault(); onNavigate('/cleaning-services-pricing'); }} className="text-primary underline underline-offset-4">complete IQORA cleaning price list</a>, and bundling services lowers the cost of added items. The same prices apply in all 20 cities we serve, with no travel fees.
           </p>
         </div>
 

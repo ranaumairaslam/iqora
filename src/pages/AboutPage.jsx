@@ -8,11 +8,12 @@ import AboutStats from '../components/about/AboutStats';
 import TeamBanner from '../components/about/TeamBanner';
 import Testimonials from '../components/home/Testimonials';
 import ClientLogos from '../components/ClientLogos';
-import Newsletter from '../components/Newsletter';
+import aboutPageSchema from '../data/aboutPageSchema.json?raw';
 
 export default function AboutPage({ theme, onOpenQuote, onNavigate }) {
   return (
     <div className="aboutpage-wrapper">
+      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: aboutPageSchema }} />
       <Hero
         badge="Our Heritage"
         title="About Us"
@@ -48,7 +49,6 @@ export default function AboutPage({ theme, onOpenQuote, onNavigate }) {
         <TeamBanner />
         <Testimonials onNavigate={onNavigate} />
         <ClientLogos theme={theme} />
-        <Newsletter />
       </div>
     </div>
   );

@@ -1,5 +1,6 @@
 import React from 'react';
 import { Mail, MapPin, Phone, Clock, ArrowRight } from 'lucide-react';
+import { BRAND } from '../data/siteData';
 
 const googleBusinessLink = 'https://www.google.com/maps/search/?api=1&query=IQORA+Cleaning+Services+North+Hollywood+CA';
 
@@ -9,9 +10,9 @@ export default function ContactCards() {
       id: 1,
       icon: <Phone className="text-primary" size={26} />,
       title: 'Call or WhatsApp',
-      details: ['+1 (323) 916-8039', 'The fastest way to get a quote or ask a question. You can call or send photos on WhatsApp.'],
+      details: [BRAND.phone, 'The fastest way to get a quote or ask a question, Monday through Friday from 9 AM to 5 PM. Same-day appointments are often available when you call early.'],
       linkText: 'Call Now',
-      href: 'tel:+13239168039',
+      href: BRAND.phoneHref,
     },
     {
       id: 2,
@@ -33,7 +34,7 @@ export default function ContactCards() {
       id: 4,
       icon: <Clock className="text-primary" size={26} />,
       title: 'Working Hours',
-      details: ['Open 24/7 • Same day appointments available', 'Quote requests sent outside working hours are answered as soon as we\'re back. We speak English, Spanish, Hindi, and Punjabi.'],
+      details: ['Monday–Friday, 9:00 AM–5:00 PM', 'Saturday–Sunday: Closed. Messages sent after hours are answered the next business day.'],
       linkText: 'Book a Time',
       href: '#quote',
     },

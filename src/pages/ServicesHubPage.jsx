@@ -48,7 +48,7 @@ const CORE_CONTENT = [
     id: 'tile-and-grout-cleaning',
     name: 'Tile & Grout Cleaning',
     badge: "Restore, don't replace",
-    price: '$20 per room',
+    price: '$5 per sq ft',
     description: 'Deep cleaning that lifts the grime settled in grout lines and brings kitchen, bathroom, and entryway floors back to their original color.',
   },
 ];
@@ -57,7 +57,7 @@ const SPECIALTY_CONTENT = [
   {
     id: 'area-rug-cleaning',
     name: 'Area Rug Cleaning',
-    price: 'From $100 · $60 with carpet or couch cleaning',
+    price: '5×8 ft $100 · 8×10 ft $120 · $60 with carpet or couch cleaning',
     description: 'Fiber-specific care for wool and synthetic rugs, so colors stay bright and fibers stay soft.',
     feature: 'Fiber-specific care',
   },
@@ -85,7 +85,7 @@ const SPECIALTY_CONTENT = [
   {
     id: 'curtain-cleaning',
     name: 'Curtain Cleaning',
-    price: 'From $80 per curtain',
+    price: 'From $80 per window',
     description: 'Curtains cleaned right in your home, removing dust and cooking odors without taking them down.',
     feature: 'Cleaned in place',
   },
@@ -94,11 +94,11 @@ const SPECIALTY_CONTENT = [
 const SERVICE_GUIDE = [
   {
     question: 'Pet Accidents and Lingering Odors',
-    answer: "Pet urine rarely stays in one place. It soaks into carpet, spreads to nearby rugs, and often ends up on the sofa your dog or cat sleeps on. Carpet and upholstery cleaning with targeted pet treatment handles most homes, and loose rugs can be added at a lower price. Fresh accidents usually come out fully, and our before-and-after pet stain results show how far older stains can fade. We'll also tell you when urine has reached the carpet pad, because cleaning alone can't always fix that.",
+    answer: "Pet urine rarely stays in one place. It soaks into carpet, spreads to nearby rugs, and often ends up on the sofa your dog or cat sleeps on. Carpet and upholstery cleaning with an enzyme treatment that breaks down urine at its source handles most homes, and loose rugs can be added at a lower price. Fresh accidents usually come out fully, and our before-and-after pet stain results show how far older stains can fade. We'll also tell you when urine has reached the carpet pad, because cleaning alone can't always fix that.",
   },
   {
     question: 'Moving Out of a Rental',
-    answer: "Landlords check carpets closely at move-out, and dirty carpet is one of the most common reasons for deposit deductions. Carpet cleaning priced per room makes the cost easy to plan, and our carpet cleaning cost guide breaks down what affects the final price. Since we're open 24 hours, a cleaning can usually fit before your key handover date.",
+    answer: "Landlords check carpets closely at move-out, and dirty carpet is one of the most common reasons for deposit deductions. Carpet cleaning priced per room makes the cost easy to plan, and our carpet cleaning cost guide breaks down what affects the final price. With same-day appointments available, a cleaning can often fit in before your key handover date.",
   },
   {
     question: 'Allergies and Dust Buildup',
@@ -121,7 +121,7 @@ const SERVICE_GUIDE = [
 const VISIT_FEATURES = [
   { title: 'Upfront, Posted Prices', text: 'Every price is published and confirmed before we start, so the amount you agree to is the amount you pay.' },
   { title: 'Eco-Friendly Products', text: 'Low-residue products chosen with kids and pets in mind, rinsed out thoroughly during extraction.' },
-  { title: 'Open 24 Hours', text: 'Quotes and bookings any time of day, for urgent spills, move-out deadlines, and busy schedules.' },
+  { title: 'Same-Day Appointments', text: 'Call early and we can often clean the same day, for urgent spills, move-out deadlines, and busy schedules.' },
 ];
 
 const SERVICE_FAQS = [
@@ -129,12 +129,12 @@ const SERVICE_FAQS = [
   { q: 'How do I know which cleaning method my sofa needs?', a: 'Most fabric furniture carries a code on its tag: W means water-based cleaning is safe, S means solvent only, WS allows either, and X means vacuum only. We check that code before cleaning, so the method always matches what your fabric can handle safely.' },
   { q: 'Can you clean leather and fabric furniture in the same visit?', a: "Yes. Fabric and leather furniture are cleaned with different products, but both can be done in the same visit. Fabric seats are $29 each and leather seats are $40 each, and we'll confirm the total for everything before any cleaning begins in your home." },
   { q: 'When should I add Scotchgard protection?', a: "The best time is right after a professional cleaning, when the fibers are free of soil. Scotchgard doesn't make fabric stain-proof, but it slows spills from soaking in, giving you time to blot them up. It costs $30 per seat and suits new or high-use sofas." },
-  { q: 'Which service is best for pet odors?', a: 'Pet urine usually affects more than one surface, so we treat carpet, rugs, and upholstery wherever the accident happened. Fresh spots often come out fully. Older urine that reached the carpet pad may fade a lot without disappearing, and we say so upfront.' },
+  { q: 'Which service is best for pet odors?', a: 'Pet urine usually affects more than one surface, so we apply an enzyme treatment to carpet, rugs, and upholstery wherever the accident happened. Fresh spots often come out fully. Older urine that reached the carpet pad may fade without disappearing.' },
   { q: 'Do you clean mattresses at my home?', a: "Yes. We clean mattresses right in your bedroom, so there's nothing to haul anywhere. The process lifts dust mites, sweat, body oils, and surface stains. Prices are $89 for a single, $99 for a queen, and $119 for a king, confirmed before we start." },
   { q: 'Can I book several services in one visit?', a: 'Yes, and it usually saves money. A rug added to carpet or couch cleaning is $60 instead of $100 or more, and recliners drop from $120 to $80 each. Three or more carpeted rooms are $40 each, so one combined visit costs less than separate ones.' },
-  { q: 'Do you offer move-out carpet cleaning?', a: "Yes. Move-out carpet cleaning is booked the same way as any other visit and priced per room, which makes it easy to budget before a final inspection. Because we're open 24 hours, we can often fit around tight lease deadlines and key handover dates." },
+  { q: 'Do you offer move-out carpet cleaning?', a: "Yes. Move-out carpet cleaning is booked the same way as any other visit and priced per room, which makes it easy to budget before a final inspection. With same-day appointments often available, we can usually fit around tight lease deadlines and handover dates." },
   { q: 'Is tile and grout cleaning worth it instead of regrouting?', a: "Often, yes. Grout that looks dark or stained is usually just dirty, not damaged. A deep clean can bring it much closer to its original color for far less than regrouting. Cracked or crumbling grout is different, and we'll tell you if cleaning won't fix it." },
-  { q: 'Can you clean curtains without taking them down?', a: "Yes. Curtains are cleaned in your home, so you don't have to take them down, pack them up, or wait days for a dry cleaner. Small curtains are $80 each and standard or larger curtains are $120 each, with the final price confirmed before we begin." },
+  { q: 'Can you clean curtains without taking them down?', a: "Yes. Curtains are cleaned in your home, so you don't have to take them down, pack them up, or wait days for a dry cleaner. Small curtains are $80 per window and standard or larger curtains are $120 per window, confirmed before we begin." },
 ];
 
 const serviceOffers = [
@@ -167,14 +167,15 @@ const serviceOffers = [
     name: 'Tile & Grout Cleaning',
     id: 'tile-and-grout-cleaning-services-in-los-angeles',
     description: 'Deep cleaning that lifts the grime settled in grout lines and brings kitchen, bathroom, and entryway floors back to their original color.',
+    offers: [{ name: 'Floor tile and grout cleaning', unitPrice: 5, unitText: 'per square foot' }],
   },
   {
     name: 'Area Rug Cleaning',
     id: 'area-rug-cleaning-services',
     description: 'Fiber-specific care for wool and synthetic rugs, so colors stay bright and fibers stay soft.',
     offers: [
-      { name: 'Medium area rug', price: 100 },
-      { name: 'Large area rug', price: 120 },
+      { name: 'Medium area rug (5x8 ft)', price: 100 },
+      { name: 'Large area rug (8x10 ft)', price: 120 },
       { name: 'Area rug added to carpet or couch cleaning', price: 60 },
     ],
   },
@@ -205,8 +206,8 @@ const serviceOffers = [
     id: 'curtain-cleaning-services',
     description: 'Curtains cleaned right in your home, removing dust and cooking odors without taking them down.',
     offers: [
-      { name: 'Small curtain', price: 80 },
-      { name: 'Standard or large curtain', price: 120 },
+      { name: 'Small curtain (per window)', price: 80 },
+      { name: 'Standard or large curtain (per window)', price: 120 },
     ],
   },
 ];
@@ -293,10 +294,17 @@ const servicesSchema = {
       legalName: 'IQORA Cleaning Services LLC',
       url: `${BASE_URL}/`,
       logo: `${BASE_URL}/images/iqora-logo.png`,
-      telephone: '+1-323-916-8039',
+      telephone: BRAND.phone,
       email: 'iqoracleaningservices@gmail.com',
       priceRange: '$$',
-      address: { '@type': 'PostalAddress', addressLocality: 'Los Angeles', addressRegion: 'CA', addressCountry: 'US' },
+      knowsLanguage: ['English', 'Spanish', 'Hindi', 'Punjabi'],
+      address: {
+        '@type': 'PostalAddress',
+        addressLocality: 'North Hollywood',
+        addressRegion: 'CA',
+        postalCode: '91605',
+        addressCountry: 'US',
+      },
       areaServed: {
         '@type': 'AdministrativeArea',
         '@id': `${BASE_URL}/#service-area`,
@@ -305,9 +313,9 @@ const servicesSchema = {
       },
       openingHoursSpecification: {
         '@type': 'OpeningHoursSpecification',
-        dayOfWeek: ['Monday', 'Tuesday', 'Wednesday', 'Thursday', 'Friday', 'Saturday', 'Sunday'],
-        opens: '00:00',
-        closes: '23:59',
+        dayOfWeek: ['Monday', 'Tuesday', 'Wednesday', 'Thursday', 'Friday'],
+        opens: '09:00',
+        closes: '17:00',
       },
     },
     {
@@ -370,7 +378,7 @@ export default function ServicesHubPage({ onNavigate, onOpenQuote }) {
           <div className="badge-tag mx-auto mb-4">Our services</div>
           <h1 className="mb-4 text-3xl font-heading font-extrabold text-white sm:text-4xl lg:text-5xl">Carpet, Upholstery &amp; Specialty Cleaning Services</h1>
           <p className="mx-auto mb-6 max-w-3xl text-sm leading-relaxed text-slate-300 sm:text-base">
-            IQORA Cleaning Services offers eight home cleaning services under one roof, from carpet, upholstery, and tile and grout cleaning to area rugs, mattresses, leather couches, curtains, and Scotchgard protection. Every service comes with a posted price and is available across Los Angeles, Orange County, the Inland Empire, and Thousand Oaks.
+            IQORA Cleaning Services offers eight home cleaning services under one roof, from carpet, upholstery, and tile and grout cleaning to area rugs, mattresses, leather couches, curtains, and Scotchgard protection. Every service comes with a posted price and is available across Los Angeles, Orange County, the Inland Empire, and Thousand Oaks, with no travel fees.
           </p>
           <nav aria-label="Breadcrumb" className="mb-7 flex items-center justify-center gap-2 text-sm text-slate-300">
             <a href="/" onClick={(event) => navigate(event, '/', onNavigate)} className="hover:text-white">Home</a>
@@ -495,7 +503,7 @@ export default function ServicesHubPage({ onNavigate, onOpenQuote }) {
       <section className="border-y border-slate-100 bg-slate-50 py-14 text-center dark:border-slate-800 dark:bg-dark-bg" data-reveal>
         <div className="mx-auto max-w-4xl px-4 sm:px-6 lg:px-8">
           <h2 className="mb-3 text-3xl font-heading font-extrabold text-slate-900 dark:text-white sm:text-4xl">Every Service, in 20 Cities Across Southern California</h2>
-          <p className="mx-auto mb-6 max-w-3xl text-sm leading-relaxed text-slate-600 dark:text-slate-300">IQORA is based in Los Angeles and serves 20 cities across Los Angeles County, Orange County, the Inland Empire, and Thousand Oaks. Every service on this page is available in all 20 cities, with the same posted prices.</p>
+          <p className="mx-auto mb-6 max-w-3xl text-sm leading-relaxed text-slate-600 dark:text-slate-300">IQORA is based in Los Angeles and serves 20 cities across Los Angeles County, Orange County, the Inland Empire, and Thousand Oaks. Every service on this page is available in all 20 cities at the same posted prices, with no travel fees.</p>
           <a href={`${BASE_URL}/areas-we-serve/`} onClick={(event) => navigate(event, '/areas-we-serve', onNavigate)} className="btn-secondary-tw"><MapPin size={16} /><span>View All Service Areas</span></a>
         </div>
       </section>
@@ -517,13 +525,13 @@ export default function ServicesHubPage({ onNavigate, onOpenQuote }) {
       <section className="relative overflow-hidden bg-secondary py-16 lg:py-20 mb-12 lg:mb-16" data-reveal>
         <div className="mx-auto max-w-4xl px-4 text-center sm:px-6 lg:px-8">
           <h2 className="mb-4 text-3xl font-heading font-extrabold text-white sm:text-4xl">Ready for Cleaner Carpets and Furniture?</h2>
-          <p className="mb-8 text-sm leading-relaxed text-slate-300 sm:text-base">Tell us what needs cleaning and we'll confirm your exact price before any work begins, with no hidden fees. You can also reach us around the clock through IQORA's phone, WhatsApp, and email contact options.</p>
+          <p className="mb-8 text-sm leading-relaxed text-slate-300 sm:text-base">Tell us what needs cleaning and we'll confirm your exact price before any work begins, with no hidden fees. You can also reach us directly through IQORA's phone, WhatsApp, and email contact options.</p>
           <div className="flex flex-col items-center justify-center gap-3 sm:flex-row">
             <button type="button" onClick={onOpenQuote} className="btn-primary-tw w-full sm:w-auto">Get My Free Quote</button>
             <WhatsAppButton />
-            <a href={BRAND.phoneHref} className="inline-flex w-full items-center justify-center gap-2 rounded-xl border border-white/20 bg-white/10 px-7 py-3.5 text-sm font-bold text-white transition-colors hover:bg-white/15 sm:w-auto"><Phone size={16} />+1 (323) 916-8039</a>
+            <a href={BRAND.phoneHref} className="inline-flex w-full items-center justify-center gap-2 rounded-xl border border-white/20 bg-white/10 px-7 py-3.5 text-sm font-bold text-white transition-colors hover:bg-white/15 sm:w-auto"><Phone size={16} />{BRAND.phone}</a>
           </div>
-          <p className="mt-8 text-sm font-semibold text-slate-300">Open 24 hours · Upfront, posted prices · No hidden fees</p>
+          <p className="mt-8 text-sm font-semibold text-slate-300">Same-day appointments · Upfront, posted prices · No travel fees</p>
         </div>
       </section>
     </div>
