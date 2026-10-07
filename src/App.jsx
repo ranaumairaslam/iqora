@@ -23,6 +23,13 @@ import useRevealAnimations from './hooks/useRevealAnimations';
 import AdminLogin from "./admin/pages/AdminLogin";
 import AdminDashboard from "./admin/pages/AdminDashboard";
 import ProtectedRoute from "./admin/ProtectedRoute";
+
+import PrivacyPolicyPage from "./pages/PrivacyPolicyPage";
+import TermsOfServicePage from "./pages/TermsOfServicePage";
+import SatisfactionGuaranteePage from "./pages/SatisfactionGuaranteePage";
+import CancellationPolicyPage from "./pages/CancellationPolicyPage";
+import AccessibilityStatementPage from "./pages/AccessibilityStatementPage";
+
 import {
   getService,
   getServiceMainPath,
@@ -176,6 +183,7 @@ export default function App() {
     theme,
     onOpenQuote: () => setQuoteModalOpen(true),
     onNavigate: handleNavigate,
+    currentPage,
   };
 
   const findServiceCityPage = (path) => {
@@ -273,6 +281,27 @@ export default function App() {
     if (currentPage === '/faq') {
       return <FAQPage {...pageProps} />;
     }
+
+
+    if (currentPage === '/privacy-policy') {
+  return <PrivacyPolicyPage {...pageProps} />;
+}
+
+if (currentPage === '/terms-of-service') {
+  return <TermsOfServicePage {...pageProps} />;
+}
+
+if (currentPage === '/satisfaction-guarantee') {
+  return <SatisfactionGuaranteePage {...pageProps} />;
+}
+
+if (currentPage === '/cancellation-policy') {
+  return <CancellationPolicyPage {...pageProps} />;
+}
+
+if (currentPage === '/accessibility-statement') {
+  return <AccessibilityStatementPage {...pageProps} />;
+}
 
     if (currentPage === '/blog') {
       return <BlogPage {...pageProps} />;
