@@ -21,7 +21,7 @@ export default function Footer({ onNavigate }) {
     <footer className="bg-navy text-slate-400 text-sm" data-reveal>
       <div className="py-16 lg:py-20 border-b border-slate-800/80">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-          <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-10">
+          <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-5 gap-10">
 
             {/* Col 1: Bio */}
             <div className="space-y-5">
@@ -87,7 +87,20 @@ export default function Footer({ onNavigate }) {
               </button>
             </div>
 
-            {/* Col 4: Contact & Hours */}
+            
+            {/* Col 4: Legal */}
+            <div className="space-y-4">
+              <h4 className="text-white text-base font-heading font-bold">Legal</h4>
+              <ul className="space-y-2.5 text-xs sm:text-sm">
+                <li><button onClick={() => onNavigate('/privacy-policy')} className="hover:text-primary transition-colors text-left">Privacy Policy</button></li>
+                <li><button onClick={() => onNavigate('/terms-of-service')} className="hover:text-primary transition-colors text-left">Terms of Service</button></li>
+                <li><button onClick={() => onNavigate('/satisfaction-guarantee')} className="hover:text-primary transition-colors text-left">Satisfaction Guarantee</button></li>
+                <li><button onClick={() => onNavigate('/cancellation-policy')} className="hover:text-primary transition-colors text-left">Cancellation Policy</button></li>
+                <li><button onClick={() => onNavigate('/accessibility-statement')} className="hover:text-primary transition-colors text-left">Accessibility Statement</button></li>
+              </ul>
+            </div>
+
+            {/* Col 5: Contact & Hours */}
             <div className="space-y-4">
               <h4 className="text-white text-base font-heading font-bold">Say Hello</h4>
               <div className="space-y-3 text-xs sm:text-sm">

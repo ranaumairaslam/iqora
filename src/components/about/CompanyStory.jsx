@@ -6,20 +6,23 @@ export default function CompanyStory({ onOpenQuote }) {
   const cards = [
     {
       id: 1,
-      title: "Certified Technicians",
-      desc: "Background-checked, insured & IICRC-trained specialists.",
+      title: "Posted, Honest Prices",
+      desc: "Every rate is published and confirmed before we start, with no travel fees in any of our 20 cities.",
+      label: "No surprises at the door",
       image: "https://images.unsplash.com/photo-1581578731548-c64695cc6952?q=80&w=600&auto=format&fit=crop"
     },
     {
       id: 2,
-      title: "Natural Products",
-      desc: "Non-toxic, pet-friendly & eco-certified cleaning solutions.",
+      title: "Enzyme Pet Treatment",
+      desc: "Pet urine gets an enzyme treatment that breaks down the source of the odor before extraction.",
+      label: "Made for pet homes",
       image: "https://images.unsplash.com/photo-1527515637462-cff94eecc1ac?q=80&w=600&auto=format&fit=crop"
     },
     {
       id: 3,
-      title: "Fast-Drying Process",
-      desc: "Truck-mounted extraction — most carpets dry in 4–6 hours.",
+      title: "Portable Deep Extraction",
+      desc: "Professional hot water extraction that reaches upper-floor apartments where truck hoses can't.",
+      label: "Typical drying: 6–12 hours",
       image: "https://images.unsplash.com/photo-1628177142898-93e36e4e3a50?q=80&w=600&auto=format&fit=crop"
     }
   ];
@@ -30,18 +33,18 @@ export default function CompanyStory({ onOpenQuote }) {
         
         {/* Top Story Block */}
         <div className="max-w-3xl space-y-6">
-          <div className="badge-tag">About Our Company</div>
+          <div className="badge-tag">About our company</div>
 
           <h2 className="text-3xl sm:text-4xl lg:text-5xl font-heading font-extrabold text-slate-900 dark:text-white leading-tight">
-            A Valley family business built on referrals.
+            A Locally Owned Cleaning Company Built on Honest Work
           </h2>
 
           <p className="text-slate-600 dark:text-slate-400 text-base sm:text-lg leading-relaxed">
-            IQORA started in North Hollywood with one truck, one technician, and a simple promise: treat every carpet, couch, and tile floor like it's our own. Today our crews serve homes and businesses across the San Fernando Valley, and most of our work still comes from neighbors telling neighbors.
+            IQORA Cleaning Services started in 2025 with one goal: give homeowners a carpet cleaning company they don't have to second-guess. That means posted prices, a confirmed total before any work begins, and straight answers about what cleaning can and can't fix. Today we clean homes across 20 cities in Los Angeles County, Orange County, the Inland Empire, and Thousand Oaks, with the same prices everywhere and no travel fees.
           </p>
 
           <p className="text-slate-600 dark:text-slate-400 text-sm leading-relaxed">
-            We specialize in three crafts — carpet, upholstery, and tile & grout cleaning — rather than trying to do everything. That focus means certified technicians, commercial-grade truck-mounted equipment, and eco-friendly products on every single job.
+            We focus on the soft surfaces and floors that take the most daily wear: carpet, sofas, area rugs, mattresses, leather couches, curtains, and tile and grout. You can see how each one is handled across our <a href="/cleaning-services" className="font-semibold text-primary hover:underline">carpet, upholstery, and specialty cleaning services</a>, and we speak English, Spanish, Hindi, and Punjabi, so every customer can explain exactly what they need.
           </p>
 
           <div className="flex flex-wrap items-center gap-6 pt-2">
@@ -50,9 +53,9 @@ export default function CompanyStory({ onOpenQuote }) {
                 <Phone size={22} />
               </div>
               <div>
-                <span className="block text-xs font-bold uppercase tracking-wider text-slate-500">Talk to Our Team</span>
-                <a href={BRAND.phoneHref} className="text-lg font-extrabold text-slate-900 dark:text-white hover:text-primary transition-colors">
-                  {BRAND.phone}
+                <span className="block text-xs font-bold uppercase tracking-wider text-slate-500">Talk to IQORA</span>
+                <a href="tel:+13239168039" className="text-lg font-extrabold text-slate-900 dark:text-white hover:text-primary transition-colors">
+                  +1 (323) 916-8039
                 </a>
               </div>
             </div>
@@ -91,7 +94,7 @@ export default function CompanyStory({ onOpenQuote }) {
 
               <div className="pt-3 border-t border-slate-100 dark:border-slate-800 flex items-center justify-between">
                 <span className="text-xs font-bold text-slate-900 dark:text-white group-hover:text-primary transition-colors">
-                  {card.title}
+                  {card.label}
                 </span>
                 <div className="w-7 h-7 rounded-full bg-slate-100 dark:bg-dark-bg flex items-center justify-center group-hover:bg-primary group-hover:text-slate-950 transition-all">
                   <ArrowUpRight size={14} />

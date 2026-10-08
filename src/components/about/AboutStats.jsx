@@ -1,13 +1,11 @@
 import React from 'react';
-import { STATS } from '../../data/siteData';
-import AnimatedStatValue from '../shared/AnimatedStatValue';
 
 export default function AboutStats() {
   const stats = [
-    { id: 1, value: STATS.projectsCompleted, label: 'Projects Completed' },
-    { id: 2, value: STATS.squareFeetCleaned, label: 'Sq. Ft. Cleaned' },
-    { id: 3, value: STATS.customerSatisfaction, label: 'Customer Satisfaction' },
-    { id: 4, value: STATS.hoursSpentCleaning, label: 'Hours Spent Cleaning' }
+    { id: 1, value: "5", label: 'Years of hands-on experience' },
+    { id: 2, value: "1,000+", label: 'Homes cleaned' },
+    { id: 3, value: "4", label: 'Languages spoken' },
+    { id: 4, value: "20", label: 'Cities served' }
   ];
 
   return (
@@ -17,11 +15,11 @@ export default function AboutStats() {
           {stats.map((stat) => (
             <div key={stat.id} className="space-y-2 text-center sm:text-left">
               <div className="text-4xl sm:text-5xl font-heading font-extrabold text-primary tracking-tight">
-                <AnimatedStatValue value={stat.value} />
+                {stat.value}
               </div>
-              <h4 className="text-sm font-bold text-slate-900 dark:text-white leading-snug">
+              <p className="text-sm font-bold text-slate-900 dark:text-white leading-snug">
                 {stat.label}
-              </h4>
+              </p>
             </div>
           ))}
         </div>

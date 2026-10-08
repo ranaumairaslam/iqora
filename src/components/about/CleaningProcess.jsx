@@ -1,34 +1,31 @@
 import React from 'react';
-import { FileText, CalendarCheck, Clock, Sparkles, ArrowRight } from 'lucide-react';
+import { FileText, Calculator, CalendarCheck, Clock, ArrowRight } from 'lucide-react';
 
 export default function CleaningProcess({ onOpenQuote }) {
   const steps = [
     {
       step: '01',
       icon: <FileText className="text-primary" size={26} />,
-      title: "Tell us about the job",
-      desc: "Fill out our quick quote form or call with the basics — rooms, furniture pieces, or floor area, and how soiled things are."
+      title: "Tell Us About the Job",
+      desc: "Call, message us on WhatsApp, or fill out the quote form with the basics: rooms, furniture, rugs, or tile, plus any pets or stains. Photos help us give you a more accurate price."
     },
     {
-      id: 2,
       step: '02',
-      icon: <Sparkles className="text-primary" size={26} />,
-      title: "Get a firm quote",
-      desc: "We inspect on-site, confirm the exact price before any work begins, and honor it — no upsells, no surprises."
+      icon: <Calculator className="text-primary" size={26} />,
+      title: "Get Your Price",
+      desc: "We quote using our posted per-room and per-seat rates, then confirm the same total with you before any work begins. No upsells and no surprises."
     },
     {
-      id: 3,
       step: '03',
       icon: <CalendarCheck className="text-primary" size={26} />,
-      title: "We clean on your schedule",
-      desc: "Pick a date and arrival window that works for you — same-week appointments are usually available across the Valley."
+      title: "We Clean on Your Schedule",
+      desc: "Pick a time that works for you, Monday through Friday. Same-day appointments are often available when you call early in the day."
     },
     {
-      id: 4,
       step: '04',
       icon: <Clock className="text-primary" size={26} />,
-      title: "Dry in hours, not days",
-      desc: "Air movers speed up drying so carpets are ready in 4–6 hours and upholstery in 2–6 — you're back to normal by dinner."
+      title: "Dry and Back to Normal",
+      desc: "Most carpets dry in about 6 to 12 hours, and fans or AC speed that up. If a treated spot returns within 7 days, we come back to re-treat it free."
     }
   ];
 
@@ -39,10 +36,10 @@ export default function CleaningProcess({ onOpenQuote }) {
         {/* Header */}
         <div className="max-w-2xl mb-12 space-y-3">
           <div className="badge-tag ">
-            <span>How It Works</span>
+            <span>How it works</span>
           </div>
           <h2 className="text-3xl sm:text-4xl lg:text-5xl font-heading font-extrabold text-white leading-tight">
-            Get amazing cleaning in 4 simple steps
+            How IQORA Cleaning Works in 4 Simple Steps
           </h2>
         </div>
 
@@ -82,7 +79,7 @@ export default function CleaningProcess({ onOpenQuote }) {
 
         <div className="pt-10 text-center">
           <button onClick={onOpenQuote} className="btn-primary-tw">
-            <span>Book Your 4-Step Cleaning</span>
+            <span>Book Your Cleaning</span>
             <ArrowRight size={16} />
           </button>
         </div>

@@ -304,11 +304,7 @@ export default function Header({
       label: 'Contact Us',
       path: '/contact-us',
     },
-    {
-      id: 'team',
-      label: 'Our Team',
-      path: '/our-team',
-    },
+    
   ];
 
   return (
@@ -1174,12 +1170,7 @@ export default function Header({
                 Contact Us
               </button>
 
-              <button
-                onClick={() => handleNavClick('/our-team')}
-                className="text-left py-2 hover:text-primary"
-              >
-                Our Team
-              </button>
+              
             </nav>
 
             {/* MOBILE QUOTE */}
