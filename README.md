@@ -1,6 +1,5 @@
-# Xclean – Contact Us React Application
-
-Modern, responsive React.js web application for **Xclean Cleaning Services**, converted from static template files into a clean React + Vanilla CSS project powered by Vite.
+# iqora 
+Modern, responsive React.js web application for **iqora Services**, converted from static template files into a clean React + Vanilla CSS project powered by Vite.
 
 ## Features
 - **Modern React Components**: Header, Hero Banner, Contact Info Cards, Contact & Estimator Section, Global Office Location Switcher, Partner Logo Marquee, Newsletter Subscription, and Footer.
