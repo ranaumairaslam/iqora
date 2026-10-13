@@ -298,7 +298,7 @@ const TermsOfServicePage = ({ onOpenQuote, onNavigate, currentPage }) => {
                 <br />
                 Phone: +1 (323) 916-8039
                 <br />
-                Email: iqoracleaningservices@gmail.com
+                Email: contact@iqoracleaningservices.com
               </p>
       </LegalSectionCard>
     </LegalPageLayout>

@@ -122,7 +122,7 @@ const SatisfactionGuaranteePage = ({ onOpenQuote, onNavigate, currentPage }) => 
                 <br />
                 Monday–Friday, 9 AM–5 PM
                 <br />
-                <strong>Email:</strong> iqoracleaningservices@gmail.com
+                <strong>Email:</strong> contact@iqoracleaningservices.com
               </p>
 
               <p>

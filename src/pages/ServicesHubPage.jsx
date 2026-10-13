@@ -295,7 +295,7 @@ const servicesSchema = {
       url: `${BASE_URL}/`,
       logo: `${BASE_URL}/images/iqora-logo.png`,
       telephone: BRAND.phone,
-      email: 'iqoracleaningservices@gmail.com',
+      email: 'contact@iqoracleaningservices.com',
       priceRange: '$$',
       knowsLanguage: ['English', 'Spanish', 'Hindi', 'Punjabi'],
       address: {

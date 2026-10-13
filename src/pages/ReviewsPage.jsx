@@ -50,7 +50,7 @@ const reviewSchema = {
       url: `${BASE_URL}/`,
       logo: `${BASE_URL}/images/iqora-logo.png`,
       telephone: BRAND.phone,
-      email: 'iqoracleaningservices@gmail.com',
+      email: 'contact@iqoracleaningservices.com',
       priceRange: '$$',
       address: { '@type': 'PostalAddress', addressLocality: 'North Hollywood', addressRegion: 'CA', addressCountry: 'US' },
       openingHoursSpecification: {

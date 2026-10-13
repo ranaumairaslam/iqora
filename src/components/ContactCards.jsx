@@ -18,9 +18,9 @@ export default function ContactCards() {
       id: 2,
       icon: <Mail className="text-primary" size={26} />,
       title: 'Email Us',
-      details: ['iqoracleaningservices@gmail.com', 'Best for detailed requests, larger jobs, or sending several photos at once.'],
+      details: ['contact@iqoracleaningservices.com', 'Best for detailed requests, larger jobs, or sending several photos at once.'],
       linkText: 'Send an Email',
-      href: 'mailto:iqoracleaningservices@gmail.com',
+      href: 'mailto:contact@iqoracleaningservices.com',
     },
     {
       id: 3,

@@ -71,7 +71,7 @@ export default function LocationMap() {
               </div>
               <div className="flex items-center gap-2.5">
                 <Mail size={16} className="text-primary shrink-0" />
-                <a href="mailto:iqoracleaningservices@gmail.com" className="hover:text-primary">iqoracleaningservices@gmail.com</a>
+                <a href="mailto:contact@iqoracleaningservices.com" className="hover:text-primary">contact@iqoracleaningservices.com</a>
               </div>
             </div>
 
