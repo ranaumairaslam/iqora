@@ -264,10 +264,6 @@ header.fixed [data-reveal-stagger] {
   animation: marquee 20s linear infinite;
 }
 
-.animate-marquee:hover {
-  animation-play-state: paused;
-}
-
 /* =========================
    Reduced Motion
 ========================= */
@@ -339,4 +335,51 @@ header.fixed [data-reveal-stagger] {
 
 .dark .areas-dropdown-scroll::-webkit-scrollbar-thumb {
   background-color: rgb(71 85 105);
+}
+.legal-page h2 {
+  font-size: 1.5rem;
+  line-height: 2rem;
+  font-weight: 700;
+  color: #021E3B;
+  margin-bottom: 1rem;
+}
+
+.legal-page p {
+  margin-bottom: 1rem;
+}
+
+.legal-page ul {
+  list-style-type: disc;
+  padding-left: 1.5rem;
+  margin-bottom: 1rem;
+}
+
+.legal-page li {
+  margin-bottom: 0.5rem;
+}
+
+.legal-page ol {
+  padding-left: 1.5rem;
+  margin-bottom: 1rem;
+}
+.legal-page h2 {
+  font-size: 1.5rem;
+  line-height: 2rem;
+  font-weight: 700;
+  color: #021E3B;
+  margin-bottom: 1rem;
+}
+
+.legal-page p {
+  margin-bottom: 1rem;
+}
+
+.legal-page ul {
+  list-style-type: disc;
+  padding-left: 1.5rem;
+  margin-bottom: 1rem;
+}
+
+.legal-page li {
+  margin-bottom: 0.5rem;
 }

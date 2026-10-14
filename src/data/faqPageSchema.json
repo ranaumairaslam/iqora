@@ -1,0 +1,531 @@
+{
+
+  "@context": "https://schema.org",
+
+  "@graph": [
+
+    {
+
+      "@type": "FAQPage",
+
+      "@id": "https://iqoracleaningservices.com/faq/#webpage",
+
+      "url": "https://iqoracleaningservices.com/faq/",
+
+      "name": "Carpet & Upholstery Cleaning FAQs | IQORA Cleaning Services",
+
+      "description": "Answers about IQORA's carpet, upholstery, and tile cleaning: pricing, payment, scheduling, what to expect on service day, and caring for carpet afterward.",
+
+      "isPartOf": {
+
+        "@id": "https://iqoracleaningservices.com/#website"
+
+      },
+
+      "about": {
+
+        "@id": "https://iqoracleaningservices.com/#organization"
+
+      },
+
+      "breadcrumb": {
+
+        "@id": "https://iqoracleaningservices.com/faq/#breadcrumb"
+
+      },
+
+      "inLanguage": "en-US",
+
+      "mainEntity": [
+
+        {
+
+          "@type": "Question",
+
+          "name": "What does IQORA Cleaning Services do?",
+
+          "acceptedAnswer": {
+
+            "@type": "Answer",
+
+            "text": "IQORA Cleaning Services cleans carpets, upholstery, and tile and grout in homes across Los Angeles, Orange County, the Inland Empire, and Thousand Oaks. We also clean area rugs, mattresses, leather couches, and curtains, and apply Scotchgard fabric protection."
+
+          }
+
+        },
+
+        {
+
+          "@type": "Question",
+
+          "name": "Who owns IQORA Cleaning Services?",
+
+          "acceptedAnswer": {
+
+            "@type": "Answer",
+
+            "text": "IQORA Cleaning Services LLC was founded in 2025 by Gurbaj Singh, who has 5 years of hands-on cleaning experience. The business is locally owned and based in Los Angeles, and we speak with customers in English, Spanish, Hindi, and Punjabi."
+
+          }
+
+        },
+
+        {
+
+          "@type": "Question",
+
+          "name": "What makes IQORA different from other carpet cleaners?",
+
+          "acceptedAnswer": {
+
+            "@type": "Answer",
+
+            "text": "Our prices are posted publicly and confirmed before any work starts, so there are no surprise add-ons at the door. We use portable extraction that reaches upper-floor units, and we tell you honestly which stains will come out and which will only fade."
+
+          }
+
+        },
+
+        {
+
+          "@type": "Question",
+
+          "name": "Is IQORA a registered business?",
+
+          "acceptedAnswer": {
+
+            "@type": "Answer",
+
+            "text": "Yes. IQORA Cleaning Services LLC is a registered California limited liability company, based in Los Angeles. Every booking is made with the business directly, not through a third-party marketplace, so you deal with the same company from quote to cleaning."
+
+          }
+
+        },
+
+        {
+
+          "@type": "Question",
+
+          "name": "Is steam cleaning the same as hot water extraction?",
+
+          "acceptedAnswer": {
+
+            "@type": "Answer",
+
+            "text": "Yes, in everyday use. \"Steam cleaning\" is the common name for hot water extraction, where heated water and cleaning solution are sprayed into the carpet and then pulled back out with strong suction. No actual steam is used on your carpet."
+
+          }
+
+        },
+
+        {
+
+          "@type": "Question",
+
+          "name": "Why hire a professional instead of renting a machine?",
+
+          "acceptedAnswer": {
+
+            "@type": "Answer",
+
+            "text": "Rental machines usually have weaker suction, so they leave more water and soap behind. That residue attracts new dirt and slows drying. Professional equipment rinses more thoroughly, and our before-and-after cleaning results show the difference."
+
+          }
+
+        },
+
+        {
+
+          "@type": "Question",
+
+          "name": "Do you charge by the hour or by the job?",
+
+          "acceptedAnswer": {
+
+            "@type": "Answer",
+
+            "text": "Never by the hour. Carpet is priced per room, sofas per seat, and mattresses, rugs, and curtains by size, so the time a job takes never changes your bill. You know the total before we start, whether the cleaning takes one hour or three."
+
+          }
+
+        },
+
+        {
+
+          "@type": "Question",
+
+          "name": "What payment methods do you accept?",
+
+          "acceptedAnswer": {
+
+            "@type": "Answer",
+
+            "text": "We accept cash, major credit and debit cards, Zelle, and Venmo. Payment is due once the cleaning is finished and you've seen the results, and the amount is always the price we confirmed with you before any work started. There's no deposit to book."
+
+          }
+
+        },
+
+        {
+
+          "@type": "Question",
+
+          "name": "Can the price change after you arrive?",
+
+          "acceptedAnswer": {
+
+            "@type": "Answer",
+
+            "text": "Only if the job is different from what was described, such as an extra room or a second sofa, and never without your approval. We confirm the total with you before any cleaning starts, and that confirmed price is the amount you pay at the end."
+
+          }
+
+        },
+
+        {
+
+          "@type": "Question",
+
+          "name": "Is carpet cleaning cheaper than replacing carpet?",
+
+          "acceptedAnswer": {
+
+            "@type": "Answer",
+
+            "text": "By a wide margin. Replacing carpet in a single room often costs several hundred dollars or more, while cleaning costs $40 per room with a $120 minimum. Our guide to the cost of carpet cleaning in Los Angeles compares the options in more detail."
+
+          }
+
+        },
+
+        {
+
+          "@type": "Question",
+
+          "name": "How soon can I get an appointment?",
+
+          "acceptedAnswer": {
+
+            "@type": "Answer",
+
+            "text": "Same-day appointments are often available, especially in cities close to our Los Angeles base, if you call early in the day. Farther cities may need a little more notice. Call or WhatsApp +1 (559) 824-0198 during business hours for the next open time."
+
+          }
+
+        },
+
+        {
+
+          "@type": "Question",
+
+          "name": "How long does a cleaning appointment take?",
+
+          "acceptedAnswer": {
+
+            "@type": "Answer",
+
+            "text": "Carpet in two or three rooms usually takes about one to two hours. A full home with stairs, a sofa, and a rug can take three hours or more. We'll give you a time estimate when we confirm your booking, so you can plan the rest of your day around it."
+
+          }
+
+        },
+
+        {
+
+          "@type": "Question",
+
+          "name": "Do you need water or electricity from my home?",
+
+          "acceptedAnswer": {
+
+            "@type": "Answer",
+
+            "text": "Yes. Our portable extraction machines plug into standard household outlets and are filled with water from a nearby tap. We'll ask where the closest outlet and sink are when we arrive, and we protect floors and walls as we set up."
+
+          }
+
+        },
+
+        {
+
+          "@type": "Question",
+
+          "name": "Can I walk on my carpet right after cleaning?",
+
+          "acceptedAnswer": {
+
+            "@type": "Answer",
+
+            "text": "Yes, but carefully. Walk in clean socks rather than bare feet or outdoor shoes while it's damp, since shoes can transfer dirt and bare feet leave oils behind. Damp carpet can also be slippery where it meets tile or hardwood floors."
+
+          }
+
+        },
+
+        {
+
+          "@type": "Question",
+
+          "name": "Should pets and kids stay away during the cleaning?",
+
+          "acceptedAnswer": {
+
+            "@type": "Answer",
+
+            "text": "It's safest to keep them in another room while we work. Hoses, cords, and damp floors are easy to trip over, and curious pets tend to walk through freshly treated areas. Once we're finished, keep them off wet carpet until it has mostly dried."
+
+          }
+
+        },
+
+        {
+
+          "@type": "Question",
+
+          "name": "Will my home smell like chemicals after cleaning?",
+
+          "acceptedAnswer": {
+
+            "@type": "Answer",
+
+            "text": "No. We use low-residue, eco-friendly products and rinse them out during extraction. You may notice a slight damp smell while carpet dries, which fades as the fibers dry. Good airflow from fans, open windows, or AC helps it clear faster."
+
+          }
+
+        },
+
+        {
+
+          "@type": "Question",
+
+          "name": "Do you offer a satisfaction guarantee?",
+
+          "acceptedAnswer": {
+
+            "@type": "Answer",
+
+            "text": "Yes. If a spot we treated reappears within 7 days of your cleaning, let us know and we'll come back to re-treat it at no charge. Damage such as bleach spots, burns, or sun fading isn't covered, because cleaning can't remove color that's already gone."
+
+          }
+
+        },
+
+        {
+
+          "@type": "Question",
+
+          "name": "How can I keep my carpets cleaner between visits?",
+
+          "acceptedAnswer": {
+
+            "@type": "Answer",
+
+            "text": "Vacuum high-traffic areas at least twice a week, use doormats at every entrance, and ask family and guests to take shoes off indoors. Blot spills immediately instead of rubbing them. These habits keep dirt from grinding into fibers and wearing them down."
+
+          }
+
+        },
+
+        {
+
+          "@type": "Question",
+
+          "name": "What should I do if I spill on freshly cleaned carpet?",
+
+          "acceptedAnswer": {
+
+            "@type": "Answer",
+
+            "text": "Blot it right away with a clean white cloth, working from the outside in, and don't rub. Dab a little cold water on the spot and blot again. Avoid store-bought spot sprays, which can leave residue, and send us a photo on WhatsApp if it won't lift."
+
+          }
+
+        },
+
+        {
+
+          "@type": "Question",
+
+          "name": "Why does carpet feel stiff or sticky after DIY cleaning?",
+
+          "acceptedAnswer": {
+
+            "@type": "Answer",
+
+            "text": "That feeling comes from leftover soap. Most home and rental machines put down more shampoo than they can pull back out, and the residue dries stiff and sticky, attracting dirt faster. Professional extraction rinses out old residue along with the soil."
+
+          }
+
+        },
+
+        {
+
+          "@type": "Question",
+
+          "name": "How should I care for upholstery after cleaning?",
+
+          "acceptedAnswer": {
+
+            "@type": "Answer",
+
+            "text": "Let cushions and seats dry fully before sitting on them, usually a few hours with good airflow. Don't flip or rearrange cushions while damp, and keep pets off until it's dry. Rotating cushions every few weeks afterward helps them wear evenly."
+
+          }
+
+        },
+
+        {
+
+          "@type": "Question",
+
+          "name": "When can I put furniture back on cleaned carpet?",
+
+          "acceptedAnswer": {
+
+            "@type": "Answer",
+
+            "text": "Wait until the carpet is fully dry, usually 6 to 12 hours. If you need to move furniture back sooner, place plastic tabs or foil squares under the legs, since wood stains and metal rust can transfer onto damp carpet and leave marks."
+
+          }
+
+        }
+
+      ]
+
+    },
+
+    {
+
+      "@type": "BreadcrumbList",
+
+      "@id": "https://iqoracleaningservices.com/faq/#breadcrumb",
+
+      "itemListElement": [
+
+        {
+
+          "@type": "ListItem",
+
+          "position": 1,
+
+          "name": "Home",
+
+          "item": "https://iqoracleaningservices.com/"
+
+        },
+
+        {
+
+          "@type": "ListItem",
+
+          "position": 2,
+
+          "name": "FAQ",
+
+          "item": "https://iqoracleaningservices.com/faq/"
+
+        }
+
+      ]
+
+    },
+
+    {
+
+      "@type": [
+
+        "LocalBusiness",
+
+        "Organization"
+
+      ],
+
+      "@id": "https://iqoracleaningservices.com/#organization",
+
+      "name": "IQORA Cleaning Services",
+
+      "legalName": "IQORA Cleaning Services LLC",
+
+      "url": "https://iqoracleaningservices.com/",
+
+      "logo": "https://iqoracleaningservices.com/images/iqora-logo.png",
+
+      "telephone": "+1-559-824-0198",
+
+      "email": "contact@iqoracleaningservices.com",
+
+      "priceRange": "$$",
+
+      "knowsLanguage": [
+
+        "English",
+
+        "Spanish",
+
+        "Hindi",
+
+        "Punjabi"
+
+      ],
+
+      "address": {
+
+        "@type": "PostalAddress",
+
+        "addressLocality": "North Hollywood",
+
+        "addressRegion": "CA",
+
+        "postalCode": "91605",
+
+        "addressCountry": "US"
+
+      },
+
+      "openingHoursSpecification": {
+
+        "@type": "OpeningHoursSpecification",
+
+        "dayOfWeek": [
+
+          "Monday",
+
+          "Tuesday",
+
+          "Wednesday",
+
+          "Thursday",
+
+          "Friday"
+
+        ],
+
+        "opens": "09:00",
+
+        "closes": "17:00"
+
+      }
+
+    },
+
+    {
+
+      "@type": "WebSite",
+
+      "@id": "https://iqoracleaningservices.com/#website",
+
+      "url": "https://iqoracleaningservices.com/",
+
+      "name": "IQORA Cleaning Services",
+
+      "publisher": {
+
+        "@id": "https://iqoracleaningservices.com/#organization"
+
+      }
+
+    }
+
+  ]
+
+}

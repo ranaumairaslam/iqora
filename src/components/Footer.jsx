@@ -21,7 +21,7 @@ export default function Footer({ onNavigate }) {
     <footer className="bg-navy text-slate-400 text-sm" data-reveal>
       <div className="py-16 lg:py-20 border-b border-slate-800/80">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-          <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-10">
+          <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-5 gap-10">
 
             {/* Col 1: Bio */}
             <div className="space-y-5">
@@ -87,13 +87,26 @@ export default function Footer({ onNavigate }) {
               </button>
             </div>
 
-            {/* Col 4: Contact & Hours */}
+            
+            {/* Col 4: Legal */}
+            <div className="space-y-4">
+              <h4 className="text-white text-base font-heading font-bold">Legal</h4>
+              <ul className="space-y-2.5 text-xs sm:text-sm">
+                <li><button onClick={() => onNavigate('/privacy-policy')} className="hover:text-primary transition-colors text-left">Privacy Policy</button></li>
+                <li><button onClick={() => onNavigate('/terms-of-service')} className="hover:text-primary transition-colors text-left">Terms of Service</button></li>
+                <li><button onClick={() => onNavigate('/satisfaction-guarantee')} className="hover:text-primary transition-colors text-left">Satisfaction Guarantee</button></li>
+                <li><button onClick={() => onNavigate('/cancellation-policy')} className="hover:text-primary transition-colors text-left">Cancellation Policy</button></li>
+                <li><button onClick={() => onNavigate('/accessibility-statement')} className="hover:text-primary transition-colors text-left">Accessibility Statement</button></li>
+              </ul>
+            </div>
+
+            {/* Col 5: Contact & Hours */}
             <div className="space-y-4">
               <h4 className="text-white text-base font-heading font-bold">Say Hello</h4>
               <div className="space-y-3 text-xs sm:text-sm">
                 <div className="flex items-start gap-2.5">
                   <MapPin size={16} className="text-primary shrink-0 mt-0.5" />
-                  <span>{BRAND.address}</span>
+                  <span>North Hollywood, CA 91605, United States</span>
                 </div>
                 <div className="flex items-center gap-2.5">
                   <Phone size={16} className="text-primary shrink-0" />
@@ -106,11 +119,11 @@ export default function Footer({ onNavigate }) {
               </div>
               <div className="pt-2 space-y-2 text-xs sm:text-sm">
                 <div className="flex justify-between pb-2 border-b border-dashed border-slate-800">
-                  <span>Mon - Sat:</span>
-                  <strong className="text-white">{BRAND.hours.weekdays}</strong>
+                  <span>Mon – Fri:</span>
+                  <strong className="text-white">9:00 AM–5:00 PM</strong>
                 </div>
                 <div className="flex justify-between pb-2 border-b border-dashed border-slate-800">
-                  <span>Sunday:</span>
+                  <span>Sat – Sun:</span>
                   <strong className="text-primary font-bold">Closed</strong>
                 </div>
               </div>

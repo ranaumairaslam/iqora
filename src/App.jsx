@@ -20,6 +20,15 @@ import FAQPage from './pages/FAQPage';
 import BlogPage from './pages/BlogPage';
 import BlogPostPage from './pages/BlogPostPage';
 import useRevealAnimations from './hooks/useRevealAnimations';
+import AdminLogin from "./admin/pages/AdminLogin";
+import AdminDashboard from "./admin/pages/AdminDashboard";
+import ProtectedRoute from "./admin/ProtectedRoute";
+
+import PrivacyPolicyPage from "./pages/PrivacyPolicyPage";
+import TermsOfServicePage from "./pages/TermsOfServicePage";
+import SatisfactionGuaranteePage from "./pages/SatisfactionGuaranteePage";
+import CancellationPolicyPage from "./pages/CancellationPolicyPage";
+import AccessibilityStatementPage from "./pages/AccessibilityStatementPage";
 
 import {
   getService,
@@ -174,6 +183,7 @@ export default function App() {
     theme,
     onOpenQuote: () => setQuoteModalOpen(true),
     onNavigate: handleNavigate,
+    currentPage,
   };
 
   const findServiceCityPage = (path) => {
@@ -272,6 +282,27 @@ export default function App() {
       return <FAQPage {...pageProps} />;
     }
 
+
+    if (currentPage === '/privacy-policy') {
+  return <PrivacyPolicyPage {...pageProps} />;
+}
+
+if (currentPage === '/terms-of-service') {
+  return <TermsOfServicePage {...pageProps} />;
+}
+
+if (currentPage === '/satisfaction-guarantee') {
+  return <SatisfactionGuaranteePage {...pageProps} />;
+}
+
+if (currentPage === '/cancellation-policy') {
+  return <CancellationPolicyPage {...pageProps} />;
+}
+
+if (currentPage === '/accessibility-statement') {
+  return <AccessibilityStatementPage {...pageProps} />;
+}
+
     if (currentPage === '/blog') {
       return <BlogPage {...pageProps} />;
     }
@@ -333,6 +364,17 @@ export default function App() {
 
     return <HomePage {...pageProps} />;
   };
+if (currentPage === '/admin/login') {
+  return <AdminLogin />;
+}
+if (currentPage === '/admin') {
+  
+  return(
+  <ProtectedRoute>
+        <AdminDashboard />
+      </ProtectedRoute>
+  );
+}
 
   return (
     <div className="min-h-screen bg-slate-50 dark:bg-dark-bg text-slate-900 dark:text-slate-100 font-sans transition-colors duration-300 flex flex-col justify-between">

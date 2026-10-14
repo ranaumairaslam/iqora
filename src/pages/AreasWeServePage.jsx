@@ -3,15 +3,17 @@ import { MapPin, ArrowRight, Phone, Star } from 'lucide-react';
 import Hero from '../components/Hero';
 import CTABand from '../components/shared/CTABand';
 import { SERVICES, CITIES, BRAND, getServiceCityPath, getAreaPath } from '../data/siteData';
+import areaSchema from '../data/areasPageSchema.json?raw';
 
 export default function AreasWeServePage({ onNavigate, onOpenQuote }) {
   return (
     <div>
+      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: areaSchema }} />
       <Hero
         badge="Service Area"
         title="Areas We Serve"
         currentPage="Areas We Serve"
-        subtitle={`IQORA Cleaning Services serves ${CITIES.length} areas across greater Los Angeles, Orange County, and the Inland Empire with carpet, upholstery, and tile & grout cleaning.`}
+        subtitle="Find your city below for carpet, upholstery, and tile and grout cleaning, with the same prices in every city and no travel fees."
         onOpenQuote={onOpenQuote}
         onNavigate={onNavigate}
         crumbs={[{ label: 'Areas We Serve' }]}
@@ -177,7 +179,6 @@ export default function AreasWeServePage({ onNavigate, onOpenQuote }) {
 
       {/* CTA */}
       <CTABand onOpenQuote={onOpenQuote} />
-
     </div>
   );
 }

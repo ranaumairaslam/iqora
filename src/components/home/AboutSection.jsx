@@ -1,90 +1,77 @@
 import React from 'react';
 import { ShieldCheck, CheckCircle2, Award } from 'lucide-react';
-import { STATS } from '../../data/siteData';
+import { BASE_URL } from '../../config';
 
-export default function AboutSection({ onOpenQuote }) {
+export default function AboutSection({ onOpenQuote, onNavigate }) {
   return (
     <section id="about" className="py-16 lg:py-24 bg-white dark:bg-dark-surface/40" data-reveal>
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
         <div className="grid grid-cols-1 lg:grid-cols-2 gap-12 lg:gap-16 items-center">
-          
-          {/* Left Column: Image Stack with Badges */}
           <div className="relative">
             <div className="relative rounded-3xl overflow-hidden shadow-2xl border border-slate-200 dark:border-slate-800 group">
-              <img 
-                src="https://images.unsplash.com/photo-1581578731548-c64695cc6952?q=80&w=1000&auto=format&fit=crop" 
-                alt="Cleaning Experts at work" 
+              <img
+                src="https://images.unsplash.com/photo-1581578731548-c64695cc6952?q=80&w=1000&auto=format&fit=crop"
+                alt="Cleaning Experts at work"
                 className="w-full h-[420px] sm:h-[480px] object-cover group-hover:scale-105 transition-transform duration-700"
               />
               <div className="absolute inset-0 bg-gradient-to-t from-slate-950/70 via-transparent to-transparent"></div>
             </div>
 
-            {/* Floating Experience Badge */}
             <div className="absolute -bottom-6 -right-2 sm:bottom-6 sm:-right-6 bg-primary text-slate-950 p-6 rounded-3xl shadow-2xl max-w-xs space-y-1">
               <div className="flex items-center gap-2">
                 <Award size={22} className="text-slate-950" />
-                <span className="text-2xl font-heading font-extrabold">Family-Run</span>
+                <span className="text-2xl font-heading font-extrabold">Locally Owned</span>
               </div>
-              <p className="text-xs font-bold text-slate-900 leading-snug">
-                A local, family-run cleaning crew serving North Hollywood & the San Fernando Valley.
-              </p>
+              <p className="text-xs font-bold text-slate-900 leading-snug">Based in North Hollywood, serving homes across Southern California.</p>
             </div>
           </div>
 
-          {/* Right Column: Bio Content & Progress Circles */}
           <div className="space-y-6">
-            <div className="badge-tag">About Us</div>
+            <div className="badge-tag">About us</div>
 
             <h2 className="text-3xl sm:text-4xl lg:text-5xl font-heading font-extrabold text-slate-900 dark:text-white leading-tight">
-              A family-run cleaning crew the Valley trusts.
+              A Local Cleaning Company Built on Honest Work
             </h2>
 
             <p className="text-slate-600 dark:text-slate-400 text-base leading-relaxed">
-              IQORA was built on referrals — we carefully screen every technician and quote a firm price before we start, so your home gets honest, careful work every single visit.
+              IQORA Cleaning Services is a <a href={`${BASE_URL}/about-us`} onClick={(e) => { e.preventDefault(); onNavigate?.('/about-us'); }} className="text-primary underline underline-offset-4">locally owned cleaning company in Los Angeles</a>, founded in 2025 by Gurbaj Singh, who brings 5 years of hands-on carpet and upholstery cleaning experience and more than 1,000 homes cleaned to every job. The business runs on a simple idea: tell customers the price before starting, do careful work in their home, and leave every room fresher than we found it. We speak English, Spanish, Hindi, and Punjabi, so you can explain exactly what you need in the language you're most comfortable with.
             </p>
 
-            {/* Circular Progress Indicators Grid */}
             <div className="grid grid-cols-1 sm:grid-cols-2 gap-6 pt-2">
               <div className="flex items-center gap-4 bg-slate-50 dark:bg-dark-bg p-4 rounded-2xl border border-slate-200 dark:border-slate-800">
                 <div className="w-16 h-16 rounded-full border-4 border-primary flex items-center justify-center font-heading font-extrabold text-xl text-slate-900 dark:text-white shrink-0">
-                  {STATS.customerSatisfaction}
+                  5
                 </div>
                 <div>
-                  <h4 className="text-sm font-bold text-slate-900 dark:text-white">Satisfaction</h4>
-                  <p className="text-xs text-slate-500">Client Approval Rate</p>
+                  <p className="text-sm font-bold text-slate-900 dark:text-white">Years of hands-on experience</p>
                 </div>
               </div>
 
               <div className="flex items-center gap-4 bg-slate-50 dark:bg-dark-bg p-4 rounded-2xl border border-slate-200 dark:border-slate-800">
                 <div className="w-16 h-16 rounded-full border-4 border-primary flex items-center justify-center font-heading font-extrabold text-xl text-slate-900 dark:text-white shrink-0">
-                  95%
+                  1,000+
                 </div>
                 <div>
-                  <h4 className="text-sm font-bold text-slate-900 dark:text-white">Retention</h4>
-                  <p className="text-xs text-slate-500">Repeat Customers</p>
+                  <p className="text-sm font-bold text-slate-900 dark:text-white">Homes cleaned</p>
                 </div>
               </div>
             </div>
 
-            {/* Vetted Staffing Guarantee Card */}
             <div className="bg-slate-100 dark:bg-dark-bg/80 rounded-2xl p-5 border-l-4 border-primary space-y-2">
-              <div className="flex items-center gap-2 text-sm font-bold text-slate-900 dark:text-white">
+              <p className="flex items-center gap-2 text-sm font-bold text-slate-900 dark:text-white">
                 <ShieldCheck size={18} className="text-primary" />
-                <span>Fully Vetted & Insured Staffing</span>
-              </div>
-              <p className="text-xs text-slate-600 dark:text-slate-400">
-                All personnel undergo strict background validation, drug screening, and comprehensive safety procedure training before entering any client facility.
+                <span>Price Confirmed Before We Start</span>
               </p>
+              <p className="text-xs text-slate-600 dark:text-slate-400">We look at the job first and confirm your price before any cleaning begins, so there's never a surprise on the final bill.</p>
             </div>
 
             <div className="pt-2">
-              <button onClick={onOpenQuote} className="btn-primary-tw">
+              <button type="button" onClick={onOpenQuote} className="btn-primary-tw">
                 <span>Get a Free Quote</span>
                 <CheckCircle2 size={16} />
               </button>
             </div>
           </div>
-
         </div>
       </div>
     </section>

@@ -3,9 +3,9 @@ import { Phone, ArrowRight, Clock, ShieldCheck } from 'lucide-react';
 import { BRAND } from '../../data/siteData';
 import WhatsAppIcon from './WhatsAppIcon';
 
-export default function CTABand({ onOpenQuote, title, text, buttonLabel }) {
+export default function CTABand({ onOpenQuote, title, text, buttonLabel, trustBadgeTexts }) {
   return (
-    <section className="py-16 lg:py-20 bg-secondary relative overflow-hidden" data-reveal>
+    <section className="py-16 lg:py-20 bg-secondary relative overflow-hidden mb-12 lg:mb-16" data-reveal>
       <div className="absolute inset-0 bg-[url('https://images.unsplash.com/photo-1581578731548-c64695cc6952?q=80&w=1920&auto=format&fit=crop')] bg-center bg-cover opacity-10 pointer-events-none"></div>
 
       <div className="relative z-10 max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
@@ -44,15 +44,15 @@ export default function CTABand({ onOpenQuote, title, text, buttonLabel }) {
           <div className="flex flex-wrap items-center justify-center gap-x-8 gap-y-3 mt-10 text-xs text-slate-400 font-semibold">
             <span className="flex items-center gap-2">
               <Clock size={15} className="text-primary" />
-              Same-week appointments
+              {trustBadgeTexts?.[0] || 'Same-week appointments'}
             </span>
             <span className="flex items-center gap-2">
               <ShieldCheck size={15} className="text-primary" />
-              100% satisfaction guarantee
+              {trustBadgeTexts?.[1] || '100% satisfaction guarantee'}
             </span>
             <span className="flex items-center gap-2">
               <ShieldCheck size={15} className="text-primary" />
-              Licensed &amp; insured
+              {trustBadgeTexts?.[2] || 'Licensed & insured'}
             </span>
           </div>
         </div>

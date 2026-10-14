@@ -1,3 +1,5 @@
+import { BRAND } from './siteData';
+
 export const TEAM_MEMBERS = [
   {
     id: 'marisol-vega',
@@ -16,7 +18,7 @@ export const TEAM_MEMBERS = [
     image: 'https://images.unsplash.com/photo-1560250097-0b93528c311a?q=80&w=900&auto=format&fit=crop',
     description: 'Andre brings a sharp eye for detail and deep experience in carpet, upholstery, and specialty fabric care.',
     links: [
-      { type: 'phone', label: 'Call IQORA', href: 'tel:+13239168039' },
+      { type: 'phone', label: 'Call IQORA', href: BRAND.phoneHref },
     ],
   },
   {

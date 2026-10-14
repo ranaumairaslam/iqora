@@ -1,0 +1,611 @@
+{
+
+  "@context": "https://schema.org",
+
+  "@graph": [
+
+    {
+
+      "@type": "AboutPage",
+
+      "@id": "https://iqoracleaningservices.com/about-us/#webpage",
+
+      "url": "https://iqoracleaningservices.com/about-us/",
+
+      "name": "About IQORA Cleaning Services | Los Angeles Carpet Cleaners",
+
+      "description": "Meet IQORA Cleaning Services, a locally owned Los Angeles carpet and upholstery cleaner founded by Gurbaj Singh, with 5 years of experience and 1,000+ homes.",
+
+      "isPartOf": {
+
+        "@id": "https://iqoracleaningservices.com/#website"
+
+      },
+
+      "about": {
+
+        "@id": "https://iqoracleaningservices.com/#organization"
+
+      },
+
+      "mainEntity": {
+
+        "@id": "https://iqoracleaningservices.com/#organization"
+
+      },
+
+      "breadcrumb": {
+
+        "@id": "https://iqoracleaningservices.com/about-us/#breadcrumb"
+
+      },
+
+      "inLanguage": "en-US"
+
+    },
+
+    {
+
+      "@type": "BreadcrumbList",
+
+      "@id": "https://iqoracleaningservices.com/about-us/#breadcrumb",
+
+      "itemListElement": [
+
+        {
+
+          "@type": "ListItem",
+
+          "position": 1,
+
+          "name": "Home",
+
+          "item": "https://iqoracleaningservices.com/"
+
+        },
+
+        {
+
+          "@type": "ListItem",
+
+          "position": 2,
+
+          "name": "About Us",
+
+          "item": "https://iqoracleaningservices.com/about-us/"
+
+        }
+
+      ]
+
+    },
+
+    {
+
+      "@type": [
+
+        "LocalBusiness",
+
+        "Organization"
+
+      ],
+
+      "@id": "https://iqoracleaningservices.com/#organization",
+
+      "name": "IQORA Cleaning Services",
+
+      "legalName": "IQORA Cleaning Services LLC",
+
+      "url": "https://iqoracleaningservices.com/",
+
+      "logo": "https://iqoracleaningservices.com/images/iqora-logo.png",
+
+      "telephone": "+1-559-824-0198",
+
+      "email": "contact@iqoracleaningservices.com",
+
+      "priceRange": "$$",
+
+      "knowsLanguage": [
+
+        "English",
+
+        "Spanish",
+
+        "Hindi",
+
+        "Punjabi"
+
+      ],
+
+      "address": {
+
+        "@type": "PostalAddress",
+
+        "addressLocality": "North Hollywood",
+
+        "addressRegion": "CA",
+
+        "postalCode": "91605",
+
+        "addressCountry": "US"
+
+      },
+
+      "openingHoursSpecification": {
+
+        "@type": "OpeningHoursSpecification",
+
+        "dayOfWeek": [
+
+          "Monday",
+
+          "Tuesday",
+
+          "Wednesday",
+
+          "Thursday",
+
+          "Friday"
+
+        ],
+
+        "opens": "09:00",
+
+        "closes": "17:00"
+
+      },
+
+      "foundingDate": "2025-11-12",
+
+      "slogan": "Because clean isn't just visible — it's felt.",
+
+      "description": "IQORA Cleaning Services is a locally owned carpet, upholstery, and tile and grout cleaning company based in Los Angeles, founded in 2025 by Gurbaj Singh. It serves 20 cities across Los Angeles County, Orange County, the Inland Empire, and Thousand Oaks with posted prices and no travel fees.",
+
+      "founder": {
+
+        "@id": "https://iqoracleaningservices.com/#founder"
+
+      },
+
+      "areaServed": [
+
+        {
+
+          "@type": "City",
+
+          "name": "Los Angeles, CA"
+
+        },
+
+        {
+
+          "@type": "City",
+
+          "name": "Burbank, CA"
+
+        },
+
+        {
+
+          "@type": "City",
+
+          "name": "Glendale, CA"
+
+        },
+
+        {
+
+          "@type": "City",
+
+          "name": "Pasadena, CA"
+
+        },
+
+        {
+
+          "@type": "City",
+
+          "name": "West Hollywood, CA"
+
+        },
+
+        {
+
+          "@type": "City",
+
+          "name": "Beverly Hills, CA"
+
+        },
+
+        {
+
+          "@type": "City",
+
+          "name": "Santa Monica, CA"
+
+        },
+
+        {
+
+          "@type": "City",
+
+          "name": "Culver City, CA"
+
+        },
+
+        {
+
+          "@type": "City",
+
+          "name": "Torrance, CA"
+
+        },
+
+        {
+
+          "@type": "City",
+
+          "name": "Long Beach, CA"
+
+        },
+
+        {
+
+          "@type": "City",
+
+          "name": "Santa Clarita, CA"
+
+        },
+
+        {
+
+          "@type": "City",
+
+          "name": "Pomona, CA"
+
+        },
+
+        {
+
+          "@type": "City",
+
+          "name": "Thousand Oaks, CA"
+
+        },
+
+        {
+
+          "@type": "City",
+
+          "name": "Anaheim, CA"
+
+        },
+
+        {
+
+          "@type": "City",
+
+          "name": "Santa Ana, CA"
+
+        },
+
+        {
+
+          "@type": "City",
+
+          "name": "Irvine, CA"
+
+        },
+
+        {
+
+          "@type": "City",
+
+          "name": "Huntington Beach, CA"
+
+        },
+
+        {
+
+          "@type": "City",
+
+          "name": "Riverside, CA"
+
+        },
+
+        {
+
+          "@type": "City",
+
+          "name": "San Bernardino, CA"
+
+        },
+
+        {
+
+          "@type": "City",
+
+          "name": "Ontario, CA"
+
+        }
+
+      ],
+
+      "knowsAbout": [
+
+        "Carpet cleaning",
+
+        "Hot water extraction",
+
+        "Upholstery cleaning",
+
+        "Tile and grout cleaning",
+
+        "Area rug cleaning",
+
+        "Mattress cleaning",
+
+        "Leather cleaning",
+
+        "Pet urine enzyme treatment",
+
+        "Scotchgard fabric protection",
+
+        "Curtain cleaning"
+
+      ]
+
+    },
+
+    {
+
+      "@type": "Person",
+
+      "@id": "https://iqoracleaningservices.com/#founder",
+
+      "name": "Gurbaj Singh",
+
+      "jobTitle": "Founder & Owner",
+
+      "worksFor": {
+
+        "@id": "https://iqoracleaningservices.com/#organization"
+
+      },
+
+      "knowsLanguage": [
+
+        "English",
+
+        "Spanish",
+
+        "Hindi",
+
+        "Punjabi"
+
+      ],
+
+      "knowsAbout": [
+
+        "Carpet cleaning",
+
+        "Upholstery cleaning",
+
+        "Tile and grout cleaning",
+
+        "Pet stain and odor removal"
+
+      ],
+
+      "description": "Gurbaj Singh is the founder and owner of IQORA Cleaning Services. He spent five years cleaning carpets, sofas, and tile in homes across Southern California, cleaning more than 1,000 homes, before founding IQORA in 2025.",
+
+      "homeLocation": {
+
+        "@type": "City",
+
+        "name": "Los Angeles, CA"
+
+      }
+
+    },
+
+    {
+
+      "@type": "WebSite",
+
+      "@id": "https://iqoracleaningservices.com/#website",
+
+      "url": "https://iqoracleaningservices.com/",
+
+      "name": "IQORA Cleaning Services",
+
+      "publisher": {
+
+        "@id": "https://iqoracleaningservices.com/#organization"
+
+      }
+
+    },
+
+    {
+
+      "@type": "FAQPage",
+
+      "@id": "https://iqoracleaningservices.com/about-us/#faq",
+
+      "isPartOf": {
+
+        "@id": "https://iqoracleaningservices.com/about-us/#webpage"
+
+      },
+
+      "mainEntity": [
+
+        {
+
+          "@type": "Question",
+
+          "name": "Where is IQORA based?",
+
+          "acceptedAnswer": {
+
+            "@type": "Answer",
+
+            "text": "IQORA is based in North Hollywood, in the city of Los Angeles, and serves 20 cities across Los Angeles County, Orange County, the Inland Empire, and Thousand Oaks. We come to your home, so there's no shop to visit, and the same prices apply everywhere."
+
+          }
+
+        },
+
+        {
+
+          "@type": "Question",
+
+          "name": "Why did Gurbaj Singh start IQORA?",
+
+          "acceptedAnswer": {
+
+            "@type": "Answer",
+
+            "text": "After five years of cleaning carpets and furniture in other people's homes, Gurbaj wanted a business where customers knew the price upfront and heard the truth about their stains. IQORA, founded in 2025, is built around those two ideas from the ground up."
+
+          }
+
+        },
+
+        {
+
+          "@type": "Question",
+
+          "name": "How many homes has Gurbaj cleaned?",
+
+          "acceptedAnswer": {
+
+            "@type": "Answer",
+
+            "text": "Gurbaj has cleaned more than 1,000 homes over his five years of hands-on work, from small apartments with one stained rug to family houses with several rooms, stairs, and sectionals. That range of experience shapes how every IQORA job is planned and priced."
+
+          }
+
+        },
+
+        {
+
+          "@type": "Question",
+
+          "name": "What languages does IQORA speak?",
+
+          "acceptedAnswer": {
+
+            "@type": "Answer",
+
+            "text": "We speak English, Spanish, Hindi, and Punjabi. You can call, message on WhatsApp, or talk through your cleaning in whichever language you're most comfortable with, so nothing about your job, your stains, or your price gets lost in translation."
+
+          }
+
+        },
+
+        {
+
+          "@type": "Question",
+
+          "name": "Is IQORA a franchise or a national chain?",
+
+          "acceptedAnswer": {
+
+            "@type": "Answer",
+
+            "text": "No. IQORA Cleaning Services is an independent, locally owned company, not a franchise or a national chain. Decisions about pricing, products, and how each home is cleaned are made by the owner, which is why our prices stay simple and published."
+
+          }
+
+        },
+
+        {
+
+          "@type": "Question",
+
+          "name": "Does IQORA offer general house cleaning?",
+
+          "acceptedAnswer": {
+
+            "@type": "Answer",
+
+            "text": "No. We specialize in carpets, upholstery, tile and grout, area rugs, mattresses, leather couches, curtains, and fabric protection. We don't offer general house cleaning like dusting, kitchens, or bathrooms, which lets us focus fully on deep cleaning."
+
+          }
+
+        },
+
+        {
+
+          "@type": "Question",
+
+          "name": "Why does IQORA publish its prices?",
+
+          "acceptedAnswer": {
+
+            "@type": "Answer",
+
+            "text": "Because surprises at the door are one of the most common complaints about carpet cleaners. Publishing every price lets you check the cost before you call, compare us fairly with anyone else, and know that the price you're quoted is the one you'll pay."
+
+          }
+
+        },
+
+        {
+
+          "@type": "Question",
+
+          "name": "What cleaning products does IQORA use?",
+
+          "acceptedAnswer": {
+
+            "@type": "Answer",
+
+            "text": "We use standard professional cleaning products chosen to be low-residue and suitable for homes with kids and pets. Hot water extraction rinses most of the solution back out of the fibers, so carpets and fabrics don't stay sticky or attract dirt faster."
+
+          }
+
+        },
+
+        {
+
+          "@type": "Question",
+
+          "name": "How is IQORA different from a national carpet cleaning chain?",
+
+          "acceptedAnswer": {
+
+            "@type": "Answer",
+
+            "text": "National chains often advertise low teaser prices and add charges once the technician arrives. As a local company, IQORA posts real prices, charges no travel fees across 20 cities, and gives you a direct line to the business instead of a call center."
+
+          }
+
+        },
+
+        {
+
+          "@type": "Question",
+
+          "name": "What has five years of cleaning taught Gurbaj?",
+
+          "acceptedAnswer": {
+
+            "@type": "Answer",
+
+            "text": "Mostly to be honest about results. Five years of cleaning showed Gurbaj that customers value a straight answer over a big promise, so we tell you upfront which stains will come out, which will fade, and when damage can't be fixed by cleaning at all."
+
+          }
+
+        }
+
+      ]
+
+    }
+
+  ]
+
+}
