@@ -10,8 +10,8 @@ export const BRAND = {
   phoneHref: 'tel:+15598240198',
   whatsapp: '+1 (559) 824-0198',
   whatsappHref: 'https://wa.me/15598240198?text=Hello%20IQORA%20Cleaning%20Services%2C%20I%20would%20like%20to%20get%20a%20quote%20for%20your%20cleaning%20services.%20Please%20share%20your%20availability%20and%20pricing.',
-  email: 'iqoracleaningservices@gmail.com',
-  supportEmail: 'iqoracleaningservices@gmail.com',
+  email: 'contact@iqoracleaningservices.com',
+  supportEmail: 'contact@iqoracleaningservices.com',
   address: 'North Hollywood, CA 91601, United States',
   hours: {
     weekdays: '8:00 AM – 7:00 PM',

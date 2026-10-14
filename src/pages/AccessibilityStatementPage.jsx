@@ -82,7 +82,7 @@ const AccessibilityStatementPage = ({ onOpenQuote, onNavigate, currentPage }) =>
                   <strong>WhatsApp or text:</strong> +1 (323) 916-8039
                 </li>
                 <li>
-                  <strong>Email:</strong> iqoracleaningservices@gmail.com
+                  <strong>Email:</strong> contact@iqoracleaningservices.com
                 </li>
               </ul>
 
