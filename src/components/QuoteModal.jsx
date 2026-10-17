@@ -12,7 +12,7 @@ import { SERVICES, SPECIALTY_SERVICES } from '../data/siteData';
 
 const SERVICE_OPTIONS = [...SERVICES, ...SPECIALTY_SERVICES];
 
-const WHATSAPP_NUMBER = '15598240198';
+const WHATSAPP_NUMBER = '13239168039';
 
 const WHATSAPP_MESSAGE =
   'Hello IQORA Cleaning Services, I would like to get a quote for your cleaning services. Please share your availability and pricing.';
