@@ -332,7 +332,7 @@ export default function ContactSection({ onOpenQuote }) {
     const encodedMessage =
       encodeURIComponent(message);
 
-    const whatsappNumber = '15598240198';
+    const whatsappNumber = '13239168039';
 
     const whatsappUrl =
       `https://wa.me/${whatsappNumber}?text=${encodedMessage}`;
