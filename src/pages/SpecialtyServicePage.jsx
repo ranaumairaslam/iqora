@@ -1,9 +1,9 @@
-import React from 'react';
+import React, { useEffect } from 'react';
 import { MapPin, ArrowRight, CheckCircle2, BadgeCheck, Sparkles } from 'lucide-react';
 import Hero from '../components/Hero';
 import CTABand from '../components/shared/CTABand';
 import FaqAccordion from '../components/shared/FaqAccordion';
-import { SERVICES, CITIES, getParentCity, getServicePath, getServiceCityPath, BRAND } from '../data/siteData';
+import { SERVICES, CITIES, getParentCity, getServicePath, getServiceCityPath, getAreaPath, BRAND } from '../data/siteData';
 import WhatsAppIcon from '../components/shared/WhatsAppIcon';
 
 const fill = (text, city) => (text ? text.replace(/\{city\}/g, city) : text);
@@ -11,12 +11,40 @@ const fill = (text, city) => (text ? text.replace(/\{city\}/g, city) : text);
 export default function SpecialtyServicePage({ service, onNavigate, onOpenQuote }) {
   const Icon = service.icon;
   const baseCity = getParentCity().name;
+  const pageContent = ['area-rug-cleaning', 'curtain-cleaning', 'scotchgard-protection', 'leather-couch-cleaning', 'mattress-cleaning'].includes(service.id) ? service : null;
+
+  useEffect(() => {
+    if (!pageContent) return undefined;
+
+    const previousTitle = document.title;
+    let descriptionMeta = document.querySelector('meta[name="description"]');
+    const addedDescriptionMeta = !descriptionMeta;
+
+    if (!descriptionMeta) {
+      descriptionMeta = document.createElement('meta');
+      descriptionMeta.name = 'description';
+      document.head.appendChild(descriptionMeta);
+    }
+
+    const previousDescription = descriptionMeta.getAttribute('content');
+    document.title = pageContent.title;
+    descriptionMeta.setAttribute('content', pageContent.description);
+
+    return () => {
+      document.title = previousTitle;
+      if (addedDescriptionMeta) {
+        descriptionMeta.remove();
+      } else if (previousDescription !== null) {
+        descriptionMeta.setAttribute('content', previousDescription);
+      }
+    };
+  }, [pageContent]);
 
   return (
     <div>
       <Hero
-        badge={service.badge}
-        title={`${service.name} Services`}
+        badge={pageContent?.badge || service.badge}
+        title={pageContent?.heroTitle || `${service.name} Services`}
         currentPage={service.name}
         subtitle={fill(service.tagline, baseCity)}
         image={service.image}
@@ -31,7 +59,7 @@ export default function SpecialtyServicePage({ service, onNavigate, onOpenQuote 
       {/* Chips */}
       <div className="bg-white dark:bg-dark-surface border-b border-slate-100 dark:border-slate-800">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-4 flex flex-wrap items-center justify-center gap-2">
-          {service.chips.map((chip) => (
+          {(pageContent?.chips || service.chips).map((chip) => (
             <span
               key={chip}
               className="inline-flex items-center gap-1.5 px-3.5 py-1.5 rounded-full bg-primary-light dark:bg-primary/10 text-primary-hover dark:text-primary text-xs font-bold"
@@ -49,14 +77,24 @@ export default function SpecialtyServicePage({ service, onNavigate, onOpenQuote 
           <div>
             <div className="badge-tag mb-5">
               <Sparkles size={14} />
-              <span>Specialty Service</span>
+              <span>{pageContent?.introBadge || 'Specialty Service'}</span>
             </div>
             <h2 className="text-3xl lg:text-4xl font-heading font-extrabold text-slate-900 dark:text-white tracking-tight mb-6">
-              Expert {service.name.toLowerCase()} for {baseCity} &amp; every area we serve
+              {pageContent?.introHeading || `Expert ${service.name.toLowerCase()} for ${baseCity} & every area we serve`}
             </h2>
             <p className="text-slate-600 dark:text-slate-300 leading-relaxed">
               {fill(service.intro, baseCity)}
             </p>
+            {pageContent?.introSecondary && (
+              <p className="text-slate-600 dark:text-slate-300 leading-relaxed mt-4">
+                {pageContent.introSecondary}
+              </p>
+            )}
+            {pageContent?.ownerNote && (
+              <p className="text-sm text-slate-500 dark:text-slate-400 italic border-l-4 border-primary pl-4 py-1 mt-4">
+                {pageContent.ownerNote}
+              </p>
+            )}
             <div className="mt-8 flex flex-col sm:flex-row gap-4">
               <button onClick={onOpenQuote} className="btn-primary-tw">
                 <span>Get a Free Quote</span>
@@ -80,7 +118,7 @@ export default function SpecialtyServicePage({ service, onNavigate, onOpenQuote 
           <div className="relative">
             <img
               src={service.image}
-              alt={service.name}
+              alt={pageContent?.imageAlt || service.name}
               className="rounded-2xl shadow-card w-full h-72 sm:h-96 object-cover"
             />
             <div className="absolute -bottom-5 -left-5 bg-white dark:bg-dark-card rounded-xl shadow-card px-5 py-4 border border-slate-100 dark:border-slate-800">
@@ -102,13 +140,13 @@ export default function SpecialtyServicePage({ service, onNavigate, onOpenQuote 
       <section className="py-16 lg:py-20 bg-white dark:bg-dark-surface" data-reveal>
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
           <div className="text-center max-w-2xl mx-auto mb-12">
-            <div className="badge-tag mb-4">Why It Matters</div>
+            <div className="badge-tag mb-4">{pageContent?.benefitsBadge || 'Why It Matters'}</div>
             <h2 className="text-3xl lg:text-4xl font-heading font-extrabold text-slate-900 dark:text-white tracking-tight">
-              What’s included in every {service.name.toLowerCase()} job
+              {pageContent?.benefitsHeading || `What’s included in every ${service.name.toLowerCase()} job`}
             </h2>
           </div>
           <div className="grid sm:grid-cols-2 lg:grid-cols-3 gap-6">
-            {service.benefits.map((b) => (
+            {(pageContent?.benefits || service.benefits).map((b) => (
               <div
                 key={b.title}
                 className="bg-slate-50 dark:bg-dark-card rounded-2xl p-6 border border-slate-100 dark:border-slate-800 hover:shadow-card hover:-translate-y-1 transition-all duration-300"
@@ -124,20 +162,74 @@ export default function SpecialtyServicePage({ service, onNavigate, onOpenQuote 
         </div>
       </section>
 
+      {pageContent && (
+        <>
+          <section className="py-16 lg:py-20 bg-slate-50 dark:bg-dark-bg" data-reveal>
+            <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+              <div className="text-center max-w-2xl mx-auto mb-12">
+                <div className="badge-tag mb-4">{pageContent.processBadge}</div>
+                <h2 className="text-3xl lg:text-4xl font-heading font-extrabold text-slate-900 dark:text-white tracking-tight">
+                  {pageContent.processHeading}
+                </h2>
+              </div>
+              <div className="grid sm:grid-cols-2 lg:grid-cols-4 gap-6">
+                {pageContent.process.map((step, index) => (
+                  <div key={step.title} className="relative bg-white dark:bg-dark-card rounded-2xl p-6 border border-slate-100 dark:border-slate-800 shadow-sm">
+                    <div className="w-12 h-12 rounded-full bg-primary text-slate-950 font-heading font-extrabold text-lg flex items-center justify-center mb-4">
+                      {index + 1}
+                    </div>
+                    <h3 className="font-heading font-bold text-slate-900 dark:text-white mb-2 text-sm">{step.title}</h3>
+                    <p className="text-sm text-slate-600 dark:text-slate-300 leading-relaxed">{step.text}</p>
+                  </div>
+                ))}
+              </div>
+            </div>
+          </section>
+
+          {pageContent.resultsHeading && (
+            <section className="py-16 lg:py-20 bg-white dark:bg-dark-surface" data-reveal>
+              <div className="max-w-3xl mx-auto px-4 sm:px-6 lg:px-8">
+                <div className="badge-tag mb-4">{pageContent.resultsBadge}</div>
+                <h2 className="text-3xl lg:text-4xl font-heading font-extrabold text-slate-900 dark:text-white tracking-tight mb-4">
+                  {pageContent.resultsHeading}
+                </h2>
+                {pageContent.resultsParagraphs.map((paragraph) => (
+                  <p key={paragraph} className="text-slate-600 dark:text-slate-300 leading-relaxed mb-4 last:mb-0">
+                    {paragraph}
+                  </p>
+                ))}
+              </div>
+            </section>
+          )}
+        </>
+      )}
+
       {/* Pricing */}
       <section className="py-16 lg:py-20 bg-slate-50 dark:bg-dark-bg" data-reveal>
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 grid lg:grid-cols-2 gap-12 items-center">
           <div>
-            <div className="badge-tag mb-4">Transparent Pricing</div>
+            <div className="badge-tag mb-4">{pageContent?.pricingBadge || 'Transparent Pricing'}</div>
             <h2 className="text-3xl lg:text-4xl font-heading font-extrabold text-slate-900 dark:text-white tracking-tight mb-4">
-              {service.name} pricing
+              {pageContent?.pricingHeading || `${service.name} pricing`}
             </h2>
             <p className="text-slate-600 dark:text-slate-300 leading-relaxed mb-6">
-              Typical ranges below. For delicate, oversized, or heavily soiled pieces we confirm the exact price after
-              a quick inspection — always before any work begins.
+              {pageContent ? (
+                <>
+                  {pageContent.pricingIntro}{' '}
+                  <a href={pageContent.pricingLinkHref} onClick={(event) => { event.preventDefault(); onNavigate(pageContent.pricingLinkHref); }} className="underline">
+                    {pageContent.pricingLinkText}
+                  </a>
+                  {pageContent.pricingOutro}
+                </>
+              ) : (
+                <>
+                  Typical ranges below. For delicate, oversized, or heavily soiled pieces we confirm the exact price after
+                  a quick inspection — always before any work begins.
+                </>
+              )}
             </p>
             <ul className="space-y-2.5 mb-8">
-              {['Firm price before we start', 'No hidden fees or hourly upsells', 'Free on-site estimates'].map((t) => (
+              {(pageContent?.pricingChecklist || ['Firm price before we start', 'No hidden fees or hourly upsells', 'Free on-site estimates']).map((t) => (
                 <li key={t} className="flex items-center gap-2.5 text-sm font-semibold text-slate-700 dark:text-slate-200">
                   <CheckCircle2 size={17} className="text-primary shrink-0" />
                   {t}
@@ -155,13 +247,18 @@ export default function SpecialtyServicePage({ service, onNavigate, onOpenQuote 
               <span className="text-primary font-heading font-extrabold text-sm">{service.priceSummary}</span>
             </div>
             <ul className="divide-y divide-slate-100 dark:divide-slate-800">
-              {service.pricingRows.map((row) => (
+              {(pageContent?.pricingRows || service.pricingRows).map((row) => (
                 <li key={row.item} className="px-6 py-3.5 flex items-center justify-between gap-4 text-sm">
                   <span className="min-w-0 flex-1 text-slate-600 dark:text-slate-300 leading-snug">{row.item}</span>
                   <span className="font-bold text-slate-900 dark:text-white whitespace-nowrap">{row.price}</span>
                 </li>
               ))}
             </ul>
+            {pageContent?.pricingNote && (
+              <p className="px-6 py-4 text-sm text-slate-600 dark:text-slate-300 leading-relaxed">
+                {pageContent.pricingNote}
+              </p>
+            )}
           </div>
         </div>
       </section>
@@ -170,16 +267,43 @@ export default function SpecialtyServicePage({ service, onNavigate, onOpenQuote 
       <section className="py-16 lg:py-20 bg-white dark:bg-dark-surface" data-reveal>
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
           <div className="text-center max-w-2xl mx-auto mb-12">
-            <div className="badge-tag mb-4">Areas We Serve</div>
+            <div className="badge-tag mb-4">{pageContent?.areasBadge || 'Areas We Serve'}</div>
             <h2 className="text-3xl lg:text-4xl font-heading font-extrabold text-slate-900 dark:text-white tracking-tight mb-4">
-              {service.name} available across all {CITIES.length} areas we serve
+              {pageContent?.areasHeading || `${service.name} available across all ${CITIES.length} areas we serve`}
             </h2>
             <p className="text-slate-600 dark:text-slate-300 text-sm leading-relaxed">
-              {baseCity} is our home base, and we serve the entire area. Our most in-demand services — carpet,
-              upholstery, and tile &amp; grout cleaning — are available in every area below:
+              {pageContent ? (
+                <>
+                  {pageContent.areasDescription}{' '}
+                  <a href={pageContent.areasLinkHref} onClick={(event) => { event.preventDefault(); onNavigate(pageContent.areasLinkHref); }} className="underline">
+                    {pageContent.areasLinkText}
+                  </a>
+                  {pageContent.areasOutro}
+                </>
+              ) : (
+                <>
+                  {baseCity} is our home base, and we serve the entire area. Our most in-demand services — carpet,
+                  upholstery, and tile &amp; grout cleaning — are available in every area below:
+                </>
+              )}
             </p>
           </div>
 
+          {pageContent && pageContent.showCityCards !== false ? (
+            <div className="grid grid-cols-2 sm:grid-cols-3 lg:grid-cols-5 gap-4 max-w-7xl mx-auto" data-reveal-stagger>
+              {pageContent.cityOrder.map((slug) => CITIES.find((city) => city.slug === slug)).map((city) => (
+                <button
+                  key={city.slug}
+                  onClick={() => onNavigate(getAreaPath(city.slug))}
+                  className="group bg-slate-50 dark:bg-dark-card rounded-xl p-5 text-center border border-slate-100 dark:border-slate-800 hover:border-primary hover:shadow-card transition-all duration-300"
+                >
+                  <MapPin size={18} className="mx-auto mb-2 text-primary group-hover:scale-110 transition-transform" />
+                  <span className="text-sm font-bold text-slate-800 dark:text-slate-100 block">{city.name}</span>
+                  <span className="text-xs text-slate-500 dark:text-slate-400">{pageContent.cityCardLabel || service.name.toLowerCase()}</span>
+                </button>
+              ))}
+            </div>
+          ) : pageContent ? null : (
           <div className="space-y-8 max-w-4xl mx-auto">
             {SERVICES.map((main) => {
               const MainIcon = main.icon;
@@ -209,26 +333,69 @@ export default function SpecialtyServicePage({ service, onNavigate, onOpenQuote 
               );
             })}
           </div>
+          )}
         </div>
       </section>
+
+      {pageContent && (
+        <section className="py-16 lg:py-20 bg-white dark:bg-dark-surface" data-reveal>
+          <div className="max-w-3xl mx-auto px-4 sm:px-6 lg:px-8">
+            <h2 className="text-3xl lg:text-4xl font-heading font-extrabold text-slate-900 dark:text-white tracking-tight mb-4">
+              {pageContent.relatedHeading}
+            </h2>
+            <p className="text-slate-600 dark:text-slate-300 leading-relaxed">
+              {pageContent.relatedSegments.map((segment, index) => (
+                <React.Fragment key={index}>
+                  {segment.text}
+                  {segment.href && (
+                    <a href={segment.href} onClick={(event) => { event.preventDefault(); onNavigate(segment.href); }} className="underline">
+                      {segment.linkText}
+                    </a>
+                  )}
+                  {segment.textAfter}
+                </React.Fragment>
+              ))}
+            </p>
+          </div>
+        </section>
+      )}
 
       {/* FAQs */}
       <section className="py-16 lg:py-20 bg-slate-50 dark:bg-dark-bg" data-reveal>
         <div className="max-w-3xl mx-auto px-4 sm:px-6 lg:px-8">
           <div className="text-center mb-12">
-            <div className="badge-tag mb-4">Common Questions</div>
+            <div className="badge-tag mb-4">{pageContent?.faqBadge || 'Common Questions'}</div>
             <h2 className="text-3xl lg:text-4xl font-heading font-extrabold text-slate-900 dark:text-white tracking-tight">
-              {service.name} FAQs
+              {pageContent?.faqHeading || `${service.name} FAQs`}
             </h2>
+            {pageContent && (
+              <p className="text-slate-600 dark:text-slate-300 text-sm leading-relaxed mt-4">
+                {pageContent.faqIntro}{' '}
+                <a href={pageContent.faqLinkHref} onClick={(event) => { event.preventDefault(); onNavigate(pageContent.faqLinkHref); }} className="underline">
+                  {pageContent.faqLinkText}
+                </a>
+                {pageContent.faqOutro}
+              </p>
+            )}
           </div>
-          <FaqAccordion faqs={service.faqs} />
+          <FaqAccordion faqs={pageContent?.faqs || service.faqs} />
         </div>
       </section>
 
       <CTABand
         onOpenQuote={onOpenQuote}
-        title={`Book ${service.name.toLowerCase()} with IQORA`}
-        text={`Free on-site estimates in ${baseCity} and every area we serve. Most customers are scheduled within the same week.`}
+        title={pageContent?.ctaTitle || `Book ${service.name.toLowerCase()} with IQORA`}
+        text={pageContent ? (
+          <>
+            {pageContent.ctaIntro}{' '}
+            <a href={pageContent.ctaLinkHref} onClick={(event) => { event.preventDefault(); onNavigate(pageContent.ctaLinkHref); }} className="underline">
+              {pageContent.ctaLinkText}
+            </a>
+            {pageContent.ctaOutro}
+          </>
+        ) : `Free on-site estimates in ${baseCity} and every area we serve. Most customers are scheduled within the same week.`}
+        buttonLabel={pageContent?.ctaButton}
+        trustBadgeTexts={pageContent?.ctaTrustBadges}
       />
     </div>
   );
