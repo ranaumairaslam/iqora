@@ -5,7 +5,7 @@ import { BASE_URL } from '../config';
 
 const PAGE_TITLE = 'IQORA Reviews | Carpet & Upholstery Cleaning Los Angeles';
 const PAGE_DESCRIPTION = 'Read customer reviews of IQORA Cleaning Services for carpet, upholstery, tile, rug, and mattress cleaning across Los Angeles, Orange County, and Inland Empire.';
-const WHATSAPP_HREF = 'https://wa.me/13239168039?text=Hello%20IQORA%20Cleaning%20Services%2C%20I%20would%20like%20to%20get%20a%20cleaning%20quote.';
+const WHATSAPP_HREF = 'https://wa.me/15598240198?text=Hello%20IQORA%20Cleaning%20Services%2C%20I%20would%20like%20to%20get%20a%20cleaning%20quote.';
 
 const REVIEW_FAQS = [
   { question: 'Are these reviews from real customers?', answer: 'Every review on this page comes from a real IQORA customer and is shown with their first name, city, and the service they booked. We copy reviews from Google and direct customer feedback without rewriting them, so what you read is what they said.' },

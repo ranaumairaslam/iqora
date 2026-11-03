@@ -247,7 +247,7 @@ const PrivacyPolicyPage = ({ onOpenQuote, onNavigate, currentPage }) => {
                 <br />
                 North Hollywood, CA 91605
                 <br />
-                Phone: +1 (323) 916-8039
+                Phone: +1 (559) 824-0198
                 <br />
                 Email: contact@iqoracleaningservices.com
               </p>

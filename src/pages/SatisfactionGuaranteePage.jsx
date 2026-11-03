@@ -118,7 +118,7 @@ const SatisfactionGuaranteePage = ({ onOpenQuote, onNavigate, currentPage }) => 
         index="06"
       >
         <p>
-                <strong>Phone or WhatsApp:</strong> +1 (323) 916-8039
+                <strong>Phone or WhatsApp:</strong> +1 (559) 824-0198
                 <br />
                 Monday–Friday, 9 AM–5 PM
                 <br />
