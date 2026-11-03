@@ -1,7 +1,7 @@
 import React from 'react';
 import { ArrowRight, ChevronRight, Home, MessageCircle, Sparkles } from 'lucide-react';
 
-const WHATSAPP_HREF = 'https://wa.me/13239168039?text=Hello%20IQORA%20Cleaning%20Services%2C%20I%20would%20like%20to%20get%20a%20cleaning%20quote.';
+const WHATSAPP_HREF = 'https://wa.me/15598240198?text=Hello%20IQORA%20Cleaning%20Services%2C%20I%20would%20like%20to%20get%20a%20cleaning%20quote.';
 
 export default function Hero({
   title,

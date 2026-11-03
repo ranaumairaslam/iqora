@@ -108,7 +108,7 @@ const CancellationPolicyPage = ({ onOpenQuote, onNavigate, currentPage }) => {
       >
         <ul>
                 <li>
-                  <strong>Phone or WhatsApp:</strong> +1 (323) 916-8039
+                  <strong>Phone or WhatsApp:</strong> +1 (559) 824-0198
                 </li>
                 <li>
                   <strong>Email:</strong> contact@iqoracleaningservices.com
