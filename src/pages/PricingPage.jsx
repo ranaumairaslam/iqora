@@ -7,9 +7,9 @@ import aboutPageSchema from '../data/aboutPageSchema.json';
 const PAGE_TITLE = 'Carpet & Upholstery Cleaning Prices in Los Angeles | IQORA';
 const PAGE_DESCRIPTION = "See IQORA's real prices: carpet cleaning $40 per room, upholstery $29 per seat, plus rugs, mattresses, leather, and curtains. Confirmed before any work starts.";
 const PRICING_URL = `${BASE_URL}/cleaning-services-pricing/`;
-const WHATSAPP_HREF = 'https://wa.me/13239168039?text=Hello%20IQORA%20Cleaning%20Services%2C%20I%20would%20like%20to%20get%20a%20cleaning%20quote.';
-const PHONE = '+1 (323) 916-8039';
-const PHONE_HREF = 'tel:+13239168039';
+const WHATSAPP_HREF = 'https://wa.me/15598240198?text=Hello%20IQORA%20Cleaning%20Services%2C%20I%20would%20like%20to%20get%20a%20cleaning%20quote.';
+const PHONE = '+1 (559) 824-0198';
+const PHONE_HREF = 'tel:+15598240198';
 
 const mainServices = [
   {

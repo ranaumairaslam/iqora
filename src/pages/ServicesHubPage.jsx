@@ -5,7 +5,7 @@ import { BASE_URL } from '../config';
 
 const PAGE_TITLE = 'Carpet, Upholstery & Specialty Cleaning Services | IQORA';
 const PAGE_DESCRIPTION = "Compare IQORA's 8 cleaning services, from carpet and upholstery to rugs, mattresses, leather, and tile, with real prices across Greater LA and Orange County.";
-const WHATSAPP_HREF = 'https://wa.me/13239168039?text=Hello%20IQORA%20Cleaning%20Services%2C%20I%20would%20like%20to%20get%20a%20cleaning%20quote.';
+const WHATSAPP_HREF = 'https://wa.me/15598240198?text=Hello%20IQORA%20Cleaning%20Services%2C%20I%20would%20like%20to%20get%20a%20cleaning%20quote.';
 
 const CITY_LINKS = [
   { name: 'Burbank', slug: 'burbank' },

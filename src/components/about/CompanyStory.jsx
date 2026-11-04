@@ -54,8 +54,8 @@ export default function CompanyStory({ onOpenQuote }) {
               </div>
               <div>
                 <span className="block text-xs font-bold uppercase tracking-wider text-slate-500">Talk to IQORA</span>
-                <a href="tel:+13239168039" className="text-lg font-extrabold text-slate-900 dark:text-white hover:text-primary transition-colors">
-                  +1 (323) 916-8039
+                <a href="tel:+15598240198" className="text-lg font-extrabold text-slate-900 dark:text-white hover:text-primary transition-colors">
+                  +1 (559) 824-0198
                 </a>
               </div>
             </div>
