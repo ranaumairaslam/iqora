@@ -299,6 +299,1068 @@ export const CARPET_CLEANING_PAGE = {
   ],
 };
 
+/** City-specific overrides for carpet cleaning service pages (non-parent cities). */
+export const CARPET_CLEANING_CITY_PAGES = {
+  anaheim: {
+    title: 'Carpet Cleaning Services in Anaheim, CA | IQORA Cleaning',
+    description:
+      'Same-day and scheduled carpet cleaning in Anaheim from $40 per room, from Anaheim Hills to the Colony. Pet enzyme treatment and the same prices as Los Angeles.',
+    heroBadge: 'Orange County, same LA prices',
+    breadcrumbServiceLabel: 'Carpet Cleaning',
+    trustStrip: [
+      'No travel fees',
+      'Stairs & runners',
+      'Pet urine enzyme treatment',
+      '7-day re-treat guarantee',
+    ],
+    introBadge: 'Anaheim carpet cleaning',
+    introHeading: 'Carpet Cleaning Services in Anaheim',
+    intro:
+      'Anaheim homes range from 1920s houses in the Colony to large two-story homes in Anaheim Hills and newer apartments around the Platinum Triangle. Many families here have pools, kids, and a staircase that takes the most traffic in the house, so carpet collects sunscreen, juice spills, and the occasional wad of gum alongside everyday dirt. Bedrooms upstairs and family rooms downstairs usually show it first.',
+    introSecondarySegments: [
+      { text: 'IQORA brings professional ' },
+      {
+        linkText: 'deep carpet cleaning with hot water extraction',
+        href: 'https://iqoracleaningservices.com/carpet-cleaning-services/',
+      },
+      {
+        textAfter:
+          ' to Anaheim, the method many people still call carpet shampooing or steam cleaning. Stains like red drink dye, lotion, and shoe polish each get their own pre-treatment, and pet urine gets an enzyme treatment that breaks down the odor at its source. Anaheim pays the same $40 per room as homes in Los Angeles, with no travel fees.',
+      },
+    ],
+    ownerNote:
+      'Owner Gurbaj Singh has spent 5 years cleaning carpet in Southern California family homes, where the staircase and the kids’ rooms almost always need the most attention.',
+    priceSummary: '$40 per room',
+    imageAlt: 'Carpet cleaning on stairs in an Anaheim Hills home by IQORA Cleaning Services',
+    benefitsHeading: 'What’s Included in Every Anaheim Carpet Cleaning',
+    benefits: [
+      {
+        title: 'Stain-Specific Pre-Treatment',
+        text: 'Red drink dye, sunscreen, lotion, gum, and shoe polish each get the treatment they need, rather than one cleaner for everything.',
+      },
+      {
+        title: 'Stairs and Runners',
+        text: 'Carpeted stairs and runners on wood stairs are cleaned step by step at $5 per step, with low moisture where wood is exposed.',
+      },
+      {
+        title: 'Pet Urine Enzyme Treatment',
+        text: 'Urine areas get an enzyme treatment for $36 per room that breaks down the uric acid behind recurring odors.',
+      },
+      {
+        title: 'Pool Door Traffic Lanes',
+        text: 'The path from the backyard and pool gets extra attention, removing the oily residue and grit that wet feet leave behind.',
+      },
+      {
+        title: 'Fresh, Not Perfumed',
+        text: 'Odor-causing residue is rinsed out rather than covered up, so carpet smells clean once dry, without heavy fragrance.',
+      },
+      {
+        title: '7-Day Re-Treat Guarantee',
+        text: 'If a treated spot reappears within 7 days, we come back to re-treat it free.',
+      },
+    ],
+    processHeading: 'How We Clean Carpet in Anaheim Homes',
+    process: [
+      {
+        title: 'Scheduled Arrival and Walkthrough',
+        text: 'We arrive in your confirmed window and walk each room and staircase with you, noting stains, pet areas, and runners.',
+      },
+      {
+        title: 'Targeted Pre-Treatment',
+        text: 'Each stain gets the treatment it needs, from dye removers for juice to solvents for gum and polish.',
+      },
+      {
+        title: 'Hot Water Extraction',
+        text: 'Our portable equipment rinses the carpet and pulls out soil, residue, and moisture, including on every stair.',
+      },
+      {
+        title: 'Grooming and Drying',
+        text: 'We groom the pile and explain how to dry it fastest, using fans and AC in summer, or heat and closed windows on rainy days.',
+      },
+    ],
+    pricingHeading: 'Carpet Cleaning Prices in Anaheim',
+    pricingIntro:
+      'A four-bedroom Anaheim Hills home with a family room and loft comes to $240, and adding a hallway and 13-step staircase brings it to 335–345. Apartments with up to three rooms cost $120. The same per-room rates apply across Orange County, and every service is listed on the full ',
+    pricingLinkText: 'IQORA cleaning price list',
+    pricingLinkHref: 'https://iqoracleaningservices.com/cleaning-services-pricing/',
+    pricingOutro: '.',
+    pricingChecklist: [
+      'Price confirmed before work starts',
+      'No travel fees, same price as LA',
+      'Clear arrival window',
+    ],
+    pricingRows: CARPET_CLEANING_PAGE.pricingRows,
+    areasHeading: 'Carpet Cleaning Near Anaheim',
+    areasDescription:
+      'Within Anaheim, we clean homes in Anaheim Hills, the Colony, West Anaheim, Downtown, the Platinum Triangle, and the Anaheim Resort area. We also serve 19 nearby cities across Orange County, Los Angeles County, and the Inland Empire at the same prices.',
+    cityOrder: CARPET_CLEANING_PAGE.cityOrder.filter((slug) => slug !== 'anaheim'),
+    relatedHeading: 'More Cleaning Services in Anaheim',
+    relatedSegments: [
+      {
+        text: 'Family-room sofas in Anaheim catch the same juice, sunscreen, and snack spills as the carpet, and ',
+      },
+      {
+        linkText: 'upholstery cleaning in Anaheim',
+        href: 'https://iqoracleaningservices.com/upholstery-cleaning-services-in-anaheim/',
+        textAfter: ' cleans them in the same visit. Tiled entryways and kitchens see constant traffic from the pool and backyard, and ',
+      },
+      {
+        linkText: 'tile and grout cleaning in Anaheim',
+        href: 'https://iqoracleaningservices.com/tile-and-grout-cleaning-services-in-anaheim/',
+        textAfter: ' clears the grime that wet feet and mopping push into the grout.',
+      },
+    ],
+    faqHeading: 'Anaheim Carpet Cleaning FAQs',
+    faqs: [
+      {
+        q: 'Which Anaheim neighborhoods do you serve?',
+        a: 'We clean carpet throughout Anaheim, including Anaheim Hills, the Colony, West Anaheim, Downtown, the Platinum Triangle, the Anaheim Resort area, and the neighborhoods along Euclid Street. If you’re not sure we cover your street, send us your address.',
+      },
+      {
+        q: 'Are your prices the same in Orange County?',
+        a: 'Yes. Anaheim homes pay exactly the same posted prices as homes in Los Angeles, starting at $40 per room with a $120 minimum, and there are no travel fees. Because Orange County is a longer drive from our base, visits are usually scheduled a day or two ahead.',
+      },
+      {
+        q: 'How much does carpet cleaning cost for an Anaheim Hills home?',
+        a: 'A four-bedroom Anaheim Hills home with a family room and loft comes to six rooms at $40 each, or $240. Adding a hallway at $30 to $40 and a 13-step staircase at $65 brings it to $335 to $345. We confirm the exact price before any work starts.',
+      },
+      {
+        q: 'Can you remove sunscreen and lotion stains from carpet?',
+        a: 'Usually, yes. Sunscreen and body lotion leave oily marks that slowly darken as they collect dust, often near pool doors and in bedrooms. An oil-breaking pre-treatment lifts the residue before extraction. Some sunscreens contain dyes that may leave a faint mark.',
+      },
+      {
+        q: 'Can you remove red sports drinks or juice stains?',
+        a: 'Often, yes, but red dye is one of the hardest stains on carpet. Blot the spill right away with cold water and don’t rub. A dedicated dye-removal treatment lightens most fresh stains a lot. Older red dye stains that have set for weeks may only fade.',
+      },
+      {
+        q: 'Do you clean stair runners on wood stairs?',
+        a: 'Yes. Carpet runners on hardwood or tile stairs are cleaned step by step with low moisture, so water doesn’t drip onto the wood or seep under the edges. Runners are priced at $5 per step like carpeted stairs, and we protect the exposed wood while working.',
+      },
+      {
+        q: 'Can you remove chewing gum from the carpet?',
+        a: 'Yes. Harden the gum first with an ice cube in a plastic bag, then gently scrape off as much as you can. We dissolve the sticky residue with a gum remover before cleaning the area. Avoid cutting the fibers, since that leaves a visible patch.',
+      },
+      {
+        q: 'Can you remove shoe polish from carpet?',
+        a: 'Often, yes. Shoe polish combines wax with strong dye, so scrape off any excess without pressing it deeper. A solvent pre-treatment breaks down the wax, then the remaining color is treated. Fresh marks usually lift well, while older ones may lighten.',
+      },
+      {
+        q: 'Can you clean carpet on a rainy day?',
+        a: 'Yes. Rain doesn’t affect the cleaning itself, but carpet takes longer to dry on cool, damp days, often closer to 12 hours. Keep windows closed and run the heat or a fan, and place towels by the doors so wet, muddy shoes don’t walk onto the clean carpet.',
+      },
+      {
+        q: 'Do you clean the carpet on weekends?',
+        a: 'Our appointments run Monday through Friday, from 9 AM to 5 PM. If a weekday is hard for you, ask about the earliest or latest time slot of the day, and remember that someone only needs to be home to let us in and approve the price before we start.',
+      },
+    ],
+    ctaTitle: 'Book Carpet Cleaning in Anaheim Today',
+    ctaIntro:
+      'Tell us how many rooms and stairs need cleaning, and we’ll confirm your exact price and arrival window before any work begins. You can also reach us directly through',
+    ctaLinkText: 'IQORA’s phone, WhatsApp, and email contact options',
+    ctaLinkHref: '/contact-us/',
+    ctaOutro: '.',
+    ctaButton: 'Get My Free Quote',
+    ctaTrustBadges: [
+      'No travel fees',
+      'Price confirmed upfront',
+      '7-day re-treat guarantee',
+    ],
+  },
+  'santa-ana': {
+    title: 'Carpet Cleaning Services in Santa Ana, CA | IQORA Cleaning',
+    description:
+      'Carpet cleaning in Santa Ana from $40 per room, for Floral Park homes, family houses, and apartments. Service in English or Spanish, with no travel fees at all.',
+    heroBadge: 'Se habla español',
+    breadcrumbServiceLabel: 'Carpet Cleaning',
+    trustStrip: [
+      'English & Spanish service',
+      'No travel fees',
+      'Pet urine enzyme treatment',
+      '7-day re-treat guarantee',
+    ],
+    introBadge: 'Santa Ana carpet cleaning',
+    introHeading: 'Carpet Cleaning Services in Santa Ana',
+    intro:
+      'Santa Ana is a city of busy family homes. Many households have several generations under one roof, so carpet in the living room and bedrooms sees more foot traffic, more meals eaten nearby, and more spills than in a typical home. Historic neighborhoods like Floral Park and French Park have larger older houses, while apartments, duplexes, and family homes across the rest of the city all need carpet that holds up to everyday life.',
+    introSecondarySegments: [
+      { text: 'IQORA provides professional ' },
+      {
+        linkText: 'carpet cleaning and deep carpet shampooing',
+        href: 'https://iqoracleaningservices.com/carpet-cleaning-services/',
+      },
+      {
+        textAfter:
+          ' across Santa Ana, using hot water extraction to rinse out the soil, milk and food spills, and cooking oil that build up in busy homes. You can book and talk through the whole job in Spanish or English, and Santa Ana pays the same $40 per room as every city we serve, with no travel fees.',
+      },
+    ],
+    ownerNote:
+      'Owner Gurbaj Singh has spent 5 years cleaning carpet in Southern California family homes and speaks with customers in English, Spanish, Hindi, and Punjabi.',
+    priceSummary: '$40 per room',
+    imageAlt: 'Carpet cleaning in a Santa Ana family home by IQORA Cleaning Services',
+    benefitsHeading: 'What’s Included in Every Santa Ana Carpet Cleaning',
+    benefits: [
+      {
+        title: 'Service in Spanish or English',
+        text: 'Quotes, questions, and the final walkthrough can all happen in Spanish, so every detail of your price and cleaning is clear.',
+      },
+      {
+        title: 'Food and Milk Spill Treatment',
+        text: 'Protein spills like milk get enzyme pre-treatment, and cooking oil gets a degreaser, so stains and sour smells don’t come back.',
+      },
+      {
+        title: 'High-Traffic Lane Cleaning',
+        text: 'Living rooms and hallways that see heavy family traffic get extra pre-treatment where soil builds up fastest.',
+      },
+      {
+        title: 'Pet Urine Enzyme Treatment',
+        text: 'Urine areas get an enzyme treatment for $36 per room that breaks down the uric acid behind lingering odors.',
+      },
+      {
+        title: 'Low-Residue Products',
+        text: 'Products chosen with kids in mind are rinsed out during extraction, which matters in homes where little ones play on the floor.',
+      },
+      {
+        title: '7-Day Re-Treat Guarantee',
+        text: 'If a treated spot reappears within 7 days, we come back to re-treat it free, as described in our',
+        linkText: '7-day satisfaction guarantee',
+        linkHref: 'https://iqoracleaningservices.com/satisfaction-guarantee/',
+        linkSuffix: '.',
+      },
+    ],
+    processHeading: 'How We Clean Carpet in Santa Ana Homes',
+    process: [
+      {
+        title: 'Walkthrough in Your Language',
+        text: 'We walk the home with you in English or Spanish, confirm the rooms, and note spills, traffic lanes, and pet areas.',
+      },
+      {
+        title: 'Pre-Treatment',
+        text: 'Food, milk, and oil spills, pet spots, and traffic lanes each get the pre-treatment that breaks them down best.',
+      },
+      {
+        title: 'Hot Water Extraction',
+        text: 'Our portable equipment rinses the carpet and pulls out the loosened soil, residue, and moisture down to the backing.',
+      },
+      {
+        title: 'Grooming and Drying',
+        text: 'We groom the pile so it dries evenly and explain when kids and pets can safely use each room again.',
+      },
+    ],
+    pricingHeading: 'Carpet Cleaning Prices in Santa Ana',
+    pricingIntro:
+      'A three-bedroom Floral Park home with a living room comes to $160, and adding the hallway brings it to 190–200. Apartments and duplex units with up to three rooms cost $120. Before booking, you can check every rate yourself on the complete ',
+    pricingLinkText: 'IQORA cleaning price list',
+    pricingLinkHref: 'https://iqoracleaningservices.com/cleaning-services-pricing/',
+    pricingOutro: '.',
+    pricingChecklist: [
+      'Price confirmed before work starts',
+      'No travel fees, same price as LA',
+      'Service in English or Spanish',
+    ],
+    pricingRows: CARPET_CLEANING_PAGE.pricingRows,
+    areasHeading: 'Carpet Cleaning Near Santa Ana',
+    areasDescription:
+      'Within Santa Ana, we clean homes in Floral Park, French Park, Washington Square, Wilshire Square, Fisher Park, Santiago Park, Riverview, and Downtown. We also serve 19 nearby cities across Orange County, Los Angeles County, and the Inland Empire at the same prices.',
+    cityOrder: CARPET_CLEANING_PAGE.cityOrder.filter((slug) => slug !== 'santa-ana'),
+    faqHeading: 'Santa Ana Carpet Cleaning FAQs',
+    faqs: [
+      {
+        q: 'Which Santa Ana neighborhoods do you serve?',
+        a: 'We clean carpet throughout Santa Ana, including Floral Park, French Park, Washington Square, Wilshire Square, Fisher Park, Santiago Park, Riverview, and Downtown. If you’re not sure whether we cover your street, send us your address and we’ll confirm.',
+      },
+      {
+        q: 'Can I book carpet cleaning in Spanish?',
+        a: 'Yes. We speak English, Spanish, Hindi, and Punjabi, so you can call, message us on WhatsApp, and talk through your cleaning in Spanish from the first quote to the final walkthrough. Your price and every detail of the job are explained in the language you prefer.',
+      },
+      {
+        q: 'How much does carpet cleaning cost for a Floral Park home?',
+        a: 'A three-bedroom Floral Park home with a living room comes to four rooms at $40 each, or $160. Adding the hallway at $30 to $40 brings it to $190 to $200, and staircases are $5 per step. Every price is confirmed with you before any work begins.',
+      },
+      {
+        q: 'How often should a home with a large family clean its carpet?',
+        a: 'More people means more foot traffic, spills, and soil in the same rooms. Homes with large families, several kids, or pets usually do best with a professional cleaning every 6 months, while smaller households can often wait 12 months between visits.',
+      },
+      {
+        q: 'Can you remove spilled milk smell from carpet?',
+        a: 'Usually, yes. Milk is a protein, and when it soaks into carpet and sours, it leaves a strong smell. Enzyme pre-treatment breaks down the proteins causing the odor before extraction. Blot spills quickly with cold water, since warm water can make the smell worse.',
+      },
+      {
+        q: 'Can you remove cooking oil stains from carpet?',
+        a: 'Often, yes. Cooking oil and grease spread through fibers and attract dirt, leaving a dark spot over time. Blot up as much as you can, then a degreasing pre-treatment breaks down the oil before extraction. Fresh oil spills give the best results.',
+      },
+      {
+        q: 'Can you clean carpet that has mold from a leak?',
+        a: 'No, and it isn’t safe to try. Carpet with mold growth from a leak or flooding needs a licensed mold remediation company, and the carpet and pad often need replacing. Once the leak is fixed and the area is cleared, we can clean the rest of the home’s carpet.',
+      },
+      {
+        q: 'Can you clean carpet in a home daycare?',
+        a: 'Yes. Home daycares see constant spills and floor play, so regular cleaning helps a lot. We can schedule visits on days the daycare is closed or clean rooms that aren’t in use that day, and our low-residue products are chosen with young kids in mind.',
+      },
+      {
+        q: 'Do you clean car carpet?',
+        a: 'No. We focus on carpet, rugs, and furniture inside homes, so we don’t clean car or truck interiors, which need auto detailing equipment. If your home’s carpet, sofa, or mattresses need cleaning, we’re happy to help with those in the same visit.',
+      },
+      {
+        q: 'How do I choose a trustworthy carpet cleaner?',
+        a: 'Look for posted prices, a total confirmed before work starts, and honest answers about which stains will come out. Be cautious of very low per-room ads that grow once the technician arrives. Real reviews and clear contact details are also good signs.',
+      },
+    ],
+    ctaTitle: 'Book Carpet Cleaning in Santa Ana Today',
+    ctaIntro:
+      'Tell us in English or Spanish how many rooms need cleaning, and we’ll confirm your exact price before any work begins. You can also reach us directly through',
+    ctaLinkText: 'IQORA’s phone, WhatsApp, and email contact options',
+    ctaLinkHref: '/contact-us/',
+    ctaOutro: '.',
+    ctaButton: 'Get My Free Quote',
+    ctaTrustBadges: [
+      'Service in English & Spanish',
+      'No travel fees',
+      '7-day re-treat guarantee',
+    ],
+  },
+  irvine: {
+    title: 'Carpet Cleaning Services in Irvine, CA | IQORA Cleaning',
+    description:
+      'Carpet cleaning in Irvine from $40 per room, for village homes, apartments, and new builds in Great Park. Deep carpet cleaning with no travel fees or surprises.',
+    heroBadge: 'Village homes & apartments',
+    breadcrumbServiceLabel: 'Carpet Cleaning',
+    trustStrip: [
+      'Move-out receipts provided',
+      'No travel fees',
+      'Fresh, not perfumed',
+      '7-day re-treat guarantee',
+    ],
+    introBadge: 'Irvine carpet cleaning',
+    introHeading: 'Carpet Cleaning Services in Irvine',
+    intro:
+      'Irvine’s master-planned villages share a look, and much of their carpet shares one too: beige or neutral wall-to-wall carpet in bedrooms, lofts, and family rooms. It looks clean for the first few years, then slowly turns gray in the traffic lanes as soil, body oils, and residue from spot cleaners build up. Add the many residents who rent in large managed communities, where move-out inspections check carpet closely, and keeping it bright matters here.',
+    introSecondarySegments: [
+      { text: 'IQORA’s professional ' },
+      {
+        linkText: 'deep carpet cleaning service',
+        href: 'https://iqoracleaningservices.com/carpet-cleaning-services/',
+      },
+      {
+        textAfter:
+          ' uses hot water extraction to rinse out that buildup, which is what makes dingy beige carpet look lighter again. We leave carpet smelling clean rather than perfumed, and provide a receipt showing the rooms cleaned for move-out paperwork. Irvine pays the same $40 per room as every city we serve, with no travel fees.',
+      },
+    ],
+    ownerNote:
+      'Owner Gurbaj Singh has spent 5 years cleaning carpet in Southern California homes, from rental apartments before inspection day to new family homes on their first professional cleaning.',
+    priceSummary: '$40 per room',
+    imageAlt: 'Beige carpet cleaning in an Irvine home by IQORA Cleaning Services',
+    benefitsHeading: 'What’s Included in Every Irvine Carpet Cleaning',
+    benefits: [
+      {
+        title: 'Brightening for Neutral Carpet',
+        text: 'Thorough pre-treatment and rinsing remove the soil and residue that turn beige carpet gray, rather than leaving new residue behind.',
+      },
+      {
+        title: 'Move-Out Receipts',
+        text: 'Every cleaning comes with a receipt listing the rooms cleaned and the date, ready for your apartment community’s move-out records.',
+      },
+      {
+        title: 'Fresh, Not Perfumed',
+        text: 'Odor-causing residue is rinsed out instead of masked, so carpet smells clean once it dries, without heavy fragrance.',
+      },
+      {
+        title: 'Food Dye Stain Treatment',
+        text: 'Turmeric, curry, and other strongly colored food stains get targeted treatment that lightens them as much as the fiber allows.',
+      },
+      {
+        title: 'Pet Urine Enzyme Treatment',
+        text: 'Urine areas get an enzyme treatment for $36 per room that breaks down the uric acid behind recurring odors.',
+      },
+      {
+        title: '7-Day Re-Treat Guarantee',
+        text: 'If a treated spot reappears within 7 days, we come back to re-treat it at no charge.',
+      },
+    ],
+    processHeading: 'How We Clean Carpet in Irvine Homes',
+    process: [
+      {
+        title: 'Check-In and Inspection',
+        text: 'We complete any community check-in, then inspect each room for traffic lanes, food stains, and pet areas.',
+      },
+      {
+        title: 'Pre-Treatment',
+        text: 'Traffic lanes get pre-treatment to break down soil and oils, and colored food stains and pet spots get their own targeted treatments.',
+      },
+      {
+        title: 'Hot Water Extraction and Rinsing',
+        text: 'The carpet is rinsed and extracted thoroughly, so no residue is left to dull the color or attract dirt again.',
+      },
+      {
+        title: 'Grooming, Drying, and Receipt',
+        text: 'We groom the pile for even drying, explain drying times, and give you a receipt for your records.',
+      },
+    ],
+    pricingHeading: 'Carpet Cleaning Prices in Irvine',
+    pricingIntro:
+      'A four-bedroom Great Park home with a loft and family room comes to $240, and adding a hallway and 13-step staircase brings it to 335–345. One and two-bedroom apartments with a living room cost $120, our minimum. Sofas, rugs, and every other item are listed on the full ',
+    pricingLinkText: 'IQORA cleaning price list',
+    pricingLinkHref: 'https://iqoracleaningservices.com/cleaning-services-pricing/',
+    pricingOutro: '.',
+    pricingChecklist: [
+      'Price confirmed before work starts',
+      'No travel fees, same price as LA',
+      'Clear arrival window',
+    ],
+    pricingRows: CARPET_CLEANING_PAGE.pricingRows,
+    areasHeading: 'Carpet Cleaning Near Irvine',
+    areasDescription:
+      'Within Irvine, we clean homes in Woodbridge, Northwood, Turtle Rock, University Park, Westpark, Quail Hill, Orchard Hills, Portola Springs, and the Great Park neighborhoods. We also serve 19 nearby cities across Orange County, Los Angeles County, and the Inland Empire at the same prices.',
+    cityOrder: CARPET_CLEANING_PAGE.cityOrder.filter((slug) => slug !== 'irvine'),
+    faqHeading: 'Irvine Carpet Cleaning FAQs',
+    faqs: [
+      {
+        q: 'Which Irvine villages do you serve?',
+        a: 'We clean carpet throughout Irvine, including Woodbridge, Northwood, Turtle Rock, University Park, Westpark, Quail Hill, Orchard Hills, Portola Springs, and the Great Park neighborhoods. If you’re not sure we cover your street, send us your address.',
+      },
+      {
+        q: 'How do you schedule visits to Irvine?',
+        a: 'Irvine is one of the farther cities from our Los Angeles base, so we schedule visits ahead on weekdays and give you a clear arrival window. Booking a few days in advance gives you the most choice of times, and there are never any travel fees.',
+      },
+      {
+        q: 'How much does carpet cleaning cost for a Great Park home?',
+        a: 'A four-bedroom Great Park home with a loft and family room comes to six rooms at $40 each, or $240. Adding a hallway at $30 to $40 and a 13-step staircase at $65 brings it to $335 to $345. We confirm the exact total before any cleaning starts.',
+      },
+      {
+        q: 'Can you brighten beige carpet that looks dingy and gray?',
+        a: 'Usually, yes. Beige and neutral carpet often looks gray because of soil, body oils, and leftover residue from spot cleaners, not because the color has changed. Deep cleaning and thorough rinsing remove that buildup, and most beige carpet looks noticeably lighter.',
+      },
+      {
+        q: 'Can carpet cleaning reduce the smell of new carpet?',
+        a: 'Not much, and it usually isn’t needed. The smell of new carpet comes from materials used in manufacturing and fades on its own over days or weeks. Good ventilation helps most. If the smell causes symptoms that concern you, speak with your doctor.',
+      },
+      {
+        q: 'Can I book carpet cleaning in a managed apartment community?',
+        a: 'Yes. Many Irvine apartment communities allow residents to book their own carpet cleaning. Check whether your community requires vendor check-in or a cleaning receipt at move-out, and we’ll provide a receipt showing the rooms cleaned and the date.',
+      },
+      {
+        q: 'Can cleaning carpet too often damage it?',
+        a: 'Not when it’s done correctly. Professional extraction rinses out soil and cleaning solution, so regular cleaning helps carpet last longer. Damage usually comes from over-wetting or soap residue left by home machines, which makes carpet get dirty again faster.',
+      },
+      {
+        q: 'Will my carpet smell like perfume after cleaning?',
+        a: 'No. Our goal is carpet that smells clean, not perfumed. We rinse out odor-causing residue rather than covering it with heavy fragrance. You may notice a faint damp smell while the carpet dries, which fades completely once the fibers are fully dry.',
+      },
+      {
+        q: 'Do I still need professional cleaning if I have a robot vacuum?',
+        a: 'Yes. Robot vacuums are great for picking up surface dust and pet hair between cleanings, but they can’t remove the soil, oils, and allergens embedded deep in the fibers. Most homes with robot vacuums still benefit from a professional cleaning every 12 months.',
+      },
+      {
+        q: 'Can you remove turmeric or curry stains from carpet?',
+        a: 'Sometimes. Turmeric contains a strong natural yellow dye that bonds quickly with carpet fibers, making it one of the toughest food stains. Blot right away and avoid heat. A targeted treatment often lightens it a lot, but older turmeric stains may not disappear.',
+      },
+    ],
+    ctaTitle: 'Book Carpet Cleaning in Irvine Today',
+    ctaIntro:
+      'Tell us your village and how many rooms need cleaning, and we’ll confirm your exact price and arrival window before any work begins. You can also reach us directly through',
+    ctaLinkText: 'IQORA’s phone, WhatsApp, and email contact options',
+    ctaLinkHref: '/contact-us/',
+    ctaOutro: '.',
+    ctaButton: 'Get My Free Quote',
+    ctaTrustBadges: [
+      'No travel fees',
+      'Move-out receipts',
+      '7-day re-treat guarantee',
+    ],
+  },
+  'huntington-beach': {
+    title: 'Huntington Beach Carpet Cleaning Services | IQORA Cleaning',
+    description:
+      'Carpet cleaning in Huntington Beach from $40 per room, for Harbour, Seacliff, and Downtown homes. Surf wax and salt water stain removal, with no travel fees.',
+    heroBadge: 'Surf City homes',
+    breadcrumbServiceLabel: 'Carpet Cleaning',
+    trustStrip: [
+      'Beach-life stain removal',
+      'No travel fees',
+      'Pet urine enzyme treatment',
+      '7-day re-treat guarantee',
+    ],
+    introBadge: 'Huntington Beach carpet cleaning',
+    introHeading: 'Carpet Cleaning Services in Huntington Beach',
+    intro:
+      'Carpet in Huntington Beach lives a beach life. Surfboards lean against bedroom walls and drop wax on the floor, wet wetsuits and towels leave white salt rings as they dry, and bright beach towels bleed dye onto the carpet if they’re left in a pile. Many homes in Huntington Harbour, Seacliff, and Southeast Huntington Beach have tile downstairs and carpet only in the upstairs bedrooms, where all of that ends up by the end of summer.',
+    introSecondarySegments: [
+      { text: 'IQORA’s professional ' },
+      {
+        linkText: 'carpet cleaning with hot water extraction',
+        href: 'https://iqoracleaningservices.com/carpet-cleaning-services/',
+      },
+      {
+        textAfter:
+          ' rinses salt, sand, and residue out of the fibers instead of leaving soap behind, and each beach-life stain gets its own pre-treatment, from solvent for surf wax to dye removal for towel bleed. Huntington Beach is a longer drive from our base, but there are no travel fees, so you pay the same $40 per room as Los Angeles.',
+      },
+    ],
+    ownerNote:
+      'Owner Gurbaj Singh has spent 5 years cleaning carpet in Southern California homes, including beach towns where the toughest stains come from a day at the beach rather than the kitchen.',
+    priceSummary: '$40 per room',
+    imageAlt: 'Carpet cleaning in a Huntington Beach bedroom by IQORA Cleaning Services',
+    benefitsHeading: 'What’s Included in Every Huntington Beach Carpet Cleaning',
+    benefits: [
+      {
+        title: 'Surf Wax Removal',
+        text: 'Hardened surf wax is scraped and dissolved with a solvent pre-treatment before cleaning, so it doesn’t smear deeper into the fibers.',
+      },
+      {
+        title: 'Salt Ring Rinsing',
+        text: 'White, crusty rings from wet wetsuits and towels are rinsed out completely during extraction, leaving no salt behind.',
+      },
+      {
+        title: 'Dye Transfer Treatment',
+        text: 'Color bled from wet towels and swimsuits gets a dedicated dye-removal treatment before the main cleaning.',
+      },
+      {
+        title: 'Sliding Door Edge Cleaning',
+        text: 'Damp, stained carpet along sliding doors, where coastal condensation drips, is cleaned and deodorized.',
+      },
+      {
+        title: 'Pet Urine Enzyme Treatment',
+        text: 'Urine areas get an enzyme treatment for $36 per room that breaks down the uric acid behind recurring odors.',
+      },
+      {
+        title: '7-Day Re-Treat Guarantee',
+        text: 'If a treated spot reappears within 7 days, we come back to re-treat it free.',
+      },
+    ],
+    processHeading: 'How We Clean Carpet in Huntington Beach Homes',
+    process: [
+      {
+        title: 'Scheduled Arrival and Inspection',
+        text: 'We arrive in your confirmed window and check each room for wax, salt rings, dye transfer, and damp areas near doors.',
+      },
+      {
+        title: 'Sand Removal and Pre-Treatment',
+        text: 'Sand is vacuumed out first, then wax, dye, and pet spots each get the pre-treatment that breaks them down best.',
+      },
+      {
+        title: 'Hot Water Extraction',
+        text: 'The carpet is rinsed and extracted thoroughly, removing salt, soil, and residue down to the backing.',
+      },
+      {
+        title: 'Grooming and Drying',
+        text: 'We groom the pile and recommend fans or a dehumidifier on foggy days, since damp coastal air slows drying.',
+      },
+    ],
+    pricingHeading: 'Carpet Cleaning Prices in Huntington Beach',
+    pricingIntro:
+      'Three upstairs bedrooms cost $120, our minimum, and the staircase adds $5 per step. A three-bedroom Huntington Harbour home with a living room and family room comes to $200, or 295–305 with a hallway and stairs. Every rate for every service is on the complete ',
+    pricingLinkText: 'IQORA cleaning price list',
+    pricingLinkHref: 'https://iqoracleaningservices.com/cleaning-services-pricing/',
+    pricingOutro: '.',
+    pricingChecklist: [
+      'Price confirmed before work starts',
+      'No travel fees, same price as LA',
+      'Clear arrival window',
+    ],
+    pricingRows: CARPET_CLEANING_PAGE.pricingRows,
+    faqHeading: 'Huntington Beach Carpet Cleaning FAQs',
+    faqs: [
+      {
+        q: 'Which Huntington Beach neighborhoods do you serve?',
+        a: 'We clean carpet throughout Huntington Beach, including Downtown, Huntington Harbour, Seacliff, Sunset Beach, Edwards Hill, Bolsa Chica, Southeast Huntington Beach, and the neighborhoods around Central Park. Send us your address if you’re unsure.',
+      },
+      {
+        q: 'How far ahead should I book carpet cleaning in summer?',
+        a: 'Summer is busy in Huntington Beach, with big beach events, holiday crowds, and heavier traffic along the coast. We schedule visits a few days ahead with a clear arrival window, so booking early in the week gives you the best choice of times, especially before July.',
+      },
+      {
+        q: 'How much does carpet cleaning cost for a Huntington Harbour home?',
+        a: 'A three-bedroom Huntington Harbour home with a living room and family room comes to five rooms at $40 each, or $200. Adding a hallway at $30 to $40 and a 13-step staircase at $65 brings it to $295 to $305. We confirm the exact total before starting.',
+      },
+      {
+        q: 'Can you remove surf wax from carpet?',
+        a: 'Usually, yes. Surf wax melts into carpet when it’s warm and hardens again as it cools. Let it harden, then gently scrape off what you can without pressing it deeper. A solvent pre-treatment dissolves the remaining wax before cleaning, and most spots lift fully.',
+      },
+      {
+        q: 'Can you remove white salt water rings from carpet?',
+        a: 'Yes. Wet wetsuits, towels, and swimsuits can leave white, crusty rings on carpet as salt water dries. Those rings are salt and minerals left in the fibers. Hot water extraction rinses the salt out completely, and the carpet usually looks normal again once dry.',
+      },
+      {
+        q: 'Why is the carpet by my sliding door damp or stained?',
+        a: 'Near the coast, sliding glass doors often collect condensation that drips onto the carpet edge, leaving damp spots and brown or musty marks. Cleaning removes the stains and odor. Wiping the glass on damp mornings and improving airflow helps prevent it.',
+      },
+      {
+        q: 'Can you clean carpet near a birdcage?',
+        a: 'Yes. Seed hulls, feathers, and droppings collect around birdcages and grind into the carpet. We vacuum the debris out first, then use enzyme pre-treatment on droppings before extraction. A washable mat under the cage keeps the area much cleaner between visits.',
+      },
+      {
+        q: 'Can you remove water rings from potted plants on carpet?',
+        a: 'Often, yes. Plant pots that leak or sweat leave brown rings on carpet, usually from water pulling color out of the carpet backing. A browning treatment lightens most rings. If the pot sat there for months, check for damage to the pad and floor underneath.',
+      },
+      {
+        q: 'Can you remove dye stains from wet beach towels?',
+        a: 'Often, yes. Brightly colored towels and swimsuits can bleed dye onto carpet when left wet on the floor. Fresh dye transfer responds well to a dye-removal treatment, while transfer that sat for days may only lighten. Hang wet towels up rather than on carpet.',
+      },
+      {
+        q: 'Can you clean only the upstairs bedrooms?',
+        a: 'Yes. Many Huntington Beach homes have tile downstairs and carpet only in the upstairs bedrooms. We price by room, so three upstairs bedrooms cost $120, our minimum, and the staircase can be added at $5 per step. We confirm the total before starting.',
+      },
+    ],
+    ctaTitle: 'Book Carpet Cleaning in Huntington Beach Today',
+    ctaIntro:
+      'Tell us how many bedrooms and stairs need cleaning, and we’ll confirm your exact price and arrival window before any work begins. You can also reach us directly through',
+    ctaLinkText: 'IQORA’s phone, WhatsApp, and email contact options',
+    ctaLinkHref: '/contact-us/',
+    ctaOutro: '.',
+    ctaButton: 'Get My Free Quote',
+    ctaTrustBadges: [
+      'No travel fees',
+      'Price confirmed upfront',
+      '7-day re-treat guarantee',
+    ],
+  },
+  riverside: {
+    title: 'Carpet Cleaning Services in Riverside, CA | IQORA Cleaning',
+    description:
+      'Carpet cleaning in Riverside from $40 per room, from the Wood Streets to Orangecrest. Pet enzyme treatment, help for dusty inland homes, and no travel fees.',
+    heroBadge: 'Inland Empire homes',
+    breadcrumbServiceLabel: 'Carpet Cleaning',
+    trustStrip: [
+      'Same price as LA',
+      'Fast drying in dry heat',
+      'Pet urine enzyme treatment',
+      '7-day re-treat guarantee',
+    ],
+    introBadge: 'Riverside carpet cleaning',
+    introHeading: 'Carpet Cleaning Services in Riverside',
+    intro:
+      'Riverside’s hot, dry climate shapes how its carpet gets dirty and how it dries. Fine dust blows in under doors during windy weather, pollen and tree sap come in from yards full of citrus, pine, and flowering plants, and many homes still run swamp coolers that add humidity indoors. Larger single-story homes in Orangecrest and Mission Grove often have long hallways and several carpeted bedrooms, while the Wood Streets have older homes with years of history in their floors.',
+    introSecondarySegments: [
+      { text: 'IQORA brings professional ' },
+      {
+        linkText: 'deep carpet cleaning',
+        href: 'https://iqoracleaningservices.com/carpet-cleaning-services/',
+      },
+      {
+        textAfter:
+          ' to Riverside, using hot water extraction to rinse out the fine inland dust and residue that a vacuum leaves behind, with dedicated treatments for sap, pollen, and pet urine. In Riverside’s dry heat, carpet often dries quickly once the swamp cooler is off. Riverside pays the same $40 per room as Los Angeles, with no travel fees.',
+      },
+    ],
+    ownerNote:
+      'Owner Gurbaj Singh has spent 5 years cleaning carpet in Southern California homes, from coastal apartments to inland family homes where the dust never seems to stop.',
+    priceSummary: '$40 per room',
+    imageAlt: 'Carpet cleaning in a Riverside family home by IQORA Cleaning Services',
+    benefitsHeading: 'What’s Included in Every Riverside Carpet Cleaning',
+    benefits: [
+      {
+        title: 'Fine Dust Removal',
+        text: 'Inland dust that settles deep in the pile and along the edges is vacuumed and rinsed out, not just pushed around the surface.',
+      },
+      {
+        title: 'Sap and Pollen Treatment',
+        text: 'Tree sap gets a solvent pre-treatment and lily pollen a targeted color treatment, since both smear if cleaned the wrong way.',
+      },
+      {
+        title: 'Hallway Cleaning',
+        text: 'Long hallways in single-story homes are cleaned for $30 to $40 each, with extra attention to the traffic lanes that darken first.',
+      },
+      {
+        title: 'Pet Urine Enzyme Treatment',
+        text: 'Urine areas get an enzyme treatment for $36 per room that breaks down the uric acid behind recurring odors.',
+      },
+      {
+        title: 'Drying Guidance for Dry Heat',
+        text: 'We explain how to dry carpet fastest in Riverside’s climate, including turning off swamp coolers and keeping dusty air out.',
+      },
+      {
+        title: '7-Day Re-Treat Guarantee',
+        text: 'If a treated spot reappears within 7 days, we come back to re-treat it free.',
+      },
+    ],
+    processHeading: 'How We Clean Carpet in Riverside Homes',
+    process: [
+      {
+        title: 'Scheduled Arrival and Inspection',
+        text: 'We arrive in your confirmed window and check each room and hallway for dust lines, sap, pollen, and pet areas.',
+      },
+      {
+        title: 'Dry Soil Removal and Pre-Treatment',
+        text: 'Fine dust is vacuumed out first, then sap, pollen, traffic lanes, and pet spots each get their own pre-treatment.',
+      },
+      {
+        title: 'Hot Water Extraction',
+        text: 'Our portable equipment rinses the carpet and pulls the loosened dust, residue, and moisture back out.',
+      },
+      {
+        title: 'Grooming and Drying',
+        text: 'We groom the pile for even drying and recommend AC and fans with the swamp cooler off, so the carpet dries fast.',
+      },
+    ],
+    pricingHeading: 'Carpet Cleaning Prices in Riverside',
+    pricingIntro:
+      'A four-bedroom single-story Orangecrest home with a family room comes to $200, and two hallways bring it to 260–280. Homes with up to three rooms cost $120, our minimum. Sofas, rugs, and every other item are priced on the full ',
+    pricingLinkText: 'IQORA cleaning price list',
+    pricingLinkHref: 'https://iqoracleaningservices.com/cleaning-services-pricing/',
+    pricingOutro: '.',
+    pricingChecklist: [
+      'Price confirmed before work starts',
+      'No travel fees, same price as LA',
+      'Clear arrival window',
+    ],
+    pricingRows: CARPET_CLEANING_PAGE.pricingRows,
+    areasHeading: 'Carpet Cleaning Near Riverside',
+    areasDescription:
+      'Within Riverside, we clean homes Downtown and in the Wood Streets, Canyon Crest, Mission Grove, Orangecrest, Magnolia Center, Arlington, La Sierra, and Victoria. We also serve 19 nearby cities across the Inland Empire, Orange County, and Los Angeles County at the same prices.',
+    cityOrder: CARPET_CLEANING_PAGE.cityOrder.filter((slug) => slug !== 'riverside'),
+    faqHeading: 'Riverside Carpet Cleaning FAQs',
+    faqs: [
+      {
+        q: 'Which Riverside neighborhoods do you serve?',
+        a: 'We clean carpet throughout Riverside, including Downtown, the Wood Streets, Canyon Crest, Mission Grove, Orangecrest, Magnolia Center, Arlington, La Sierra, and Victoria. If you’re not sure whether we cover your street, send us your address and we’ll confirm.',
+      },
+      {
+        q: 'Is Riverside within your service area?',
+        a: 'Yes. Riverside is at the eastern edge of our service area, along with San Bernardino and Ontario. Visits are scheduled a day or two ahead with a clear arrival window, and Riverside homes pay the same $40 per room as Los Angeles, with no travel fees.',
+      },
+      {
+        q: 'How much does carpet cleaning cost for an Orangecrest home?',
+        a: 'A four-bedroom single-story Orangecrest home with a family room comes to five rooms at $40 each, or $200. Many of these homes have two hallways at $30 to $40 each, bringing the total to $260 to $280. We confirm the exact price before any work starts.',
+      },
+      {
+        q: 'Should I turn off my swamp cooler after carpet cleaning?',
+        a: 'Yes. Evaporative coolers add moisture to the air, which slows carpet drying. Turn the swamp cooler off while the carpet dries and use fans or AC instead. In Riverside’s dry heat, carpet usually dries fast once the extra humidity is gone.',
+      },
+      {
+        q: 'Should I clean carpet before or after pest control treatment?',
+        a: 'Clean the carpet first if you can. Cleaning after treatment can remove products your pest control company applied, so ask them how long to wait before deep cleaning. If you clean afterward, follow their waiting period to keep the treatment working.',
+      },
+      {
+        q: 'Can you remove tree sap from carpet?',
+        a: 'Usually, yes. Sap from pine, citrus, and other trees sticks to shoes and paws and hardens on carpet. Don’t scrub it, since that spreads it. A solvent pre-treatment dissolves the sap before cleaning, and most spots lift completely, though dark sap may leave a faint mark.',
+      },
+      {
+        q: 'Can you remove lily pollen stains from carpet?',
+        a: 'Often, yes, if they’re handled correctly. Don’t rub lily pollen, since it smears and stains. Lift it with tape or a vacuum first. A targeted treatment then removes most of the yellow-orange color, while pollen that was rubbed in may leave a faint stain.',
+      },
+      {
+        q: 'Do you clean carpet for military families moving out?',
+        a: 'Yes. Military families moving from Riverside, including those connected to March Air Reserve Base, often need carpet cleaned before a final housing inspection. We confirm your price before starting and can schedule around your move dates and inspection time.',
+      },
+      {
+        q: 'What’s the best time of day to clean carpet in summer?',
+        a: 'Morning appointments work best in Riverside’s summer heat. The carpet then has the whole afternoon to dry while the AC runs, and it’s usually ready for normal use by evening. Afternoon cleanings dry well too, but give you less time before bedtime.',
+      },
+      {
+        q: 'How can I keep inland dust off my carpet between cleanings?',
+        a: 'Use doormats inside and outside every entrance, keep shoes off indoors, and replace HVAC filters regularly with a higher-rated filter. Door sweeps and weatherstripping help block dust that blows under doors during dry, windy weather.',
+      },
+    ],
+    ctaTitle: 'Book Carpet Cleaning in Riverside Today',
+    ctaIntro:
+      'Tell us your neighborhood and how many rooms and hallways need cleaning, and we’ll confirm your exact price and arrival window before any work begins. You can also reach us directly through',
+    ctaLinkText: 'IQORA’s phone, WhatsApp, and email contact options',
+    ctaLinkHref: '/contact-us/',
+    ctaOutro: '.',
+    ctaButton: 'Get My Free Quote',
+    ctaTrustBadges: [
+      'No travel fees',
+      'Price confirmed upfront',
+      '7-day re-treat guarantee',
+    ],
+  },
+  'san-bernardino': {
+    title: 'Carpet Cleaning Services in San Bernardino | IQORA Cleaning',
+    description:
+      'Carpet cleaning in San Bernardino from $40 per room, for Verdemont, Del Rosa, and Northpark homes. Deep cleaning that rinses out residue, with no travel fees.',
+    heroBadge: 'Inland Empire homes',
+    breadcrumbServiceLabel: 'Carpet Cleaning',
+    trustStrip: [
+      'Same price as LA',
+      'Bundle savings',
+      'Pet urine enzyme treatment',
+      '7-day re-treat guarantee',
+    ],
+    introBadge: 'San Bernardino carpet cleaning',
+    introHeading: 'Carpet Cleaning Services in San Bernardino',
+    intro:
+      'San Bernardino sits at the foot of the mountains, where hot summers, dry winds through the Cajon Pass, and the occasional wildfire season all leave their mark indoors. Many families here work in warehousing, trucking, and construction, so carpet often picks up oil and grime tracked in on work boots alongside the fine dust that drifts in from outside. Homes in Verdemont, Del Rosa, and Northpark range from older single-story houses to newer two-story builds.',
+    introSecondarySegments: [
+      { text: 'Unlike traditional carpet shampooing, which leaves soapy residue behind, IQORA’s ' },
+      {
+        linkText: 'carpet cleaning with hot water extraction',
+        href: 'https://iqoracleaningservices.com/carpet-cleaning-services/',
+      },
+      {
+        textAfter:
+          ' rinses the fibers and pulls the dirt back out, so carpet stays cleaner for longer. Oil, ash, and pet urine each get their own pre-treatment. San Bernardino is one of the farthest cities we serve, but there are no travel fees, so you pay $40 per room like every other city.',
+      },
+    ],
+    ownerNote:
+      'Owner Gurbaj Singh has spent 5 years cleaning carpet in Southern California homes, including busy households where work boots and backyard dust are part of everyday life.',
+    priceSummary: '$40 per room',
+    imageAlt: 'Carpet cleaning in a San Bernardino home by IQORA Cleaning Services',
+    benefitsHeading: 'What’s Included in Every San Bernardino Carpet Cleaning',
+    benefits: [
+      {
+        title: 'Oil and Grease Path Removal',
+        text: 'Dark paths from oil, diesel, and grease tracked in on work boots get a degreasing pre-treatment before extraction.',
+      },
+      {
+        title: 'Ash and Fine Dust Removal',
+        text: 'Light ash and fine dust are vacuumed out dry first, since wetting them too early turns them into a dark paste.',
+      },
+      {
+        title: 'Residue-Free Rinsing',
+        text: 'Extraction rinses out soil and cleaning solution, so carpet doesn’t feel sticky or attract dirt the way shampooed carpet can.',
+      },
+      {
+        title: 'Pet Urine Enzyme Treatment',
+        text: 'Urine areas get an enzyme treatment for $36 per room that breaks down the uric acid behind recurring odors.',
+      },
+      {
+        title: 'Bundle Savings',
+        text: 'Rugs drop to $60 and recliners to $80 when added to carpet cleaning, so one visit covers more for less.',
+      },
+      {
+        title: '7-Day Re-Treat Guarantee',
+        text: 'If a treated spot reappears within 7 days, we come back to re-treat it free.',
+      },
+    ],
+    processHeading: 'How We Clean Carpet in San Bernardino Homes',
+    process: [
+      {
+        title: 'Scheduled Arrival and Inspection',
+        text: 'We arrive in your confirmed window and check each room for oil paths, ash, dust lines, and pet areas.',
+      },
+      {
+        title: 'Dry Vacuuming and Pre-Treatment',
+        text: 'Fine dust and ash are vacuumed out first, then oil, grease, and pet spots get their own pre-treatments.',
+      },
+      {
+        title: 'Hot Water Extraction',
+        text: 'The carpet is rinsed and extracted, pulling out the loosened soil, oil, and residue down to the backing.',
+      },
+      {
+        title: 'Grooming and Drying',
+        text: 'We groom the pile and explain how to dry it fastest, whether your home has AC or relies on fans.',
+      },
+    ],
+    pricingHeading: 'Carpet Cleaning Prices in San Bernardino',
+    pricingIntro:
+      'Two bedrooms and a living room cost $120, our minimum, and adding a hallway and an 8×10 area rug at the bundle rate brings it to 210–220. Larger homes are $40 per additional room. For rugs on their own, wool and silk care, or sizes larger than 8×10, our ',
+    pricingLinkText: 'area rug cleaning',
+    pricingLinkHref: 'https://iqoracleaningservices.com/area-rug-cleaning-services/',
+    pricingOutro: ' covers each fiber type.',
+    pricingChecklist: [
+      'Price confirmed before work starts',
+      'No travel fees, same price as LA',
+      'Clear arrival window',
+    ],
+    pricingRows: CARPET_CLEANING_PAGE.pricingRows,
+    areasHeading: 'Carpet Cleaning Near San Bernardino',
+    areasDescription:
+      'Within San Bernardino, we clean homes in Verdemont, Del Rosa, Northpark, Shandin Hills, Arrowhead Springs, the University District, and Downtown. We also serve 19 nearby cities across the Inland Empire, Orange County, and Los Angeles County at the same prices.',
+    cityOrder: CARPET_CLEANING_PAGE.cityOrder.filter((slug) => slug !== 'san-bernardino'),
+    faqHeading: 'San Bernardino Carpet Cleaning FAQs',
+    faqs: [
+      {
+        q: 'Which San Bernardino neighborhoods do you serve?',
+        a: 'We clean carpet throughout San Bernardino, including Verdemont, Del Rosa, Northpark, Shandin Hills, Arrowhead Springs, the University District, and Downtown. If you’re not sure whether we cover your street, send us your address and we’ll confirm.',
+      },
+      {
+        q: 'How do you schedule visits to San Bernardino?',
+        a: 'San Bernardino is one of the farthest cities from our Los Angeles base, so we schedule visits ahead on weekdays with a clear arrival window. Booking a few days early gives you the best choice of times, and there are no travel fees for the longer drive.',
+      },
+      {
+        q: 'How much does carpet cleaning cost for a two-bedroom San Bernardino home?',
+        a: 'Two bedrooms and a living room cost $120, our minimum, and a hallway adds $30 to $40. An 8x10 area rug added to the same visit is just $60, bringing the total to $210 to $220. We confirm the exact price with you before any work begins.',
+      },
+      {
+        q: 'Do you clean carpet in mountain cabins like Big Bear or Lake Arrowhead?',
+        a: 'Not at this time. Our service area stops at the city of San Bernardino, so we don’t travel up to mountain communities like Big Bear, Lake Arrowhead, or Running Springs. Homes in San Bernardino itself are cleaned at our standard posted prices.',
+      },
+      {
+        q: 'Can you clean wildfire ash tracked into the carpet?',
+        a: 'Light ash tracked in on shoes can usually be cleaned. Vacuum it first with a HEPA vacuum and avoid wetting it, since wet ash turns into a dark paste. Homes with heavy ash inside or fire damage should be cleared by a restoration company before cleaning.',
+      },
+      {
+        q: 'Can you remove motor oil or diesel tracked in on work boots?',
+        a: 'Usually, yes. Oil and diesel from work boots leave dark, greasy paths that attract dirt over time. A degreasing pre-treatment breaks down the oil before extraction. Leaving work boots at the door, on a tray, keeps those paths from coming back.',
+      },
+      {
+        q: 'Do you offer discounts?',
+        a: 'Our biggest savings come from bundling. Rugs drop to $60 and recliners to $80 when added to another service, and carpet is $40 per room once you pass the $120 minimum. Because our prices are already posted and low, there’s no need to hunt for coupons.',
+      },
+      {
+        q: 'Will carpet dry in a home without air conditioning?',
+        a: 'Yes. In San Bernardino’s dry climate, carpet usually dries well without AC. Run ceiling and box fans, and open windows only when the air outside isn’t dusty or windy. On hot, still days, drying is often faster than in coastal homes with air conditioning.',
+      },
+      {
+        q: 'What’s the difference between hot water extraction and carpet shampooing?',
+        a: 'Traditional shampooing scrubs foamy soap into the carpet, and much of that soap stays behind, attracting dirt. Hot water extraction rinses the fibers and pulls the dirt and solution back out with strong suction, so carpet stays cleaner for longer afterward.',
+      },
+      {
+        q: 'Can you clean carpet after drywall or construction work?',
+        a: 'Yes. Drywall and construction dust is very fine and sinks deep into carpet. Vacuum thoroughly first, ideally with a HEPA vacuum, since wetting heavy dust can turn it into paste. Once most of the dust is out, extraction removes what’s left from the fibers.',
+      },
+    ],
+    ctaTitle: 'Book Carpet Cleaning in San Bernardino Today',
+    ctaIntro:
+      'Tell us how many rooms need cleaning and whether you’d like to add a rug or sofa, and we’ll confirm your exact price and arrival window before any work begins. You can also reach us directly through',
+    ctaLinkText: 'IQORA’s phone, WhatsApp, and email contact options',
+    ctaLinkHref: '/contact-us/',
+    ctaOutro: '.',
+    ctaButton: 'Get My Free Quote',
+    ctaTrustBadges: [
+      'No travel fees',
+      'Bundle savings',
+      '7-day re-treat guarantee',
+    ],
+  },
+  ontario: {
+    title: 'Carpet Cleaning Services in Ontario, CA | IQORA Cleaning',
+    description:
+      'Carpet cleaning in Ontario from $40 per room, for new homes in Ontario Ranch, townhomes, and established neighborhoods. Pet enzyme treatment, no travel fees.',
+    heroBadge: 'New homes & established neighborhoods',
+    breadcrumbServiceLabel: 'Carpet Cleaning',
+    trustStrip: [
+      'Written quotes',
+      'No travel fees',
+      'Pet urine enzyme treatment',
+      '7-day re-treat guarantee',
+    ],
+    introBadge: 'Ontario carpet cleaning',
+    introHeading: 'Carpet Cleaning Services in Ontario',
+    intro:
+      'Ontario is growing fast. In Ontario Ranch, communities like New Haven and Park Place have brand-new homes and townhomes with carpeted bedrooms, lofts, and stairs, often still carrying the protector the builder applied. Those homes also have new lawns, new puppies, and kids who track fertilizer and backyard dirt inside. Closer to Downtown and the Euclid Avenue area, established homes have carpet that has seen many more years of family life.',
+    introSecondarySegments: [
+      { text: 'IQORA cleans carpet across Ontario with professional ' },
+      {
+        linkText: 'carpet deep cleaning using hot water extraction',
+        href: 'https://iqoracleaningservices.com/carpet-cleaning-services/',
+      },
+      {
+        textAfter:
+          ' that’s safe for builder-treated carpet, with dedicated treatments for fertilizer stains, puppy accidents, and the lint that shows on darker carpet. Every quote comes in writing before you book. Ontario pays the same $40 per room as Los Angeles, with no travel fees.',
+      },
+    ],
+    ownerNote:
+      'Owner Gurbaj Singh has spent 5 years cleaning carpet in Southern California homes, from brand-new builds on their first cleaning to family homes with decades of wear.',
+    priceSummary: '$40 per room',
+    imageAlt: 'Carpet cleaning in a new Ontario Ranch home by IQORA Cleaning Services',
+    benefitsHeading: 'What’s Included in Every Ontario Carpet Cleaning',
+    benefits: [
+      {
+        title: 'Safe for Builder-Treated Carpet',
+        text: 'Our cleaning is safe on carpet with a factory-applied protector, and protector can be reapplied afterward for $27 per room.',
+      },
+      {
+        title: 'Fertilizer and Rust Stain Treatment',
+        text: 'Orange stains from iron-based lawn fertilizer get a rust-removal treatment, since regular cleaners don’t lift them.',
+      },
+      {
+        title: 'Puppy Accident Treatment',
+        text: 'House-training spots get an enzyme treatment for $36 per room, so the smell doesn’t draw your puppy back to the same place.',
+      },
+      {
+        title: 'Lint and Spot Removal on Dark Carpet',
+        text: 'Lint, dust, and light-colored residue that stand out on dark carpet are rinsed away to bring back its even color.',
+      },
+      {
+        title: 'Written Quotes',
+        text: 'Every quote is sent in writing, listing the rooms, stairs, and add-ons, and confirmed again before work begins.',
+      },
+      {
+        title: '7-Day Re-Treat Guarantee',
+        text: 'If a treated spot reappears within 7 days, we come back to re-treat it free.',
+      },
+    ],
+    processHeading: 'How We Clean Carpet in Ontario Homes',
+    process: [
+      {
+        title: 'Scheduled Arrival and Inspection',
+        text: 'We arrive in your confirmed window and check each room, loft, and staircase for fertilizer stains, pet spots, and traffic lanes.',
+      },
+      {
+        title: 'Pre-Treatment',
+        text: 'Rust-colored fertilizer stains, puppy accidents, and traffic lanes each get the pre-treatment that breaks them down best.',
+      },
+      {
+        title: 'Hot Water Extraction',
+        text: 'The carpet is rinsed and extracted, removing soil and residue without harming builder-applied protection.',
+      },
+      {
+        title: 'Grooming and Optional Protector',
+        text: 'We groom the pile for even drying and, if you choose, reapply carpet protector while the fibers are clean.',
+      },
+    ],
+    pricingHeading: 'Carpet Cleaning Prices in Ontario',
+    pricingIntro:
+      'A three-bedroom Ontario townhome with a loft comes to $160, and adding a 13-step staircase brings it to $225. Hallways add $30 to $40. New homes with kids or pets often add protector after cleaning, and ',
+    pricingLinkText: 'Scotchgard protection',
+    pricingLinkHref: 'https://iqoracleaningservices.com/scotchgard-protection-services/',
+    pricingOutro: ' can also be applied to sofas and rugs in the same visit.',
+    pricingChecklist: [
+      'Written quote before booking',
+      'No travel fees, same price as LA',
+      'Clear arrival window',
+    ],
+    pricingRows: CARPET_CLEANING_PAGE.pricingRows,
+    areasHeading: 'Carpet Cleaning Near Ontario',
+    areasDescription:
+      'Within Ontario, we clean homes in Ontario Ranch, New Haven, Park Place, Creekside, Downtown and the Euclid Avenue area, and the neighborhoods near Ontario International Airport. We also serve 19 nearby cities across the Inland Empire, Orange County, and Los Angeles County at the same prices.',
+    cityOrder: CARPET_CLEANING_PAGE.cityOrder.filter((slug) => slug !== 'ontario'),
+    faqHeading: 'Ontario Carpet Cleaning FAQs',
+    faqs: [
+      {
+        q: 'Which Ontario neighborhoods do you serve?',
+        a: 'We clean carpet throughout Ontario, including Ontario Ranch, New Haven, Park Place, Creekside, Downtown and the Euclid Avenue area, and the neighborhoods near Ontario International Airport. If you’re not sure we cover your street, send us your address.',
+      },
+      {
+        q: 'Do you serve the new neighborhoods in Ontario Ranch?',
+        a: 'Yes. Ontario Ranch’s newer communities are part of our service area, and many of their homes have carpeted bedrooms, lofts, and stairs. Visits are scheduled a day or two ahead with a clear arrival window, and there are no travel fees for the drive.',
+      },
+      {
+        q: 'How much does carpet cleaning cost for an Ontario townhome?',
+        a: 'A three-bedroom townhome with a loft comes to four rooms at $40 each, or $160. Adding a 13-step staircase at $65 brings it to $225, and a hallway adds $30 to $40 more. We confirm the exact total with you before any cleaning begins.',
+      },
+      {
+        q: 'Can you remove orange fertilizer stains from carpet?',
+        a: 'Sometimes. Many lawn fertilizers contain iron, which leaves orange or rust-colored stains when granules are tracked inside on shoes. These need a rust-removal treatment rather than a regular cleaner. Fresh stains usually improve a lot, while older ones may only lighten.',
+      },
+      {
+        q: 'Can you help with carpet stains from a new puppy?',
+        a: 'Yes. House-training accidents usually happen in the same few spots. Enzyme treatment breaks down the urine so the smell doesn’t draw your puppy back. Many owners clean once training is done, then add carpet protector so future accidents are easier to blot.',
+      },
+      {
+        q: 'How soon should I call after getting a stain?',
+        a: 'As soon as you can. Blot the stain right away with a clean white cloth and cold water, then book a cleaning within a few days. Stains that sit for weeks have more time to bond with the fibers, which makes them harder to remove completely.',
+      },
+      {
+        q: 'Can you clean carpet that the builder treated with protector?',
+        a: 'Yes. Many new homes come with carpet that has a factory-applied protector. Our cleaning is safe for treated carpet, though cleaning and everyday wear gradually reduce that protection. Carpet protector can be reapplied after cleaning for $27 per room.',
+      },
+      {
+        q: 'Can you clean dark carpet that shows lint and light spots?',
+        a: 'Yes. Dark carpet hides dirt but shows lint, dust, and light-colored spots from cleaners or spills. Cleaning removes the lint, soil, and residue that dull its color. Spots where a product removed the dye are color loss, though, and won’t come back with cleaning.',
+      },
+      {
+        q: 'Can I get a written quote?',
+        a: 'Yes. When you contact us by WhatsApp, text, or email, we send your quote in writing, listing the rooms, stairs, and any add-ons with their prices. We confirm that same total again before any work begins, so there’s a clear record of what you’re paying.',
+      },
+      {
+        q: 'Can I book carpet cleaning online?',
+        a: 'Yes. You can request a quote any time through the form on our website, or message us on WhatsApp with your rooms and city. We’ll reply during business hours with your price and available times, then confirm the booking with you directly.',
+      },
+    ],
+    ctaTitle: 'Book Carpet Cleaning in Ontario Today',
+    ctaIntro:
+      'Tell us how many rooms, lofts, and stairs need cleaning, and we’ll send your exact price in writing before any work begins. You can also reach us directly through',
+    ctaLinkText: 'IQORA’s phone, WhatsApp, and email contact options',
+    ctaLinkHref: '/contact-us/',
+    ctaOutro: '.',
+    ctaButton: 'Get My Free Quote',
+    ctaTrustBadges: [
+      'Written quotes',
+      'No travel fees',
+      '7-day re-treat guarantee',
+    ],
+  },
+};
+
 export const UPHOLSTERY_CLEANING_PAGE = {
   title: 'Upholstery Cleaning Services in Los Angeles & SoCal | IQORA',
   description: 'Sofa and upholstery cleaning from $29 per seat across Los Angeles, Orange County, and the Inland Empire. Fabric-safe cleaning methods and same-day appointments.',
