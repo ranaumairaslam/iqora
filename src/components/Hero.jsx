@@ -1,10 +1,13 @@
 import React from 'react';
-import { ArrowRight, ChevronRight, Home, MessageCircle, Sparkles } from 'lucide-react';
+import { ArrowRight, ChevronRight, Home, MessageCircle, Phone, Sparkles } from 'lucide-react';
+import { BRAND } from '../data/siteData';
+import WhatsAppIcon from './shared/WhatsAppIcon';
 
 const WHATSAPP_HREF = 'https://wa.me/15598240198?text=Hello%20IQORA%20Cleaning%20Services%2C%20I%20would%20like%20to%20get%20a%20cleaning%20quote.';
 
 export default function Hero({
   title,
+  titleAs = 'h1',
   badge,
   currentPage,
   onOpenQuote,
@@ -12,8 +15,11 @@ export default function Hero({
   subtitle,
   image,
   crumbs = [],
+  ctaMode = 'quote-whatsapp',
 }) {
   const bg = image || 'https://images.unsplash.com/photo-1581578731548-c64695cc6952?q=80&w=1920&auto=format&fit=crop';
+  const TitleTag = titleAs;
+  const whatsappHref = ctaMode === 'whatsapp-call' ? 'https://wa.me/15598240198' : WHATSAPP_HREF;
 
   return (
     <section className="relative bg-navy bg-center bg-cover bg-no-repeat py-20 lg:py-24 text-center text-white overflow-hidden">
@@ -32,9 +38,9 @@ export default function Hero({
             <span>{badge}</span>
           </div>
 
-          <h1 className="text-3xl sm:text-4xl lg:text-5xl font-heading font-extrabold text-white tracking-tight mb-4 max-w-4xl">
+          <TitleTag className="text-3xl sm:text-4xl lg:text-5xl font-heading font-extrabold text-white tracking-tight mb-4 max-w-4xl">
             {title}
-          </h1>
+          </TitleTag>
 
           {subtitle && (
             <p className="max-w-2xl text-slate-300 text-sm sm:text-base leading-relaxed mb-6">
@@ -66,19 +72,43 @@ export default function Hero({
           </div>
 
           <div className="flex flex-wrap items-center justify-center gap-3 mt-6">
-            <button type="button" onClick={onOpenQuote} className="btn-primary-tw">
-              <span>Get a Free Quote</span>
-              <ArrowRight size={18} />
-            </button>
-            <a
-              href={WHATSAPP_HREF}
-              target="_blank"
-              rel="noopener noreferrer"
-              className="inline-flex items-center justify-center gap-2.5 px-7 py-3.5 bg-green-600 hover:bg-green-500 text-white font-bold text-sm rounded-xl transition-all duration-300"
-            >
-              <MessageCircle size={18} />
-              <span>Get a Quote on WhatsApp</span>
-            </a>
+            {ctaMode === 'whatsapp-call' ? (
+              <>
+                <a
+                  href={whatsappHref}
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  className="inline-flex items-center justify-center gap-2.5 px-7 py-3.5 bg-green-600 hover:bg-green-500 text-white font-bold text-sm rounded-xl transition-all duration-300"
+                  aria-label="Get a Quote on WhatsApp"
+                >
+                  <WhatsAppIcon size={16} />
+                  <span>Get a Quote on WhatsApp</span>
+                </a>
+                <a
+                  href={BRAND.phoneHref}
+                  className="inline-flex items-center justify-center gap-2.5 px-7 py-3.5 bg-white/10 hover:bg-white/15 text-white font-bold text-sm rounded-xl border border-white/20 transition-all duration-300"
+                >
+                  <Phone size={16} className="text-primary" />
+                  <span>{BRAND.phone}</span>
+                </a>
+              </>
+            ) : (
+              <>
+                <button type="button" onClick={onOpenQuote} className="btn-primary-tw">
+                  <span>Get a Free Quote</span>
+                  <ArrowRight size={18} />
+                </button>
+                <a
+                  href={whatsappHref}
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  className="inline-flex items-center justify-center gap-2.5 px-7 py-3.5 bg-green-600 hover:bg-green-500 text-white font-bold text-sm rounded-xl transition-all duration-300"
+                >
+                  <MessageCircle size={18} />
+                  <span>Get a Quote on WhatsApp</span>
+                </a>
+              </>
+            )}
           </div>
         </div>
       </div>

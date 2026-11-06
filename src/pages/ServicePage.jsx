@@ -3,13 +3,19 @@ import { MapPin, ArrowRight, CheckCircle2, BadgeCheck, Sparkles } from 'lucide-r
 import Hero from '../components/Hero';
 import CTABand from '../components/shared/CTABand';
 import FaqAccordion from '../components/shared/FaqAccordion';
-import { SERVICES, CITIES, CARPET_CLEANING_PAGE, CARPET_CLEANING_CITY_PAGES, UPHOLSTERY_CLEANING_PAGE, TILE_AND_GROUT_CLEANING_PAGE, getParentCity, getServicePath, getServiceCityPath, BRAND } from '../data/siteData';
+import { SERVICES, CITIES, CARPET_CLEANING_PAGE, CARPET_CLEANING_CITY_PAGES, UPHOLSTERY_CLEANING_PAGE, UPHOLSTERY_CLEANING_CITY_PAGES, TILE_AND_GROUT_CLEANING_PAGE, getParentCity, getServicePath, getServiceCityPath, BRAND } from '../data/siteData';
 import WhatsAppIcon from '../components/shared/WhatsAppIcon';
 
 const fill = (text, city) => (text ? text.replace(/\{city\}/g, city) : text);
 
+const CONTENT_LINK_CLASS =
+  'font-bold text-primary underline underline-offset-2 hover:text-primary-hover transition-colors';
+
+const ABOUT_STYLE_LINK_CLASS = 'font-semibold text-primary hover:underline';
+
 const SERVICE_CITY_PAGES = {
   'carpet-cleaning': CARPET_CLEANING_CITY_PAGES,
+  'upholstery-cleaning': UPHOLSTERY_CLEANING_CITY_PAGES,
 };
 
 export default function ServicePage({ service, city, onNavigate, onOpenQuote }) {
@@ -25,6 +31,7 @@ export default function ServicePage({ service, city, onNavigate, onOpenQuote }) 
         ? TILE_AND_GROUT_CLEANING_PAGE
         : null;
   const cityPage = !isParent ? SERVICE_CITY_PAGES[service.id]?.[city.slug] || null : null;
+  const contentLinkClass = isUpholsteryLanding ? ABOUT_STYLE_LINK_CLASS : CONTENT_LINK_CLASS;
   const seoContent = cityPage || pageContent;
   const parentCity = getParentCity();
   const siblingCities = CITIES.filter((c) => c.slug !== city.slug);
@@ -75,13 +82,20 @@ export default function ServicePage({ service, city, onNavigate, onOpenQuote }) 
     <div>
       <Hero
         badge={cityPage?.heroBadge || pageContent?.heroBadge || service.badge}
-        title={`${service.name} Services in ${city.name}`}
+        title={
+          cityPage?.introHeading
+          || pageContent?.heroTitle
+          || pageContent?.introHeading
+          || `${service.name} Services in ${city.name}`
+        }
+        titleAs={pageContent && !cityPage ? 'p' : 'h1'}
         currentPage={city.name}
-        subtitle={fill(service.tagline, city.name)}
+        subtitle={cityPage || (pageContent && !cityPage) ? undefined : fill(service.tagline, city.name)}
         image={service.image}
         onOpenQuote={onOpenQuote}
         onNavigate={onNavigate}
         crumbs={crumbs}
+        ctaMode={cityPage?.heroCtaMode || 'quote-whatsapp'}
       />
 
       {/* Chips */}
@@ -107,9 +121,18 @@ export default function ServicePage({ service, city, onNavigate, onOpenQuote }) 
               <Sparkles size={14} />
               <span>{cityPage?.introBadge || pageContent?.introBadge || (isParent ? 'Our Home Base' : `Serving ${city.name}`)}</span>
             </div>
-            <h2 className="text-3xl lg:text-4xl font-heading font-extrabold text-slate-900 dark:text-white tracking-tight mb-6">
-              {cityPage?.introHeading || pageContent?.introHeading || `Professional ${service.name.toLowerCase()} in ${city.name}, done right the first time`}
-            </h2>
+            {(() => {
+              const heading =
+                cityPage?.introHeading
+                || pageContent?.introHeading
+                || `Professional ${service.name.toLowerCase()} in ${city.name}, done right the first time`;
+              const HeadingTag = pageContent && !cityPage ? 'h1' : 'h2';
+              return (
+                <HeadingTag className="text-3xl lg:text-4xl font-heading font-extrabold text-slate-900 dark:text-white tracking-tight mb-6">
+                  {heading}
+                </HeadingTag>
+              );
+            })()}
             <p className="text-slate-600 dark:text-slate-300 leading-relaxed mb-4">
               {cityPage?.intro || pageContent?.intro || fill(service.intro, city.name)}
             </p>
@@ -126,7 +149,7 @@ export default function ServicePage({ service, city, onNavigate, onOpenQuote }) 
                           event.preventDefault();
                           onNavigate(segment.href);
                         }}
-                        className="font-bold text-primary underline underline-offset-2 hover:text-primary-hover transition-colors"
+                        className={contentLinkClass}
                       >
                         {segment.linkText}
                       </a>
@@ -210,11 +233,7 @@ export default function ServicePage({ service, city, onNavigate, onOpenQuote }) 
                           event.preventDefault();
                           onNavigate(b.linkHref);
                         }}
-                        className={
-                          cityPage
-                            ? 'font-bold text-primary underline underline-offset-2 hover:text-primary-hover transition-colors'
-                            : 'underline'
-                        }
+                        className={contentLinkClass}
                       >
                         {b.linkText}
                       </a>
@@ -271,11 +290,7 @@ export default function ServicePage({ service, city, onNavigate, onOpenQuote }) 
                       event.preventDefault();
                       onNavigate(href);
                     }}
-                    className={
-                      cityPage
-                        ? 'font-bold text-primary underline underline-offset-2 hover:text-primary-hover transition-colors'
-                        : 'underline'
-                    }
+                    className={contentLinkClass}
                   >
                     {(cityPage || pageContent).pricingLinkText}
                   </a>
@@ -321,18 +336,49 @@ export default function ServicePage({ service, city, onNavigate, onOpenQuote }) 
       {/* Service Areas */}
       <section className="py-16 lg:py-20 bg-slate-50 dark:bg-dark-bg" data-reveal>
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-          <div className="text-center max-w-2xl mx-auto mb-12">
-            <div className="badge-tag mb-4">{cityPage?.areasBadge || pageContent?.areasBadge || 'Service Areas'}</div>
+          <div className={`max-w-2xl mx-auto mb-12 ${(cityPage || pageContent)?.areasParagraphs ? 'text-left' : 'text-center'}`}>
+            <div className={`badge-tag mb-4 ${(cityPage || pageContent)?.areasParagraphs ? '' : 'mx-auto'}`}>
+              {cityPage?.areasBadge || pageContent?.areasBadge || 'Service Areas'}
+            </div>
             <h2 className="text-3xl lg:text-4xl font-heading font-extrabold text-slate-900 dark:text-white tracking-tight mb-4">
               {cityPage?.areasHeading || pageContent?.areasHeading || (isParent ? `We bring ${service.name.toLowerCase()} to all ${CITIES.length} areas we serve` : `Also serving ${service.shortName.toLowerCase()} customers nearby`)}
             </h2>
-            <p className="text-slate-600 dark:text-slate-300 text-sm leading-relaxed">
-              {cityPage?.areasDescription || pageContent?.areasDescription || (isParent
-                ? `${parentCity.name} is our home base, and our ${service.name.toLowerCase()} teams serve all of these communities, usually within the same week:`
-                : `Not in ${city.name}? We provide the same professional ${service.name.toLowerCase()} throughout the area:`)}
-            </p>
+            {(cityPage || pageContent)?.areasParagraphs ? (
+              <div className="space-y-4 text-slate-600 dark:text-slate-300 text-sm leading-relaxed">
+                {(cityPage || pageContent).areasParagraphs.map((paragraph, paragraphIndex) => (
+                  <p key={paragraphIndex}>
+                    {paragraph.map((segment, segmentIndex) => (
+                      <React.Fragment key={segmentIndex}>
+                        {segment.text}
+                        {segment.href && (
+                          <a
+                            href={segment.href}
+                            onClick={(event) => {
+                              if (segment.href.startsWith('http')) return;
+                              event.preventDefault();
+                              onNavigate(segment.href);
+                            }}
+                            className={contentLinkClass}
+                          >
+                            {segment.linkText}
+                          </a>
+                        )}
+                        {segment.textAfter}
+                      </React.Fragment>
+                    ))}
+                  </p>
+                ))}
+              </div>
+            ) : (
+              <p className="text-slate-600 dark:text-slate-300 text-sm leading-relaxed">
+                {cityPage?.areasDescription || pageContent?.areasDescription || (isParent
+                  ? `${parentCity.name} is our home base, and our ${service.name.toLowerCase()} teams serve all of these communities, usually within the same week:`
+                  : `Not in ${city.name}? We provide the same professional ${service.name.toLowerCase()} throughout the area:`)}
+              </p>
+            )}
           </div>
 
+          {!(cityPage || pageContent)?.hideCityCards && (
           <div className="grid grid-cols-2 sm:grid-cols-3 lg:grid-cols-5 gap-4" data-reveal-stagger>
             {((cityPage || pageContent)?.cityOrder
               ? (cityPage || pageContent).cityOrder.map((slug) => CITIES.find((c) => c.slug === slug)).filter(Boolean)
@@ -372,6 +418,7 @@ export default function ServicePage({ service, city, onNavigate, onOpenQuote }) 
               );
             })}
           </div>
+          )}
 
           {!isParent && otherServices.length > 0 && (
             <div className="mt-12 bg-white dark:bg-dark-card rounded-2xl border border-slate-100 dark:border-slate-800 p-6 sm:p-8 max-w-3xl mx-auto">
@@ -398,7 +445,7 @@ export default function ServicePage({ service, city, onNavigate, onOpenQuote }) 
         </div>
       </section>
 
-      {(cityPage?.relatedHeading || pageContent) && (
+      {(cityPage?.relatedHeading || (pageContent && !cityPage?.hideRelated)) && (
         <section className="py-16 lg:py-20 bg-white dark:bg-dark-surface" data-reveal>
           <div className="max-w-3xl mx-auto px-4 sm:px-6 lg:px-8">
             <h2 className="text-3xl lg:text-4xl font-heading font-extrabold text-slate-900 dark:text-white tracking-tight mb-4">
@@ -417,11 +464,7 @@ export default function ServicePage({ service, city, onNavigate, onOpenQuote }) 
                           event.preventDefault();
                           onNavigate(segment.href);
                         }}
-                        className={
-                          cityPage
-                            ? 'font-bold text-primary underline underline-offset-2 hover:text-primary-hover transition-colors'
-                            : 'underline'
-                        }
+                        className={contentLinkClass}
                       >
                         {segment.linkText}
                       </a>
@@ -440,7 +483,7 @@ export default function ServicePage({ service, city, onNavigate, onOpenQuote }) 
                     event.preventDefault();
                     onNavigate('/area-rug-cleaning-services');
                   }}
-                  className="underline"
+                  className={contentLinkClass}
                 >
                   area rug cleaning
                 </a>
@@ -451,7 +494,7 @@ export default function ServicePage({ service, city, onNavigate, onOpenQuote }) 
                     event.preventDefault();
                     onNavigate('/scotchgard-protection-services');
                   }}
-                  className="underline"
+                  className={contentLinkClass}
                 >
                   Scotchgard protection
                 </a>
@@ -479,7 +522,7 @@ export default function ServicePage({ service, city, onNavigate, onOpenQuote }) 
                     event.preventDefault();
                     onNavigate(pageContent.faqLinkHref);
                   }}
-                  className="underline"
+                  className={contentLinkClass}
                 >
                   {pageContent.faqLinkText}
                 </a>
@@ -494,30 +537,33 @@ export default function ServicePage({ service, city, onNavigate, onOpenQuote }) 
       <CTABand
         onOpenQuote={onOpenQuote}
         title={cityPage?.ctaTitle || pageContent?.ctaTitle || `Book ${service.name.toLowerCase()} in ${city.name} today`}
-        text={(cityPage || pageContent)?.ctaIntro ? (
-          <>
-            {(cityPage || pageContent).ctaIntro}{' '}
-            <a
-              href={(cityPage || pageContent).ctaLinkHref}
-              onClick={(event) => {
-                const href = (cityPage || pageContent).ctaLinkHref;
-                if (href.startsWith('http')) return;
-                event.preventDefault();
-                onNavigate(href);
-              }}
-              className={
-                cityPage
-                  ? 'font-bold text-primary underline underline-offset-2 hover:text-primary-hover transition-colors'
-                  : 'underline'
-              }
-            >
-              {(cityPage || pageContent).ctaLinkText}
-            </a>
-            {(cityPage || pageContent).ctaOutro}
-          </>
-        ) : `Free on-site estimates across ${city.name} and all ${CITIES.length} areas we serve. Most customers are scheduled within the same week.`}
+        text={
+          (cityPage || pageContent)?.ctaIntro
+            ? (cityPage || pageContent).ctaHideLink
+              ? (cityPage || pageContent).ctaIntro
+              : (
+                <>
+                  {(cityPage || pageContent).ctaIntro}{' '}
+                  <a
+                    href={(cityPage || pageContent).ctaLinkHref}
+                    onClick={(event) => {
+                      const href = (cityPage || pageContent).ctaLinkHref;
+                      if (href.startsWith('http')) return;
+                      event.preventDefault();
+                      onNavigate(href);
+                    }}
+                    className={contentLinkClass}
+                  >
+                    {(cityPage || pageContent).ctaLinkText}
+                  </a>
+                  {(cityPage || pageContent).ctaOutro}
+                </>
+              )
+            : `Free on-site estimates across ${city.name} and all ${CITIES.length} areas we serve. Most customers are scheduled within the same week.`
+        }
         buttonLabel={cityPage?.ctaButton || pageContent?.ctaButton}
         trustBadgeTexts={cityPage?.ctaTrustBadges || pageContent?.ctaTrustBadges}
+        actionsMode={cityPage?.ctaActionsMode || 'quote-whatsapp-call'}
       />
     </div>
   );

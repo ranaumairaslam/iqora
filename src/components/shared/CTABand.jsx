@@ -3,7 +3,12 @@ import { Phone, ArrowRight, Clock, ShieldCheck } from 'lucide-react';
 import { BRAND } from '../../data/siteData';
 import WhatsAppIcon from './WhatsAppIcon';
 
-export default function CTABand({ onOpenQuote, title, text, buttonLabel, trustBadgeTexts }) {
+export default function CTABand({ onOpenQuote, title, text, buttonLabel, trustBadgeTexts, actionsMode = 'quote-whatsapp-call' }) {
+  const whatsappHref =
+    actionsMode === 'whatsapp-call'
+      ? 'https://wa.me/15598240198'
+      : BRAND.whatsappHref;
+
   return (
     <section className="py-16 lg:py-20 bg-secondary relative overflow-hidden mb-12 lg:mb-16" data-reveal>
       <div className="absolute inset-0 bg-[url('https://images.unsplash.com/photo-1581578731548-c64695cc6952?q=80&w=1920&auto=format&fit=crop')] bg-center bg-cover opacity-10 pointer-events-none"></div>
@@ -18,12 +23,14 @@ export default function CTABand({ onOpenQuote, title, text, buttonLabel, trustBa
           </p>
 
           <div className="flex flex-col sm:flex-row items-center justify-center gap-4">
-            <button onClick={onOpenQuote} className="btn-primary-tw w-full sm:w-auto">
-              <span>{buttonLabel || 'Get My Free Quote'}</span>
-              <ArrowRight size={16} />
-            </button>
+            {actionsMode !== 'whatsapp-call' && (
+              <button onClick={onOpenQuote} className="btn-primary-tw w-full sm:w-auto">
+                <span>{buttonLabel || 'Get My Free Quote'}</span>
+                <ArrowRight size={16} />
+              </button>
+            )}
             <a
-              href={BRAND.whatsappHref}
+              href={whatsappHref}
               target="_blank"
               rel="noopener noreferrer"
               className="inline-flex items-center justify-center gap-2.5 px-7 py-3.5 bg-green-600 hover:bg-green-500 text-white font-bold text-sm rounded-xl transition-all duration-300 w-full sm:w-auto"

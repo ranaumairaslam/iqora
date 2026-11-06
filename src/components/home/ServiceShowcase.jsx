@@ -43,7 +43,18 @@ export default function ServiceShowcase({ onOpenQuote, onNavigate }) {
               Carpet, Upholstery, and Tile & Grout Cleaning for Southern California Homes
             </h2>
             <p className="text-slate-600 dark:text-slate-300 text-base leading-relaxed">
-              These are the three services homeowners ask us about most, and each one is matched to the material we're cleaning. Many older Pasadena homes, for example, still have their original kitchen and bathroom tile, and tile and grout cleaning in Pasadena can bring decades-old grout much closer to its original color.
+              These are the three services homeowners ask us about most, and each one is matched to the material we&apos;re cleaning. Many older Pasadena homes, for example, still have their original kitchen and bathroom tile, and{' '}
+              <a
+                href="https://iqoracleaningservices.com/tile-and-grout-cleaning-services-in-pasadena/"
+                onClick={(e) => {
+                  e.preventDefault();
+                  onNavigate?.('/tile-and-grout-cleaning-services-in-pasadena');
+                }}
+                className="font-semibold text-primary hover:underline"
+              >
+                tile and grout cleaning in Pasadena
+              </a>{' '}
+              can bring decades-old grout much closer to its original color.
             </p>
           </div>
 
