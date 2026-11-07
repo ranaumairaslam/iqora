@@ -3775,6 +3775,177 @@ export const UPHOLSTERY_CLEANING_CITY_PAGES = {
       '7-day re-treat guarantee',
     ],
   },
+  'san-bernardino': {
+    title: 'Upholstery Cleaning in San Bernardino, CA | IQORA Cleaning',
+    description:
+      'Upholstery cleaning in San Bernardino from $29 per seat, for family sofas, recliners, and older couches worth saving. Same prices as LA and no travel fees',
+    heroBadge: 'Honest advice, fair prices',
+    breadcrumbServiceLabel: 'Upholstery Cleaning',
+    heroCtaMode: 'whatsapp-call',
+    trustStrip: [
+      'Pay after cleaning',
+      'No deposit',
+      'No travel fees',
+      '7-day re-treat guarantee',
+    ],
+    introBadge: 'San Bernardino upholstery cleaning',
+    introHeading: 'Upholstery Cleaning in San Bernardino',
+    intro:
+      'Many San Bernardino families face the same question: is the old sofa worth cleaning, or is it time for a new one? In homes across Del Rosa, Verdemont, and Shandin Hills, a sturdy couch and a favorite recliner often have years of life left under the stains, pet accidents, and berry spills. Cleaning usually costs a fraction of replacing them, and the frame and cushions tell you whether it’s worth it.',
+    introSecondarySegments: [
+      { text: 'IQORA’s ' },
+      {
+        linkText: 'sofa and upholstery cleaning',
+        href: 'https://iqoracleaningservices.com/upholstery-cleaning-services/',
+      },
+      {
+        textAfter:
+          ' starts with an honest look at each piece, then uses enzyme and stain-specific treatments to bring it back. We bring all our own portable equipment and products, prices match Los Angeles with no travel fees, and you pay only after you’ve seen the results.',
+      },
+    ],
+    ownerNote:
+      'Owner Gurbaj Singh has spent 5 years cleaning upholstery in Southern California homes, and he’ll always tell you honestly if a sofa is better replaced than cleaned.',
+    priceSummary: '$29 per seat',
+    imageAlt: 'Sofa and recliner cleaning in a San Bernardino home by IQORA Cleaning Services',
+    benefitsHeading: 'What’s Included in Every San Bernardino Upholstery Cleaning',
+    benefits: [
+      {
+        title: 'Honest Assessment',
+        text: 'We check the frame, cushions, and fabric and tell you whether cleaning is worth it before we start.',
+      },
+      {
+        title: 'Pet Accident Treatment',
+        text: 'Feces, urine, and vomit get enzyme pre-treatment that breaks down the residue and its odor.',
+      },
+      {
+        title: 'Dye Stain Treatment',
+        text: 'Berry juice, self-tanner, and other dye-based stains get targeted pre-treatment before extraction.',
+      },
+      {
+        title: 'Everything Brought to You',
+        text: 'Portable equipment, pre-treatments, spotters, and protective pads all come with us to every visit.',
+      },
+      {
+        title: 'Mattresses in the Same Visit',
+        text: 'The pet accidents that reach the sofa often reach the bed too, and mattress cleaning starts at $89 for a single when added to your upholstery appointment.',
+      },
+      {
+        title: '7-Day Re-Treat Guarantee',
+        text: 'If a treated spot reappears within 7 days, we come back to re-treat it free.',
+      },
+    ],
+    processHeading: 'How We Clean Upholstery in San Bernardino Homes',
+    process: [
+      {
+        title: 'Assessment and Price Confirmation',
+        text: 'We check each piece, explain what cleaning can achieve, and confirm your total before starting.',
+      },
+      {
+        title: 'Vacuuming and Pre-Treatment',
+        text: 'Debris and pet hair are removed, then stains and odor sources get matched pre-treatment.',
+      },
+      {
+        title: 'Extraction and Rinse',
+        text: 'Each piece is cleaned with controlled moisture and rinsed so no sticky residue remains.',
+      },
+      {
+        title: 'Review and Payment',
+        text: 'We walk through the results with you, and you pay only once you’re happy with the work.',
+      },
+    ],
+    pricingHeading: 'Upholstery Cleaning Prices in San Bernardino',
+    pricingIntro:
+      'A three-seat sofa with a recliner comes to $167, a loveseat is $149, and a recliner on its own is $120. Every price follows our ',
+    pricingLinkText: 'complete upholstery and carpet cleaning price list',
+    pricingLinkHref: 'https://iqoracleaningservices.com/cleaning-services-pricing/',
+    pricingOutro:
+      ', with payment by cash, card, Zelle, or Venmo after the cleaning is done.',
+    pricingChecklist: [
+      'Price confirmed before work starts',
+      'No deposit',
+      'No travel fees',
+    ],
+    pricingRows: UPHOLSTERY_CLEANING_PAGE.pricingRows,
+    areasHeading: 'Upholstery Cleaning Across San Bernardino and Nearby Cities',
+    hideCityCards: true,
+    hideRelated: true,
+    areasParagraphs: [
+      [
+        {
+          text: 'We clean sofas and chairs throughout San Bernardino, including Verdemont, Del Rosa, Shandin Hills, Arrowhead Farms, the University District, and Downtown San Bernardino. Family homes, apartments near CSUSB, and older houses all get the same service.',
+        },
+      ],
+      [
+        { text: 'Just southwest, summer heat that brings back old odors and citrus stains from backyard trees shape ' },
+        {
+          linkText: 'upholstery cleaning in Riverside',
+          href: 'https://iqoracleaningservices.com/upholstery-cleaning-services-in-riverside/',
+        },
+        { textAfter: '.' },
+      ],
+      [
+        { text: 'Further west, historic-home chairs and student sofas near Cal Poly keep ' },
+        {
+          linkText: 'upholstery cleaning in Pomona',
+          href: 'https://iqoracleaningservices.com/upholstery-cleaning-services-in-pomona/',
+        },
+        { textAfter: ' focused on careful fabric testing.' },
+      ],
+    ],
+    faqHeading: 'San Bernardino Upholstery Cleaning FAQs',
+    faqs: [
+      {
+        q: 'Which San Bernardino neighborhoods do you serve for upholstery cleaning?',
+        a: 'We clean sofas and upholstery throughout San Bernardino, including Verdemont, Del Rosa, Shandin Hills, Arrowhead Farms, the University District, and Downtown San Bernardino. Send us your address if you’re not sure we cover it.',
+      },
+      {
+        q: 'How much does it cost to clean a sofa and a recliner?',
+        a: 'A three-seat sofa is $87, and a recliner is $80 when it’s cleaned with other furniture, so the pair comes to $167. A recliner on its own is $120. Adding Scotchgard is $30 per seat, and your total is confirmed before any cleaning starts.',
+      },
+      {
+        q: 'Can you clean pet feces from a sofa?',
+        a: 'Yes. Remove solids carefully with a paper towel and avoid smearing or adding water. We use enzyme pre-treatment to break down the residue and odor, then extract it from the fabric. Stains from sick pets may need a second treatment to fully clear.',
+      },
+      {
+        q: 'Is it worth cleaning an old sofa, or should I replace it?',
+        a: 'If the frame is solid and the cushions still hold their shape, cleaning is usually worth it, often costing a fraction of a new sofa. If the frame is broken, the foam has collapsed, or the fabric is torn through, replacing it may make more sense.',
+      },
+      {
+        q: 'Can you remove spray tan or self-tanner stains from a sofa?',
+        a: 'Sometimes. Self-tanners contain dyes that react with fibers, leaving orange or brown marks. Fresh transfer often lifts well with pre-treatment and extraction. Older marks may lighten rather than vanish, so it helps to tell us when the stain happened.',
+      },
+      {
+        q: 'How long does it take to clean a sofa?',
+        a: 'A standard sofa usually takes about an hour, including inspection, pre-treatment, cleaning, and grooming. Large sectionals or several pieces take longer. Drying takes another 2 to 6 hours, and we’ll give you a time estimate when you book.',
+      },
+      {
+        q: 'How do I pay for upholstery cleaning?',
+        a: 'We accept cash, credit and debit cards, Zelle, and Venmo. Payment is due after the cleaning is finished and you’ve checked the results, so there’s no deposit to book. Your total is always confirmed with you before we start working.',
+      },
+      {
+        q: 'What’s your cancellation policy?',
+        a: 'You can cancel or reschedule for free with at least 24 hours’ notice. Cancellations with less than 24 hours’ notice have a $25 late fee. If something comes up, message us as soon as you can, and we’ll help you find a new time that works.',
+      },
+      {
+        q: 'Can you remove berry stains from a sofa?',
+        a: 'Usually, yes. Strawberries, blueberries, and blackberries contain strong natural dyes that can set into fabric. Fresh stains come out well with pre-treatment and extraction. Older berry stains may need a second treatment and sometimes lighten rather than vanish.',
+      },
+      {
+        q: 'Do you bring your own equipment and cleaning products?',
+        a: 'Yes. We bring our portable hot water extraction equipment, pre-treatments, spotters, and protective pads to every visit. All we need is a clear path to the furniture and access to the room. You don’t need to buy or prepare any products.',
+      },
+    ],
+    ctaTitle: 'Book Upholstery Cleaning in San Bernardino Today',
+    ctaIntro:
+      'Send us a photo of your sofa or recliner, and we’ll tell you honestly whether it’s worth cleaning and confirm your exact price before any work begins.',
+    ctaHideLink: true,
+    ctaActionsMode: 'whatsapp-call',
+    ctaTrustBadges: [
+      'Pay after cleaning',
+      'No travel fees',
+      '7-day re-treat guarantee',
+    ],
+  },
 };
 
 export const TILE_AND_GROUT_CLEANING_PAGE = {
