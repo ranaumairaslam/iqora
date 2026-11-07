@@ -28,12 +28,12 @@ export default function HomePage({ onOpenQuote, onNavigate }) {
     const path = getServiceCityPath(serviceId, citySlug);
     return (
       <a
-        href={`${BASE_URL}${path}/`}
+        href={`https://iqoracleaningservices.com${path}/`}
         onClick={(event) => {
           event.preventDefault();
           onNavigate(path);
         }}
-        className="text-primary underline underline-offset-4 hover:text-primary-hover"
+        className="font-semibold text-primary hover:underline"
       >
         {text}
       </a>
@@ -58,7 +58,7 @@ export default function HomePage({ onOpenQuote, onNavigate }) {
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: homeSchema }} />
       <HomeHero onOpenQuote={scrollToEstimate} onNavigate={onNavigate} />
       <FeatureHighlights />
-      <WhyChooseUs onOpenQuote={scrollToEstimate} />
+      <WhyChooseUs onOpenQuote={scrollToEstimate} onNavigate={onNavigate} />
       <MarqueeBanner />
       <AboutSection onOpenQuote={scrollToEstimate} onNavigate={onNavigate} />
       <ServiceShowcase onOpenQuote={scrollToEstimate} onNavigate={onNavigate} />
@@ -66,8 +66,22 @@ export default function HomePage({ onOpenQuote, onNavigate }) {
         <div className="mx-auto max-w-5xl px-4 sm:px-6 lg:px-8">
           <h2 className="mb-5 text-3xl font-heading font-extrabold text-slate-900 dark:text-white sm:text-4xl">Specialty Cleaning for Rugs, Mattresses, Leather, and More</h2>
           <div className="space-y-4 text-sm leading-relaxed text-slate-600 dark:text-slate-400 sm:text-base">
-            <p>Some items need their own approach. Wool and synthetic rugs get fiber-specific care through our area rug cleaning, which starts at $100 for a 5×8 rug, or just $60 when added to a carpet or couch cleaning. Beds collect dust mites, sweat, and body oils over time, and mattress cleaning clears them out starting at $89 for a single. Leather needs gentler products than fabric, so leather couch cleaning is handled as its own service at $40 per seat.</p>
-            <p>Freshly cleaned fabric stays cleaner longer with Scotchgard fabric protection, which helps sofas and chairs resist future spills for $30 per seat. Curtains hold onto dust and cooking smells too, and curtain cleaning at your home starts at $80 per window, with no taking them down and hauling them to a dry cleaner.</p>
+            <p>
+              Some items need their own approach. Wool and synthetic rugs get fiber-specific care through our{' '}
+              <a href="https://iqoracleaningservices.com/area-rug-cleaning-services/" onClick={(e) => { e.preventDefault(); onNavigate('/area-rug-cleaning-services'); }} className="font-semibold text-primary hover:underline">area rug cleaning</a>
+              , which starts at $100 for a 5×8 rug, or just $60 when added to a carpet or couch cleaning. Beds collect dust mites, sweat, and body oils over time, and{' '}
+              <a href="https://iqoracleaningservices.com/mattress-cleaning-services/" onClick={(e) => { e.preventDefault(); onNavigate('/mattress-cleaning-services'); }} className="font-semibold text-primary hover:underline">mattress cleaning</a>
+              {' '}clears them out starting at $89 for a single. Leather needs gentler products than fabric, so{' '}
+              <a href="https://iqoracleaningservices.com/leather-couch-cleaning-services/" onClick={(e) => { e.preventDefault(); onNavigate('/leather-couch-cleaning-services'); }} className="font-semibold text-primary hover:underline">leather couch cleaning</a>
+              {' '}is handled as its own service at $40 per seat.
+            </p>
+            <p>
+              Freshly cleaned fabric stays cleaner longer with{' '}
+              <a href="https://iqoracleaningservices.com/scotchgard-protection-services/" onClick={(e) => { e.preventDefault(); onNavigate('/scotchgard-protection-services'); }} className="font-semibold text-primary hover:underline">Scotchgard fabric protection</a>
+              , which helps sofas and chairs resist future spills for $30 per seat. Curtains hold onto dust and cooking smells too, and{' '}
+              <a href="https://iqoracleaningservices.com/curtain-cleaning-services/" onClick={(e) => { e.preventDefault(); onNavigate('/curtain-cleaning-services'); }} className="font-semibold text-primary hover:underline">curtain cleaning</a>
+              {' '}at your home starts at $80 per window, with no taking them down and hauling them to a dry cleaner.
+            </p>
           </div>
         </div>
       </section>
@@ -78,7 +92,11 @@ export default function HomePage({ onOpenQuote, onNavigate }) {
           <div className="space-y-4 text-sm leading-relaxed text-slate-600 dark:text-slate-400 sm:text-base">
             <p>Homes across Southern California come with very different cleaning needs. In Los Angeles itself, apartments and older bungalows share one thing: carpet that works hard, which is why {serviceAreaLink('carpet-cleaning', 'los-angeles', 'carpet cleaning in Los Angeles')} makes up so much of what we do. Fine fabrics and designer furniture call for extra care, and {serviceAreaLink('upholstery-cleaning', 'beverly-hills', 'upholstery cleaning in Beverly Hills')} starts with checking every cleaning code before any solution touches the fabric. Along the coast, {serviceAreaLink('carpet-cleaning', 'long-beach', 'carpet cleaning in Long Beach')} often means lifting the sand and salt air grime that settles into fibers near the beach.</p>
             <p>Newer homes in Orange County lean heavily on tile, so {serviceAreaLink('tile-and-grout-cleaning', 'irvine', 'tile and grout cleaning in Irvine')} is a common request in kitchens, bathrooms, and entryways. Further inland, larger family homes in Riverside and Santa Clarita tend to have several carpeted bedrooms, where {serviceAreaLink('carpet-cleaning', 'riverside', 'carpet cleaning in Riverside')} and {serviceAreaLink('carpet-cleaning', 'santa-clarita', 'carpet cleaning in Santa Clarita')} get the most value from per-room bundle pricing.</p>
-            <p>We also serve Santa Ana, Anaheim, Huntington Beach, Torrance, Culver City, San Bernardino, Ontario, Pomona, and Thousand Oaks. Our full Southern California service area stretches from Thousand Oaks in the west to San Bernardino in the east.</p>
+            <p>
+              We also serve Santa Ana, Anaheim, Huntington Beach, Torrance, Culver City, San Bernardino, Ontario, Pomona, and Thousand Oaks. Our full{' '}
+              <a href="https://iqoracleaningservices.com/areas-we-serve/" onClick={(e) => { e.preventDefault(); onNavigate('/areas-we-serve'); }} className="font-semibold text-primary hover:underline">Southern California service area</a>
+              {' '}stretches from Thousand Oaks in the west to San Bernardino in the east.
+            </p>
           </div>
           <a href={`${BASE_URL}/areas-we-serve/`} onClick={(event) => { event.preventDefault(); onNavigate('/areas-we-serve'); }} className="btn-outline-tw mt-6 inline-flex items-center gap-2"><MapPin size={16} />View All Service Areas</a>
         </div>

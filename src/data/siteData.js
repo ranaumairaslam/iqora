@@ -226,7 +226,7 @@ export const CARPET_CLEANING_PAGE = {
   ],
   pricingBadge: 'Transparent pricing',
   pricingHeading: 'Carpet Cleaning Prices',
-  pricingIntro: 'Carpet is priced per room, not by the hour, and your total is confirmed before any work begins. The $120 minimum covers up to three rooms, so a small apartment costs the same as one room. Rugs, sofas, and other items have their own rates on the full',
+  pricingIntro: 'Carpet is priced per room, not by the hour, and your total is confirmed before any work begins. The $120 minimum covers up to three rooms, so a small apartment costs the same as one room. Rugs, sofas, and other items have their own rates on the full ',
   pricingLinkText: 'IQORA cleaning price list',
   pricingLinkHref: '/cleaning-services-pricing/',
   pricingOutro: '.',
@@ -1359,12 +1359,1807 @@ export const CARPET_CLEANING_CITY_PAGES = {
       '7-day re-treat guarantee',
     ],
   },
+  burbank: {
+    title: 'Carpet Cleaning Services in Burbank, CA | IQORA Cleaning',
+    description: 'Carpet Cleaning Services in Burbank, CA | IQORA Cleaning',
+    heroBadge: 'Next door to our base',
+    breadcrumbServiceLabel: 'Carpet Cleaning',
+    trustStrip: [
+      'Minutes from our base',
+      'Same-day appointments',
+      '6–12 hr typical drying',
+      '7-day re-treat guarantee',
+    ],
+    introBadge: 'Burbank carpet cleaning',
+    introHeading: 'Carpet Cleaning Services in Burbank',
+    intro:
+      'Much of Burbank was built in the 1940s and 1950s, and many of its ranch homes and bungalows still have wall-to-wall carpet in the bedrooms and living rooms. That carpet sees a lot: dry valley dust blowing down from the Verdugo Mountains, dirt tracked in from big backyards, and in the Rancho Equestrian District, arena dust and hay carried in from the stables. Over time, it settles below the surface, where a vacuum can’t reach.',
+    introSecondarySegments: [
+      { text: 'Burbank sits right next to our base in North Hollywood, which makes it one of the easiest cities for us to reach, often the same day. We clean with professional ' },
+      {
+        linkText: 'hot water extraction carpet cleaning',
+        href: 'https://iqoracleaningservices.com/carpet-cleaning-services/',
+      },
+      {
+        textAfter:
+          ' that rinses out embedded grit and allergens, and pet urine gets an enzyme treatment that breaks down the odor at its source. Burbank homes pay the same $40 per room as every city we serve, with no travel fees.',
+      },
+    ],
+    ownerNote:
+      'Owner Gurbaj Singh has cleaned carpet across Burbank for years, from Magnolia Park bungalows to Rancho homes where the barn is only a few steps from the back door.',
+    priceSummary: '$40 per room',
+    imageAlt: 'Carpet cleaning in a Burbank ranch home by IQORA Cleaning Services',
+    benefitsBadge: 'What you get',
+    benefitsHeading: 'What’s Included in Every Burbank Carpet Cleaning',
+    benefits: [
+      {
+        title: 'Dry Soil Removal First',
+        text: 'Valley dust, yard dirt, and arena grit are vacuumed out dry before cleaning, since wetting dry soil turns it into mud inside the fibers.',
+      },
+      {
+        title: 'Traffic Lane Pre-Treatment',
+        text: 'The paths from patio doors, garages, and hallways get extra pre-treatment, because that’s where most of the tracked-in soil settles.',
+      },
+      {
+        title: 'Pet Urine Enzyme Treatment',
+        text: 'Urine areas, including old ones left by a previous owner’s pets, get an enzyme treatment for $36 per room that targets the source of the odor.',
+      },
+      {
+        title: 'Care for Older Carpet',
+        text: 'Mid-century carpet is cleaned with controlled moisture and agitation, which protects older backing while still lifting years of buildup.',
+      },
+      {
+        title: 'Optional Carpet Protector',
+        text: 'For $27 per room, protector helps fibers resist spills and makes the next round of tracked-in dirt easier to vacuum out.',
+      },
+      {
+        title: '7-Day Re-Treat Guarantee',
+        text: 'If a treated spot reappears within 7 days as the carpet dries, we come back to re-treat it free.',
+      },
+    ],
+    processBadge: 'Our process',
+    processHeading: 'How We Clean Carpet in Burbank Homes',
+    process: [
+      {
+        title: 'Walkthrough and Inspection',
+        text: 'We check the carpet’s age and condition, spot worn areas, and find the traffic lanes and pet spots that need the most attention.',
+      },
+      {
+        title: 'Dry Vacuuming and Pre-Treatment',
+        text: 'Loose grit is removed first, then traffic lanes, stains, and pet areas are pre-treated so the soil starts loosening before extraction.',
+      },
+      {
+        title: 'Hot Water Extraction',
+        text: 'Our portable equipment rinses the carpet down to the backing and pulls the dirt and moisture back out with strong suction.',
+      },
+      {
+        title: 'Grooming and Drying',
+        text: 'We groom the pile so it dries evenly. In Burbank’s dry summer months, carpet often dries closer to 6 hours with the AC running.',
+      },
+    ],
+    pricingBadge: 'Transparent pricing',
+    pricingHeading: 'Carpet Cleaning Prices in Burbank',
+    pricingIntro:
+      'A typical three-bedroom Burbank ranch home with a living room comes to $160, and adding the hallway brings it to 190–200. Two-story homes add $5 per step for the staircase. Every price, including upholstery, rugs, and mattresses, is listed on the full ',
+    pricingLinkText: 'IQORA cleaning price list',
+    pricingLinkHref: 'https://iqoracleaningservices.com/cleaning-services-pricing/',
+    pricingOutro: '.',
+    pricingChecklist: [
+      'Price confirmed before work starts',
+      'No hidden fees or travel fees',
+      'Same-day appointments often available',
+    ],
+    pricingRows: CARPET_CLEANING_PAGE.pricingRows,
+    areasBadge: 'Service areas',
+    areasHeading: 'Carpet Cleaning Near Burbank',
+    areasDescription:
+      'Within Burbank, we clean homes in Magnolia Park, the Rancho Equestrian District, the Media District, Downtown Burbank, and the Burbank Hills. We also serve 19 nearby cities at the same prices, with no travel fees.',
+    cityOrder: CARPET_CLEANING_PAGE.cityOrder.filter((slug) => slug !== 'burbank'),
+    faqBadge: 'Common questions',
+    faqHeading: 'Burbank Carpet Cleaning FAQs',
+    faqs: [
+      {
+        q: 'Which Burbank neighborhoods do you serve?',
+        a: 'We clean carpet across Burbank, including Magnolia Park, the Rancho Equestrian District, the Media District, Downtown Burbank, the Burbank Hills, and the neighborhoods near Toluca Lake. If you’re unsure whether we cover your street, send us your address.',
+      },
+      {
+        q: 'How quickly can you get to a Burbank home?',
+        a: 'Burbank borders our base in North Hollywood, so it’s one of the quickest cities for us to reach. Same-day appointments are often available when you call or message early in the day, and most visits can be scheduled within a day or two at most.',
+      },
+      {
+        q: 'How much does carpet cleaning cost for a typical Burbank home?',
+        a: 'A typical three-bedroom Burbank ranch home with a living room comes to four rooms at $40 each, or $160. Adding the hallway brings it to 190–200. If the home has a staircase, steps are $5 each. We confirm the exact total before starting.',
+      },
+      {
+        q: 'Can you clean carpet in Rancho homes with horses?',
+        a: 'Yes. Homes in the Rancho Equestrian District often get dirt, hay, and arena dust tracked in from the yard and stables. We vacuum out the dry grit first, then pre-treat traffic lanes near doors before extraction, which is where most of that soil settles.',
+      },
+      {
+        q: 'Is older carpet in a mid-century Burbank home worth cleaning?',
+        a: 'Often, yes. If the fibers aren’t frayed, matted flat, or worn through to the backing, a deep cleaning can brighten older carpet and add years before replacement. If the carpet is past saving, we’ll tell you honestly before you pay for a cleaning.',
+      },
+      {
+        q: 'Can you clean carpet with mud and dirt tracked in from the backyard?',
+        a: 'Yes. Dried mud and garden soil come out best when vacuumed dry first, since wetting them spreads the stain. We break up and remove the dry dirt, then pre-treat and extract the area. Doormats at patio doors help stop it from coming back.',
+      },
+      {
+        q: 'Does Burbank’s summer heat change how carpet dries?',
+        a: 'Burbank summers are hotter and drier than the coast, so carpet cleaned between June and October often dries in about 6 hours. Close blinds on sunny windows and run the AC rather than opening windows on hot days, so dust from outside doesn’t settle on damp carpet.',
+      },
+      {
+        q: 'Can you remove pet odor left by a previous owner in a Burbank home?',
+        a: 'Often, yes. Old urine from a previous owner’s pets usually sits deep in the carpet and pad. Enzyme treatment breaks down the uric acid, and many homes improve a lot after one visit. If urine soaked into the subfloor, replacing the pad may also be needed.',
+      },
+      {
+        q: 'How often should Burbank homeowners clean their carpet?',
+        a: 'Inland valley dust and dry Santa Ana winds settle into carpet faster in Burbank than in coastal cities. Most homes do well with a cleaning every 12 months, while homes with pets, kids, or horses on the property benefit from cleaning every 6 months.',
+      },
+      {
+        q: 'Can you clean my carpet while I work from home?',
+        a: 'Yes. We clean one room at a time, so you can keep working in a room we haven’t reached yet or one we’ve already finished. Our equipment makes some noise during extraction, so let us know if you have calls and we’ll plan the order of rooms around them.',
+      },
+    ],
+    ctaTitle: 'Book Carpet Cleaning in Burbank Today',
+    ctaIntro:
+      'Tell us your neighborhood and how many rooms need cleaning, and we’ll confirm your exact price before any work begins. You can also reach us directly through',
+    ctaLinkText: 'IQORA’s phone, WhatsApp, and email contact options',
+    ctaLinkHref: '/contact-us/',
+    ctaOutro: '.',
+    ctaButton: 'Get My Free Quote',
+    ctaTrustBadges: [
+      'Same-day appointments',
+      'No travel fees',
+      '7-day re-treat guarantee',
+    ],
+  },
+  'west-hollywood': {
+    title: 'West Hollywood Carpet Cleaning Services | IQORA Cleaning',
+    description:
+      'Carpet cleaning in West Hollywood from $40 per room, for apartments, condos, and townhomes. Pet urine enzyme treatment, same-day visits, and no travel fees',
+    breadcrumbServiceLabel: 'Carpet Cleaning',
+    introBadge: 'West Hollywood carpet cleaning',
+    introHeading: 'Carpet Cleaning Services in West Hollywood',
+    intro:
+      'West Hollywood packs a lot of homes into under two square miles, and most residents rent. Carpet here usually lives in 1920s courtyard buildings and walk-ups in the Norma Triangle, mid-century apartments in West Hollywood West, and newer condos along the Sunset Strip. It’s also one of the most dog-friendly cities around, which means apartment carpet often carries more than everyday dirt, especially by the time a lease ends.',
+    introSecondarySegments: [
+      { text: 'IQORA’s portable equipment is carried up by hand, so a third-floor walk-up is cleaned the same way as a ground-floor unit. We use professional ' },
+      {
+        linkText: 'hot water extraction for carpet',
+        href: 'https://iqoracleaningservices.com/carpet-cleaning-services/',
+      },
+      {
+        textAfter:
+          ', and dog urine gets an enzyme treatment that breaks down the odor at its source. West Hollywood pays the same $40 per room as every city we serve, with no travel fees.',
+      },
+    ],
+    ownerNote:
+      'Owner Gurbaj Singh has spent 5 years cleaning carpet in homes like West Hollywood’s, often for renters with a dog, a tight move-out date, and a landlord inspection coming up.',
+    priceSummary: '$40 per room',
+    imageAlt: 'Carpet cleaning in a West Hollywood apartment by IQORA Cleaning Services',
+    benefitsHeading: 'What’s Included in Every West Hollywood Carpet Cleaning',
+    benefits: [
+      {
+        title: 'No Elevator Needed',
+        text: 'Portable equipment is carried up the stairs of walk-up and courtyard buildings, with no extra charge for upper floors.',
+      },
+      {
+        title: 'Dog Urine Enzyme Treatment',
+        text: 'Urine areas get an enzyme treatment for $36 per room that breaks down uric acid, the source of lingering pet odors.',
+      },
+      {
+        title: 'Move-Out Focus',
+        text: 'Doorways, traffic lanes, and the spots landlords check first get extra pre-treatment before the main cleaning.',
+      },
+      {
+        title: 'Odor Reduction',
+        text: 'Smoke, cooking, and pet odors trapped in the fibers are rinsed out along with the soil, so the whole unit smells fresher.',
+      },
+      {
+        title: 'Stair and Townhouse Cleaning',
+        text: 'Narrow and steep townhouse stairs are cleaned step by step on the tread, riser, and front edge, at $5 per step.',
+      },
+      {
+        title: '7-Day Re-Treat Guarantee',
+        text: 'If a treated spot reappears within 7 days, we come back to re-treat it free.',
+      },
+    ],
+    processHeading: 'How We Clean Carpet in West Hollywood Homes',
+    process: [
+      {
+        title: 'Parking and Building Access',
+        text: 'We confirm guest permits, garage access, or concierge check-in ahead of time, so the cleaning starts on schedule.',
+      },
+      {
+        title: 'Inspection and Pre-Treatment',
+        text: 'We check the carpet, find pet spots and traffic lanes, and pre-treat them so soil and odor begin breaking down first.',
+      },
+      {
+        title: 'Hot Water Extraction',
+        text: 'The carpet is rinsed and extracted with strong suction, pulling out soil, residue, and moisture down to the backing.',
+      },
+      {
+        title: 'Grooming and Walkthrough',
+        text: 'We groom the pile, walk the unit with you, and explain how to speed drying before your move-out inspection or guests arrive.',
+      },
+    ],
+    pricingHeading: 'Carpet Cleaning Prices in West Hollywood',
+    pricingIntro:
+      'A studio or one-bedroom apartment costs $120, since our minimum covers up to three rooms. That leaves room to add a hallway for $30 to $40 or a sofa at $29 per seat. Townhomes add $5 per step for stairs. Every rate for every service is on the full ',
+    pricingLinkText: 'IQORA cleaning price list',
+    pricingLinkHref: 'https://iqoracleaningservices.com/cleaning-services-pricing/',
+    pricingOutro: '.',
+    pricingChecklist: [
+      'Price confirmed before work starts',
+      'No hidden fees or travel fees',
+      'Same-day appointments often available',
+    ],
+    pricingRows: CARPET_CLEANING_PAGE.pricingRows,
+    areasHeading: 'Carpet Cleaning Near West Hollywood',
+    areasDescription:
+      'Within West Hollywood, we clean homes in the Norma Triangle, West Hollywood West, West Hollywood North, the Rainbow District, the Sunset Strip area, and the Design District. We also serve 19 nearby cities at the same prices, with no travel fees.',
+    cityOrder: CARPET_CLEANING_PAGE.cityOrder.filter((slug) => slug !== 'west-hollywood'),
+    faqHeading: 'West Hollywood Carpet Cleaning FAQs',
+    faqs: [
+      {
+        q: 'Which West Hollywood neighborhoods do you serve?',
+        a: 'We clean carpet throughout West Hollywood, including the Norma Triangle, West Hollywood West, West Hollywood North, the Rainbow District, the Sunset Strip area, the Design District, and the eastside near Fairfax. Send us your address if you’re unsure.',
+      },
+      {
+        q: 'Do I need a guest parking permit for my West Hollywood appointment?',
+        a: 'Many West Hollywood streets are permit-only for most of the day. If you have a guest permit or visitor pass, have it ready when we arrive. Otherwise, let us know about driveway, garage, or building parking when you book so we can arrive on time.',
+      },
+      {
+        q: 'How much does carpet cleaning cost for a West Hollywood studio or one-bedroom?',
+        a: 'A studio or one-bedroom apartment costs $120, since our minimum covers up to three rooms. Because the minimum leaves room to spare, many renters add a hallway for $30 to $40 or the sofa at $29 per seat. Every total is confirmed before we start.',
+      },
+      {
+        q: 'Can you remove dog urine from carpet in a West Hollywood apartment?',
+        a: 'Yes. West Hollywood is one of the most dog-friendly cities in the area, and urine in apartment carpet is a common move-out worry. Enzyme treatment breaks down the uric acid behind the smell. Fresh spots usually come out fully, while older ones may fade.',
+      },
+      {
+        q: 'Can you clean carpet in older buildings without elevators?',
+        a: 'Yes. Many West Hollywood apartments are in 1920s to 1960s walk-ups and courtyard buildings with no elevator. Our portable equipment is carried up by hand, so second and third-floor units are cleaned just like ground-floor ones, with no extra charge.',
+      },
+      {
+        q: 'How soon before my move-out inspection should I book carpet cleaning?',
+        a: 'Book the cleaning one or two days before your inspection, once your furniture is already moved out. That gives the carpet time to dry completely and lets every room be cleaned edge to edge. Same-day appointments help if your timeline is very tight.',
+      },
+      {
+        q: 'Do you clean carpet in Sunset Strip high-rise condos?',
+        a: 'Yes. Many high-rise and luxury condo buildings have a concierge or front desk that registers vendors and assigns service elevators. Let your building know about the appointment and share any check-in steps with us, so setup goes smoothly on the day.',
+      },
+      {
+        q: 'Can carpet cleaning remove smoke odor from an apartment?',
+        a: 'Cleaning removes much of the smoke residue trapped in carpet fibers, which noticeably reduces the smell. Smoke also clings to walls, curtains, and sofas, so heavy odors usually need those cleaned too. Long-term smoke buildup can take more than one cleaning.',
+      },
+      {
+        q: 'Can you come the same day in West Hollywood?',
+        a: 'Often, yes. West Hollywood is centrally located and a short drive from our base, so same-day carpet cleaning is usually possible when you reach us early in the day. Traffic and parking can affect arrival times, so we confirm a clear window when you book.',
+      },
+      {
+        q: 'Do you clean carpet on narrow townhouse stairs?',
+        a: 'Yes. West Hollywood townhomes often have narrow or steep carpeted staircases, and each step is cleaned on the tread, riser, and front edge where wear shows first. Stairs are $5 per step, so a typical 13-step staircase adds $65 to your cleaning.',
+      },
+    ],
+    ctaTitle: 'Book Carpet Cleaning in West Hollywood Today',
+    ctaIntro:
+      'Tell us your building, parking situation, and how many rooms need cleaning, and we’ll confirm your exact price before any work begins. You can also reach us directly through',
+    ctaLinkText: 'IQORA’s phone, WhatsApp, and email contact options',
+    ctaLinkHref: '/contact-us/',
+    ctaOutro: '.',
+    ctaButton: 'Get My Free Quote',
+    ctaTrustBadges: [
+      'Same-day appointments',
+      'No travel fees',
+      '7-day re-treat guarantee',
+    ],
+  },
+  'culver-city': {
+    title: 'Carpet Cleaning Services in Culver City | IQORA Cleaning',
+    description:
+      'Carpet cleaning in Culver City from $40 per room, for bungalows, Fox Hills condos, and family homes. Kid-safe products, pet enzyme treatment, same-day visits.',
+    heroBadge: 'Family homes & condos',
+    breadcrumbServiceLabel: 'Carpet Cleaning',
+    trustStrip: [
+      'Kid- & pet-friendly products',
+      'Same-day appointments',
+      '6–12 hr typical drying',
+      '7-day re-treat guarantee',
+    ],
+    introBadge: 'Culver City carpet cleaning',
+    introHeading: 'Carpet Cleaning Services in Culver City',
+    intro:
+      'Culver City is a city of families and home offices. In Carlson Park, Sunkist Park, and Clarkdale, 1940s bungalows often have carpeted bedrooms where kids play on the floor, and the condos in Fox Hills and the newer buildings near Downtown get heavy daily use from people who work from home, often for the studios and tech companies nearby. That means crayon and juice spills in one room, a crushed patch under the desk chair in another, and pets everywhere in between.',
+    introSecondarySegments: [
+      { text: 'IQORA cleans carpet across Culver City with professional ' },
+      {
+        linkText: 'hot water extraction carpet cleaning',
+        href: 'https://iqoracleaningservices.com/carpet-cleaning-services/',
+      },
+      {
+        textAfter:
+          ' and low-residue products chosen with kids and pets in mind. Cat and dog urine gets an enzyme treatment that breaks down the odor at its source, and Culver City pays the same $40 per room as every city we serve, with no travel fees.',
+      },
+    ],
+    ownerNote:
+      'Owner Gurbaj Singh has spent 5 years cleaning carpet in Westside family homes, where the toughest jobs are usually a playroom, a home office, and a cat’s favorite corner.',
+    priceSummary: '$40 per room',
+    imageAlt: 'Carpet cleaning in a Culver City family home by IQORA Cleaning Services',
+    benefitsHeading: 'What’s Included in Every Culver City Carpet Cleaning',
+    benefits: [
+      {
+        title: 'Kid- and Pet-Friendly Products',
+        text: 'Low-residue, eco-friendly products are rinsed out during extraction, so carpet is soft again once dry, without sticky residue.',
+      },
+      {
+        title: 'Playroom Stain Treatment',
+        text: 'Crayon, slime, juice, and play dough get targeted pre-treatment, since wax, glue, and dyes each need a different approach.',
+      },
+      {
+        title: 'Cat and Dog Urine Treatment',
+        text: 'Urine areas get an enzyme treatment for $36 per room that breaks down the uric acid behind recurring pet odors.',
+      },
+      {
+        title: 'Home Office Restoration',
+        text: 'The crushed, darkened patch under a rolling chair is cleaned and groomed so the fibers stand up again.',
+      },
+      {
+        title: 'Garage Traffic Lanes',
+        text: 'Dark paths of grease and oil tracked in from attached garages get a degreasing pre-treatment before extraction.',
+      },
+      {
+        title: '7-Day Re-Treat Guarantee',
+        text: 'If a treated spot reappears within 7 days, we come back to re-treat it free.',
+      },
+    ],
+    processHeading: 'How We Clean Carpet in Culver City Homes',
+    process: [
+      {
+        title: 'Room-by-Room Inspection',
+        text: 'We identify playroom stains, pet spots, chair wear, and garage traffic lanes, so each area gets the right pre-treatment.',
+      },
+      {
+        title: 'Targeted Pre-Treatment',
+        text: 'Each type of stain is treated with what it needs, from degreasers for garage grime to enzymes for pet urine.',
+      },
+      {
+        title: 'Hot Water Extraction',
+        text: 'Our portable equipment rinses the carpet and pulls the loosened soil, residue, and moisture back out with strong suction.',
+      },
+      {
+        title: 'Grooming and Drying',
+        text: 'We groom the pile so it dries evenly and let you know when the kids and pets can safely go back into each room.',
+      },
+    ],
+    pricingHeading: 'Carpet Cleaning Prices in Culver City',
+    pricingIntro:
+      'A two-bedroom Fox Hills condo with a living room costs $120, our minimum, and a three-bedroom bungalow with a living room comes to $160. Just a hallway and staircase together also fall under the $120 minimum. Every service, from sofas to mattresses, is listed on the complete ',
+    pricingLinkText: 'IQORA cleaning price list',
+    pricingLinkHref: 'https://iqoracleaningservices.com/cleaning-services-pricing/',
+    pricingOutro: '.',
+    pricingChecklist: [
+      'Price confirmed before work starts',
+      'No hidden fees or travel fees',
+      'Same-day appointments often available',
+    ],
+    pricingRows: CARPET_CLEANING_PAGE.pricingRows,
+    areasHeading: 'Carpet Cleaning Near Culver City',
+    areasDescription:
+      'Within Culver City, we clean homes in Downtown, Carlson Park, Sunkist Park, Clarkdale, Lindberg Park, Blair Hills, Culver Crest, and Fox Hills. We also serve 19 nearby cities at the same prices, with no travel fees.',
+    cityOrder: CARPET_CLEANING_PAGE.cityOrder.filter((slug) => slug !== 'culver-city'),
+    faqHeading: 'Culver City Carpet Cleaning FAQs',
+    faqs: [
+      {
+        q: 'Which Culver City neighborhoods do you serve?',
+        a: 'We clean carpet throughout Culver City, including Downtown, Carlson Park, Sunkist Park, Clarkdale, Lindberg Park, Blair Hills, Culver Crest, Fox Hills, and the Arts District area. If you’re not sure whether we cover your street, send us your address.',
+      },
+      {
+        q: 'How much does carpet cleaning cost for a Fox Hills condo?',
+        a: 'A two-bedroom Fox Hills condo with a living room costs $120, since our minimum covers up to three rooms. Adding the hallway brings it to $150 to $160. Larger condos are $40 for each additional room, and every total is confirmed before we start.',
+      },
+      {
+        q: 'Should I clean old carpet or pull it up to expose the hardwood?',
+        a: 'If you plan to remove the carpet within a few months, cleaning it isn’t worth the cost. If you’ll keep it for a year or more, a deep cleaning makes it feel fresher in the meantime. Either way, we’ll tell you honestly whether cleaning will make a difference.',
+      },
+      {
+        q: 'Does new carpet in a newly built condo need professional cleaning?',
+        a: 'Not right away. New carpet mostly needs regular vacuuming in its first year to remove construction dust and fibers. Plan the first professional cleaning around 12 to 18 months in, or sooner after a spill or pet accident, to keep it looking new and under warranty.',
+      },
+      {
+        q: 'Can you remove crayon, slime, or play dough from carpet?',
+        a: 'Usually, yes. Scrape off as much as you can and let play dough dry first, since it lifts more easily once hard. Crayon and slime need targeted pre-treatment to break down the wax, glue, or color before extraction. Strong dyes in some slimes may only lighten.',
+      },
+      {
+        q: 'Can you clean the carpet under my home office chair?',
+        a: 'Yes. Rolling chairs crush the pile and grind dirt into one spot, and coffee spills tend to collect there too. Cleaning lifts the soil and stains, and grooming helps the fibers stand up again. A chair mat afterward stops the wear from coming back so quickly.',
+      },
+      {
+        q: 'Can you remove grease tracked in from the garage?',
+        a: 'Usually, yes. Townhomes with attached garages often have a dark traffic path where oil and grease from the garage floor get tracked onto the carpet. That grime needs a degreasing pre-treatment before extraction, and a doormat at the garage door helps prevent it.',
+      },
+      {
+        q: 'Can you remove cat urine odor from carpet?',
+        a: 'Often, yes. Cat urine is more concentrated than dog urine, and cats tend to return to the same spots, so the odor can be strong. Enzyme treatment breaks down the uric acid behind the smell. Spots used repeatedly over months may also need the pad replaced.',
+      },
+      {
+        q: 'Should I clean carpet before a new baby arrives?',
+        a: 'It’s a good time to do it. Babies spend a lot of time on the floor, and a deep cleaning removes the dust, allergens, and pet dander that build up in carpet. Schedule it one or two weeks before the due date, so everything is dry and the nursery is set up in time.',
+      },
+      {
+        q: 'Can I book just a hallway or a staircase?',
+        a: 'Yes. Every carpet cleaning visit has a $120 minimum, so a hallway and a 13-step staircase together, which would normally total around $100, come to $120. Since the minimum leaves room to spare, many customers add a bedroom or two to the same visit.',
+      },
+    ],
+    ctaTitle: 'Book Carpet Cleaning in Culver City Today',
+    ctaIntro:
+      'Tell us your neighborhood and which rooms need cleaning, and we’ll confirm your exact price before any work begins. You can also reach us directly through',
+    ctaLinkText: 'IQORA’s phone, WhatsApp, and email contact options',
+    ctaLinkHref: '/contact-us/',
+    ctaOutro: '.',
+    ctaButton: 'Get My Free Quote',
+    ctaTrustBadges: [
+      'Same-day appointments',
+      'No travel fees',
+      '7-day re-treat guarantee',
+    ],
+  },
+  'santa-clarita': {
+    title: 'Carpet Cleaning Services in Santa Clarita | IQORA Cleaning',
+    description:
+      'Carpet cleaning in Santa Clarita from $40 per room, for Valencia, Saugus, Newhall, and Canyon Country homes. Pet enzyme treatment and same-day appointments.',
+    heroBadge: 'Family homes in the SCV',
+    breadcrumbServiceLabel: 'Carpet Cleaning',
+    trustStrip: [
+      'Busy family homes',
+      'Same-day appointments',
+      'Pet urine enzyme treatment',
+      '7-day re-treat guarantee',
+    ],
+    introBadge: 'Santa Clarita carpet cleaning',
+    introHeading: 'Carpet Cleaning Services in Santa Clarita',
+    intro:
+      'Most Santa Clarita homes were built for families, and their carpet shows it. In Valencia, Saugus, and Canyon Country, two-story homes often have carpeted bedrooms, a loft or bonus room upstairs, and an open living area downstairs that sees kids, pets, and guests every day. Add hot, dry summers, dusty winds blowing in from the surrounding hills, and clay soil that rides in on shoes and paws, and the carpet takes more wear here than in most of Los Angeles.',
+    introSecondarySegments: [
+      { text: 'IQORA cleans carpet across Santa Clarita with professional ' },
+      {
+        linkText: 'carpet cleaning using hot water extraction',
+        href: 'https://iqoracleaningservices.com/carpet-cleaning-services/',
+      },
+      {
+        textAfter:
+          ', with dedicated pre-treatments for clay stains, pet accidents, and the traffic lanes that busy families create. Pet urine gets an enzyme treatment that breaks down the odor at its source, and Santa Clarita pays the same $40 per room as every city we serve, with no travel fees.',
+      },
+    ],
+    ownerNote:
+      'Owner Gurbaj Singh has spent 5 years cleaning carpet in Southern California family homes, where the hardest-working room is usually the upstairs loft the kids have claimed.',
+    priceSummary: '$40 per room',
+    imageAlt: 'Carpet cleaning in a Santa Clarita family home by IQORA Cleaning Services',
+    benefitsHeading: 'What’s Included in Every Santa Clarita Carpet Cleaning',
+    benefits: [
+      {
+        title: 'Clay and Dirt Stain Treatment',
+        text: 'Red clay and dry soil are vacuumed out first, then treated with a dedicated spotter for the iron that causes reddish stains.',
+      },
+      {
+        title: 'Loft and Bonus Room Cleaning',
+        text: 'Upstairs lofts, bonus rooms, and playrooms are cleaned like any other room, at $40 each, with extra attention to play areas.',
+      },
+      {
+        title: 'Pet Accident Treatment',
+        text: 'Urine and vomit stains get enzyme pre-treatment that breaks down the residue, including the $36 per room urine treatment where needed.',
+      },
+      {
+        title: 'Berber-Safe Cleaning',
+        text: 'Looped Berber carpet is cleaned with controlled moisture and gentle tools, which prevents browning and pulled loops.',
+      },
+      {
+        title: 'Odor Removal',
+        text: 'Body oils, sweat, and pet odors are rinsed out of the fibers, which freshens bedrooms, family rooms, and teen spaces alike.',
+      },
+      {
+        title: '7-Day Re-Treat Guarantee',
+        text: 'If a treated spot reappears within 7 days, we come back to re-treat it free.',
+      },
+    ],
+    processHeading: 'How We Clean Carpet in Santa Clarita Homes',
+    process: [
+      {
+        title: 'Walkthrough and Room Count',
+        text: 'We walk through the home with you, confirm the room count for open spaces and lofts, and note stains, pet areas, and carpet type.',
+      },
+      {
+        title: 'Dry Soil Removal and Pre-Treatment',
+        text: 'Dust and clay are vacuumed out dry, then traffic lanes, clay marks, and pet spots are pre-treated with products matched to each.',
+      },
+      {
+        title: 'Hot Water Extraction',
+        text: 'Each room and staircase is rinsed and extracted, pulling out the loosened soil, residue, and moisture.',
+      },
+      {
+        title: 'Grooming and Drying',
+        text: 'We groom the pile so it dries evenly. In Santa Clarita’s dry heat, keeping windows closed and the AC on helps it dry fast without letting dust in.',
+      },
+    ],
+    pricingHeading: 'Carpet Cleaning Prices in Santa Clarita',
+    pricingIntro:
+      'Every bedroom, loft, and bonus room is $40, so a four-bedroom Valencia home with a loft and family room comes to $240 before hallways and stairs. Stairs are $5 per step, and the total is confirmed before work begins. Sofas, mattresses, and every other item are on the complete ',
+    pricingLinkText: 'IQORA cleaning price list',
+    pricingLinkHref: 'https://iqoracleaningservices.com/cleaning-services-pricing/',
+    pricingOutro: '.',
+    pricingChecklist: [
+      'Price confirmed before work starts',
+      'No hidden fees or travel fees',
+      'Same-day appointments often available',
+    ],
+    pricingRows: CARPET_CLEANING_PAGE.pricingRows,
+    areasHeading: 'Carpet Cleaning Near Santa Clarita',
+    areasDescription:
+      'Within Santa Clarita, we clean homes in Valencia, Saugus, Newhall, Canyon Country, Fair Oaks Ranch, Sand Canyon, Bridgeport, and Copper Hill. We also serve 19 nearby cities at the same prices, with no travel fees.',
+    cityOrder: CARPET_CLEANING_PAGE.cityOrder.filter((slug) => slug !== 'santa-clarita'),
+    faqHeading: 'Santa Clarita Carpet Cleaning FAQs',
+    faqs: [
+      {
+        q: 'Which Santa Clarita neighborhoods do you serve?',
+        a: 'We clean carpet throughout Santa Clarita, including Valencia, Saugus, Newhall, Canyon Country, Fair Oaks Ranch, Sand Canyon, Bridgeport, and Copper Hill. If you’re not sure whether we cover your street, send us your address and we’ll confirm.',
+      },
+      {
+        q: 'How quickly can you reach Santa Clarita?',
+        a: 'Santa Clarita is a straight drive north from our base, so same-day appointments are often possible when you reach us early, and next-day visits are common. We plan arrival times around freeway traffic and confirm a clear window when you book.',
+      },
+      {
+        q: 'How do you count rooms in an open floor plan?',
+        a: 'We count rooms by how the space is used. A bedroom, loft, or bonus room is one room each at $40. In an open plan, a large connected living and dining area may count as two rooms. We walk through it with you and confirm the exact count before starting.',
+      },
+      {
+        q: 'Can you remove red clay and dirt stains from carpet?',
+        a: 'Usually, yes. Clay soils contain iron, which can leave reddish-brown stains when muddy shoes or paws track it in. Clay needs a dedicated spotter after the dry dirt is vacuumed out. Fresh marks usually come out well, while older ones may only lighten.',
+      },
+      {
+        q: 'Can I book regular carpet cleanings?',
+        a: 'Yes. Many Santa Clarita families with kids and pets clean their carpet every 6 or 12 months, and you’re welcome to book your next visit in advance. There’s no contract or membership, and each visit is priced the same way, by room, before we start.',
+      },
+      {
+        q: 'Can carpet cleaning remove odors from a teenager’s room or sports gear?',
+        a: 'It helps a lot. Sweat, sports gear, and shoes leave body oils and odors that soak into bedroom carpet over time. Cleaning rinses out that residue, which removes most of the smell. Washing gear and airing out the room keeps it from building back up.',
+      },
+      {
+        q: 'Does carpet cleaning help with carpet beetles?',
+        a: 'It helps. Carpet beetle larvae feed on hair, lint, and natural fibers like wool, often along edges and under furniture. Thorough vacuuming and cleaning removes their eggs, larvae, and food source. An active infestation should also be treated by pest control.',
+      },
+      {
+        q: 'Can you remove paint drips from carpet?',
+        a: 'Fresh water-based latex paint often lifts if it hasn’t dried, so blot it right away with water. Dried latex paint is much harder and may only lighten. Oil-based paint usually can’t be removed without damaging fibers. Send us a photo and we’ll tell you honestly.',
+      },
+      {
+        q: 'Can you clean Berber carpet?',
+        a: 'Yes. Berber’s looped fibers trap dirt deep in the loops and can brown if they’re over-wet, so we use controlled moisture and thorough extraction. We take care around snags and pulled loops, since aggressive cleaning tools can catch and lengthen them.',
+      },
+      {
+        q: 'Can you remove pet vomit stains from carpet?',
+        a: 'Usually, yes. Scrape up and blot what you can right away, since stomach acid and food dyes can set a stain quickly. Enzyme pre-treatment breaks down the residue before extraction. Vomit containing dyed food or treats may leave a faint mark if it sat for days.',
+      },
+    ],
+    ctaTitle: 'Book Carpet Cleaning in Santa Clarita Today',
+    ctaIntro:
+      'Tell us how many bedrooms, lofts, and stairs need cleaning, and we’ll confirm your exact price before any work begins. You can also reach us directly through',
+    ctaLinkText: 'IQORA’s phone, WhatsApp, and email contact options',
+    ctaLinkHref: '/contact-us/',
+    ctaOutro: '.',
+    ctaButton: 'Get My Free Quote',
+    ctaTrustBadges: [
+      'Same-day appointments',
+      'No travel fees',
+      '7-day re-treat guarantee',
+    ],
+  },
+  pomona: {
+    title: 'Carpet Cleaning Services in Pomona, CA | IQORA Cleaning',
+    description:
+      'Carpet cleaning in Pomona from $40 per room, for Phillips Ranch homes, historic Lincoln Park houses, and manufactured homes. No travel fees, honest results',
+    heroBadge: 'No travel fees',
+    breadcrumbServiceLabel: 'Carpet Cleaning',
+    trustStrip: [
+      'Same price as LA',
+      'Historic & manufactured homes',
+      'Pet urine enzyme treatment',
+      '7-day re-treat guarantee',
+    ],
+    introBadge: 'Pomona carpet cleaning',
+    introHeading: 'Carpet Cleaning Services in Pomona',
+    intro:
+      'Pomona has some of the widest range of homes in our service area. Lincoln Park is full of historic Victorian and Craftsman houses, often furnished with antiques that can’t easily be moved. Phillips Ranch and Ganesha Hills have newer family homes with carpeted bedrooms and stairs. Downtown lofts in the Arts Colony, apartments near Cal Poly Pomona, and manufactured home communities each bring carpet that needs a slightly different approach.',
+    introSecondarySegments: [
+      { text: 'IQORA adjusts to each one, using professional ' },
+      {
+        linkText: 'hot water extraction carpet cleaning',
+        href: 'https://iqoracleaningservices.com/carpet-cleaning-services/',
+      },
+      {
+        textAfter:
+          ' with controlled moisture for manufactured homes, careful work around antiques, and targeted pre-treatment for stains like blood, makeup, and rug pad marks. Pomona sits at the eastern edge of Los Angeles County, but there are no travel fees, so you pay the same $40 per room as homes near our base.',
+      },
+    ],
+    ownerNote:
+      'Owner Gurbaj Singh has spent 5 years cleaning carpet in Southern California homes of every age, from hundred-year-old houses to homes that have sat empty waiting to be sold.',
+    priceSummary: '$40 per room',
+    imageAlt: 'Carpet cleaning in a Pomona home by IQORA Cleaning Services',
+    benefitsHeading: 'What’s Included in Every Pomona Carpet Cleaning',
+    benefits: [
+      {
+        title: 'Care Around Antiques',
+        text: 'Heavy and fragile pieces are cleaned around rather than moved, with legs and bases protected from moisture.',
+      },
+      {
+        title: 'Moisture Control for Manufactured Homes',
+        text: 'Carpet in manufactured and mobile homes is cleaned with controlled moisture to protect more sensitive subfloors.',
+      },
+      {
+        title: 'Embedded Pet Hair Removal',
+        text: 'Hair woven deep into the pile is loosened and vacuumed out before cleaning, taking dander with it.',
+      },
+      {
+        title: 'Protein and Dye Stain Treatment',
+        text: 'Blood, makeup, and other tough stains get the specific pre-treatment each one needs, rather than a single all-purpose cleaner.',
+      },
+      {
+        title: 'Vacant Home Refresh',
+        text: 'Stale odors and settled dust in homes that have been empty for months are rinsed out, ready for a sale, new tenants, or family.',
+      },
+      {
+        title: '7-Day Re-Treat Guarantee',
+        text: 'If a treated spot reappears within 7 days, we return to re-treat it free, as explained in our',
+        linkText: '7-day satisfaction guarantee',
+        linkHref: 'https://iqoracleaningservices.com/satisfaction-guarantee/',
+        linkSuffix: '.',
+      },
+    ],
+    processHeading: 'How We Clean Carpet in Pomona Homes',
+    process: [
+      {
+        title: 'Inspection and Planning',
+        text: 'We check the carpet, the type of home, and any antiques or fragile pieces, then plan the cleaning order and moisture level.',
+      },
+      {
+        title: 'Hair Removal and Pre-Treatment',
+        text: 'Embedded hair and dry soil are vacuumed out, then stains are pre-treated with products matched to blood, dyes, oils, or pet residue.',
+      },
+      {
+        title: 'Hot Water Extraction',
+        text: 'The carpet is rinsed and extracted with controlled moisture, lifting soil and odor without over-wetting the floor below.',
+      },
+      {
+        title: 'Grooming and Drying',
+        text: 'We groom the pile and recommend AC and fans during Pomona’s hot months so the carpet dries evenly and quickly.',
+      },
+    ],
+    pricingHeading: 'Carpet Cleaning Prices in Pomona',
+    pricingIntro:
+      'A three-bedroom Phillips Ranch home with a living room and family room comes to $200, and adding a hallway and staircase brings it to 295–305. Apartments and smaller homes with up to three rooms cost $120. Rates for upholstery, rugs, and every other service are on the full ',
+    pricingLinkText: 'IQORA cleaning price list',
+    pricingLinkHref: 'https://iqoracleaningservices.com/cleaning-services-pricing/',
+    pricingOutro: '.',
+    pricingChecklist: [
+      'Price confirmed before work starts',
+      'No travel fees, same price as LA',
+      'Clear arrival window',
+    ],
+    pricingRows: CARPET_CLEANING_PAGE.pricingRows,
+    areasHeading: 'Carpet Cleaning Near Pomona',
+    areasDescription:
+      'Within Pomona, we clean homes in Lincoln Park, Phillips Ranch, Ganesha Hills, Westmont, Downtown and the Arts Colony, and around Cal Poly Pomona. We also serve 19 nearby cities at the same prices, with no travel fees.',
+    cityOrder: CARPET_CLEANING_PAGE.cityOrder.filter((slug) => slug !== 'pomona'),
+    faqHeading: 'Pomona Carpet Cleaning FAQs',
+    faqs: [
+      {
+        q: 'Which Pomona neighborhoods do you serve?',
+        a: 'We clean carpet throughout Pomona, including Lincoln Park, Phillips Ranch, Ganesha Hills, Westmont, Downtown and the Arts Colony, and the neighborhoods around Cal Poly Pomona. If you’re not sure whether we cover your street, send us your address.',
+      },
+      {
+        q: 'Is Pomona too far for same-day carpet cleaning?',
+        a: 'Pomona is at the eastern edge of our Los Angeles County service area, so most visits are scheduled a day or two ahead with a clear arrival window. Same-day appointments are sometimes possible early in the day, and there are never any travel fees.',
+      },
+      {
+        q: 'How much does carpet cleaning cost for a Phillips Ranch home?',
+        a: 'A three-bedroom Phillips Ranch home with a living room and family room comes to five rooms at $40 each, or $200. Adding a hallway at $30 to $40 and a 13-step staircase at $65 brings it to $295 to $305. We confirm the total before starting.',
+      },
+      {
+        q: 'Can you clean marks left by an old rubber rug pad?',
+        a: 'Sometimes. Some rubber and latex rug pads break down over time and leave yellow or sticky marks on the carpet underneath. Cleaning removes the sticky residue and often lightens the marks, but stains where the rubber reacted with the fibers may not fully disappear.',
+      },
+      {
+        q: 'Can you remove makeup or hair dye stains from carpet?',
+        a: 'Makeup like foundation and lipstick usually lifts well with an oil-breaking pre-treatment. Hair dye is much harder, since it’s designed to permanently color fibers, so it often lightens without coming out fully. Blot spills fast and avoid rubbing them in.',
+      },
+      {
+        q: 'Do you clean carpet in manufactured and mobile homes?',
+        a: 'Yes. Carpet in manufactured and mobile homes is cleaned the same way, by room, with extra care to control moisture, since subfloors in these homes can be more sensitive to water. Our portable equipment fits easily through standard and narrow doorways.',
+      },
+      {
+        q: 'Can you freshen carpet in a home that’s been empty for months?',
+        a: 'Yes. Homes left closed up for months, often during an estate settlement, a home sale, or a long vacancy, build up a stale smell and settled dust in the carpet. Cleaning removes that buildup, and airing out the home afterward helps it smell fresh again quickly.',
+      },
+      {
+        q: 'Can you remove blood stains from carpet?',
+        a: 'Often, yes. Blot fresh blood with cold water, never hot, since heat sets the protein. Enzyme pre-treatment breaks down blood before extraction, and fresh stains usually come out well. Older or large dried blood stains may lighten without disappearing fully.',
+      },
+      {
+        q: 'Can carpet cleaning remove pet hair embedded in the carpet?',
+        a: 'Most of it. Shedding dogs and cats leave hair woven deep into the pile that regular vacuums struggle to lift. We loosen and vacuum out embedded hair before cleaning, and extraction removes much of what’s left, along with the dander that comes with it.',
+      },
+      {
+        q: 'Can you clean carpet in Lincoln Park homes without moving antiques?',
+        a: 'Yes. We clean around heavy or fragile antiques rather than moving them, and protect their legs and bases from moisture. Let us know about valuable pieces when you book, and we’ll plan the cleaning around them so nothing is bumped, shifted, or left damp.',
+      },
+    ],
+    ctaTitle: 'Book Carpet Cleaning in Pomona Today',
+    ctaIntro:
+      'Tell us your neighborhood, the type of home, and how many rooms need cleaning, and we’ll confirm your exact price and arrival window before any work begins. You can also reach us directly through',
+    ctaLinkText: 'IQORA’s phone, WhatsApp, and email contact options',
+    ctaLinkHref: '/contact-us/',
+    ctaOutro: '.',
+    ctaButton: 'Get My Free Quote',
+    ctaTrustBadges: [
+      'No travel fees',
+      'Price confirmed upfront',
+      '7-day re-treat guarantee',
+    ],
+  },
+  'thousand-oaks': {
+    title: 'Carpet Cleaning Services in Thousand Oaks | IQORA Cleaning',
+    description:
+      'Carpet cleaning in Thousand Oaks from $40 per room, for Newbury Park, Westlake, and Dos Vientos homes. Pet enzyme treatment, no travel fees, upfront pricing.',
+    heroBadge: 'Conejo Valley homes',
+    breadcrumbServiceLabel: 'Carpet Cleaning',
+    trustStrip: [
+      'Large homes & ADUs',
+      'No travel fees',
+      'Pet urine enzyme treatment',
+      '7-day re-treat guarantee',
+    ],
+    introBadge: 'Thousand Oaks carpet cleaning',
+    introHeading: 'Carpet Cleaning Services in Thousand Oaks',
+    intro:
+      'Thousand Oaks lives close to the outdoors, and that shows up on its carpet. Homes in Newbury Park, Dos Vientos, and Lynn Ranch sit next to open space and trails, so dogs come home with foxtails and burrs in their coats, and the oak trees the city is named for drop leaves and acorns that leave tea-colored stains when tracked inside. Many homes in Lang Ranch and North Ranch are large, with lofts, game rooms, home gyms, and guest houses that all add up to a lot of carpet.',
+    introSecondarySegments: [
+      { text: 'IQORA cleans carpet across Thousand Oaks with professional ' },
+      {
+        linkText: 'carpet cleaning with hot water extraction',
+        href: 'https://iqoracleaningservices.com/carpet-cleaning-services/',
+      },
+      {
+        textAfter:
+          ', starting with careful vacuuming to pull out trail debris and dedicated pre-treatment for tannin stains from oak leaves. Pet urine gets an enzyme treatment that breaks down the odor at its source. Thousand Oaks is at the western edge of our service area, but there are no travel fees, so you pay $40 per room like every other city.',
+      },
+    ],
+    ownerNote:
+      'Owner Gurbaj Singh has spent 5 years cleaning carpet in Southern California homes, including large family homes where the main house, guest house, and gym all need attention in one visit.',
+    priceSummary: '$40 per room',
+    imageAlt: 'Carpet cleaning in a Thousand Oaks family home by IQORA Cleaning Services',
+    benefitsHeading: 'What’s Included in Every Thousand Oaks Carpet Cleaning',
+    benefits: [
+      {
+        title: 'Trail Debris Removal',
+        text: 'Foxtails, burrs, and trail dust are carefully vacuumed out before cleaning, since foxtails can harm pets that step on them later.',
+      },
+      {
+        title: 'Oak Tannin Stain Treatment',
+        text: 'Tea-colored stains from wet oak leaves and acorns get a dedicated tannin pre-treatment rather than a standard cleaner.',
+      },
+      {
+        title: 'Furniture and Equipment Dents',
+        text: 'Crushed carpet under heavy furniture and gym equipment is lifted with moisture and grooming during cleaning.',
+      },
+      {
+        title: 'Senior Pet Support',
+        text: 'Repeated accidents from older pets get enzyme treatment for $36 per room, with optional protector to make future spills easier to blot.',
+      },
+      {
+        title: 'Main House and ADU in One Visit',
+        text: 'Guest houses and ADUs on the same property are cleaned in the same visit, priced together by room with the main home.',
+      },
+      {
+        title: '7-Day Re-Treat Guarantee',
+        text: 'If a treated spot reappears within 7 days, we come back to re-treat it free.',
+      },
+    ],
+    processHeading: 'How We Clean Carpet in Thousand Oaks Homes',
+    process: [
+      {
+        title: 'Walkthrough of Every Building',
+        text: 'We walk the main house and any guest house or ADU, confirming rooms, stairs, pet areas, and tannin stains near entryways.',
+      },
+      {
+        title: 'Careful Vacuuming and Pre-Treatment',
+        text: 'Trail debris and dry soil are vacuumed out first, then tannin, pet, and traffic lane stains are pre-treated.',
+      },
+      {
+        title: 'Hot Water Extraction',
+        text: 'Each room is rinsed and extracted, lifting embedded soil, flea debris, and odor down to the carpet backing.',
+      },
+      {
+        title: 'Grooming and Drying',
+        text: 'We groom the pile to lift dents and help it dry evenly, then let you know when pets and furniture can return to each room.',
+      },
+    ],
+    pricingHeading: 'Carpet Cleaning Prices in Thousand Oaks',
+    pricingIntro:
+      'A five-bedroom Lang Ranch home with a family room and loft comes to $280, and adding a hallway and 13-step staircase brings it to 375–385. Guest houses and ADUs are added room by room. For homes with pets or light carpet, ',
+    pricingLinkText: 'Scotchgard protection',
+    pricingLinkHref: 'https://iqoracleaningservices.com/scotchgard-protection-services/',
+    pricingOutro: ' can be added to carpet, sofas, and rugs in the same visit.',
+    pricingChecklist: [
+      'Price confirmed before work starts',
+      'No travel fees, same price as LA',
+      'Clear arrival window',
+    ],
+    pricingRows: CARPET_CLEANING_PAGE.pricingRows,
+    areasHeading: 'Carpet Cleaning Near Thousand Oaks',
+    areasDescription:
+      'Within Thousand Oaks, we clean homes in Newbury Park, Westlake, North Ranch, Dos Vientos, Lynn Ranch, Lang Ranch, Wildwood, and Conejo Oaks. We also serve 19 cities across Los Angeles County, Orange County, and the Inland Empire at the same prices, with no travel fees.',
+    cityOrder: CARPET_CLEANING_PAGE.cityOrder.filter((slug) => slug !== 'thousand-oaks'),
+    faqHeading: 'Thousand Oaks Carpet Cleaning FAQs',
+    faqs: [
+      {
+        q: 'Which Thousand Oaks neighborhoods do you serve?',
+        a: 'We clean carpet throughout Thousand Oaks, including Newbury Park, Westlake, North Ranch, Dos Vientos, Lynn Ranch, Lang Ranch, Wildwood, and Conejo Oaks. If you’re not sure whether we cover your street, send us your address and we’ll confirm.',
+      },
+      {
+        q: 'When can you come to Thousand Oaks?',
+        a: 'Thousand Oaks is at the western edge of our service area, so visits are scheduled ahead on weekdays with a clear arrival window. Booking a few days in advance gives you the widest choice of times, and there are no travel fees for the longer drive.',
+      },
+      {
+        q: 'How much does carpet cleaning cost for a large Lang Ranch home?',
+        a: 'A five-bedroom Lang Ranch home with a family room and loft comes to seven rooms at $40 each, or $280. Adding a hallway at $30 to $40 and a 13-step staircase at $65 brings it to $375 to $385. We confirm the exact price with you before starting.',
+      },
+      {
+        q: 'Can you remove brown stains from oak leaves tracked inside?',
+        a: 'Usually, yes. Wet oak leaves and acorns release tannins, natural plant dyes that leave tea-colored stains on carpet near entryways. Tannin stains need a dedicated pre-treatment rather than a standard cleaner. Fresh marks lift well, while older ones may only lighten.',
+      },
+      {
+        q: 'Can carpet cleaning remove dents from furniture or gym equipment?',
+        a: 'Often, yes. Heavy furniture and exercise equipment crush the pile into dents. Moisture and grooming during cleaning help the fibers lift back up, and most dents improve noticeably. Dents left for years under very heavy pieces may not fully recover.',
+      },
+      {
+        q: 'Does carpet cleaning get rid of fleas?',
+        a: 'It helps. Hot water extraction removes many flea eggs, larvae, and the debris they feed on from deep in the carpet. It won’t stop an infestation on its own, though. Treat pets through your vet and use pest control if needed, then clean the carpet to remove what’s left.',
+      },
+      {
+        q: 'Can you remove foxtails and burrs from carpet?',
+        a: 'Yes. Dogs coming back from trail walks often bring in foxtails and burrs that work deep into the pile, where they’re hard to spot. We vacuum carefully before cleaning to pull them out, since foxtails can be dangerous to pets that step on or sniff them later.',
+      },
+      {
+        q: 'Can you clean carpet in a guest house or ADU in the same visit?',
+        a: 'Yes. Carpet in a guest house, granny flat, or ADU on the same property can be cleaned in the same visit. Those rooms are priced by room together with the main house, so the $120 minimum is usually already covered by the time we reach the second building.',
+      },
+      {
+        q: 'Can you help with carpet in a home with an older pet that has accidents?',
+        a: 'Yes. Older pets often have repeated accidents in the same areas. Enzyme treatment breaks down the urine at its source, and carpet protector helps future accidents blot up before they soak in. Many owners of senior pets schedule cleanings more often.',
+      },
+      {
+        q: 'Can you remove permanent marker from carpet?',
+        a: 'Sometimes. Permanent marker is designed to stain, so it often lightens a lot without disappearing fully. Don’t scrub it, since that spreads the ink. Specialized spotters break down the ink before cleaning, and fresh marks give the best chance of a good result.',
+      },
+    ],
+    ctaTitle: 'Book Carpet Cleaning in Thousand Oaks Today',
+    ctaIntro:
+      'Tell us how many rooms, stairs, and buildings need cleaning, and we’ll confirm your exact price and arrival window before any work begins. You can also reach us directly through',
+    ctaLinkText: 'IQORA’s phone, WhatsApp, and email contact options',
+    ctaLinkHref: '/contact-us/',
+    ctaOutro: '.',
+    ctaButton: 'Get My Free Quote',
+    ctaTrustBadges: [
+      'No travel fees',
+      'Price confirmed upfront',
+      '7-day re-treat guarantee',
+    ],
+  },
+  glendale: {
+    title: 'Carpet Cleaning Services in Glendale, CA | IQORA Cleaning',
+    description:
+      'Carpet cleaning in Glendale from $40 per room, for downtown apartments, Rossmoyne homes, and foothill neighborhoods. Same-day appointments and no hidden fees.',
+    heroBadge: 'A short drive from our base',
+    breadcrumbServiceLabel: 'Carpet Cleaning',
+    trustStrip: [
+      'Apartments & high-rises',
+      'Same-day appointments',
+      '6–12 hr typical drying',
+      '7-day re-treat guarantee',
+    ],
+    introBadge: 'Glendale carpet cleaning',
+    introHeading: 'Carpet Cleaning Services in Glendale',
+    intro:
+      'Glendale is two very different cities when it comes to carpet. Downtown, around the Americana at Brand and Brand Boulevard, newer apartment towers have carpeted bedrooms that change hands every time a lease ends. Up in the hills, in Rossmoyne, Verdugo Woodlands, and Chevy Chase Canyon, older Spanish Revival and Tudor-style homes often have carpet laid over original hardwood, plus pollen and dust drifting down from the Verdugo Mountains and the San Rafael Hills.',
+    introSecondarySegments: [
+      { text: 'Both need a different kind of care. Apartment carpet needs fast, reliable cleaning that fits building rules and move-out deadlines. Carpet over hardwood needs controlled moisture so water never reaches the wood underneath. IQORA handles both with professional ' },
+      {
+        linkText: 'carpet cleaning using hot water extraction',
+        href: 'https://iqoracleaningservices.com/carpet-cleaning-services/',
+      },
+      {
+        textAfter:
+          ', at the same $40 per room we charge everywhere, with no travel fees.',
+      },
+    ],
+    ownerNote:
+      'Owner Gurbaj Singh has spent 5 years cleaning carpet in homes like Glendale’s, from downtown high-rise units to foothill homes where the original oak floors sit just under the carpet.',
+    priceSummary: '$40 per room',
+    imageAlt: 'Carpet cleaning in a Glendale apartment by IQORA Cleaning Services',
+    benefitsBadge: 'What you get',
+    benefitsHeading: 'What’s Included in Every Glendale Carpet Cleaning',
+    benefits: [
+      {
+        title: 'Controlled-Moisture Extraction',
+        text: 'Strong suction and careful moisture control keep water in the carpet, which matters most when there’s original hardwood underneath.',
+      },
+      {
+        title: 'Equipment Built for Apartments',
+        text: 'Portable machines fit standard elevators and narrow hallways, so high-rise and upper-floor units are as easy to clean as houses.',
+      },
+      {
+        title: 'Move-Out Focus',
+        text: 'Traffic lanes, doorways, and spots that landlords check first get extra pre-treatment before extraction.',
+      },
+      {
+        title: 'Pollen and Allergen Removal',
+        text: 'Foothill homes get the pollen and fine dust from the hillsides rinsed out of the fibers and backing, not just the surface.',
+      },
+      {
+        title: 'Pet Urine Enzyme Treatment',
+        text: 'Urine areas get an enzyme treatment for $36 per room that breaks down the source of the odor before extraction.',
+      },
+      {
+        title: '7-Day Re-Treat Guarantee',
+        text: 'If a treated spot reappears within 7 days, we return to re-treat it at no charge.',
+      },
+    ],
+    processBadge: 'Our process',
+    processHeading: 'How We Clean Carpet in Glendale Homes',
+    process: [
+      {
+        title: 'Building Access and Setup',
+        text: 'We check in with your building’s rules, reserve elevators where needed, and protect walls and corners along the route to your unit.',
+      },
+      {
+        title: 'Inspection and Pre-Treatment',
+        text: 'We check the carpet and what’s beneath it, then pre-treat stains, doorways, and traffic lanes so soil loosens before cleaning.',
+      },
+      {
+        title: 'Hot Water Extraction',
+        text: 'The carpet is rinsed and extracted with controlled moisture, removing embedded soil without soaking the padding or the floor below.',
+      },
+      {
+        title: 'Grooming and Walkthrough',
+        text: 'We groom the pile, walk through the results with you, and explain how to speed drying so the unit is ready for move-out or guests.',
+      },
+    ],
+    pricingBadge: 'Transparent pricing',
+    pricingHeading: 'Carpet Cleaning Prices in Glendale',
+    pricingIntro:
+      'A one- or two-bedroom Glendale apartment with a living room costs $120, since our minimum covers up to three rooms, and a hallway adds $30 to $40. Larger homes are $40 for each additional room. Sofas, rugs, and every other item have their own rates on the complete ',
+    pricingLinkText: 'IQORA cleaning price list',
+    pricingLinkHref: 'https://iqoracleaningservices.com/cleaning-services-pricing/',
+    pricingOutro: '.',
+    pricingChecklist: [
+      'Price confirmed before work starts',
+      'No hidden fees or travel fees',
+      'Same-day appointments often available',
+    ],
+    pricingRows: CARPET_CLEANING_PAGE.pricingRows,
+    areasBadge: 'Service areas',
+    areasHeading: 'Carpet Cleaning Near Glendale',
+    areasDescription:
+      'Within Glendale, we clean homes Downtown and in Adams Hill, Rossmoyne, Verdugo Woodlands, Montrose, Sparr Heights, Kenneth Village, and Glenoaks Canyon. We also serve 19 nearby cities at the same prices, with no travel fees.',
+    cityOrder: CARPET_CLEANING_PAGE.cityOrder.filter((slug) => slug !== 'glendale'),
+    faqBadge: 'Common questions',
+    faqHeading: 'Glendale Carpet Cleaning FAQs',
+    faqs: [
+      {
+        q: 'Which Glendale neighborhoods do you serve?',
+        a: 'We clean carpet throughout Glendale, including Downtown, Adams Hill, Rossmoyne, Verdugo Woodlands, Montrose, Sparr Heights, Kenneth Village, Glenoaks Canyon, and Chevy Chase Canyon. If you’re not sure whether we cover your street, just send us your address.',
+      },
+      {
+        q: 'Can you come the same day in Glendale?',
+        a: 'Often, yes. Glendale is only a short drive from our base in North Hollywood, so same-day carpet cleaning is usually possible when you reach us early in the day. Later requests are typically scheduled for the next day, depending on that day’s bookings.',
+      },
+      {
+        q: 'How much does carpet cleaning cost for a Glendale apartment?',
+        a: 'A one-bedroom Glendale apartment with a bedroom and living room costs $120, since our minimum covers up to three rooms. A two-bedroom unit with a living room is also $120. Adding a hallway is $30 to $40, and every total is confirmed before we start.',
+      },
+      {
+        q: 'Can you clean carpet that’s laid over original hardwood floors?',
+        a: 'Yes. Many older Glendale homes have carpet installed over original hardwood. We control the moisture and extract thoroughly, so water stays in the carpet and doesn’t soak through to the wood below. Most carpet over hardwood dries within the normal 6 to 12 hours.',
+      },
+      {
+        q: 'Do you clean carpet in Downtown Glendale high-rise apartments?',
+        a: 'Yes. Our portable equipment fits in standard elevators, so high-rise units are easy to reach. Many Downtown Glendale buildings require service bookings, elevator reservations, or loading dock access, so check with building management and share the details when you book.',
+      },
+      {
+        q: 'Can you work within my Glendale building’s quiet hours?',
+        a: 'Yes. Many Glendale apartment buildings limit when contractors can work or make noise. Extraction equipment does make some noise, so tell us your building’s allowed hours when you book and we’ll schedule the cleaning to finish well within them.',
+      },
+      {
+        q: 'Do you clean carpet in Montrose and Sparr Heights foothill homes?',
+        a: 'Yes. Homes near the Verdugo Mountains and the San Rafael Hills deal with more pollen, dust, and debris blowing in from the hillsides, especially in spring and during windy weather. Deep cleaning removes that buildup from the carpet fibers and backing.',
+      },
+      {
+        q: 'Can carpet cleaning remove cooking odors in open-plan apartments?',
+        a: 'It helps a lot. In open-plan Glendale apartments, carpet near the kitchen absorbs grease and cooking smells over time. Hot water extraction rinses out much of that residue. Odors that also live in curtains and sofas may need those cleaned at the same visit.',
+      },
+      {
+        q: 'Who pays for carpet cleaning when a Glendale tenant moves out?',
+        a: 'It depends on the lease. California law lets landlords charge for cleaning a unit back to its move-in condition, but not for normal wear and tear. Either the tenant or landlord can book us, as long as the person paying approves the price before we begin.',
+      },
+      {
+        q: 'How do you protect walls and stairwells in multi-story buildings?',
+        a: 'We route hoses and cords carefully along hallways and stairwells, use corner guards where hoses turn so walls and door frames aren’t scuffed, and keep walkways clear for neighbors. Tell us about narrow stairs or tight hallways so we can plan the setup.',
+      },
+    ],
+    ctaTitle: 'Book Carpet Cleaning in Glendale Today',
+    ctaIntro:
+      'Tell us your neighborhood or building and how many rooms need cleaning, and we’ll confirm your exact price before any work begins. You can also reach us directly through',
+    ctaLinkText: 'IQORA’s phone, WhatsApp, and email contact options',
+    ctaLinkHref: '/contact-us/',
+    ctaOutro: '.',
+    ctaButton: 'Get My Free Quote',
+    ctaTrustBadges: [
+      'Same-day appointments',
+      'No travel fees',
+      '7-day re-treat guarantee',
+    ],
+  },
+  pasadena: {
+    title: 'Carpet Cleaning Services in Pasadena, CA | IQORA Cleaning',
+    description:
+      'Carpet cleaning in Pasadena from $40 per room, for Craftsman bungalows, Old Pasadena lofts, and family homes. Pet enzyme treatment and same-day appointments',
+    heroBadge: 'Historic homes welcome',
+    breadcrumbServiceLabel: 'Carpet Cleaning',
+    trustStrip: [
+      'Care for historic homes',
+      'Same-day appointments',
+      '6–12 hr typical drying',
+      '7-day re-treat guarantee',
+    ],
+    introBadge: 'Pasadena carpet cleaning',
+    introHeading: 'Carpet Cleaning Services in Pasadena',
+    intro:
+      'Pasadena’s homes tend to mix old and new. In Bungalow Heaven and Madison Heights, many Craftsman homes have original hardwood in the main rooms, area rugs in the living room, and carpet only in the bedrooms and on the stairs. Family homes in Hastings Ranch and Linda Vista are more often carpeted throughout, while lofts in Old Pasadena and apartments near Caltech and Pasadena City College turn over with every lease.',
+    introSecondarySegments: [
+      { text: 'Older homes also come with original baseboards, built-ins, and door frames that need protecting while we work, so we route hoses carefully and use corner guards wherever they turn. The carpet itself gets professional ' },
+      {
+        linkText: 'hot water extraction cleaning',
+        href: 'https://iqoracleaningservices.com/carpet-cleaning-services/',
+      },
+      {
+        textAfter:
+          ', with enzyme treatment for pet urine, at the same $40 per room we charge across all 20 cities, with no travel fees.',
+      },
+    ],
+    ownerNote:
+      'Owner Gurbaj Singh has spent 5 years cleaning carpet in homes like Pasadena’s, from hundred-year-old Craftsman bungalows to newer family homes in the foothills.',
+    priceSummary: '$40 per room',
+    imageAlt: 'Carpet cleaning in a Pasadena Craftsman home by IQORA Cleaning Services',
+    benefitsBadge: 'What you get',
+    benefitsHeading: 'What’s Included in Every Pasadena Carpet Cleaning',
+    benefits: [
+      {
+        title: 'Protection for Historic Woodwork',
+        text: 'Corner guards and careful hose routing protect original baseboards, door frames, and built-in cabinets throughout the cleaning.',
+      },
+      {
+        title: 'Bedroom and Stair Specialists',
+        text: 'In homes where only the bedrooms and stairs are carpeted, every step is cleaned on the tread and riser, at $5 per step.',
+      },
+      {
+        title: 'Rugs Over Hardwood',
+        text: 'Area rugs on hardwood floors can be cleaned in the same visit, dropping to just $60 when added to carpet cleaning.',
+      },
+      {
+        title: 'Pet Urine Enzyme Treatment',
+        text: 'Urine areas get an enzyme treatment for $36 per room that breaks down the uric acid behind recurring odors.',
+      },
+      {
+        title: 'Low-Residue Products',
+        text: 'Eco-friendly products are rinsed out during extraction, so carpet stays soft instead of sticky and doesn’t attract dirt faster.',
+      },
+      {
+        title: '7-Day Re-Treat Guarantee',
+        text: 'If a treated spot reappears within 7 days, we come back and re-treat it free.',
+      },
+    ],
+    processBadge: 'Our process',
+    processHeading: 'How We Clean Carpet in Pasadena Homes',
+    process: [
+      {
+        title: 'Setup and Protection',
+        text: 'We plan a hose route that avoids delicate woodwork, add corner guards where needed, and protect hardwood floors along the path.',
+      },
+      {
+        title: 'Inspection and Pre-Treatment',
+        text: 'We check carpet condition, stairs, stains, and pet areas, then pre-treat them so embedded soil starts breaking down.',
+      },
+      {
+        title: 'Hot Water Extraction',
+        text: 'Our portable equipment rinses the carpet and extracts the dirt, residue, and moisture, including on every stair.',
+      },
+      {
+        title: 'Grooming and Drying',
+        text: 'We groom the pile for even drying and let you know when it’s safe to walk on the stairs and move furniture back.',
+      },
+    ],
+    pricingBadge: 'Transparent pricing',
+    pricingHeading: 'Carpet Cleaning Prices in Pasadena',
+    pricingIntro:
+      'A Craftsman home with two carpeted bedrooms costs $120, our minimum, and adding an 8×10 living room rug at the bundle rate of $60 brings it to $180. A standard 13-step staircase adds $65. For rugs on their own, wool and silk care, and sizes larger than 8×10, our ',
+    pricingLinkText: 'area rug cleaning',
+    pricingLinkHref: 'https://iqoracleaningservices.com/area-rug-cleaning-services/',
+    pricingOutro: ' covers each fiber type and price.',
+    pricingChecklist: [
+      'Price confirmed before work starts',
+      'No hidden fees or travel fees',
+      'Same-day appointments often available',
+    ],
+    pricingRows: CARPET_CLEANING_PAGE.pricingRows,
+    areasBadge: 'Service areas',
+    areasHeading: 'Carpet Cleaning Near Pasadena',
+    areasDescription:
+      'Within Pasadena, we clean homes in Bungalow Heaven, Madison Heights, Old Pasadena, Playhouse Village, Linda Vista, San Rafael, Hastings Ranch, and Lower Arroyo. We also serve 19 nearby cities at the same prices, with no travel fees.',
+    cityOrder: CARPET_CLEANING_PAGE.cityOrder.filter((slug) => slug !== 'pasadena'),
+    faqBadge: 'Common questions',
+    faqHeading: 'Pasadena Carpet Cleaning FAQs',
+    faqs: [
+      {
+        q: 'Which Pasadena neighborhoods do you serve?',
+        a: 'We clean carpet throughout Pasadena, including Bungalow Heaven, Madison Heights, Old Pasadena, Playhouse Village, Linda Vista, San Rafael, Hastings Ranch, and Lower Arroyo. If you’re not sure whether we cover your street, send us your address.',
+      },
+      {
+        q: 'How far ahead should I book carpet cleaning in Pasadena?',
+        a: 'Pasadena is a short drive east of our base, so same-day or next-day appointments are often available. Calling early in the day gives you the best chance of a same-day visit, and the weeks before major holidays fill up faster, so book those a little earlier.',
+      },
+      {
+        q: 'How much does carpet cleaning cost for a Pasadena Craftsman home?',
+        a: 'Many Craftsman homes have hardwood in the main rooms and carpet only in the bedrooms. Two carpeted bedrooms cost $120, which is our minimum, and an 8x10 area rug over the living room hardwood adds just $60 at the bundle rate, for a total of $180.',
+      },
+      {
+        q: 'Can you clean carpet in historic homes without damaging the woodwork?',
+        a: 'Yes. Historic Pasadena homes often have original baseboards, door frames, and built-in cabinets. We route hoses carefully, use corner guards where hoses turn, and keep equipment away from woodwork, so floors, trim, and walls are protected while we work.',
+      },
+      {
+        q: 'Should I clean carpet before hosting Rose Parade or holiday guests?',
+        a: 'It’s one of the most popular times to book. Many Pasadena families host guests over New Year’s and the Rose Parade. Book your cleaning at least a few days before guests arrive, so the carpet is fully dry and there’s time to put furniture back in place.',
+      },
+      {
+        q: 'Do you clean carpet in apartments near Caltech and PCC?',
+        a: 'Yes. Student and faculty rentals near Caltech and Pasadena City College often need carpet cleaned before a lease ends or a new tenant moves in. A one or two-bedroom apartment usually falls within our $120 minimum, which covers up to three rooms.',
+      },
+      {
+        q: 'Should I clean carpet before or after refinishing hardwood floors?',
+        a: 'After. Sanding hardwood creates fine dust that drifts into nearby carpeted rooms and settles into the fibers. Wait until the refinishing is finished and the dust has been cleaned up, then book carpet cleaning so the bedrooms and stairs are cleaned only once.',
+      },
+      {
+        q: 'Can you clean carpet near a fireplace with soot stains?',
+        a: 'Light soot and ash marks on carpet near a fireplace usually lift with careful pre-treatment and extraction. Don’t rub soot, since that spreads it deeper into the fibers. Heavy soot from a chimney problem should be fixed at the source before cleaning.',
+      },
+      {
+        q: 'Do you clean carpet in Old Pasadena lofts and condos?',
+        a: 'Yes. Old Pasadena buildings often have limited street parking, public parking structures, and shared elevators. Let us know about loading zones, guest parking, or elevator reservations when you book, so we can bring our equipment in without delays.',
+      },
+      {
+        q: 'Should I clean carpet before listing my Pasadena home for sale?',
+        a: 'It usually helps. Clean carpet photographs better, smells fresher at open houses, and gives buyers one less thing to question. Schedule the cleaning a few days before listing photos, so the carpet is dry and furniture is back in place for staging.',
+      },
+    ],
+    ctaTitle: 'Book Carpet Cleaning in Pasadena Today',
+    ctaIntro:
+      'Tell us your neighborhood and which rooms and stairs need cleaning, and we’ll confirm your exact price before any work begins. You can also reach us directly through',
+    ctaLinkText: 'IQORA’s phone, WhatsApp, and email contact options',
+    ctaLinkHref: '/contact-us/',
+    ctaOutro: '.',
+    ctaButton: 'Get My Free Quote',
+    ctaTrustBadges: [
+      'Same-day appointments',
+      'No travel fees',
+      '7-day re-treat guarantee',
+    ],
+  },
+  'beverly-hills': {
+    title: 'Beverly Hills Carpet Cleaning Services | IQORA Cleaning',
+    description:
+      'Careful carpet cleaning in Beverly Hills from $40 per room, for wool carpet, large homes, and light-colored carpet. Fiber testing first and same-day visits.',
+    heroBadge: 'Fiber-tested, finish-safe',
+    breadcrumbServiceLabel: 'Carpet Cleaning',
+    trustStrip: [
+      'Fiber tested first',
+      'Wool-safe methods',
+      'Same-day appointments',
+      '7-day re-treat guarantee',
+    ],
+    introBadge: 'Beverly Hills carpet cleaning',
+    introHeading: 'Carpet Cleaning Services in Beverly Hills',
+    intro:
+      'Carpet in Beverly Hills homes is often a different material than in a typical apartment. Larger homes in the Flats and Trousdale Estates commonly have wool or natural-fiber wall-to-wall carpet, cream and ivory colors that show every traffic lane, and silk or hand-knotted rugs layered on top. Media rooms, primary suites, and staircases see plenty of use, and the wrong cleaning method on a wool carpet can leave it shrunken, fuzzy, or yellowed.',
+    introSecondarySegments: [
+      { text: 'That’s why every IQORA cleaning in Beverly Hills starts with a fiber check and a test in a hidden area, before any solution touches the visible carpet. We then use professional ' },
+      {
+        linkText: 'hot water extraction carpet cleaning',
+        href: 'https://iqoracleaningservices.com/carpet-cleaning-services/',
+      },
+      {
+        textAfter:
+          ' with temperature and products matched to the fiber, and protect stone, marble, and wood floors along the way. Pricing stays simple: $40 per room, the same as every city we serve.',
+      },
+    ],
+    ownerNote:
+      'Owner Gurbaj Singh has spent 5 years cleaning carpet in Southern California homes, from apartments south of Wilshire to large estates with wool carpet throughout.',
+    priceSummary: '$40 per room',
+    imageAlt: 'Wool carpet cleaning in a Beverly Hills home by IQORA Cleaning Services',
+    benefitsHeading: 'What’s Included in Every Beverly Hills Carpet Cleaning',
+    benefits: [
+      {
+        title: 'Fiber Identification and Testing',
+        text: 'We identify wool, nylon, or blended fibers and test a hidden area for color bleed before cleaning the visible carpet.',
+      },
+      {
+        title: 'Wool-Safe Cleaning',
+        text: 'Wool and natural fibers get lower heat and pH-balanced products, which protects their texture, color, and shape.',
+      },
+      {
+        title: 'Finish Protection',
+        text: 'Corner guards and padding protect marble, stone, and wood floors, along with walls and door frames, throughout the cleaning.',
+      },
+      {
+        title: 'Light Carpet Care',
+        text: 'Cream and white carpet gets careful pre-treatment and thorough rinsing, so no residue is left behind to attract dirt or yellow over time.',
+      },
+      {
+        title: 'Rug Care in the Same Visit',
+        text: 'Silk and fine rugs layered over carpet are cleaned separately with silk-safe products, using the rug specialists’ approach from our',
+        linkText: 'area rug cleaning service',
+        linkHref: 'https://iqoracleaningservices.com/area-rug-cleaning-services/',
+        linkSuffix: '.',
+      },
+      {
+        title: '7-Day Re-Treat Guarantee',
+        text: 'If a treated spot reappears within 7 days, we come back to re-treat it free.',
+      },
+    ],
+    processHeading: 'How We Clean Carpet in Beverly Hills Homes',
+    process: [
+      {
+        title: 'Walkthrough and Fiber Testing',
+        text: 'We walk the home with you or your house manager, identify the carpet fiber, and test cleaning products in a hidden area.',
+      },
+      {
+        title: 'Protection and Pre-Treatment',
+        text: 'Floors and finishes along the hose route are protected, then traffic lanes, spills, and spots are pre-treated with fiber-safe products.',
+      },
+      {
+        title: 'Fiber-Matched Extraction',
+        text: 'Each room is cleaned with temperature and moisture matched to the fiber, lifting soil without stressing wool or natural carpet.',
+      },
+      {
+        title: 'Grooming and Final Check',
+        text: 'We groom the pile so it dries evenly, check every room with you, and explain drying times for each area of the home.',
+      },
+    ],
+    pricingHeading: 'Carpet Cleaning Prices in Beverly Hills',
+    pricingIntro:
+      'Carpet cleaning is $40 per room in Beverly Hills, the same as every city we serve. A larger home with eight carpeted rooms comes to $320 before hallways and stairs, and apartments south of Wilshire usually fall within the $120 minimum. Every other service is listed on the complete ',
+    pricingLinkText: 'IQORA cleaning price list',
+    pricingLinkHref: 'https://iqoracleaningservices.com/cleaning-services-pricing/',
+    pricingOutro: '.',
+    pricingChecklist: [
+      'Price confirmed before work starts',
+      'No hidden fees or travel fees',
+      'Same-day appointments often available',
+    ],
+    pricingRows: CARPET_CLEANING_PAGE.pricingRows,
+    areasHeading: 'Carpet Cleaning Near Beverly Hills',
+    areasDescription:
+      'Within Beverly Hills, we clean homes in the Flats, Trousdale Estates, the Beverly Hills Post Office area, South of Wilshire, and around Roxbury Park. We also serve 19 nearby cities at the same prices, with no travel fees.',
+    cityOrder: CARPET_CLEANING_PAGE.cityOrder.filter((slug) => slug !== 'beverly-hills'),
+    faqHeading: 'Beverly Hills Carpet Cleaning FAQs',
+    faqs: [
+      {
+        q: 'Which Beverly Hills neighborhoods do you serve?',
+        a: 'We clean carpet throughout Beverly Hills, including the Flats, Trousdale Estates, the Beverly Hills Post Office area, South of Wilshire, and the neighborhoods around Roxbury Park. If you’re not sure whether we cover your street, send us your address.',
+      },
+      {
+        q: 'Do you test carpet before cleaning it?',
+        a: 'Yes. Before cleaning, we identify the fiber and test a hidden area, such as inside a closet, for color bleed and how the fiber reacts. Wool and natural-fiber carpets common in Beverly Hills homes need lower heat and gentler products, and testing confirms that first.',
+      },
+      {
+        q: 'Can you clean a large home with many rooms in one visit?',
+        a: 'Yes. Larger homes are cleaned in a single visit, with an early start for homes with many rooms. Pricing stays simple at $40 per room, so an eight-room home costs $320 before hallways and stairs. We confirm the total and timing with you before we begin.',
+      },
+      {
+        q: 'Can my house manager or housekeeper coordinate the cleaning?',
+        a: 'Yes. Many Beverly Hills homes have a house manager or housekeeper who handles scheduling and access. They can book, let us in, and point out problem areas. We just need the person paying to approve the confirmed price before we start the cleaning.',
+      },
+      {
+        q: 'Can you clean carpet and silk rugs in the same visit?',
+        a: 'Yes. Rugs placed on carpet are moved and cleaned separately, since silk needs low moisture and silk-safe products. Silk and fine rugs are $5.85 per square foot, and standard wool or synthetic rugs drop to $60 when added to carpet cleaning in the same visit.',
+      },
+      {
+        q: 'Can you clean white or cream carpet?',
+        a: 'Yes. Light carpet shows traffic lanes, spills, and pet accidents faster than darker colors, so it gets careful pre-treatment and thorough rinsing to avoid leaving residue that could yellow. Carpet protector is especially worth adding to keep light carpet bright.',
+      },
+      {
+        q: 'Do you clean carpet in home theaters and media rooms?',
+        a: 'Yes. Media rooms often have wall-to-wall carpet that collects popcorn, drink spills, and dust in a room that’s kept dark, so stains go unnoticed for a long time. We pre-treat spills around seating areas and clean the full room, including the aisles and steps.',
+      },
+      {
+        q: 'Can you clean carpet after hosting a party?',
+        a: 'Yes, and sooner is better. Red wine, cocktails, and food spills set into fibers over time, so blot what you can right away without rubbing, and book a cleaning within a day or two. Same-day appointments are often available if you reach us early.',
+      },
+      {
+        q: 'Do you clean carpet in Beverly Hills apartments south of Wilshire?',
+        a: 'Yes. South of Wilshire, many Beverly Hills residents live in apartments and condos, and renters often need carpet cleaned before moving out. A one or two-bedroom unit usually falls within our $120 minimum, which covers up to three rooms.',
+      },
+      {
+        q: 'How do you protect floors and finishes inside the home?',
+        a: 'We plan a hose route that avoids delicate surfaces, use corner guards where hoses turn, and place protective padding under equipment on hard floors. Stone, wood, and marble entryways are kept clear of drips, and we walk the route with you before starting.',
+      },
+    ],
+    ctaTitle: 'Book Carpet Cleaning in Beverly Hills Today',
+    ctaIntro:
+      'Tell us how many rooms need cleaning and what type of carpet you have, and we’ll confirm your exact price before any work begins. You can also reach us directly through',
+    ctaLinkText: 'IQORA’s phone, WhatsApp, and email contact options',
+    ctaLinkHref: '/contact-us/',
+    ctaOutro: '.',
+    ctaButton: 'Get My Free Quote',
+    ctaTrustBadges: [
+      'Fiber tested first',
+      'No travel fees',
+      '7-day re-treat guarantee',
+    ],
+  },
+  'santa-monica': {
+    title: 'Carpet Cleaning Services in Santa Monica | IQORA Cleaning',
+    description:
+      'Carpet cleaning in Santa Monica from $40 per room. Beach sand removal, pet enzyme treatment, and fast drying tips for coastal homes. Same-day appointments.',
+    heroBadge: 'Coastal homes',
+    breadcrumbServiceLabel: 'Carpet Cleaning',
+    trustStrip: [
+      'Sand & salt-air soil removal',
+      'Same-day appointments',
+      'Pet urine enzyme treatment',
+      '7-day re-treat guarantee',
+    ],
+    introBadge: 'Santa Monica carpet cleaning',
+    introHeading: 'Carpet Cleaning Services in Santa Monica',
+    intro:
+      'Living near the beach is hard on carpet in ways most people don’t notice until it shows. Sand comes in on shoes, bikes, strollers, and sandy dogs, then sinks to the front edge of every stair and the carpet near every entryway. Damp marine air keeps carpet slightly humid much of the year, so spills and pet odors linger longer, and many Santa Monica renters live with the same carpet for years in rent-controlled apartments.',
+    introSecondarySegments: [
+      { text: 'IQORA cleans carpet across Santa Monica, from cottages in Ocean Park and condos in Mid-City to larger homes north of Montana. Every cleaning starts with thorough dry vacuuming to pull sand out before anything gets wet, then professional ' },
+      {
+        linkText: 'carpet cleaning with hot water extraction',
+        href: 'https://iqoracleaningservices.com/carpet-cleaning-services/',
+      },
+      {
+        textAfter:
+          ' lifts the salt-air grime and odors left behind. Santa Monica pays the same $40 per room as every city we serve, with no travel fees.',
+      },
+    ],
+    ownerNote:
+      'Owner Gurbaj Singh has spent 5 years cleaning carpet in Southern California homes, including beach-area apartments where the sand never quite stops coming in.',
+    priceSummary: '$40 per room',
+    imageAlt: 'Carpet cleaning in a Santa Monica condo by IQORA Cleaning Services',
+    benefitsHeading: 'What’s Included in Every Santa Monica Carpet Cleaning',
+    benefits: [
+      {
+        title: 'Sand Removal First',
+        text: 'Strong dry vacuuming pulls sand from entryways and stair edges before cleaning, so it isn’t turned into gritty mud inside the fibers.',
+      },
+      {
+        title: 'Salt-Air Grime and Odor Removal',
+        text: 'Hot water extraction rinses out the soil and odors that build up faster in carpet kept slightly damp by coastal air.',
+      },
+      {
+        title: 'Pet Urine Enzyme Treatment',
+        text: 'Urine spots get an enzyme treatment for $36 per room, and beach dogs’ wet-coat odor is rinsed out along with the soil.',
+      },
+      {
+        title: 'Tire and Track Marks',
+        text: 'Rubber and road grime from bikes, strollers, and scooters is pre-treated so it lifts during extraction.',
+      },
+      {
+        title: 'Coastal Drying Guidance',
+        text: 'We explain how to dry carpet on foggy days versus sunny ones, so it dries fully and stays fresh.',
+      },
+      {
+        title: '7-Day Re-Treat Guarantee',
+        text: 'If a treated spot reappears within 7 days, we come back to re-treat it free.',
+      },
+    ],
+    processHeading: 'How We Clean Carpet in Santa Monica Homes',
+    process: [
+      {
+        title: 'Inspection',
+        text: 'We check the carpet, stairs, entryways, and pet areas, looking for sand buildup, tire marks, and spots that need extra attention.',
+      },
+      {
+        title: 'Deep Dry Vacuuming and Pre-Treatment',
+        text: 'Sand and loose grit are vacuumed out with strong suction, then traffic lanes, marks, and pet spots are pre-treated.',
+      },
+      {
+        title: 'Hot Water Extraction',
+        text: 'Each room and stair is rinsed and extracted, removing embedded soil, salt-air residue, and odors down to the backing.',
+      },
+      {
+        title: 'Grooming and Drying Plan',
+        text: 'We groom the pile and recommend fans, AC, or a dehumidifier on foggy days, since open windows can slow drying near the coast.',
+      },
+    ],
+    pricingHeading: 'Carpet Cleaning Prices in Santa Monica',
+    pricingIntro:
+      'A two-bedroom Santa Monica condo with a living room costs $120, our minimum, and adding the hallway brings it to 150–160. Two-story townhomes add $5 per step. Many beach-area homes add carpet protector at $27 per room, which helps sand release more easily, and ',
+    pricingLinkText: 'Scotchgard protection',
+    pricingLinkHref: 'https://iqoracleaningservices.com/scotchgard-protection-services/',
+    pricingOutro: ' can also be applied to sofas and rugs in the same visit.',
+    pricingChecklist: [
+      'Price confirmed before work starts',
+      'No hidden fees or travel fees',
+      'Same-day appointments often available',
+    ],
+    pricingRows: CARPET_CLEANING_PAGE.pricingRows,
+    areasHeading: 'Carpet Cleaning Near Santa Monica',
+    areasDescription:
+      'Within Santa Monica, we clean homes in North of Montana, Wilshire Montana, Mid-City, Ocean Park, Sunset Park, the Pico neighborhood, and Downtown. We also serve 19 nearby cities at the same prices, with no travel fees.',
+    cityOrder: CARPET_CLEANING_PAGE.cityOrder.filter((slug) => slug !== 'santa-monica'),
+    faqHeading: 'Santa Monica Carpet Cleaning FAQs',
+    faqs: [
+      {
+        q: 'Which Santa Monica neighborhoods do you serve?',
+        a: 'We clean carpet throughout Santa Monica, including North of Montana, Wilshire Montana, Mid-City, Ocean Park, Sunset Park, the Pico neighborhood, and Downtown. If you’re not sure whether we cover your street, send us your address.',
+      },
+      {
+        q: 'Why does carpet in my Santa Monica home smell musty?',
+        a: 'Damp marine air keeps coastal carpet slightly humid much of the year, which lets odors from spills, pets, and soil build up. Cleaning removes that residue and the smell with it. If a musty odor keeps returning in one spot, check for a leak or moisture problem.',
+      },
+      {
+        q: 'Can you remove beach sand from carpeted stairs?',
+        a: 'Yes. Sand settles at the front edge of each step and deep in the carpet near entryways. We vacuum thoroughly with strong suction before cleaning, since wet sand turns into gritty mud, then extract each step on the tread and riser to lift what’s left.',
+      },
+      {
+        q: 'Is it worth cleaning carpet in a rent-controlled apartment I’ve lived in for years?',
+        a: 'Usually, yes. Long-term tenants often have carpet that’s many years old, and landlords may not replace it while you live there. A deep cleaning removes years of buildup and makes it feel much fresher, and we’ll tell you honestly if it’s too worn to improve.',
+      },
+      {
+        q: 'How much does carpet cleaning cost for a Santa Monica condo?',
+        a: 'A two-bedroom Santa Monica condo with a living room costs $120, since our minimum covers up to three rooms. Adding the hallway brings it to $150 to $160, and two-story townhomes add $5 per step for stairs. We confirm the exact price before starting.',
+      },
+      {
+        q: 'Can you remove bike and stroller tire marks from carpet?',
+        a: 'Usually, yes. Tire marks from bikes, strollers, and scooters are rubber and road grime pressed into the fibers. Pre-treatment breaks down the grease, and most marks lift during extraction. Marks that have been rolled over for months may lighten without fully fading.',
+      },
+      {
+        q: 'Can you clean carpet in homes with dogs that go to the beach?',
+        a: 'Yes. Dogs coming back from the beach bring in sand, salt water, and that wet-dog smell, which carpet absorbs over time. Cleaning removes the residue and odor, and urine spots get an enzyme treatment that breaks down the source of the smell.',
+      },
+      {
+        q: 'How soon can you get to Santa Monica?',
+        a: 'Santa Monica is on the far west side of our service area, so same-day visits are possible when you reach us early, and next-day appointments are common. Westside traffic can affect arrival times, so we confirm a clear arrival window when you book.',
+      },
+      {
+        q: 'Should I open the windows to dry carpet in Santa Monica?',
+        a: 'On sunny, dry days, yes. On foggy or overcast days, opening windows lets damp ocean air in and slows drying. On those days, keep windows closed and run fans, the AC, or a dehumidifier instead, which can noticeably shorten drying time near the coast.',
+      },
+      {
+        q: 'Is carpet protector worth it in a home near the beach?',
+        a: 'It often is. Protector helps fibers resist spills and makes tracked-in sand and dirt release more easily when you vacuum, so carpet stays cleaner between professional visits. It costs $27 per room and works best applied right after cleaning.',
+      },
+    ],
+    ctaTitle: 'Book Carpet Cleaning in Santa Monica Today',
+    ctaIntro:
+      'Tell us your neighborhood and how many rooms and stairs need cleaning, and we’ll confirm your exact price before any work begins. You can also reach us directly through',
+    ctaLinkText: 'IQORA’s phone, WhatsApp, and email contact options',
+    ctaLinkHref: '/contact-us/',
+    ctaOutro: '.',
+    ctaButton: 'Get My Free Quote',
+    ctaTrustBadges: [
+      'Same-day appointments',
+      'No travel fees',
+      '7-day re-treat guarantee',
+    ],
+  },
+  torrance: {
+    title: 'Torrance Carpet Cleaning Services | IQORA Cleaning Services',
+    description:
+      'Carpet cleaning in Torrance from $40 per room, for South Bay family homes, two-story houses, and condos. Pet urine enzyme treatment and same-day appointments',
+    breadcrumbServiceLabel: 'Carpet Cleaning',
+    introBadge: 'Torrance carpet cleaning',
+    introHeading: 'Carpet Cleaning Services in Torrance',
+    intro:
+      'Torrance is mostly single-family homes, and many of them are two-story houses built from the 1950s through the 1970s, with carpeted bedrooms upstairs, a carpeted staircase, and a family room that sees daily use. Plenty of Torrance households take their shoes off at the door, which keeps out most outdoor dirt. Still, carpet picks up body oils, grass stains from weekend soccer, wet footprints from the pool, and the fine dust that drifts in from busy roads and freeways.',
+    introSecondarySegments: [
+      { text: 'IQORA cleans carpet across Torrance, from Walteria and Southwood to North Torrance and the Hollywood Riviera, using professional ' },
+      {
+        linkText: 'carpet cleaning with hot water extraction',
+        href: 'https://iqoracleaningservices.com/carpet-cleaning-services/',
+      },
+      {
+        textAfter:
+          '. Every staircase is cleaned step by step, and pet urine gets an enzyme treatment that breaks down the odor at its source. Torrance pays the same $40 per room as every city we serve, with no travel fees.',
+      },
+    ],
+    ownerNote:
+      'Owner Gurbaj Singh has spent 5 years cleaning carpet in Southern California family homes, from single-story ranch houses to two-story homes with stairs that take every bit of traffic.',
+    priceSummary: '$40 per room',
+    imageAlt: 'Carpet cleaning on stairs in a two-story Torrance home by IQORA Cleaning Services',
+    benefitsHeading: 'What’s Included in Every Torrance Carpet Cleaning',
+    benefits: [
+      {
+        title: 'Step-by-Step Stair Cleaning',
+        text: 'Every step is cleaned on the tread, riser, and front edge, where wear and soil show first, at $5 per step.',
+      },
+      {
+        title: 'Filtration Line Treatment',
+        text: 'The dark lines along baseboards and under doors get special pre-treatment and edge cleaning, since standard extraction misses them.',
+      },
+      {
+        title: 'Grass and Field Stain Removal',
+        text: 'Grass stains and dried field dirt from cleats and uniforms are vacuumed out dry and pre-treated before extraction.',
+      },
+      {
+        title: 'Patio and Pool Traffic Lanes',
+        text: 'The damp, soiled path from the back door gets extra attention, removing the dirt and musty odor that wet traffic leaves behind.',
+      },
+      {
+        title: 'Pet Urine Enzyme Treatment',
+        text: 'Urine areas get an enzyme treatment for $36 per room that targets the uric acid behind lingering pet odors.',
+      },
+      {
+        title: '7-Day Re-Treat Guarantee',
+        text: 'If a treated spot reappears within 7 days, we come back to re-treat it at no charge.',
+      },
+    ],
+    processHeading: 'How We Clean Carpet in Torrance Homes',
+    process: [
+      {
+        title: 'Full-Home Inspection',
+        text: 'We check every room and staircase, looking for filtration lines, traffic lanes from patio and garage doors, and pet spots.',
+      },
+      {
+        title: 'Dry Vacuuming and Pre-Treatment',
+        text: 'Dry soil is vacuumed out first, then edges, traffic lanes, and stains are pre-treated with products matched to each problem.',
+      },
+      {
+        title: 'Hot Water Extraction',
+        text: 'Each room and stair is rinsed and extracted, lifting embedded soil and residue down to the carpet backing.',
+      },
+      {
+        title: 'Grooming and Drying',
+        text: 'We groom the pile for even drying and recommend keeping stairs clear until dry, since damp stairs can be slippery.',
+      },
+    ],
+    pricingHeading: 'Carpet Cleaning Prices in Torrance',
+    pricingIntro:
+      'A four-bedroom two-story Torrance home with a family room comes to $200, and adding the hallway and a 13-step staircase brings it to 295–305. Single-story homes with three bedrooms and a living room come to $160. Rates for upholstery, rugs, and every other service are on the full ',
+    pricingLinkText: 'IQORA cleaning price list',
+    pricingLinkHref: 'https://iqoracleaningservices.com/cleaning-services-pricing/',
+    pricingOutro: '.',
+    pricingChecklist: [
+      'Price confirmed before work starts',
+      'No hidden fees or travel fees',
+      'Clear arrival window',
+    ],
+    pricingRows: CARPET_CLEANING_PAGE.pricingRows,
+    areasHeading: 'Carpet Cleaning Near Torrance',
+    areasDescription:
+      'Within Torrance, we clean homes in Old Torrance, North Torrance, West Torrance, Walteria, Southwood, Seaside, and the Hollywood Riviera. We also serve 19 nearby cities at the same prices, with no travel fees.',
+    cityOrder: CARPET_CLEANING_PAGE.cityOrder.filter((slug) => slug !== 'torrance'),
+    faqHeading: 'Torrance Carpet Cleaning FAQs',
+    faqs: [
+      {
+        q: 'Which Torrance neighborhoods do you serve?',
+        a: 'We clean carpet throughout Torrance, including Old Torrance, North Torrance, West Torrance, Walteria, Southwood, Seaside, and the Hollywood Riviera. If you’re not sure whether we cover your street, send us your address and we’ll confirm.',
+      },
+      {
+        q: 'Does carpet need cleaning if we don’t wear shoes indoors?',
+        a: 'Yes, though less often. A shoes-off home keeps out most outdoor dirt, but bare feet and socks still leave body oils on the fibers, which slowly attract dust and darken traffic areas. Most shoes-off homes do well with a professional cleaning every 12 to 18 months.',
+      },
+      {
+        q: 'How much does carpet cleaning cost for a two-story Torrance home?',
+        a: 'A four-bedroom two-story home with a family room comes to five rooms at $40 each, or $200. Adding the hallway at $30 to $40 and a 13-step staircase at $65 brings the total to $295 to $305. We confirm the exact price before any work begins.',
+      },
+      {
+        q: 'Can carpet cleaning fix sun-faded carpet near big windows?',
+        a: 'No. Sun fading is color loss caused by UV light breaking down the carpet’s dye, so there’s nothing for cleaning to remove. Cleaning can make the rest of the carpet look brighter, but faded areas stay faded. Blinds or UV window film help protect carpet in the future.',
+      },
+      {
+        q: 'Can you remove grass and field dirt tracked in from kids’ sports?',
+        a: 'Yes. Grass stains and dried field dirt from cleats and uniforms are common in busy family homes. We vacuum out the dry soil first, then pre-treat the grass stains before extraction. A boot tray by the door keeps most of the field dirt off the carpet next time.',
+      },
+      {
+        q: 'What are the dark lines along my baseboards and under doors?',
+        a: 'Those are filtration lines. As air moves under doors and along the edges of a room, the carpet traps fine particles like soot, traffic dust, and cooking smoke. They need special pre-treatment and edge cleaning, and they often lighten, though older lines may not disappear.',
+      },
+      {
+        q: 'How far ahead should I book carpet cleaning in Torrance?',
+        a: 'Torrance is in the South Bay, a longer drive from our Los Angeles base, so we usually schedule visits a day or two ahead to give you a clear arrival window. Same-day appointments are sometimes possible when you reach us early in the morning.',
+      },
+      {
+        q: 'Can wet feet from the pool damage carpet?',
+        a: 'Not right away, but repeated wet traffic from the pool leaves a damp, soiled path from the back door, and the moisture can cause a musty smell over time. Cleaning removes the soil and odor. A towel station and doormat by the patio door help keep the path drier.',
+      },
+      {
+        q: 'Can you remove candle wax from carpet?',
+        a: 'Usually, yes. Let the wax harden fully, then gently scrape off as much as you can. Don’t use an iron at home, since heat can spread colored wax and set the dye. We remove the remaining wax and treat any color it left behind before cleaning the area.',
+      },
+      {
+        q: 'Can you remove nail polish from carpet?',
+        a: 'Sometimes. Nail polish is lacquer with strong dye, so fresh spills have the best chance of lifting. Don’t use acetone or polish remover, which can dissolve synthetic carpet fibers or the backing. Older spills often lighten a lot but may not come out fully.',
+      },
+    ],
+    ctaTitle: 'Book Carpet Cleaning in Torrance Today',
+    ctaIntro:
+      'Tell us how many rooms and stairs need cleaning, and we’ll confirm your exact price and a clear arrival window before any work begins. You can also reach us directly through',
+    ctaLinkText: 'IQORA’s phone, WhatsApp, and email contact options',
+    ctaLinkHref: '/contact-us/',
+    ctaOutro: '.',
+    ctaButton: 'Get My Free Quote',
+    ctaTrustBadges: [
+      'No travel fees',
+      'Price confirmed upfront',
+      '7-day re-treat guarantee',
+    ],
+  },
+  'long-beach': {
+    title: 'Carpet Cleaning Services in Long Beach | IQORA Cleaning',
+    description:
+      'Carpet cleaning in Long Beach from $40 per room, from Belmont Shore to Bixby Knolls. Pet enzyme treatment, no travel fees, and honest results before we start.',
+    heroBadge: 'No travel fees',
+    breadcrumbServiceLabel: 'Carpet Cleaning',
+    trustStrip: [
+      'Same price as LA',
+      'Homes & multi-unit buildings',
+      'Pet urine enzyme treatment',
+      '7-day re-treat guarantee',
+    ],
+    introBadge: 'Long Beach carpet cleaning',
+    introHeading: 'Carpet Cleaning Services in Long Beach',
+    intro:
+      'Long Beach covers a lot of ground, and its carpet problems change by neighborhood. Near Belmont Shore, Naples, and Alamitos Beach, carpet deals with beach tar on shoes, damp sea air, and a steady stream of summer renters. Inland in Bixby Knolls, California Heights, and Los Altos, family homes have carpeted bedrooms and busy family rooms, while homes closer to the port and the 710 freeway collect a fine, dark dust from truck and ship traffic that settles into traffic lanes and along the walls.',
+    introSecondarySegments: [
+      { text: 'IQORA cleans carpet across all of Long Beach with professional ' },
+      {
+        linkText: 'hot water extraction carpet cleaning',
+        href: 'https://iqoracleaningservices.com/carpet-cleaning-services/',
+      },
+      {
+        textAfter:
+          ', matched to what each home is dealing with, from tar and rust stains to pet urine, which gets an enzyme treatment that breaks down the odor at its source. Long Beach is a longer drive from our base, but there are no travel fees, so you pay the same $40 per room as homes in Los Angeles.',
+      },
+    ],
+    ownerNote:
+      'Owner Gurbaj Singh has spent 5 years cleaning carpet across Southern California, including small multi-unit buildings where owners need several units turned over in one trip.',
+    priceSummary: '$40 per room',
+    imageAlt: 'Carpet cleaning in a Long Beach home by IQORA Cleaning Services',
+    benefitsHeading: 'What’s Included in Every Long Beach Carpet Cleaning',
+    benefits: [
+      {
+        title: 'Fine Dust and Soot Removal',
+        text: 'The dark, fine dust from port and freeway traffic is rinsed out of traffic lanes, edges, and the carpet backing, not just the surface.',
+      },
+      {
+        title: 'Tar and Rust Spot Treatment',
+        text: 'Beach tar and rust marks each get their own targeted pre-treatment, since standard cleaners don’t break them down.',
+      },
+      {
+        title: 'Pet Urine Enzyme Treatment',
+        text: 'Urine areas get an enzyme treatment for $36 per room that breaks down the uric acid behind lingering odors.',
+      },
+      {
+        title: 'Multi-Unit Scheduling',
+        text: 'Owners of duplexes, triplexes, and fourplexes can have several units cleaned in one trip, each priced by its rooms.',
+      },
+      {
+        title: 'Honest Assessment',
+        text: 'We tell you before starting what will come out, what will fade, and when a problem like water damage needs a different specialist.',
+      },
+      {
+        title: '7-Day Re-Treat Guarantee',
+        text: 'If a treated spot reappears within 7 days, we come back to re-treat it free.',
+      },
+    ],
+    processHeading: 'How We Clean Carpet in Long Beach Homes',
+    process: [
+      {
+        title: 'Scheduled Arrival and Inspection',
+        text: 'We arrive in a confirmed window, then check each room for soot lines, tar, rust, pet spots, and any signs of past water damage.',
+      },
+      {
+        title: 'Targeted Pre-Treatment',
+        text: 'Tar gets a solvent pre-treatment, rust a dedicated spotter, and pet areas enzyme treatment, before the main cleaning.',
+      },
+      {
+        title: 'Hot Water Extraction',
+        text: 'Our portable equipment rinses each room and extracts the soil, residue, and moisture down to the carpet backing.',
+      },
+      {
+        title: 'Grooming and Drying',
+        text: 'We groom the pile and recommend fans or AC on damp coastal days so the carpet dries evenly and fully.',
+      },
+    ],
+    pricingHeading: 'Carpet Cleaning Prices in Long Beach',
+    pricingIntro:
+      'A three-bedroom Los Altos home with a living room and family room comes to $200, and adding a hallway brings it to 230–240. Apartments near CSULB with up to three rooms cost $120. Area rugs added to the same visit drop to $60, and our ',
+    pricingLinkText: 'area rug cleaning',
+    pricingLinkHref: 'https://iqoracleaningservices.com/area-rug-cleaning-services/',
+    pricingOutro: ' covers larger rugs, wool, and silk.',
+    pricingChecklist: [
+      'Price confirmed before work starts',
+      'No travel fees, same price as LA',
+      'Clear arrival window',
+    ],
+    pricingRows: CARPET_CLEANING_PAGE.pricingRows,
+    areasHeading: 'Carpet Cleaning Near Long Beach',
+    areasDescription:
+      'Within Long Beach, we clean homes in Belmont Shore, Belmont Heights, Naples, Bixby Knolls, California Heights, Los Altos, Alamitos Beach, Downtown, Rose Park, and Wrigley. We also serve 19 nearby cities at the same prices, with no travel fees.',
+    cityOrder: CARPET_CLEANING_PAGE.cityOrder.filter((slug) => slug !== 'long-beach'),
+    faqHeading: 'Long Beach Carpet Cleaning FAQs',
+    faqs: [
+      {
+        q: 'Which Long Beach neighborhoods do you serve?',
+        a: 'We clean carpet throughout Long Beach, including Belmont Shore, Belmont Heights, Naples, Bixby Knolls, California Heights, Los Altos, Alamitos Beach, Downtown, Rose Park, and Wrigley. If you’re not sure whether we cover your street, send us your address.',
+      },
+      {
+        q: 'Do you charge extra to come to Long Beach?',
+        a: 'No. There are no travel fees anywhere in our service area, so Long Beach homes pay the same $40 per room as homes near our Los Angeles base. Because Long Beach is a longer drive for us, we usually schedule visits a day or two ahead with a clear arrival window.',
+      },
+      {
+        q: 'How much does carpet cleaning cost for a Los Altos family home?',
+        a: 'A three-bedroom Los Altos home with a living room and family room comes to five rooms at $40 each, or $200. Adding a hallway at $30 to $40 brings it to $230 to $240. Area rugs added to the same visit are $60 each, and we confirm the total before starting.',
+      },
+      {
+        q: 'Do you clean carpet in student rentals near Cal State Long Beach?',
+        a: 'Yes. Apartments and shared houses near CSULB often need carpet cleaned before a lease ends, especially in late spring and summer. A one or two-bedroom unit usually falls within our $120 minimum, which covers up to three rooms, and roommates can split the cost.',
+      },
+      {
+        q: 'Can you help after a small leak or water spill on carpet?',
+        a: 'For small, clean-water spills like an overflowing sink or a knocked-over aquarium, quick extraction helps the carpet and pad dry before odor sets in. Flooding, sewage, or water sitting for more than a day or two needs a licensed water damage restoration company first.',
+      },
+      {
+        q: 'How often should carpet be cleaned in homes near the port or the 710?',
+        a: 'Homes near the port and busy freeways collect more fine, dark dust from truck and ship traffic, which shows up as gray traffic lanes and dark lines along the walls. Cleaning every 6 to 12 months, plus vacuuming with a HEPA vacuum, keeps it from building up.',
+      },
+      {
+        q: 'Can you remove rust stains from carpet?',
+        a: 'Usually, yes. Rust stains often appear when metal furniture legs are set back on damp carpet, or from metal items left on the floor. Rust needs a specific treatment rather than a standard cleaner. Most fresh rust marks come out well, while older ones may only lighten.',
+      },
+      {
+        q: 'Do you clean carpet in boats or RVs?',
+        a: 'No. We focus on carpet and furniture in homes, so we don’t clean boat cabins or RV interiors, which often need marine or mobile-specific methods. If you have a home in Long Beach as well, we’re happy to clean the carpet, rugs, and furniture there.',
+      },
+      {
+        q: 'Can you clean several units in a Long Beach duplex or fourplex?',
+        a: 'Yes. Many Long Beach owners have duplexes, triplexes, and fourplexes, and we can clean several units in one trip. Each unit is priced by its rooms, and we confirm the total for the whole building before starting, which keeps turnover simple between tenants.',
+      },
+      {
+        q: 'Can you remove beach tar from carpet?',
+        a: 'Usually, yes. Small tar spots can stick to shoes and feet at Southern California beaches and end up on carpet near entryways. Don’t rub tar, since that spreads it. We use a solvent pre-treatment that dissolves tar before cleaning, and most spots lift completely.',
+      },
+    ],
+    ctaTitle: 'Book Carpet Cleaning in Long Beach Today',
+    ctaIntro:
+      'Tell us your neighborhood and how many rooms or units need cleaning, and we’ll confirm your exact price and arrival window before any work begins. You can also reach us directly through',
+    ctaLinkText: 'IQORA’s phone, WhatsApp, and email contact options',
+    ctaLinkHref: '/contact-us/',
+    ctaOutro: '.',
+    ctaButton: 'Get My Free Quote',
+    ctaTrustBadges: [
+      'No travel fees',
+      'Price confirmed upfront',
+      '7-day re-treat guarantee',
+    ],
+  },
 };
 
 export const UPHOLSTERY_CLEANING_PAGE = {
   title: 'Upholstery Cleaning Services in Los Angeles & SoCal | IQORA',
   description: 'Sofa and upholstery cleaning from $29 per seat across Los Angeles, Orange County, and the Inland Empire. Fabric-safe cleaning methods and same-day appointments.',
   heroBadge: 'Fabric-safe deep clean',
+  heroTitle: 'Upholstery Cleaning',
   trustStrip: [
     'Fabric code checked first',
     '2–6 hr typical drying',
@@ -1457,6 +3252,529 @@ export const UPHOLSTERY_CLEANING_PAGE = {
     'No travel fees',
     '7-day re-treat guarantee',
   ],
+};
+
+/** City-specific overrides for upholstery cleaning service pages (non-parent cities). */
+export const UPHOLSTERY_CLEANING_CITY_PAGES = {
+  'santa-ana': {
+    title: 'Santa Ana Upholstery Cleaning Services | IQORA Cleaning',
+    description:
+      'Upholstery cleaning in Santa Ana from $29 per seat, for vintage chairs, family sofas, and patterned fabrics. Pet and perfume odors removed, prices upfront.',
+    heroBadge: 'Historic & family homes',
+    breadcrumbServiceLabel: 'Upholstery Cleaning',
+    heroCtaMode: 'whatsapp-call',
+    trustStrip: [
+      'Color-safe testing',
+      'Odor treatment',
+      'No travel fees',
+      '7-day re-treat guarantee',
+    ],
+    introBadge: 'Santa Ana upholstery cleaning',
+    introHeading: 'Upholstery Cleaning Services in Santa Ana',
+    intro:
+      'Santa Ana’s historic districts are full of furniture worth keeping. Homes in Floral Park, French Park, and Washington Square often hold vintage armchairs and floral-print sofas, sometimes kept under plastic covers for years to protect them. In family homes across Park Santiago and Morrison Park, the sofa lives a different life, with the dog’s favorite spot, a mystery stain or two, and the lingering scent of perfume or cologne in the cushions.',
+    introSecondarySegments: [
+      { text: 'IQORA’s ' },
+      {
+        linkText: 'sofa and upholstery cleaning',
+        href: 'https://iqoracleaningservices.com/upholstery-cleaning-services/',
+      },
+      {
+        textAfter:
+          ' tests every color in printed and patterned fabrics before cleaning, starts with the gentlest treatment on unknown stains, and removes the oils behind pet and fragrance odors. Every price is confirmed before we start, with no travel fees anywhere in Santa Ana.',
+      },
+    ],
+    ownerNote:
+      'Owner Gurbaj Singh has spent 5 years cleaning upholstery in Southern California homes, from vintage furniture in historic Santa Ana houses to everyday family sofas.',
+    priceSummary: '$29 per seat',
+    imageAlt: 'Floral print sofa cleaning in a historic Santa Ana home by IQORA Cleaning Services',
+    benefitsHeading: 'What’s Included in Every Santa Ana Upholstery Cleaning',
+    benefits: [
+      {
+        title: 'Color-by-Color Testing',
+        text: 'Printed and patterned fabrics are tested in a hidden area for each color, so nothing bleeds or fades.',
+      },
+      {
+        title: 'Gentle-First Stain Treatment',
+        text: 'Unknown stains get the mildest treatment first, working up only as needed to protect the fabric.',
+      },
+      {
+        title: 'Pet and Fragrance Odor Removal',
+        text: 'Skin oils from dogs and perfume oils on headrests are broken down and rinsed out of the fibers.',
+      },
+      {
+        title: 'Honest Damage Assessment',
+        text: 'Burns, flood damage, and worn areas are pointed out before we start, so you know what cleaning can and can’t do.',
+      },
+      {
+        title: 'Leather Pieces Too',
+        text: 'If the family room includes a leather recliner or loveseat,',
+        linkText: 'leather couch cleaning',
+        linkHref: 'https://iqoracleaningservices.com/leather-couch-cleaning-services/',
+        linkSuffix: ' cleans and conditions it at $40 per seat during the same visit.',
+      },
+      {
+        title: '7-Day Re-Treat Guarantee',
+        text: 'If a treated spot reappears within 7 days, we come back to re-treat it free.',
+      },
+    ],
+    processHeading: 'How We Clean Upholstery in Santa Ana Homes',
+    process: [
+      {
+        title: 'Inspection and Color Test',
+        text: 'We check the care code, examine stains and damage, and test each color in a hidden area.',
+      },
+      {
+        title: 'Vacuuming and Pre-Treatment',
+        text: 'Dust, pet hair, and crumbs are removed, then stains and odor sources are pre-treated, starting gently.',
+      },
+      {
+        title: 'Low-Moisture Extraction',
+        text: 'Fabrics are cleaned with controlled moisture and light agitation, so printed patterns stay sharp.',
+      },
+      {
+        title: 'Grooming and Follow-Up',
+        text: 'We groom the fabric for even drying and explain what to do if any spot wicks back up as it dries.',
+      },
+    ],
+    pricingHeading: 'Upholstery Cleaning Prices in Santa Ana',
+    pricingIntro:
+      'A three-seat sofa, loveseat, and ottoman come to $266 together, and upholstered dining chairs are $25 each. Every piece is priced from our ',
+    pricingLinkText: 'published upholstery and carpet cleaning price list',
+    pricingLinkHref: 'https://iqoracleaningservices.com/cleaning-services-pricing/',
+    pricingOutro: ', with no travel fees, and your total is confirmed before any cleaning starts.',
+    pricingChecklist: [
+      'Price confirmed before work starts',
+      'No travel fees',
+      'No hourly charges',
+    ],
+    pricingRows: UPHOLSTERY_CLEANING_PAGE.pricingRows,
+    areasHeading: 'Upholstery Cleaning Across Santa Ana and Nearby Cities',
+    hideCityCards: true,
+    hideRelated: true,
+    areasParagraphs: [
+      [
+        {
+          text: 'Within Santa Ana, we clean sofas and chairs in Floral Park, French Park, Washington Square, Wilshire Square, Park Santiago, Morrison Park, Downtown Santa Ana, and South Coast Metro. Historic homes, family houses, and condos all get the same careful approach.',
+        },
+      ],
+      [
+        { text: 'Just north, family sectionals near open kitchens make ' },
+        {
+          linkText: 'upholstery cleaning in Anaheim',
+          href: 'https://iqoracleaningservices.com/upholstery-cleaning-services-in-anaheim/',
+        },
+        { textAfter: ' about cooking odors, sugary spills, and muddy paw prints.' },
+      ],
+      [
+        { text: 'Toward the coast, sand, surf gear, and salty air shape how ' },
+        {
+          linkText: 'upholstery cleaning in Huntington Beach',
+          href: 'https://iqoracleaningservices.com/upholstery-cleaning-services-in-huntington-beach/',
+        },
+        { textAfter: ' is done in homes near the ocean.' },
+      ],
+    ],
+    faqHeading: 'Santa Ana Upholstery Cleaning FAQs',
+    faqs: [
+      {
+        q: 'Which Santa Ana neighborhoods do you serve for upholstery cleaning?',
+        a: 'We clean sofas and upholstery throughout Santa Ana, including Floral Park, French Park, Washington Square, Wilshire Square, Park Santiago, Morrison Park, Downtown Santa Ana, and South Coast Metro. Send us your address if you’re unsure.',
+      },
+      {
+        q: 'How much does it cost to clean a sofa, loveseat, and ottoman?',
+        a: 'A three-seat sofa is $87, a loveseat is $149, and an ottoman is $30, so the set comes to $266. Adding Scotchgard protection is $30 per seat. Your exact total is confirmed with you before any cleaning begins, never by the hour.',
+      },
+      {
+        q: 'Should I keep a plastic cover on my sofa?',
+        a: 'It’s usually not necessary. Plastic covers trap heat and moisture against the fabric and can leave marks over time. A fabric protector applied after cleaning, along with a washable throw on the most-used seat, protects the sofa while you still enjoy it.',
+      },
+      {
+        q: 'Can you clean a sofa with a printed or patterned fabric?',
+        a: 'Yes. Printed patterns sit on the fabric’s surface, and some dyes can bleed or fade if they’re over-wet. We test each color in a hidden area, use low moisture, and avoid heavy scrubbing, so the pattern stays sharp and the colors don’t run.',
+      },
+      {
+        q: 'Can you remove wet dog smell from a sofa?',
+        a: 'Usually, yes. The smell comes from natural skin oils and yeast that dogs leave on fabric, which get stronger when damp. Cleaning removes those oils from the fibers. Washing your dog’s bedding and brushing them often helps keep the sofa fresh.',
+      },
+      {
+        q: 'Can you remove strong perfume or cologne smell from a sofa?',
+        a: 'Usually, yes. Perfume and cologne contain oils that cling to upholstery, especially on headrests and arms. Cleaning rinses most of those oils out of the fibers. Heavy buildup over years may fade gradually over a few days after cleaning.',
+      },
+      {
+        q: 'What if a stain comes back after cleaning?',
+        a: 'Some stains wick back up as the fabric dries, because residue deep in the cushion rises to the surface. If a treated spot reappears within 7 days, we come back and re-treat it free. Let us know with a photo, and we’ll schedule a quick visit.',
+      },
+      {
+        q: 'Can you clean a sofa that was soaked in a flood?',
+        a: 'No. Floodwater can carry sewage and bacteria deep into the cushions and frame, and cleaning the surface won’t make it safe. In most cases, flood-soaked upholstery should be replaced. A water damage restoration company is the right first call.',
+      },
+      {
+        q: 'Can you remove an unknown stain from a sofa?',
+        a: 'Often, yes. We look at the color, texture, and smell of the stain, then start with the gentlest treatment and work up only as needed. Knowing roughly when it happened helps, but unknown stains are a normal part of upholstery cleaning.',
+      },
+      {
+        q: 'Can you remove a burn mark from a sofa?',
+        a: 'No. Burns from cigarettes, candles, or irons melt or scorch the fibers, so it’s damage rather than a stain. Cleaning can remove soot around the mark, but the burn itself needs repair. An upholsterer may be able to patch or replace that panel.',
+      },
+    ],
+    ctaTitle: 'Book Upholstery Cleaning in Santa Ana Today',
+    ctaIntro:
+      'Send us a photo of your sofa or chairs and tell us about any stains or odors, and we’ll confirm your exact price before any work begins.',
+    ctaHideLink: true,
+    ctaActionsMode: 'whatsapp-call',
+    ctaTrustBadges: [
+      'Color-safe testing',
+      'No travel fees',
+      '7-day re-treat guarantee',
+    ],
+  },
+  irvine: {
+    title: 'Irvine Upholstery Cleaning Services | IQORA Cleaning',
+    description:
+      'Upholstery cleaning in Irvine from $29 per seat, for newer sofas, light fabrics, and staged homes. Denim dye, craft paint, and everyday stains handled gently.',
+    heroBadge: 'Newer homes & light fabrics',
+    breadcrumbServiceLabel: 'Upholstery Cleaning',
+    heroCtaMode: 'whatsapp-call',
+    trustStrip: [
+      'Fabric content checked',
+      'No travel fees',
+      'Same-day appointments',
+      '7-day re-treat guarantee',
+    ],
+    introBadge: 'Irvine upholstery cleaning',
+    introHeading: 'Upholstery Cleaning in Irvine',
+    intro:
+      'Most Irvine sofas are fairly new, and their owners want to keep them that way. Homes in Portola Springs, Orchard Hills, and Quail Hill are often furnished with light gray and cream sofas, eco-friendly fabrics, and counter stools along the kitchen island. Within a year or two, the factory stain-resistant finish starts to wear, new jeans leave a blue tint on the seats, and kids’ craft projects find their way onto the cushions.',
+    introSecondarySegments: [
+      { text: 'IQORA’s ' },
+      {
+        linkText: 'sofa and upholstery cleaning',
+        href: 'https://iqoracleaningservices.com/upholstery-cleaning-services/',
+      },
+      {
+        textAfter:
+          ' checks each fabric’s fiber content and care code, treats dye transfer and paint by type, and cleans reversible cushions on both sides so they still match. Irvine homes pay the same prices as Los Angeles, with no travel fees.',
+      },
+    ],
+    ownerNote:
+      'Owner Gurbaj Singh has spent 5 years cleaning upholstery in Southern California homes, including newer Irvine homes where the goal is keeping recent furniture looking new.',
+    priceSummary: '$29 per seat',
+    imageAlt: 'Light gray sofa cleaning in an Irvine home by IQORA Cleaning Services',
+    benefitsHeading: 'What’s Included in Every Irvine Upholstery Cleaning',
+    benefits: [
+      {
+        title: 'Fiber Content Check',
+        text: 'Recycled, organic, and blended fabrics are checked for fiber content and tested before cleaning.',
+      },
+      {
+        title: 'Dye Transfer Treatment',
+        text: 'Blue denim dye on light seat cushions gets a targeted pre-treatment before extraction.',
+      },
+      {
+        title: 'Paint and Craft Stain Removal',
+        text: 'Water-based kids’ paints and craft messes are pre-treated while they’re still most likely to release.',
+      },
+      {
+        title: 'Both Sides of Reversible Cushions',
+        text: 'Reversible cushions are cleaned on both faces so they wear evenly and match when flipped.',
+      },
+      {
+        title: 'Renewed Stain Resistance',
+        text: 'Once the factory finish has worn off,',
+        linkText: 'Scotchgard fabric protection',
+        linkHref: 'https://iqoracleaningservices.com/scotchgard-protection-services/',
+        linkSuffix: ' at $30 per seat restores the spill resistance a newer sofa had when it arrived.',
+      },
+      {
+        title: '7-Day Re-Treat Guarantee',
+        text: 'If a treated spot reappears within 7 days, we come back to re-treat it free.',
+      },
+    ],
+    processHeading: 'How We Clean Upholstery in Irvine Homes',
+    process: [
+      {
+        title: 'Inspection and Spot Test',
+        text: 'We check fiber content and care codes, note any warranty concerns, and test each fabric in a hidden area.',
+      },
+      {
+        title: 'Vacuuming and Pre-Treatment',
+        text: 'Dust and crumbs are removed, then dye transfer, paint, and spills are pre-treated by type.',
+      },
+      {
+        title: 'Controlled Extraction',
+        text: 'Each piece is cleaned with moisture matched to its fabric, then rinsed so light colors stay bright.',
+      },
+      {
+        title: 'Grooming and Final Look',
+        text: 'We groom the fabric for even drying and walk through the results with you before leaving.',
+      },
+    ],
+    pricingHeading: 'Upholstery Cleaning Prices in Irvine',
+    pricingIntro:
+      'A three-seat sofa with four upholstered counter stools comes to $187, a loveseat is $149, and a U-shaped sectional is $200. Each price comes from our ',
+    pricingLinkText: 'published upholstery and carpet cleaning rates',
+    pricingLinkHref: 'https://iqoracleaningservices.com/cleaning-services-pricing/',
+    pricingOutro: ', with no travel fees, and your total is confirmed before any cleaning starts.',
+    pricingChecklist: [
+      'Price confirmed before work starts',
+      'No travel fees',
+      'Same-day appointments often available',
+    ],
+    pricingRows: UPHOLSTERY_CLEANING_PAGE.pricingRows,
+    areasHeading: 'Upholstery Cleaning Across Irvine and Nearby Cities',
+    hideCityCards: true,
+    hideRelated: true,
+    areasParagraphs: [
+      [
+        {
+          text: 'We clean sofas and chairs in villages across Irvine, including Woodbridge, Northwood, Turtle Rock, University Park, Quail Hill, Portola Springs, Westpark, and Orchard Hills. Single-family homes, townhomes, and apartments all get the same careful service.',
+        },
+      ],
+      [
+        { text: 'Just north, vintage armchairs and patterned fabrics in historic homes make ' },
+        {
+          linkText: 'upholstery cleaning in Santa Ana',
+          href: 'https://iqoracleaningservices.com/upholstery-cleaning-services-in-santa-ana/',
+        },
+        { textAfter: ' about color testing and gentle stain treatment.' },
+      ],
+      [
+        { text: 'Toward the coast, surf wax, beach tar, and salty air shape how ' },
+        {
+          linkText: 'upholstery cleaning in Huntington Beach',
+          href: 'https://iqoracleaningservices.com/upholstery-cleaning-services-in-huntington-beach/',
+        },
+        { textAfter: ' is done in homes near the sand.' },
+      ],
+    ],
+    faqHeading: 'Irvine Upholstery Cleaning FAQs',
+    faqs: [
+      {
+        q: 'Which Irvine villages do you serve for upholstery cleaning?',
+        a: 'We clean sofas and upholstery in villages across Irvine, including Woodbridge, Northwood, Turtle Rock, University Park, Quail Hill, Portola Springs, Westpark, and Orchard Hills. Send us your address if you’re not sure we cover your village.',
+      },
+      {
+        q: 'Can you clean a sofa that’s still under warranty?',
+        a: 'Yes. Many furniture warranties and fabric protection plans expect stains to be cleaned properly and may exclude damage from harsh home cleaners. Check your warranty terms first, and keep a note of when the sofa was professionally cleaned.',
+      },
+      {
+        q: 'Does the stain-resistant finish on my new sofa still work?',
+        a: 'It fades over time. Factory stain-resistant finishes wear down with use, vacuuming, and cleaning, usually within a few years. If spills soak in rather than beading up, the finish has likely worn, and fabric protection can be reapplied after cleaning.',
+      },
+      {
+        q: 'How much does it cost to clean a sofa and four counter stools?',
+        a: 'A three-seat sofa is $87, and upholstered counter stools are $25 each, so the set comes to $187. Adding Scotchgard protection is $30 per seat. Your exact total is confirmed with you before any cleaning starts, never by the hour.',
+      },
+      {
+        q: 'Can you clean a sofa made from recycled or eco-friendly fabric?',
+        a: 'Yes. Recycled polyester, organic cotton, and other eco fabrics clean like their standard versions, but blends vary. We check the care code and test a hidden area, then use controlled moisture and products matched to the fiber content.',
+      },
+      {
+        q: 'Can you remove blue dye transfer from jeans on a light sofa?',
+        a: 'Often, yes. New dark denim can rub indigo dye onto light upholstery, leaving a blue tint on seat cushions. Fresh transfer usually lifts with pre-treatment and extraction. Older or heavy transfer may lighten noticeably rather than fully disappear.',
+      },
+      {
+        q: 'Can you clean furniture before staging or selling my home?',
+        a: 'Yes. Clean, bright upholstery makes a big difference in listing photos and showings. Book cleaning a few days before photos so everything is fully dry, and let us know your deadline so we can schedule around your agent’s timeline.',
+      },
+      {
+        q: 'Can you remove kids’ craft paint from a sofa?',
+        a: 'Usually, if it’s water-based. Washable tempera and kids’ craft paints often come out with pre-treatment and extraction, especially while fresh. Acrylic paint that has dried is much harder and may only lighten. Scrape off excess gently and avoid rubbing.',
+      },
+      {
+        q: 'Can you fix bleach spots on a sofa?',
+        a: 'No. Bleach removes the fabric’s color, so the spot is color loss rather than a stain, and cleaning can’t bring the color back. Small spots can sometimes be color-touched by a specialist. Keep bleach-based cleaners away from upholstery to avoid it.',
+      },
+      {
+        q: 'Do you clean both sides of reversible sofa cushions?',
+        a: 'Yes. Reversible cushions are cleaned on both sides so they wear evenly and match when you flip them. Cleaning only one side can leave the two faces looking different, and flipping cushions regularly helps them last longer.',
+      },
+    ],
+    ctaTitle: 'Book Upholstery Cleaning in Irvine Today',
+    ctaIntro:
+      'Send us a photo of your sofa or chairs and tell us about any stains, and we’ll confirm your exact price before any work begins.',
+    ctaHideLink: true,
+    ctaActionsMode: 'whatsapp-call',
+    ctaTrustBadges: [
+      'Same prices as LA',
+      'No travel fees',
+      '7-day re-treat guarantee',
+    ],
+  },
+  riverside: {
+    title: 'Riverside Upholstery Cleaning Services | IQORA Cleaning',
+    description:
+      'Upholstery cleaning in Riverside from $29 per seat, for family sofas, recliners, and older pieces. Citrus, odors, and stains handled safely, even in the heat.',
+    heroBadge: 'Inland Empire homes',
+    breadcrumbServiceLabel: 'Upholstery Cleaning',
+    heroCtaMode: 'whatsapp-call',
+    trustStrip: [
+      'Odor treatment',
+      'Same prices as LA',
+      'No travel fees',
+      '7-day re-treat guarantee',
+    ],
+    introBadge: 'Riverside upholstery cleaning',
+    introHeading: 'Upholstery Cleaning Services in Riverside',
+    intro:
+      'Riverside summers bring out what’s hidden in a sofa. Heat reactivates old odors from sweat, spills, and accidents trapped in the cushions, so a couch that seemed fine in winter can smell stale by July. Older homes in the Wood Streets and around Downtown often hold inherited pieces that smell of mothballs from years in storage, while family sofas in Mission Grove and Canyon Crest pick up citrus juice, avocado, and scuffs from kids’ shoes.',
+    introSecondarySegments: [
+      { text: 'IQORA’s ' },
+      {
+        linkText: 'sofa and upholstery cleaning',
+        href: 'https://iqoracleaningservices.com/upholstery-cleaning-services/',
+      },
+      {
+        textAfter:
+          ' uses enzyme treatment to remove odor sources rather than cover them, pre-treats food stains by type, and handles sensitive situations, like incontinence accidents, discreetly. Riverside homes pay the same prices as Los Angeles, with no travel fees.',
+      },
+    ],
+    ownerNote:
+      'Owner Gurbaj Singh has spent 5 years cleaning upholstery in Southern California homes, from historic Wood Streets houses to family homes in Orangecrest.',
+    priceSummary: '$29 per seat',
+    imageAlt: 'Family sofa and recliner cleaning in a Riverside home by IQORA Cleaning Services',
+    benefitsHeading: 'What’s Included in Every Riverside Upholstery Cleaning',
+    benefits: [
+      {
+        title: 'Odor Source Removal',
+        text: 'Urine, sweat, and body oils that reactivate in the heat are broken down with enzyme treatment.',
+      },
+      {
+        title: 'Food Stain Treatment',
+        text: 'Citrus juice, avocado, and other food stains get pre-treatment matched to their acids, oils, and pigments.',
+      },
+      {
+        title: 'Stored Furniture Freshening',
+        text: 'Mothball and storage odors are rinsed from the fabric, with advice on airing out what’s left.',
+      },
+      {
+        title: 'Discreet Care',
+        text: 'Incontinence and other sensitive accidents are handled privately and professionally, with honest expectations.',
+      },
+      {
+        title: 'Leather Recliners Too',
+        text: 'Dry inland heat is hard on leather, and',
+        linkText: 'leather couch cleaning',
+        linkHref: 'https://iqoracleaningservices.com/leather-couch-cleaning-services/',
+        linkSuffix: ' includes conditioning at $40 per seat to help keep it from cracking.',
+      },
+      {
+        title: '7-Day Re-Treat Guarantee',
+        text: 'If a treated spot reappears within 7 days, we come back to re-treat it free.',
+      },
+    ],
+    processHeading: 'How We Clean Upholstery in Riverside Homes',
+    process: [
+      {
+        title: 'Inspection and Odor Check',
+        text: 'We check care codes, find odor sources, and test the fabric in a hidden area.',
+      },
+      {
+        title: 'Vacuuming and Pre-Treatment',
+        text: 'Dust and debris are removed, then stains and odor sources get enzyme or stain-specific pre-treatment.',
+      },
+      {
+        title: 'Extraction and Rinse',
+        text: 'The fabric is cleaned with controlled moisture and rinsed so no residue is left to attract dirt.',
+      },
+      {
+        title: 'Grooming and Heat-Smart Drying',
+        text: 'We groom the fabric and explain how to dry it with AC or fans, out of direct afternoon sun.',
+      },
+    ],
+    pricingHeading: 'Upholstery Cleaning Prices in Riverside',
+    pricingIntro:
+      'A three-seat sofa, two recliners, and an ottoman come to $277, since recliners are $80 each alongside other furniture. Riverside pays the same ',
+    pricingLinkText: 'upholstery and carpet cleaning rates',
+    pricingLinkHref: 'https://iqoracleaningservices.com/cleaning-services-pricing/',
+    pricingOutro: ' as Los Angeles, with your total confirmed before any cleaning starts.',
+    pricingChecklist: [
+      'Price confirmed before work starts',
+      'No travel fees',
+      'No hourly charges',
+    ],
+    pricingRows: UPHOLSTERY_CLEANING_PAGE.pricingRows,
+    areasHeading: 'Upholstery Cleaning Across Riverside and Nearby Cities',
+    hideCityCards: true,
+    hideRelated: true,
+    areasParagraphs: [
+      [
+        {
+          text: 'We clean sofas and chairs throughout Riverside, including Mission Grove, Orangecrest, Canyon Crest, the Wood Streets, Arlington, La Sierra, Magnolia Center, and Downtown near the Mission Inn. Historic homes, family houses, and apartments all get the same care.',
+        },
+      ],
+      [
+        { text: 'Just northeast, older family couches worth saving and everyday pet messes make ' },
+        {
+          linkText: 'upholstery cleaning in San Bernardino',
+          href: 'https://iqoracleaningservices.com/upholstery-cleaning-services-in-san-bernardino/',
+        },
+        { textAfter: ' about honest advice and thorough odor treatment.' },
+      ],
+      [
+        { text: 'To the west, newer homes in Ontario Ranch and their family sectionals shape ' },
+        {
+          linkText: 'upholstery cleaning in Ontario',
+          href: 'https://iqoracleaningservices.com/upholstery-cleaning-services-in-ontario/',
+        },
+        { textAfter: '.' },
+      ],
+    ],
+    faqHeading: 'Riverside Upholstery Cleaning FAQs',
+    faqs: [
+      {
+        q: 'Which Riverside neighborhoods do you serve for upholstery cleaning?',
+        a: 'We clean sofas and upholstery throughout Riverside, including Mission Grove, Orangecrest, Canyon Crest, the Wood Streets, Arlington, La Sierra, Magnolia Center, and Downtown near the Mission Inn. Send us your address if you’re unsure.',
+      },
+      {
+        q: 'Can you remove orange or citrus juice stains from a sofa?',
+        a: 'Usually, yes. Citrus juice is acidic and sugary, and it can leave a light ring or yellow tint as it dries. Blot fresh spills with cool water. Pre-treatment and extraction usually remove it, while older stains may need a second treatment to fully fade.',
+      },
+      {
+        q: 'How much does it cost to clean a sofa, two recliners, and an ottoman?',
+        a: 'A three-seat sofa is $87, recliners are $80 each when cleaned with other furniture, and an ottoman is $30, so the set comes to $277. Adding Scotchgard is $30 per seat, and your exact total is confirmed before any cleaning begins.',
+      },
+      {
+        q: 'Is it safe to clean upholstery during a heat wave?',
+        a: 'Yes. Hot, dry weather actually helps upholstery dry faster. Keep the AC or fans running so the room doesn’t get stuffy, and keep the sofa out of direct afternoon sun while it dries, since strong sunlight on damp fabric can cause uneven fading.',
+      },
+      {
+        q: 'Can you clean a sofa that has bed bugs?',
+        a: 'No. Cleaning doesn’t reliably kill bed bugs or their eggs, and moving equipment between homes could spread them. If you suspect bed bugs, contact a licensed pest control company first. Once they’ve cleared the home, we’re happy to clean the furniture.',
+      },
+      {
+        q: 'Can you remove avocado or guacamole stains from a sofa?',
+        a: 'Usually, yes. Avocado leaves both oil and green pigment, so we lift any solids and pre-treat for both before extraction. Fresh stains come out well. Avoid rubbing, which pushes the oil deeper, and let us know how long the stain has been there.',
+      },
+      {
+        q: 'Can you clean a sofa after an adult incontinence accident?',
+        a: 'Yes, discreetly. Urine soaks into cushion foam quickly, so blot it and avoid adding water. Enzyme treatment breaks down the urine and its odor before extraction. Repeated accidents in one seat may need deeper treatment, and we’ll be upfront about results.',
+      },
+      {
+        q: 'Can you remove mothball smell from a sofa?',
+        a: 'It helps. Mothball odor comes from chemicals that soak into fabric and cushions, often in furniture that’s been stored. Cleaning removes much of the residue from the fabric, and airing the piece out in a well-ventilated room helps the rest fade.',
+      },
+      {
+        q: 'Why does my sofa smell worse on hot days?',
+        a: 'Heat and humidity reactivate odors from old urine, sweat, and body oils trapped in the cushions, which is why a sofa can smell fine in winter but stale in summer. Cleaning and enzyme treatment remove those residues, so the smell has nothing to return from.',
+      },
+      {
+        q: 'Can you remove shoe scuff marks from a sofa?',
+        a: 'Usually, yes. Scuffs from kids climbing or jumping on the sofa leave dirt and rubber marks, often on the front panel and arms. We pre-treat them before extraction, and most come out fully. Black rubber marks may need a little extra attention.',
+      },
+    ],
+    ctaTitle: 'Book Upholstery Cleaning in Riverside Today',
+    ctaIntro:
+      'Send us a photo of your sofa or recliner and tell us about any stains or odors, and we’ll confirm your exact price before any work begins.',
+    ctaHideLink: true,
+    ctaActionsMode: 'whatsapp-call',
+    ctaTrustBadges: [
+      'Same prices as LA',
+      'No travel fees',
+      '7-day re-treat guarantee',
+    ],
+  },
 };
 
 export const TILE_AND_GROUT_CLEANING_PAGE = {

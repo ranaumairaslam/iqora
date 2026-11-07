@@ -1,35 +1,96 @@
 import React from 'react';
 import { Droplets, Leaf, BadgeDollarSign, MapPin, ArrowRight } from 'lucide-react';
 
-export default function WhyChooseUs({ onOpenQuote }) {
+const LINK_CLASS = 'font-semibold text-primary hover:underline';
+
+function ContentLink({ href, path, onNavigate, children }) {
+  return (
+    <a
+      href={href}
+      onClick={(event) => {
+        event.preventDefault();
+        onNavigate?.(path);
+      }}
+      className={LINK_CLASS}
+    >
+      {children}
+    </a>
+  );
+}
+
+export default function WhyChooseUs({ onOpenQuote, onNavigate }) {
   const fields = [
     {
       id: 1,
       icon: <Droplets className="text-primary" size={28} />,
       title: 'Deep Extraction That Reaches Any Home',
-      desc: 'Our professional hot water extraction equipment is portable, so it comes right up to your door instead of relying on hoses run from a truck on the street. That\'s a real advantage for carpet cleaning in Santa Monica condos and upholstery cleaning in West Hollywood apartments, where upper floors and tight street parking make truck setups hard to use.',
-      link: '#estimate',
+      desc: (
+        <>
+          Our professional hot water extraction equipment is portable, so it comes right up to your door instead of relying on hoses run from a truck on the street. That&apos;s a real advantage for{' '}
+          <ContentLink
+            href="https://iqoracleaningservices.com/carpet-cleaning-services-in-santa-monica/"
+            path="/carpet-cleaning-services-in-santa-monica"
+            onNavigate={onNavigate}
+          >
+            carpet cleaning in Santa Monica
+          </ContentLink>{' '}
+          condos and{' '}
+          <ContentLink
+            href="https://iqoracleaningservices.com/upholstery-cleaning-services-in-west-hollywood/"
+            path="/upholstery-cleaning-services-in-west-hollywood"
+            onNavigate={onNavigate}
+          >
+            upholstery cleaning in West Hollywood
+          </ContentLink>{' '}
+          apartments, where upper floors and tight street parking make truck setups hard to use.
+        </>
+      ),
     },
     {
       id: 2,
       icon: <Leaf className="text-primary" size={28} />,
       title: 'Pet Stain and Odor Treatment',
-      desc: 'We use professional pet enzyme treatments to break down odor-causing urine crystals, rather than just masking the smell. Pet accidents get an enzyme treatment that breaks down urine at its source, while spilled drinks and traffic marks get targeted pre-treatment before the main cleaning. Fresh stains usually come out completely, while older ones often fade far more than people expect, as our before-and-after carpet and upholstery results show.',
-      link: '#estimate',
+      desc: (
+        <>
+          We use professional pet enzyme treatments to break down odor-causing urine crystals, rather than just masking the smell. Pet accidents get an enzyme treatment that breaks down urine at its source, while spilled drinks and traffic marks get targeted pre-treatment before the main cleaning. Fresh stains usually come out completely, while older ones often fade far more than people expect, as our{' '}
+          <ContentLink href="https://iqoracleaningservices.com/portfolio/" path="/portfolio" onNavigate={onNavigate}>
+            before-and-after carpet and upholstery results
+          </ContentLink>{' '}
+          show.
+        </>
+      ),
     },
     {
       id: 3,
       icon: <BadgeDollarSign className="text-primary" size={28} />,
       title: 'Bundle Pricing That Saves You More',
       desc: 'Book three or more rooms and every room is $40. Add a rug for just $60 or a recliner for $80 when you pair them with carpet or couch cleaning.',
-      link: '#estimate',
     },
     {
       id: 4,
       icon: <MapPin className="text-primary" size={28} />,
       title: 'Based in North Hollywood',
-      desc: 'Our home base keeps nearby cities close, so booking carpet cleaning in Burbank or tile and grout cleaning in Glendale rarely means a long wait. Visits to cities farther out are scheduled ahead, so you know when to expect us.',
-      link: '#estimate',
+      desc: (
+        <>
+          Our home base keeps nearby cities close, so booking{' '}
+          <ContentLink
+            href="https://iqoracleaningservices.com/carpet-cleaning-services-in-burbank/"
+            path="/carpet-cleaning-services-in-burbank"
+            onNavigate={onNavigate}
+          >
+            carpet cleaning in Burbank
+          </ContentLink>{' '}
+          or{' '}
+          <ContentLink
+            href="https://iqoracleaningservices.com/tile-and-grout-cleaning-services-in-glendale/"
+            path="/tile-and-grout-cleaning-services-in-glendale"
+            onNavigate={onNavigate}
+          >
+            tile and grout cleaning in Glendale
+          </ContentLink>{' '}
+          rarely means a long wait. Visits to cities farther out are scheduled ahead, so you know when to expect us.
+        </>
+      ),
     },
   ];
 
@@ -42,7 +103,7 @@ export default function WhyChooseUs({ onOpenQuote }) {
             Why Los Angeles Homeowners Choose IQORA
           </h2>
           <p className="text-slate-600 dark:text-slate-300 text-base leading-relaxed">
-            Families from the San Fernando Valley to Orange County want the same things from a cleaning company: work that actually lifts the dirt, a price they can trust, and someone who shows up when they said they would. That's what we've built IQORA around.
+            Families from the San Fernando Valley to Orange County want the same things from a cleaning company: work that actually lifts the dirt, a price they can trust, and someone who shows up when they said they would. That&apos;s what we&apos;ve built IQORA around.
           </p>
         </div>
 
