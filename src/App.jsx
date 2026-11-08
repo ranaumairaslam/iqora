@@ -312,7 +312,7 @@ if (currentPage === '/accessibility-statement') {
       const city = getCity('los-angeles');
 
       if (service && city) {
-        return <ServicePage service={service} city={city} {...pageProps} />;
+        return <ServicePage service={service} city={city} useLandingContent {...pageProps} />;
       }
     }
 
