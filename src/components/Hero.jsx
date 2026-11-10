@@ -1,5 +1,5 @@
 import React from 'react';
-import { ArrowRight, ChevronRight, Home, MessageCircle, Phone, Sparkles } from 'lucide-react';
+import { ArrowRight, ChevronRight, Home, Phone, Sparkles } from 'lucide-react';
 import { BRAND } from '../data/siteData';
 import WhatsAppIcon from './shared/WhatsAppIcon';
 
@@ -103,8 +103,9 @@ export default function Hero({
                   target="_blank"
                   rel="noopener noreferrer"
                   className="inline-flex items-center justify-center gap-2.5 px-7 py-3.5 bg-green-600 hover:bg-green-500 text-white font-bold text-sm rounded-xl transition-all duration-300"
+                  aria-label="Get a Quote on WhatsApp"
                 >
-                  <MessageCircle size={18} />
+                  <WhatsAppIcon size={16} />
                   <span>Get a Quote on WhatsApp</span>
                 </a>
               </>

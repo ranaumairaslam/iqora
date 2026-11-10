@@ -21,7 +21,7 @@ export const BRAND = {
   rating: '4.9',
   reviewCount: '320',
   legalName: 'IQORA Cleaning Services',
-  footerBlurb: 'IQORA is a family-run cleaning company serving North Hollywood and the San Fernando Valley with expert carpet, upholstery, and tile & grout cleaning — eco-friendly products, honest pricing, and a satisfaction guarantee on every job. We speak English, Spanish, Hindi, and Punjabi.',
+  footerBlurb: 'IQORA is a family-run cleaning company serving North Hollywood and the San Fernando Valley with expert carpet, upholstery, and tile & grout cleaning, eco-friendly products, honest pricing, and a satisfaction guarantee on every job. We speak English, Spanish, Hindi, and Punjabi.',
 };
 
 export const STATS = {
@@ -108,12 +108,12 @@ export const CITIES = [
   {
     slug: 'pomona',
     name: 'Pomona',
-    note: 'Pomona’s historic homes and rentals trust IQORA for careful fiber-id testing and pet-safe carpet and upholstery cleaning.',
+    note: 'From Victorian homes in Lincoln Park to student apartments near Cal Poly and family houses in Phillips Ranch, Pomona residents count on IQORA for carpet, upholstery, and tile cleaning.',
   },
   {
     slug: 'anaheim',
     name: 'Anaheim',
-    note: 'Anaheim households — from the Colony to Anaheim Hills — count on us for allergen-friendly carpet cleaning and grout restoration.',
+    note: 'From family homes in Anaheim Hills to the historic Colony District and condos in the Platinum Triangle, Anaheim residents count on IQORA for carpet, upholstery, and tile cleaning at LA prices.',
   },
   {
     slug: 'huntington-beach',
@@ -123,65 +123,2011 @@ export const CITIES = [
   {
     slug: 'long-beach',
     name: 'Long Beach',
-    note: 'From Bixby Knolls apartments to Naples Island homes, Long Beach customers trust our eco-certified carpet, rug, and tile cleaning.',
+    note: 'From California Heights bungalows to Belmont Shore cottages and Alamitos Beach apartments, Long Beach residents count on IQORA for carpet, upholstery, and tile cleaning done in their homes.',
   },
   {
     slug: 'torrance',
     name: 'Torrance',
-    note: 'Torrance families and South Bay offices book our same-week appointments for pet-safe carpet cleaning and gleaming tile floors.',
+    note: 'From ranch homes in Southwood to two-story houses in North Torrance and townhomes near Del Amo, Torrance families count on IQORA for pet-friendly carpet, upholstery, and tile cleaning.',
   },
   {
     slug: 'santa-monica',
     name: 'Santa Monica',
-    note: 'Santa Monica’s beachside apartments and boutiques need discreet, fast-drying cleaning — our low-moisture methods deliver exactly that.',
+    note: 'From Ocean Park cottages to North of Montana family homes and Downtown condos, Santa Monica residents count on IQORA to clear sand, salt, and mildew from carpet, upholstery, and tile.',
   },
   {
     slug: 'los-angeles',
     name: 'Los Angeles',
     isParent: true,
-    note: 'Our home base. From Hollywood apartments to Westside family homes, we clean carpets, upholstery, and tile across the city every week.',
+    note: 'From Silver Lake bungalows to Valley family homes and Koreatown apartments, Los Angeles residents count on IQORA for carpet, upholstery, and tile cleaning done right in their homes.',
   },
   {
     slug: 'pasadena',
     name: 'Pasadena',
-    note: 'From Old Pasadena businesses to Craftsman-era homes, we use heritage-safe methods on every floor and fabric.',
+    note: 'From Craftsman bungalows in Bungalow Heaven to Old Pasadena lofts and foothill homes in Hastings Ranch, Pasadena residents count on IQORA for careful carpet, upholstery, and tile cleaning.',
   },
   {
     slug: 'santa-clarita',
     name: 'Santa Clarita',
-    note: 'Santa Clarita’s family homes and new builds rely on us for whole-home carpet packages and grout sealing, usually within the same week.',
+    note: 'From Valencia family homes to Saugus, Newhall, and Canyon Country, Santa Clarita residents count on IQORA for carpet, upholstery, and tile cleaning at the same prices as Los Angeles.',
   },
   {
     slug: 'thousand-oaks',
     name: 'Thousand Oaks',
-    note: 'Thousand Oaks families refer us again and again for detail-obsessed upholstery care and deep carpet cleaning in the Conejo Valley.',
+    note: 'From North Ranch and Lynn Ranch to Newbury Park and Dos Vientos, Conejo Valley homeowners count on IQORA for carpet, upholstery, and tile cleaning at the same prices as Los Angeles.',
   },
   {
     slug: 'beverly-hills',
     name: 'Beverly Hills',
-    note: 'Beverly Hills estates and designer interiors receive white-glove care — from fine upholstery and delicate rugs to stone-safe tile cleaning.',
+    note: 'From homes in the Flats to Trousdale Estates and apartments south of Wilshire, Beverly Hills residents count on IQORA for discreet, fabric-tested cleaning of carpet, upholstery, stone, and fine rugs.',
   },
   {
     slug: 'west-hollywood',
     name: 'West Hollywood',
-    note: 'WeHo apartments, showrooms, and restaurants book us for discreet, after-hours carpet and upholstery cleaning that never interrupts business.',
+    note: 'From Norma Triangle apartments to Sunset Strip condos and Design District lofts, West Hollywood residents count on IQORA for pet-friendly carpet, upholstery, and tile cleaning.',
   },
   {
     slug: 'culver-city',
     name: 'Culver City',
-    note: 'From downtown lofts to studio offices, Culver City homes and businesses trust our eco-certified, fragrance-free cleaning.',
+    note: 'From family homes in Carlson Park and Sunkist Park to condos near Downtown Culver City, residents count on IQORA for kid-friendly carpet, upholstery, and tile cleaning.',
   },
   {
     slug: 'glendale',
     name: 'Glendale',
-    note: 'Serving Glendale families and businesses — from the Americana corridor to the Verdugo Woodlands — with eco-certified cleaning products.',
+    note: 'From Spanish-style homes in Rossmoyne to Downtown Glendale high-rises and foothill homes in Verdugo Woodlands, Glendale residents count on IQORA for careful carpet, upholstery, and tile cleaning.',
   },
   {
     slug: 'burbank',
     name: 'Burbank',
-    note: 'From Media District studios to Magnolia Park bungalows, Burbank homes and offices trust IQORA for fast-drying, low-moisture cleaning.',
+    note: 'From mid-century ranch homes in Magnolia Park to hillside houses and Media District condos, Burbank residents count on IQORA for carpet, upholstery, and tile cleaning just minutes from our base.',
   },
 ];
+
+export const AREAS_WE_SERVE_PAGE = {
+  title: 'Carpet & Upholstery Cleaning Service Areas in SoCal | IQORA',
+  description:
+    'Find IQORA carpet, upholstery, and tile cleaning in your city. We serve 20 cities across Los Angeles, Orange County, the Inland Empire, and in Thousand Oaks.',
+  heroBadge: 'Service area',
+  heroHeading: 'Carpet & Upholstery Cleaning Service Areas',
+  heroIntro:
+    'IQORA Cleaning Services is based in Los Angeles and serves 20 cities across Los Angeles County, Orange County, the Inland Empire, and Thousand Oaks. Find your city below for carpet, upholstery, and tile and grout cleaning with local details for your area.',
+  citiesBadge: 'Find your city',
+  citiesHeading: 'Our 20 Service Areas Across Southern California',
+  citiesIntro:
+    'Each city below has its own page for carpet, upholstery, and tile and grout cleaning, written around the homes and cleaning needs in that area. Area rugs, mattresses, leather couches, curtains, and Scotchgard protection are available in every city as well, and they can be combined with any of our carpet, upholstery, and specialty cleaning services in a single visit.',
+  regions: [
+    {
+      label: 'Los Angeles County',
+      cities: [
+        {
+          slug: 'los-angeles',
+          name: 'Los Angeles',
+          badge: 'Home base',
+          description:
+            'Los Angeles is our home base, and its homes cover nearly every cleaning challenge in one city: apartments with years-old carpet, 1920s bungalows with original tile, and hillside houses where sofas and rugs take daily wear. Being local also makes Los Angeles the easiest city for us to schedule.',
+        },
+        {
+          slug: 'burbank',
+          name: 'Burbank',
+          description:
+            'Burbank’s neighborhoods, from Magnolia Park to the Rancho, are full of mid-century ranch homes and bungalows, many with wall-to-wall carpet that has outlasted several owners. Deep extraction often revives that older carpet enough to put off replacing it, and Burbank is one of the closest cities to our base.',
+        },
+        {
+          slug: 'glendale',
+          name: 'Glendale',
+          description:
+            'Glendale mixes large apartment complexes with older Spanish-style homes in the hills. Renters here often need carpet cleaned before a move-out inspection, while older homes commonly have original tile and grout in kitchens and bathrooms that responds well to a deep cleaning.',
+        },
+        {
+          slug: 'pasadena',
+          name: 'Pasadena',
+          description:
+            'Pasadena’s Craftsman bungalows and historic homes often pair hardwood floors with area rugs, and older kitchens and baths with original tile. Wool rugs and vintage grout both need a gentler, material-specific approach than standard carpet, which is how we handle them.',
+        },
+        {
+          slug: 'west-hollywood',
+          name: 'West Hollywood',
+          description:
+            'Most West Hollywood residents live in apartments and condos, often on upper floors with limited street parking. Our portable extraction equipment comes right up to your unit, making carpet and sofa cleaning simple in buildings where truck-mounted systems can’t reach.',
+        },
+        {
+          slug: 'beverly-hills',
+          name: 'Beverly Hills',
+          description:
+            'Beverly Hills homes often feature designer upholstery, silk and wool rugs, and fine tile throughout. Those materials leave no room for guesswork, so we check fabric cleaning codes and fiber types before any cleaning solution touches them.',
+        },
+        {
+          slug: 'santa-monica',
+          name: 'Santa Monica',
+          description:
+            'Santa Monica’s coastal apartments and condos deal with sand tracked in from the beach and humid ocean air that can slow drying. Regular deep cleaning pulls abrasive sand out of carpet fibers before it wears them down, and running fans or AC helps rooms dry faster afterward.',
+        },
+        {
+          slug: 'culver-city',
+          name: 'Culver City',
+          description:
+            'Culver City blends 1940s bungalows with newer condos and townhomes around downtown and the Arts District. That mix means everything from older carpet that needs reviving to newer upholstery worth protecting with Scotchgard right after its first professional cleaning.',
+        },
+        {
+          slug: 'torrance',
+          name: 'Torrance',
+          description:
+            'Torrance is a South Bay city of single-family homes, many with carpeted bedrooms, tiled kitchens, and family rooms built around a big sectional. Booking carpet, tile, and upholstery cleaning together in one visit makes the most of our bundle pricing.',
+        },
+        {
+          slug: 'long-beach',
+          name: 'Long Beach',
+          description:
+            'Long Beach homes range from historic Craftsman houses in Bixby Knolls and Belmont Heights to apartments near the shoreline. Sand, sea air, and busy households all take a toll on carpet and upholstery, and older tile often hides years of grime in its grout lines.',
+        },
+        {
+          slug: 'santa-clarita',
+          name: 'Santa Clarita',
+          description:
+            'Santa Clarita’s family neighborhoods in Valencia, Saugus, and Canyon Country are mostly newer tract homes with carpeted bedrooms and busy living rooms. Dry, dusty air from the surrounding hills settles into fibers, so many families benefit from a deep cleaning every 6 to 12 months.',
+        },
+        {
+          slug: 'pomona',
+          name: 'Pomona',
+          description:
+            'Pomona has some of the Pomona Valley’s oldest neighborhoods, including historic homes around Lincoln Park, alongside apartments and family houses across the city. Older carpet and original tile respond well to deep cleaning, and inland dust makes regular cleaning worth scheduling.',
+        },
+      ],
+    },
+    {
+      label: 'Ventura County',
+      cities: [
+        {
+          slug: 'thousand-oaks',
+          name: 'Thousand Oaks',
+          description:
+            'Thousand Oaks, in the Conejo Valley, is known for spacious suburban homes with several carpeted rooms, large area rugs, and family sofas that get daily use. It sits at the western edge of our service area, so visits here are scheduled ahead for a clear arrival window.',
+        },
+      ],
+    },
+    {
+      label: 'Orange County',
+      cities: [
+        {
+          slug: 'anaheim',
+          name: 'Anaheim',
+          description:
+            'Anaheim’s neighborhoods, from the historic Colony district to Anaheim Hills, include everything from 1920s homes to newer hillside houses. Busy households, rental properties, and tiled entryways mean carpet, upholstery, and grout all see heavy wear across the city.',
+        },
+        {
+          slug: 'santa-ana',
+          name: 'Santa Ana',
+          description:
+            'Santa Ana’s historic neighborhoods, like Floral Park and French Park, sit alongside downtown lofts and busy family homes. Older houses often have original tile and well-used carpet, and larger households put extra wear on sofas and sectionals.',
+        },
+        {
+          slug: 'irvine',
+          name: 'Irvine',
+          description:
+            'Irvine’s master-planned villages are full of newer homes and condos, many with tiled kitchens and entryways alongside carpeted bedrooms. Renters make up a large share of residents, and many need a professional carpet cleaning before a move-out inspection.',
+        },
+        {
+          slug: 'huntington-beach',
+          name: 'Huntington Beach',
+          description:
+            'Huntington Beach homes see a steady stream of sand tracked in from the beach, plus salty, humid air near the coast. Tiled entryways and carpeted living areas both collect that grit, and deep cleaning keeps it from grinding down fibers and dulling grout.',
+        },
+      ],
+    },
+    {
+      label: 'Inland Empire',
+      cities: [
+        {
+          slug: 'riverside',
+          name: 'Riverside',
+          description:
+            'Riverside’s larger single-family homes often have several carpeted rooms, and the hot, dry inland climate carries fine dust indoors. Riverside sits farther from our Los Angeles base, so visits are scheduled in advance, and bundling rooms and furniture into one trip saves the most.',
+        },
+        {
+          slug: 'san-bernardino',
+          name: 'San Bernardino',
+          description:
+            'San Bernardino homes deal with dry winds and inland dust that settle deep into carpet, rugs, and upholstery, and hard water can leave a dull film on tile floors. Visits here are scheduled ahead, so booking a few days early gives you the widest choice of times.',
+        },
+        {
+          slug: 'ontario',
+          name: 'Ontario',
+          description:
+            'Ontario is growing fast, with new homes in Ontario Ranch alongside established neighborhoods near downtown. New carpet stays looking new longer when it’s cleaned before dirt builds up, and freshly cleaned sofas are ideal candidates for Scotchgard protection.',
+        },
+      ],
+    },
+  ],
+  coverageHeading: 'Not Sure If We Reach Your Address?',
+  coverageIntro:
+    'If you live near the edge of our service area or just outside one of our 20 cities, give us a call. We’ll check your address and tell you honestly whether we can schedule a visit.',
+  faqs: [
+    {
+      q: 'Which areas does IQORA serve?',
+      a: 'We serve 20 cities across four counties: 12 in Los Angeles County, 4 in Orange County, 3 in the Inland Empire, and Thousand Oaks in Ventura County. Each city has its own page for carpet, upholstery, and tile and grout cleaning with local details.',
+    },
+    {
+      q: 'What if my city isn’t listed?',
+      a: 'Call or message us with your address before booking. Nearby neighborhoods can often be added when the schedule allows, and we’ll tell you honestly if your location is outside the area we can reach reliably, rather than booking a visit we can’t keep.',
+    },
+    {
+      q: 'Are all services available in every city?',
+      a: 'Yes. Carpet, upholstery, and tile and grout cleaning are available in all 20 cities, and so are our specialty services: area rugs, mattresses, leather couches, curtains, and Scotchgard protection. You can combine several of them in a single visit to save.',
+    },
+    {
+      q: 'Do you clean apartments and condos?',
+      a: 'Yes. Our hot water extraction equipment is portable, so it goes right up to your unit instead of relying on hoses run from a truck on the street. That makes upper-floor apartments and condos in cities like West Hollywood and Santa Monica simple to clean.',
+    },
+    {
+      q: 'How does scheduling work for cities farther away?',
+      a: 'Visits to cities farther from our Los Angeles base, like Riverside, San Bernardino, and Huntington Beach, are scheduled in advance so you get a clear arrival window. Booking a few days ahead gives you the widest choice of times, especially on weekends.',
+    },
+    {
+      q: 'Does carpet dry differently near the coast than inland?',
+      a: 'Yes, a little. Most carpets dry in about 6 to 12 hours, but coastal humidity in Santa Monica, Long Beach, and Huntington Beach can slow drying, while dry inland air in Riverside and San Bernardino often speeds it up. Fans and AC help anywhere.',
+    },
+    {
+      q: 'Do homes in inland cities need carpet cleaned more often?',
+      a: 'Usually, yes. Dry inland air and wind carry fine dust into carpets and upholstery in cities like Riverside, San Bernardino, Ontario, and Santa Clarita. Homes there, especially with pets or kids, often do best with a professional cleaning every 6 to 12 months.',
+    },
+    {
+      q: 'Does beach sand damage carpet?',
+      a: 'Over time, yes. Sand is sharp and abrasive, and when it’s tracked indoors it settles deep in carpet fibers and wears them down with every step. Regular vacuuming near entryways plus periodic deep cleaning helps carpet in beach cities last much longer.',
+    },
+    {
+      q: 'Does hard water affect tile and grout?',
+      a: 'It can. Much of Southern California has hard water, and the minerals leave a dull film on tile and settle into grout lines when floors are mopped. Tile and grout cleaning lifts that buildup along with everyday grime, restoring a cleaner, brighter look.',
+    },
+    {
+      q: 'Can you clean homes in gated communities?',
+      a: 'Yes. Just let us know about gate codes, parking passes, guest registration, or elevator reservations when you book. Having access details sorted ahead of time keeps the visit on schedule and avoids delays at the gate or in the building lobby for everyone.',
+    },
+  ],
+  ctaTitle: 'Ready for Cleaner Carpets and Furniture?',
+  ctaIntro:
+    'Tell us your city and what needs cleaning, and we’ll confirm your exact price before any work begins, with no hidden fees. You can also reach us directly through IQORA’s phone, WhatsApp, and email contact options.',
+  ctaTrustBadges: ['Upfront, posted prices', 'No hidden fees', '20 cities served'],
+};
+
+export const AREA_CITY_PAGES = {
+  'los-angeles': {
+    title: 'Cleaning Services in Los Angeles, CA | Carpet & Sofa | IQORA',
+    description:
+      'IQORA cleans carpet, sofas, tile, rugs, mattresses, and curtains across Los Angeles and the Valley. Upfront prices, same-day appointments, and no travel fees',
+    heroBadge: 'Local service area',
+    heroHeading: 'Professional Cleaning Services in Los Angeles',
+    heroIntro:
+      'From Silver Lake bungalows to Valley family homes and Koreatown apartments, Los Angeles residents count on IQORA for carpet, upholstery, and tile cleaning done right in their homes.',
+    servicesBadge: 'Available in Los Angeles',
+    servicesHeading: 'Our Cleaning Services in Los Angeles',
+    servicesIntro:
+      'IQORA is a Los Angeles company, and every service below is done in your home with portable equipment, priced up front, and backed by our 7-day re-treat guarantee.',
+    serviceDescriptions: {
+      'carpet-cleaning':
+        'Hot water extraction that lifts traffic lanes and pet odors from apartments and family homes, with carpet cleaning in Los Angeles starting at $40 per room.',
+      'upholstery-cleaning':
+        'Fabric-tested upholstery cleaning in Los Angeles for sofas, sectionals, and dining chairs, from $29 per seat.',
+      'tile-and-grout-cleaning':
+        'From vintage 1920s bathrooms to Saltillo floors, tile and grout cleaning in Los Angeles brings gray grout back to life at $5 per sq ft.',
+      'area-rug-cleaning':
+        'Wool, synthetic, and silk rugs are cleaned in your home, and area rug cleaning starts at $100 for a 5×8.',
+      'mattress-cleaning':
+        'Sweat, dust, and stains come out of the bed you sleep on every night with mattress cleaning, from $89 for a single.',
+      'leather-couch-cleaning':
+        'Leather couch cleaning at $40 per seat cleans and conditions leather so it stays soft in dry LA heat.',
+      'scotchgard-protection':
+        'Fresh carpet and fabric stay cleaner for longer with Scotchgard protection, applied right after cleaning.',
+      'curtain-cleaning':
+        'Drapes are cleaned while they’re still hanging, so nothing comes down, with curtain cleaning from $80 per window.',
+    },
+    whyHeading: 'Why Los Angeles Chooses IQORA',
+    whyCards: [
+      {
+        title: 'Owner-Led Service',
+        text: 'Owner Gurbaj Singh has spent 5 years cleaning Southern California homes, and IQORA has cleaned over 1,000 of them.',
+      },
+      {
+        title: 'Local Experts',
+        text: 'We know LA homes, from fragile 1920s grout to walk-up apartments without elevators and Valley homes in summer heat.',
+      },
+      {
+        title: '7-Day Re-Treat Guarantee',
+        text: 'If a stain returns within 7 days of service, we come back and re-treat the area free of charge.',
+      },
+    ],
+    localHeading: 'Cleaning Homes in Los Angeles',
+    localParagraphs: [
+      [
+        {
+          text: 'Los Angeles homes come in every shape, and each one needs something a little different. Spanish Revival houses in Los Feliz and Hancock Park have original tile and older fabrics that need gentle products, while apartments in Koreatown and Downtown usually call for move-out carpet and bathroom cleaning on a deadline. In the Valley, family homes in Sherman Oaks and Van Nuys deal with summer dust, pets, and well-used sectionals.',
+        },
+      ],
+      [
+        {
+          text: 'Whatever the home, pricing works the same way: carpet is $40 per room with a $120 minimum, sofas are $29 per seat, and tile is $5 per sq ft, all listed on our ',
+        },
+        {
+          linkText: 'cleaning prices for carpet, upholstery, and tile',
+          href: '/cleaning-services-pricing',
+          textAfter: '. You get one confirmed total before work starts, and nothing is charged by the hour.',
+        },
+      ],
+    ],
+    faqHeading: 'Los Angeles Cleaning Services FAQs',
+    faqs: [
+      {
+        q: 'Is IQORA based in Los Angeles?',
+        a: 'Yes. IQORA Cleaning Services is a Los Angeles company based in North Hollywood and run by owner Gurbaj Singh. We come to you, so there’s no shop to visit. Every job is done in your home with portable equipment we carry in by hand.',
+      },
+      {
+        q: 'Do you serve the San Fernando Valley as well as central LA?',
+        a: 'Yes. We clean homes across central Los Angeles, the Westside, the Eastside, and the Valley, including Sherman Oaks, Studio City, Van Nuys, and North Hollywood. Prices are the same everywhere in the city, with no travel fees for any neighborhood.',
+      },
+      {
+        q: 'Which cleaning services can I book in Los Angeles?',
+        a: 'You can book carpet, upholstery, tile and grout, area rug, mattress, leather couch, and curtain cleaning, plus Scotchgard protection for carpet and fabric. Each one is done in your home, and any of them can be combined in a single visit.',
+      },
+      {
+        q: 'Can I book several cleaning services in one visit?',
+        a: 'Yes. Many customers book carpet, sofa, and tile cleaning together. Each service is priced on its own, and we add them up and confirm one total with you before starting. One visit also means less disruption to your day than separate appointments.',
+      },
+      {
+        q: 'How quickly can you come to a home in Los Angeles?',
+        a: 'Same-day appointments are often available, and next-day is usually easy to arrange. We work Monday to Friday, 9 AM to 5 PM. Message us in the morning with what needs cleaning, and we’ll tell you the earliest time we can be there.',
+      },
+      {
+        q: 'Do you charge for travel or parking in Los Angeles?',
+        a: 'We never charge travel fees. In neighborhoods with permit or metered parking, it helps to tell us when booking so we can plan, and a driveway spot or guest pass is always welcome. Parking never changes the price we quote you.',
+      },
+      {
+        q: 'Can you clean a whole apartment before I move out?',
+        a: 'Yes. A typical move-out visit covers carpet in the bedrooms, tile and grout in the kitchen and bathroom, and sometimes a mattress or sofa. Book a few days before your inspection so everything is dry, and we’ll confirm the full price up front.',
+      },
+      {
+        q: 'What languages do you speak?',
+        a: 'We speak English, Spanish, Hindi, and Punjabi, so you can book, ask questions, and walk through the job in the language you’re most comfortable with. Just let us know your preference when you message or call us.',
+      },
+      {
+        q: 'How do I get a price for my home?',
+        a: 'Send photos and a short description on WhatsApp, or call us. For most jobs, we can give you a clear price from the photos. Either way, we confirm your exact total in person before any cleaning starts, so there are no surprises.',
+      },
+      {
+        q: 'Which areas outside Los Angeles do you serve?',
+        a: 'Besides Los Angeles, we serve 19 other cities, including Burbank, Glendale, Pasadena, Santa Monica, and Long Beach, plus Thousand Oaks, Orange County cities like Irvine and Anaheim, and the Inland Empire, including Riverside and Ontario.',
+      },
+    ],
+    servingHeading: 'Proudly Serving Los Angeles',
+    servingSegments: [
+      {
+        text: 'From Echo Park apartments to Westwood condos and Valley family homes, we clean across the whole city. Just over the hills, mid-century homes are covered by our ',
+      },
+      {
+        linkText: 'cleaning services in Burbank',
+        href: '/cleaning-services-in-burbank',
+        textAfter: ', and to the northeast, Spanish-style homes and high-rise condos are covered by our ',
+      },
+      {
+        linkText: 'cleaning services in Glendale',
+        href: '/cleaning-services-in-glendale',
+        textAfter: '.',
+      },
+    ],
+  },
+  burbank: {
+    title: 'Cleaning Services in Burbank, CA | Carpet & Sofa | IQORA',
+    description:
+      'IQORA cleans carpet, sofas, tile, rugs, mattresses, and curtains in Burbank homes, from mid-century ranches to condos. Upfront prices and same-day appointments',
+    heroBadge: 'Local service area',
+    heroHeading: 'Professional Cleaning Services in Burbank',
+    heroIntro:
+      'From mid-century ranch homes in Magnolia Park to hillside houses and Media District condos, Burbank residents count on IQORA for carpet, upholstery, and tile cleaning just minutes from our base.',
+    servicesBadge: 'Available in Burbank',
+    servicesHeading: 'Our Cleaning Services in Burbank',
+    servicesIntro:
+      'IQORA is based next door in North Hollywood, so Burbank homes get quick appointments for every service below, all done in your home and priced before we start.',
+    serviceDescriptions: {
+      'carpet-cleaning':
+        'Bedroom and family room carpet in Burbank’s ranch homes is refreshed with carpet cleaning in Burbank, from $40 per room.',
+      'upholstery-cleaning':
+        'Mid-century sofas and well-used family sectionals are cleaned with upholstery cleaning in Burbank at $29 per seat.',
+      'tile-and-grout-cleaning':
+        'Original 1950s countertops, mosaic showers, and hard water spots are handled by tile and grout cleaning in Burbank.',
+      'area-rug-cleaning':
+        'Rugs over hardwood and tile are cleaned in place, and area rug cleaning is $120 for an 8×10.',
+      'mattress-cleaning':
+        'Hot valley summers mean more sweat in the bed, which mattress cleaning removes from $89 per mattress.',
+      'leather-couch-cleaning':
+        'Dry heat cracks untreated leather, so leather couch cleaning includes conditioning at $40 per seat.',
+      'scotchgard-protection':
+        'Busy family rooms stay cleaner between visits with Scotchgard protection on carpet and fabric.',
+      'curtain-cleaning':
+        'Valley dust settles into drapes, which curtain cleaning removes without taking them down, from $80 per window.',
+    },
+    whyHeading: 'Why Burbank Chooses IQORA',
+    whyCards: [
+      {
+        title: 'Minutes Away',
+        text: 'We’re based in neighboring North Hollywood, so same-day appointments in Burbank are often available.',
+      },
+      {
+        title: 'Local Experts',
+        text: 'We know mid-century tile, hillside access, and how quickly carpet dries in a Burbank summer.',
+      },
+      {
+        title: '7-Day Re-Treat Guarantee',
+        text: 'If a stain returns within 7 days of service, we come back and re-treat the area free of charge.',
+      },
+    ],
+    localHeading: 'Cleaning Homes in Burbank',
+    localParagraphs: [
+      [
+        {
+          text: 'Many Burbank homes were built in the 1940s and 1950s, and they still have the details that come with that age: original tile countertops, small mosaic shower floors, and carpet laid over hardwood. Newer condos in the Media District and Downtown Burbank add light carpet and modern sofas, while homes in the Rancho area deal with dust and tracked-in dirt from horse trails.',
+        },
+      ],
+      [
+        {
+          text: 'Burbank homes pay exactly the same as Los Angeles, with no travel fees, and every price comes from our ',
+        },
+        {
+          linkText: 'published rates for carpet, upholstery, and tile cleaning',
+          href: '/cleaning-services-pricing',
+          textAfter:
+            '. You get one confirmed total before work begins and pay only after you’ve seen the results.',
+        },
+      ],
+    ],
+    faqHeading: 'Burbank Cleaning Services FAQs',
+    faqs: [
+      {
+        q: 'How close is IQORA to Burbank?',
+        a: 'Very close. IQORA is based in neighboring North Hollywood, so Burbank is one of the quickest trips we make. That’s why same-day appointments in Burbank are often available, even when you message us later in the morning.',
+      },
+      {
+        q: 'What cleaning services are available in Burbank?',
+        a: 'In Burbank, we offer carpet, upholstery, tile and grout, area rug, mattress, leather couch, and curtain cleaning, along with Scotchgard protection. All of them are done in your home, and you can book one service or several together.',
+      },
+      {
+        q: 'Which service should I start with if my whole home needs cleaning?',
+        a: 'Start with the surfaces your family uses most, which is usually carpet and the main sofa. If the budget allows, add kitchen and bathroom tile. We can look at everything during one visit and help you choose what makes the biggest difference.',
+      },
+      {
+        q: 'Can you work around my work-from-home schedule?',
+        a: 'Yes. Let us know which rooms you need to stay in and when your calls are, and we’ll plan the order of work around them. Our equipment runs in short stretches, so we can pause the noisiest steps during important meetings.',
+      },
+      {
+        q: 'Are your Burbank prices the same as in Los Angeles?',
+        a: 'Yes. Every city we serve pays the same prices, so a Burbank home pays the same per room, per seat, or per square foot as a home anywhere in Los Angeles. There are no travel fees, and your total is confirmed before we start.',
+      },
+      {
+        q: 'What should I clean before selling a Burbank home?',
+        a: 'Carpet and tile make the biggest difference in listing photos and showings, followed by any sofa or rug that’s being staged. Book a few days before photos so everything is fully dry, and any grout sealing has time to cure.',
+      },
+      {
+        q: 'Do you require a deposit to book?',
+        a: 'No. There’s no deposit to book an appointment. You pay after the cleaning is finished and you’ve seen the results, by cash, card, Zelle, or Venmo. Your total is always confirmed with you before any work begins.',
+      },
+      {
+        q: 'Can you reach homes in the Burbank Hills?',
+        a: 'Yes. Hillside homes with steep driveways or long stairways are no problem, since our portable equipment is carried in by hand. Let us know about any parking limits on narrow hillside streets, so we can plan where to park.',
+      },
+      {
+        q: 'Is there a minimum charge?',
+        a: 'Carpet cleaning has a $120 minimum, which covers up to three rooms. Other services are priced by the piece or the area, such as $29 per sofa seat or $225 per shower. We’ll tell you the exact total before we start working.',
+      },
+      {
+        q: 'How often should a Burbank home get a full deep clean?',
+        a: 'Most homes do well with carpet and upholstery cleaned every 12 to 18 months, and tile and grout every 12 to 24 months. Homes with pets, young kids, or allergies may benefit from cleaning more often, especially carpet.',
+      },
+    ],
+    servingHeading: 'Proudly Serving Burbank',
+    servingSegments: [
+      {
+        text: 'From Magnolia Park to the Burbank Hills, we clean homes across the whole city. Just to the east, Spanish-style houses and marble-floored condos are covered by our ',
+      },
+      {
+        linkText: 'cleaning services in Glendale',
+        href: '/cleaning-services-in-glendale',
+        textAfter: ', and to the south, apartments and Valley homes are covered by our ',
+      },
+      {
+        linkText: 'cleaning services in Los Angeles',
+        href: '/cleaning-services-in-los-angeles',
+        textAfter: '.',
+      },
+    ],
+  },
+  glendale: {
+    title: 'Cleaning Services in Glendale, CA | Carpet & Sofa | IQORA',
+    description:
+      'IQORA cleans carpet, sofas, tile, rugs, mattresses, and curtains in Glendale homes and high-rise condos. Free quotes, upfront prices, and same-day appointments',
+    heroBadge: 'Local service area',
+    heroHeading: 'Professional Cleaning Services in Glendale',
+    heroIntro:
+      'From Spanish-style homes in Rossmoyne to Downtown Glendale high-rises and foothill homes in Verdugo Woodlands, Glendale residents count on IQORA for careful carpet, upholstery, and tile cleaning.',
+    servicesBadge: 'Available in Glendale',
+    servicesHeading: 'Our Cleaning Services in Glendale',
+    servicesIntro:
+      'Whether it’s a single sofa or a whole home before a family gathering, every service below is done in your home or condo, with the price confirmed before we begin.',
+    serviceDescriptions: {
+      'carpet-cleaning':
+        'Bedrooms in family homes and condos are refreshed with carpet cleaning in Glendale, from $40 per room.',
+      'upholstery-cleaning':
+        'Inherited chairs, formal sofas, and family sectionals are spot-tested first with upholstery cleaning in Glendale.',
+      'tile-and-grout-cleaning':
+        'Marble, travertine, and porcelain get pH-neutral care through tile and grout cleaning in Glendale.',
+      'area-rug-cleaning':
+        'Rugs in formal living rooms are cleaned in place, and area rug cleaning is $60 when added to another service.',
+      'mattress-cleaning':
+        'Guest beds get freshened before relatives arrive with mattress cleaning, from $99 for a queen.',
+      'leather-couch-cleaning':
+        'Leather sofas and recliners are cleaned and conditioned through leather couch cleaning, with a loveseat at $80.',
+      'scotchgard-protection':
+        'Light formal sofas stay brighter after cleaning with Scotchgard protection at $30 per seat.',
+      'curtain-cleaning':
+        'Lined and blackout drapes are cleaned while hanging with curtain cleaning, from $135 per window for lined panels.',
+    },
+    whyHeading: 'Why Glendale Chooses IQORA',
+    whyCards: [
+      {
+        title: 'Free, Honest Quotes',
+        text: 'Send photos for a free quote, and we confirm your exact total before any work begins.',
+      },
+      {
+        title: 'Local Experts',
+        text: 'We know Glendale’s marble entries, older Spanish-style tile, and high-rise building rules.',
+      },
+      {
+        title: '7-Day Re-Treat Guarantee',
+        text: 'If a stain returns within 7 days of service, we come back and re-treat the area free of charge.',
+      },
+    ],
+    localHeading: 'Cleaning Homes in Glendale',
+    localParagraphs: [
+      [
+        {
+          text: 'Glendale homes often hold more than one generation of furniture and flooring. Houses in Adams Hill and Rossmoyne pair original tile with marble from later remodels and inherited chairs that need careful testing, while Downtown Glendale condos have light carpet and large-format porcelain. Many families also book a whole-home cleaning before holidays and gatherings, so we often handle carpet, sofas, rugs, and tile in one visit.',
+        },
+      ],
+      [
+        {
+          text: 'A typical whole-home visit with three carpeted rooms, a sofa, and a shower comes to $432, using the same figures listed on our ',
+        },
+        {
+          linkText: 'carpet, upholstery, and tile cleaning prices',
+          href: '/cleaning-services-pricing',
+          textAfter:
+            '. Your total is confirmed before work begins, and you pay only after you’ve seen the results.',
+        },
+      ],
+    ],
+    faqHeading: 'Glendale Cleaning Services FAQs',
+    faqs: [
+      {
+        q: 'What cleaning services do you offer in Glendale?',
+        a: 'In Glendale, we offer carpet, upholstery, tile and grout, area rug, mattress, leather couch, and curtain cleaning, plus Scotchgard protection. Every service is done in your home or condo, and you can combine them in one visit.',
+      },
+      {
+        q: 'Can you get my home ready before a big family gathering?',
+        a: 'Yes. Before holidays or family events, many customers book carpet, sofa, and dining chair cleaning together, plus tile in the kitchen. Book a few days ahead so everything is dry and ready before your guests arrive.',
+      },
+      {
+        q: 'How do you price a whole-home cleaning?',
+        a: 'Each service is priced on its own and added together. For example, three carpeted rooms at $120, a three-seat sofa at $87, and one shower at $225 come to $432. We confirm your full total with you before any cleaning begins.',
+      },
+      {
+        q: 'What does your satisfaction guarantee cover?',
+        a: 'If a spot we treated reappears within 7 days of your cleaning, we come back and re-treat it free. Some stains wick back up as carpet or fabric dries, and the guarantee covers that. Just send us a photo and we’ll schedule a visit.',
+      },
+      {
+        q: 'Can I book cleaning for my parents’ home in Glendale?',
+        a: 'Yes. Many customers book cleaning for parents or relatives. You can send photos, confirm the price, and arrange access by message, and we’ll keep you updated. Payment can be made by you after the job, even if you aren’t there.',
+      },
+      {
+        q: 'How long does a visit with several services take?',
+        a: 'It depends on the size of the home. A few carpeted rooms, a sofa, and a bathroom usually take about three to four hours. We’ll give you a time estimate when you book and let you know if anything will take longer.',
+      },
+      {
+        q: 'Which do you clean first, carpet, furniture, or tile?',
+        a: 'We usually clean upholstery and tile first, then carpet last, so nothing gets tracked across freshly cleaned carpet. On a multi-service visit, we plan the order so you can keep using part of the home while each area dries.',
+      },
+      {
+        q: 'Can you remove pet odors from the whole house?',
+        a: 'In most homes, yes. Pet odors usually live in several places, including the carpet, sofa cushions, rugs, and grout. We use enzyme treatment on each one, which breaks down the source of the smell instead of covering it up.',
+      },
+      {
+        q: 'Can you clean only part of my home?',
+        a: 'Yes. You don’t need to book the whole home. We’re happy to clean a single room of carpet, one sofa, one shower, or a single rug. Carpet has a $120 minimum, and every other service is priced by the piece or the area.',
+      },
+      {
+        q: 'Do you offer free estimates?',
+        a: 'Yes. Quotes are always free. Send photos on WhatsApp for a quick price, or ask for an on-site estimate. Either way, we confirm your exact total in person before any cleaning starts, and you’re never charged for a visit you didn’t book.',
+      },
+    ],
+    servingHeading: 'Proudly Serving Glendale',
+    servingSegments: [
+      {
+        text: 'From Kenneth Village to Sparr Heights, we clean homes and condos across Glendale. Just east, Craftsman homes and antique furniture are covered by our ',
+      },
+      {
+        linkText: 'cleaning services in Pasadena',
+        href: '/cleaning-services-in-pasadena',
+        textAfter: ', and just west, mid-century ranch homes are covered by our ',
+      },
+      {
+        linkText: 'cleaning services in Burbank',
+        href: '/cleaning-services-in-burbank',
+        textAfter: '.',
+      },
+    ],
+  },
+  pasadena: {
+    title: 'Cleaning Services in Pasadena, CA | Carpet & Sofa | IQORA',
+    description:
+      'IQORA cleans carpet, sofas, tile, rugs, mattresses, and curtains in Pasadena’s historic homes and condos. Careful methods, upfront prices, same-day visits.',
+    heroBadge: 'Local service area',
+    heroHeading: 'Professional Cleaning Services in Pasadena',
+    heroIntro:
+      'From Craftsman bungalows in Bungalow Heaven to Old Pasadena lofts and foothill homes in Hastings Ranch, Pasadena residents count on IQORA for careful carpet, upholstery, and tile cleaning.',
+    servicesBadge: 'Available in Pasadena',
+    servicesHeading: 'Our Cleaning Services in Pasadena',
+    servicesIntro:
+      'Pasadena homes often hold original tile, antique furniture, and wool rugs, so every service below starts with testing and is done in your home with the price confirmed first.',
+    serviceDescriptions: {
+      'carpet-cleaning':
+        'Bedrooms and stairs in older homes are refreshed with carpet cleaning in Pasadena, keeping moisture off original woodwork.',
+      'upholstery-cleaning':
+        'Mission chairs, antique pieces, and family sofas get gentle, low-moisture upholstery cleaning in Pasadena.',
+      'tile-and-grout-cleaning':
+        'Batchelder fireplaces and hex-tile bathrooms are handled carefully through tile and grout cleaning in Pasadena.',
+      'area-rug-cleaning':
+        'Wool rugs over original hardwood are cleaned in place, and area rug cleaning is $60 when added to another service.',
+      'mattress-cleaning':
+        'Guest beds get a fresh start before visitors arrive with mattress cleaning, from $99 for a queen.',
+      'leather-couch-cleaning':
+        'Vintage club chairs and leather sofas are cleaned and conditioned through leather couch cleaning at $40 per seat.',
+      'scotchgard-protection':
+        'Freshly cleaned carpet and fabric resist new spills with Scotchgard protection, applied in the same visit.',
+      'curtain-cleaning':
+        'Heavy drapes in older homes hold dust and musty odors, which curtain cleaning removes while they hang.',
+    },
+    whyHeading: 'Why Pasadena Chooses IQORA',
+    whyCards: [
+      {
+        title: 'Test Before We Clean',
+        text: 'Antique fabrics, art tile, and wool are tested in a hidden spot before any product is used.',
+      },
+      {
+        title: 'Local Experts',
+        text: 'We know Pasadena’s Craftsman homes, original wood finishes, and the fragile grout that comes with them.',
+      },
+      {
+        title: '7-Day Re-Treat Guarantee',
+        text: 'If a stain returns within 7 days of service, we come back and re-treat the area free of charge.',
+      },
+    ],
+    localHeading: 'Cleaning Homes in Pasadena',
+    localParagraphs: [
+      [
+        {
+          text: 'Pasadena is full of homes where the details matter. Craftsman bungalows in Bungalow Heaven and Madison Heights have original wood trim, Batchelder tile, and furniture as old as the house, while condos in Old Pasadena and family homes in Hastings Ranch need everyday stain and pet odor removal. Some homes near the foothills also want help with lingering smoke odor and fine ash after wildfire seasons.',
+        },
+      ],
+      [
+        {
+          text: 'Prices are the same as everywhere we work: carpet at $40 per room with a $120 minimum, sofas at $29 per seat, and tile at $5 per sq ft, as shown in our ',
+        },
+        {
+          linkText: 'price list for carpet, upholstery, and tile cleaning',
+          href: '/cleaning-services-pricing',
+          textAfter: '. Your total is confirmed before work begins, with no travel fees.',
+        },
+      ],
+    ],
+    faqHeading: 'Pasadena Cleaning Services FAQs',
+    faqs: [
+      {
+        q: 'What cleaning services do you offer in Pasadena?',
+        a: 'In Pasadena, we offer carpet, upholstery, tile and grout, area rug, mattress, leather couch, and curtain cleaning, plus Scotchgard protection. Every service is done in your home, and you can book one or several in the same visit.',
+      },
+      {
+        q: 'Do you have experience cleaning historic Pasadena homes?',
+        a: 'Yes. Many of the homes we clean in Pasadena are Craftsman and older houses with original tile, wood trim, and antique furniture. We test before cleaning, keep moisture away from wood finishes, and point out anything fragile before we begin.',
+      },
+      {
+        q: 'Can you help with smoke odor after a nearby wildfire?',
+        a: 'Often, yes. Light smoke odor and fine ash in carpet, sofas, rugs, and curtains usually improve a lot with deep cleaning. Heavy smoke damage that has reached walls, ducts, or insulation needs a fire restoration company first, and we’ll tell you honestly.',
+      },
+      {
+        q: 'Should I book cleaning before or after a renovation?',
+        a: 'After. Sanding, drywall, and painting create fine dust that settles into carpet, upholstery, and grout. Cover furniture and floors during the work, then book cleaning once the dust has settled, so everything is cleaned only once.',
+      },
+      {
+        q: 'Can I book a cleaning as a gift?',
+        a: 'Yes. A cleaning makes a thoughtful gift for parents, new homeowners, or a friend with a new baby. You can arrange the booking and payment, and we’ll contact the recipient to schedule a time that suits them and confirm what needs cleaning.',
+      },
+      {
+        q: 'How should I prepare my home for a visit with several services?',
+        a: 'Clear small items off the floors, remove blankets and pillows from the sofa, and take toiletries out of the shower. Keep pets in a separate room. We’ll handle the rest and let you know when each area is ready to use again.',
+      },
+      {
+        q: 'Will cleaning remove the musty smell of an older home?',
+        a: 'It usually helps a lot. Older homes often smell musty because dust, body oils, and moisture build up in carpet, drapes, rugs, and upholstery. Cleaning those surfaces removes much of the source. If damp walls or crawl spaces are the cause, those need checking.',
+      },
+      {
+        q: 'What happens if you find damage before cleaning?',
+        a: 'We’ll point it out before we start. Worn carpet, loose seams, faded fabric, or cracked grout are noted with you, so you know what cleaning can and can’t change. If cleaning could make damage worse, we’ll explain the risk and let you decide.',
+      },
+      {
+        q: 'Can I see examples of your work?',
+        a: 'Yes. Our portfolio page shows before-and-after photos from real homes, and our reviews page has feedback from customers across Southern California. You’re also welcome to send us photos of your own home, and we’ll tell you what to expect.',
+      },
+      {
+        q: 'Is winter a good time to clean carpet and upholstery?',
+        a: 'Yes. Winter is a good time to clean, especially before or after holiday guests. Drying can take a little longer on cool, damp days, so running the heater or a fan helps. We use controlled moisture so carpet and fabric still dry the same day.',
+      },
+    ],
+    servingHeading: 'Proudly Serving Pasadena',
+    servingSegments: [
+      {
+        text: 'From Linda Vista to Hastings Ranch, we clean homes across Pasadena. Just west, Spanish-style homes and marble-floored condos are covered by our ',
+      },
+      {
+        linkText: 'cleaning services in Glendale',
+        href: '/cleaning-services-in-glendale',
+        textAfter: ', and further southwest, apartments, bungalows, and Valley homes are covered by our ',
+      },
+      {
+        linkText: 'cleaning services in Los Angeles',
+        href: '/cleaning-services-in-los-angeles',
+        textAfter: '.',
+      },
+    ],
+  },
+  'west-hollywood': {
+    title: 'Cleaning Services in West Hollywood | Carpet & Sofa | IQORA',
+    description:
+      'IQORA cleans carpet, sofas, tile, rugs, mattresses, and curtains in West Hollywood apartments and condos. Pet-friendly, upfront prices, same-day appointments.',
+    heroBadge: 'Local service area',
+    heroHeading: 'Professional Cleaning Services in West Hollywood',
+    heroIntro:
+      'From Norma Triangle apartments to Sunset Strip condos and Design District lofts, West Hollywood residents count on IQORA for pet-friendly carpet, upholstery, and tile cleaning.',
+    servicesBadge: 'Available in West Hollywood',
+    servicesHeading: 'Our Cleaning Services in West Hollywood',
+    servicesIntro:
+      'Most West Hollywood homes are apartments and condos, so every service below is carried in by hand, works in tight spaces, and can be done while you’re home or away.',
+    serviceDescriptions: {
+      'carpet-cleaning':
+        'Pet stains and move-out carpet are handled with carpet cleaning in West Hollywood, from the $120 minimum for up to three rooms.',
+      'upholstery-cleaning':
+        'Designer sofas and the couch your dog has claimed are both cleaned with upholstery cleaning in West Hollywood.',
+      'tile-and-grout-cleaning':
+        'Subway tile showers and apartment bathrooms come clean with tile and grout cleaning in West Hollywood.',
+      'area-rug-cleaning':
+        'Rugs over apartment hardwood are cleaned on a protective barrier, and area rug cleaning is $100 for a 5×8.',
+      'mattress-cleaning':
+        'Pets sleeping on the bed leave dander and odors that mattress cleaning removes, from $99 for a queen.',
+      'leather-couch-cleaning':
+        'Leather sofas are cleaned and conditioned through leather couch cleaning, with a loveseat at $80.',
+      'scotchgard-protection':
+        'White and cream sofas stay brighter with Scotchgard protection at $30 per seat.',
+      'curtain-cleaning':
+        'Tall loft drapes are cleaned without coming down through curtain cleaning, from $120 per standard window.',
+    },
+    whyHeading: 'Why West Hollywood Chooses IQORA',
+    whyCards: [
+      {
+        title: 'Pet-Friendly Cleaning',
+        text: 'Enzyme treatment breaks down pet urine and odors at the source, in carpet, sofas, and rugs.',
+      },
+      {
+        title: 'Local Experts',
+        text: 'We know walk-up apartments, tight parking, and building rules across West Hollywood.',
+      },
+      {
+        title: '7-Day Re-Treat Guarantee',
+        text: 'If a stain returns within 7 days of service, we come back and re-treat the area free of charge.',
+      },
+    ],
+    localHeading: 'Cleaning Homes in West Hollywood',
+    localParagraphs: [
+      [
+        {
+          text: 'West Hollywood living usually means a smaller space that works hard. Studios and one-bedrooms in the Norma Triangle and West Hollywood West often hold one sofa, one rug, and a dog who uses both, while condos along the Sunset Strip and lofts in the Design District add designer furniture and tall windows. With so many renters, cleaning often happens right before a move-out inspection or a photo shoot at home.',
+        },
+      ],
+      [
+        {
+          text: 'A typical studio with carpet, a loveseat, and a bathroom comes to $669, using the figures on our ',
+        },
+        {
+          linkText: 'carpet, upholstery, and tile price list',
+          href: '/cleaning-services-pricing',
+          textAfter:
+            '. Walk-ups cost nothing extra, and your total is confirmed before any cleaning begins.',
+        },
+      ],
+    ],
+    faqHeading: 'West Hollywood Cleaning Services FAQs',
+    faqs: [
+      {
+        q: 'What cleaning services do you offer in West Hollywood?',
+        a: 'In West Hollywood, we offer carpet, upholstery, tile and grout, area rug, mattress, leather couch, and curtain cleaning, plus Scotchgard protection. Each service is done in your apartment or home, and they can all be combined in one visit.',
+      },
+      {
+        q: 'How much does it cost to clean a studio apartment?',
+        a: 'A typical studio with one carpeted room at the $120 minimum, a loveseat at $149, a 35 sq ft bathroom floor at $175, and a shower at $225 comes to $669. Your exact price depends on what you choose, and it’s confirmed before we start.',
+      },
+      {
+        q: 'Can you clean my apartment while I’m away?',
+        a: 'Yes. Many customers arrange access through a key, a lockbox, or a building concierge. Send us photos and confirm the price ahead of time, and we’ll send photos of the finished work. You can pay after the job, even if you aren’t home.',
+      },
+      {
+        q: 'Can my dog stay home during the cleaning?',
+        a: 'Yes, as long as they can stay in a separate room or crate while we work. Our equipment and hoses can startle pets, and wet areas need time to dry before paws walk on them. We’ll tell you when each area is ready for your pet again.',
+      },
+      {
+        q: 'How long does it take to clean a studio apartment?',
+        a: 'A studio with carpet, a sofa, and a bathroom usually takes about two to three hours. Carpet and upholstery then need 2 to 6 hours to dry. We’ll give you a time estimate when you book, so you can plan your day around it.',
+      },
+      {
+        q: 'Which services matter most in a small apartment with a dog?',
+        a: 'Usually the sofa and the carpet or rug, since that’s where dogs nap and odors build up. Enzyme treatment handles urine and drool at the source. Scotchgard on the sofa helps future accidents wipe up before they soak in.',
+      },
+      {
+        q: 'Can you clean a rug that sits on hardwood floors?',
+        a: 'Yes. We clean area rugs in your apartment and place protective barriers underneath, so moisture never reaches the hardwood. Rugs are cleaned with controlled moisture and left to dry flat, and we’ll let you know when to put furniture back.',
+      },
+      {
+        q: 'Can you clean tall curtains in a loft?',
+        a: 'Yes. Curtains are cleaned while they’re still hanging, so even tall panels in lofts and high-ceiling apartments don’t need to come down. Let us know the height of your windows when booking, so we bring the right equipment.',
+      },
+      {
+        q: 'Can you clean my home before a photo shoot or filming?',
+        a: 'Yes. Clean carpet, sofas, and tile make a big difference on camera. Book at least a day before the shoot so everything is fully dry, and tell us which rooms will be in frame so we can focus on the areas that matter most.',
+      },
+      {
+        q: 'How should I describe stains so you can quote accurately?',
+        a: 'Tell us what caused the stain if you know, how old it is, and anything you’ve already tried on it. Photos taken in daylight, both close up and from a distance, help most. That lets us price the job accurately and bring the right products.',
+      },
+    ],
+    servingHeading: 'Proudly Serving West Hollywood',
+    servingSegments: [
+      {
+        text: 'From the Rainbow District to West Hollywood North, we clean apartments and homes across the city. Just west, formal living rooms and stone floors are covered by our ',
+      },
+      {
+        linkText: 'cleaning services in Beverly Hills',
+        href: '/cleaning-services-in-beverly-hills',
+        textAfter: ', and to the east, homes and apartments across the city are covered by our ',
+      },
+      {
+        linkText: 'cleaning services in Los Angeles',
+        href: '/cleaning-services-in-los-angeles',
+        textAfter: '.',
+      },
+    ],
+  },
+  'beverly-hills': {
+    title: 'Cleaning Services in Beverly Hills, CA | IQORA Cleaning',
+    description:
+      'IQORA cleans carpet, fine upholstery, stone, silk rugs, mattresses, and drapes in Beverly Hills homes. Discreet, fabric-tested care with prices set upfront.',
+    heroBadge: 'Local service area',
+    heroHeading: 'Professional Cleaning Services in Beverly Hills',
+    heroIntro:
+      'From homes in the Flats to Trousdale Estates and apartments south of Wilshire, Beverly Hills residents count on IQORA for discreet, fabric-tested cleaning of carpet, upholstery, stone, and fine rugs.',
+    servicesBadge: 'Available in Beverly Hills',
+    servicesHeading: 'Our Cleaning Services in Beverly Hills',
+    servicesIntro:
+      'Fine fabrics, natural stone, and silk rugs each need a different approach, so every service below starts with testing and is done in your home with discretion.',
+    serviceTitles: {
+      'tile-and-grout-cleaning': 'Tile & Stone Cleaning',
+    },
+    serviceDescriptions: {
+      'carpet-cleaning':
+        'Wool and natural-fiber carpet gets lower heat and wool-safe products through carpet cleaning in Beverly Hills.',
+      'upholstery-cleaning':
+        'Mohair, linen, and designer pieces are tested fiber by fiber with upholstery cleaning in Beverly Hills.',
+      'tile-and-grout-cleaning':
+        'Marble foyers, limestone baths, and stone showers get pH-neutral care through tile and grout cleaning in Beverly Hills.',
+      'area-rug-cleaning':
+        'Silk rugs at $5.85 per sq ft and fine wool rugs are tested first with area rug cleaning.',
+      'mattress-cleaning':
+        'King and Cal King mattresses are freshened at $119 each with mattress cleaning.',
+      'leather-couch-cleaning':
+        'Designer leather is cleaned and conditioned through leather couch cleaning, kept separate from any fabric on the same piece.',
+      'scotchgard-protection':
+        'Light formal sofas and wool carpet stay cleaner with Scotchgard protection after cleaning.',
+      'curtain-cleaning':
+        'Pleated and delicate drapes are cleaned in place with curtain cleaning, from $155 per window for pleated panels.',
+    },
+    whyHeading: 'Why Beverly Hills Chooses IQORA',
+    whyCards: [
+      {
+        title: 'Discreet Service',
+        text: 'We work only in the rooms you choose and never photograph your home without permission.',
+      },
+      {
+        title: 'Local Experts',
+        text: 'We know marble, mohair, silk, and the care each one needs in Beverly Hills homes.',
+      },
+      {
+        title: '7-Day Re-Treat Guarantee',
+        text: 'If a stain returns within 7 days of service, we come back and re-treat the area free of charge.',
+      },
+    ],
+    localHeading: 'Cleaning Homes in Beverly Hills',
+    localParagraphs: [
+      [
+        {
+          text: 'Homes in Beverly Hills often combine materials that each need their own care. Formal living rooms in the Flats pair mohair and linen sofas with silk rugs and marble floors, while estates in Trousdale and the Post Office area have media rooms, guest houses, and several floors of wool carpet. Many homes are coordinated by a house manager, and larger visits can be spread over more than one day.',
+        },
+      ],
+      [
+        {
+          text: 'Pricing stays simple and is the same as in every city we serve, as shown on our ',
+        },
+        {
+          linkText: 'carpet, upholstery, and tile cleaning rates',
+          href: '/cleaning-services-pricing',
+          textAfter:
+            '. A larger home costs more only because there’s more to clean, and every total is confirmed before work begins.',
+        },
+      ],
+    ],
+    faqHeading: 'Beverly Hills Cleaning Services FAQs',
+    faqs: [
+      {
+        q: 'What cleaning services do you offer in Beverly Hills?',
+        a: 'In Beverly Hills, we offer carpet, upholstery, tile and stone, area rug, mattress, leather couch, and curtain cleaning, plus Scotchgard protection. Every service is done in your home, from a single room to several floors in one visit.',
+      },
+      {
+        q: 'How do you protect our privacy in the home?',
+        a: 'We treat every home with discretion. We only work in the rooms you’ve asked us to clean, and we never photograph your home or share where we’ve worked without your permission. If you need to approve our visit details in advance, just tell us.',
+      },
+      {
+        q: 'Can you clean a large estate over more than one day?',
+        a: 'Yes. For large homes, we can split the work over consecutive days, room by room or floor by floor, so parts of the home stay usable. We’ll plan the schedule with you or your house manager and confirm the full price before starting.',
+      },
+      {
+        q: 'Can you clean silk and antique rugs?',
+        a: 'Yes, with testing first. Silk rugs are cleaned at $5.85 per sq ft, using low moisture and products made for delicate fibers. Antique rugs are checked for loose dyes and weak areas, and if one can’t be cleaned safely in the home, we’ll tell you.',
+      },
+      {
+        q: 'Do you charge more for larger or luxury homes?',
+        a: 'No. Pricing is the same in every home and every city we serve, based on rooms, seats, or square feet. A larger home costs more only because there’s more to clean, and your total is always confirmed before any work begins.',
+      },
+      {
+        q: 'How should I care for fine fabrics and rugs between cleanings?',
+        a: 'Vacuum gently and regularly, rotate rugs and cushions to spread wear, and keep fine fabrics out of strong direct sun. Blot spills right away rather than rubbing, and avoid home spot cleaners on silk, mohair, or wool, which can leave rings.',
+      },
+      {
+        q: 'What if a piece can’t be cleaned safely?',
+        a: 'We’ll tell you before we start. Some fabrics, dyes, or antique pieces can be damaged by any in-home cleaning. In that case, we explain the risk, suggest a specialist if one is better suited, and never clean a piece you haven’t approved.',
+      },
+      {
+        q: 'Can you clean a second home or a rental property I own?',
+        a: 'Yes. We clean second homes, guest houses, and rental properties across all the cities we serve. You can arrange access and approve the price remotely, and we’ll send photos of the finished work if you’re not there.',
+      },
+      {
+        q: 'Do you clean wall tapestries or textile art?',
+        a: 'No. Hanging tapestries, framed textiles, and fabric artwork need a textile conservator, since cleaning them in place can damage fibers and dyes. We’re happy to clean the rugs, furniture, and drapes in the same room instead.',
+      },
+      {
+        q: 'Can you work in gated homes and communities?',
+        a: 'Yes. Share any gate codes, guard check-in details, or parking instructions when you book, and we’ll arrive prepared. If your community requires visitor registration in advance, we can send our arrival time and vehicle details.',
+      },
+    ],
+    servingHeading: 'Proudly Serving Beverly Hills',
+    servingSegments: [
+      {
+        text: 'From Roxbury Park to the hills above Sunset, we clean homes across Beverly Hills. Just east, apartments with pets and designer sofas are covered by our ',
+      },
+      {
+        linkText: 'cleaning services in West Hollywood',
+        href: '/cleaning-services-in-west-hollywood',
+        textAfter: ', and toward the coast, beach condos and family homes are covered by our ',
+      },
+      {
+        linkText: 'cleaning services in Santa Monica',
+        href: '/cleaning-services-in-santa-monica',
+        textAfter: '.',
+      },
+    ],
+  },
+  'santa-monica': {
+    title: 'Cleaning Services in Santa Monica | Carpet & Sofa | IQORA',
+    description:
+      'IQORA cleans carpet, sofas, tile, rugs, mattresses, and curtains in Santa Monica homes and beach condos. Sand and mildew handled, upfront prices, fast visits.',
+    heroBadge: 'Local service area',
+    heroHeading: 'Professional Cleaning Services in Santa Monica',
+    heroIntro:
+      'From Ocean Park cottages to North of Montana family homes and Downtown condos, Santa Monica residents count on IQORA to clear sand, salt, and mildew from carpet, upholstery, and tile.',
+    servicesBadge: 'Available in Santa Monica',
+    servicesHeading: 'Our Cleaning Services in Santa Monica',
+    servicesIntro:
+      'Beach sand, salty air, and coastal humidity shape how Santa Monica homes need cleaning, and every service below is built around them, done in your home with the price confirmed first.',
+    serviceDescriptions: {
+      'carpet-cleaning':
+        'Sand is vacuumed out before washing with carpet cleaning in Santa Monica, so it isn’t ground deeper into the pile.',
+      'upholstery-cleaning':
+        'Linen sofas, salt marks, and musty cushions are handled with upholstery cleaning in Santa Monica.',
+      'tile-and-grout-cleaning':
+        'Mildew-prone shower grout and cement tile come clean with tile and grout cleaning in Santa Monica.',
+      'area-rug-cleaning':
+        'Entry and patio-door rugs hold the most sand, and area rug cleaning lifts it out from $100 for a 5×8.',
+      'mattress-cleaning':
+        'Sand and sunscreen reach the bed too, and mattress cleaning removes them from $89 per mattress.',
+      'leather-couch-cleaning':
+        'Salt air dries leather over time, so leather couch cleaning includes conditioning at $40 per seat.',
+      'scotchgard-protection':
+        'Freshly cleaned carpet resists sand and spills better with Scotchgard protection at $27 per room.',
+      'curtain-cleaning':
+        'Damp ocean air leaves drapes smelling stale, which curtain cleaning fixes without taking them down.',
+    },
+    whyHeading: 'Why Santa Monica Chooses IQORA',
+    whyCards: [
+      {
+        title: 'Built for Coastal Homes',
+        text: 'We remove sand first and use low moisture, so carpet and fabric dry well even on gray days.',
+      },
+      {
+        title: 'Local Experts',
+        text: 'We know Santa Monica condos, elevator rules, and how marine air affects mildew and drying.',
+      },
+      {
+        title: '7-Day Re-Treat Guarantee',
+        text: 'If a stain returns within 7 days of service, we come back and re-treat the area free of charge.',
+      },
+    ],
+    localHeading: 'Cleaning Homes in Santa Monica',
+    localParagraphs: [
+      [
+        {
+          text: 'Being close to the ocean changes how a home gets dirty. Sand travels from beach bags into carpet, sofas, rugs, and even mattresses, and damp marine air keeps condos in Ocean Park and Mid-City humid enough for mildew to grow in shower grout. North of Montana homes and Downtown condos also tend to have light fabrics and cement tile, which need gentle products.',
+        },
+      ],
+      [
+        {
+          text: 'A two-bedroom condo with carpet, a sofa, two bathroom floors, and a shower comes to $832, using the figures on our ',
+        },
+        {
+          linkText: 'carpet, upholstery, and tile cleaning price list',
+          href: '/cleaning-services-pricing',
+          textAfter:
+            '. There are no travel or parking fees, and every total is confirmed before work begins.',
+        },
+      ],
+    ],
+    faqHeading: 'Santa Monica Cleaning Services FAQs',
+    faqs: [
+      {
+        q: 'What cleaning services do you offer in Santa Monica?',
+        a: 'In Santa Monica, we offer carpet, upholstery, tile and grout, area rug, mattress, leather couch, and curtain cleaning, plus Scotchgard protection. Every service is done in your home or condo, and they can all be booked together.',
+      },
+      {
+        q: 'Which services matter most in a home near the beach?',
+        a: 'Carpet and upholstery usually come first, since sand and salt grind into fibers and wear them down. Shower tile is next, because damp coastal air helps mildew grow in grout. Sealing grout and protecting fabrics help both stay cleaner longer.',
+      },
+      {
+        q: 'How much does it cost to clean a two-bedroom condo?',
+        a: 'Two carpeted bedrooms fall under the $120 minimum, a three-seat sofa is $87, two 40 sq ft bathroom floors are $400, and one shower is $225, for a total of $832. Your price depends on what you choose and is confirmed before we start.',
+      },
+      {
+        q: 'Do you serve Brentwood and Pacific Palisades?',
+        a: 'Yes. Brentwood, Pacific Palisades, and the rest of the Westside are part of our Los Angeles service area, with the same prices and no travel fees. Send us your address, and we’ll confirm the earliest appointment we can offer.',
+      },
+      {
+        q: 'Do I need to reserve my building’s elevator?',
+        a: 'It’s a good idea if your building requires it. Our equipment is portable, but some condos ask service providers to use a freight elevator or book a time slot. Check with your building manager, and let us know any rules when you book.',
+      },
+      {
+        q: 'Can you clean a home with visible mold?',
+        a: 'Not until the mold is dealt with. Visible mold on walls, under carpet, or in furniture needs a mold remediation company to remove it and fix the moisture source. Once that’s done, we can clean carpet, upholstery, and tile throughout the home.',
+      },
+      {
+        q: 'Can I give you my own cleaning products to use?',
+        a: 'We use our own products, because we know how each one reacts with different fabrics, fibers, and stone, and we test them before cleaning. If you have a concern about a specific ingredient or allergy, let us know and we’ll discuss options.',
+      },
+      {
+        q: 'Do you clean windows or walls?',
+        a: 'No. We specialize in carpet, upholstery, rugs, mattresses, curtains, and tile and grout. Window washing and wall cleaning aren’t part of our services, though we’re careful to protect walls and baseboards while we work in each room.',
+      },
+      {
+        q: 'Do you clean hardwood or laminate floors?',
+        a: 'No. We clean carpet, rugs, and tile and stone floors, but hardwood and laminate need different methods and products. We do protect hardwood while cleaning rugs and furniture on top of it, so moisture never reaches the wood.',
+      },
+      {
+        q: 'What should I do after you leave?',
+        a: 'Keep air moving with fans, the AC, or open windows on a dry day, and stay off damp carpet in bare feet or socks. If furniture goes back before the carpet is dry, place foil or blocks under the legs to prevent marks or rust spots.',
+      },
+    ],
+    servingHeading: 'Proudly Serving Santa Monica',
+    servingSegments: [
+      {
+        text: 'From Sunset Park to Wilshire Montana, we clean homes and condos across Santa Monica. A few miles inland, family homes and busy kitchens are covered by our ',
+      },
+      {
+        linkText: 'cleaning services in Culver City',
+        href: '/cleaning-services-in-culver-city',
+        textAfter: ', and toward the hills, formal homes with fine fabrics are covered by our ',
+      },
+      {
+        linkText: 'cleaning services in Beverly Hills',
+        href: '/cleaning-services-in-beverly-hills',
+        textAfter: '.',
+      },
+    ],
+  },
+  'culver-city': {
+    title: 'Cleaning Services in Culver City, CA | Carpet & Sofa | IQORA',
+    description:
+      'IQORA cleans carpet, sofas, tile, rugs, mattresses, and curtains in Culver City family homes and condos. Kid-friendly, upfront prices, same-day appointments.',
+    heroBadge: 'Local service area',
+    heroHeading: 'Professional Cleaning Services in Culver City',
+    heroIntro:
+      'From family homes in Carlson Park and Sunkist Park to condos near Downtown Culver City, residents count on IQORA for kid-friendly carpet, upholstery, and tile cleaning.',
+    servicesBadge: 'Available in Culver City',
+    servicesHeading: 'Our Cleaning Services in Culver City',
+    servicesIntro:
+      'Busy family homes need cleaning that fits around school runs and nap times, so every service below is planned around your schedule and done in your home.',
+    serviceDescriptions: {
+      'carpet-cleaning':
+        'Playroom spills and bedroom traffic lanes are lifted with carpet cleaning in Culver City, from $40 per room.',
+      'upholstery-cleaning':
+        'Coffee, marker, and potty accidents on family sofas are treated with upholstery cleaning in Culver City.',
+      'tile-and-grout-cleaning':
+        'Food-stained kitchen grout and laundry room floors come clean with tile and grout cleaning in Culver City.',
+      'area-rug-cleaning':
+        'Playroom and nursery rugs are cleaned in place with area rug cleaning, at $60 when added to another service.',
+      'mattress-cleaning':
+        'Kids’ beds and allergy-prone bedrooms are freshened with mattress cleaning, from $89 for a single.',
+      'leather-couch-cleaning':
+        'Leather family sofas are cleaned and conditioned through leather couch cleaning at $40 per seat.',
+      'scotchgard-protection':
+        'Juice and snack spills bead up long enough to blot with Scotchgard protection on carpet and sofas.',
+      'curtain-cleaning':
+        'Kitchen and living room drapes that hold cooking smells are freshened with curtain cleaning, from $80 per window.',
+    },
+    whyHeading: 'Why Culver City Chooses IQORA',
+    whyCards: [
+      {
+        title: 'Family-Friendly Scheduling',
+        text: 'We plan visits around school pickup and nap times, and let you use other rooms while we work.',
+      },
+      {
+        title: 'Local Experts',
+        text: 'We know Culver City’s family homes, townhomes, and condos, and the stains that come with busy households.',
+      },
+      {
+        title: '7-Day Re-Treat Guarantee',
+        text: 'If a stain returns within 7 days of service, we come back and re-treat the area free of charge.',
+      },
+    ],
+    localHeading: 'Cleaning Homes in Culver City',
+    localParagraphs: [
+      [
+        {
+          text: 'Culver City is a family town, and its homes show it. Houses in Carlson Park, Sunkist Park, and Lindberg Park have playrooms, kitchens, and family rooms that see spills every day, while townhomes and condos near Downtown Culver City and Fox Hills add stairs and smaller spaces. Many families book carpet, sofa, and kitchen tile together, timed to finish before school pickup.',
+        },
+      ],
+      [
+        {
+          text: 'A three-bedroom home with carpet, a hallway, a sectional, and a kitchen floor comes to $1,100, using the figures on our ',
+        },
+        {
+          linkText: 'price list for carpet, upholstery, and tile cleaning',
+          href: '/cleaning-services-pricing',
+          textAfter:
+            '. There are no travel fees, and your total is confirmed before work begins.',
+        },
+      ],
+    ],
+    faqHeading: 'Culver City Cleaning Services FAQs',
+    faqs: [
+      {
+        q: 'What cleaning services do you offer in Culver City?',
+        a: 'In Culver City, we offer carpet, upholstery, tile and grout, area rug, mattress, leather couch, and curtain cleaning, plus Scotchgard protection. Every service is done in your home, and families often book several in one visit.',
+      },
+      {
+        q: 'How much does it cost to clean a three-bedroom family home?',
+        a: 'Three carpeted bedrooms at the $120 minimum plus a hallway at $30, a U-shaped sectional at $200, and a 150 sq ft kitchen floor at $750 come to $1,100. Your total depends on what you choose and is confirmed before we start.',
+      },
+      {
+        q: 'Can you finish before school pickup?',
+        a: 'Usually, yes. Our visits start from 9 AM, and most family homes with carpet, a sofa, and some tile are done in a few hours. Tell us your pickup time when booking, and we’ll schedule the visit so we’re finished and packed up before then.',
+      },
+      {
+        q: 'Do you serve Palms, Mar Vista, and Del Rey?',
+        a: 'Yes. Palms, Mar Vista, and Del Rey are part of our Los Angeles service area, right next to Culver City, with the same prices and no travel fees. Send us your address, and we’ll confirm the earliest appointment we can offer.',
+      },
+      {
+        q: 'What should I clean first if someone has allergies?',
+        a: 'Start with the mattress and bedroom carpet, since that’s where people spend the most hours breathing close to dust and dander. The sofa and any rugs come next. Regular vacuuming with a HEPA filter helps keep allergens down afterward.',
+      },
+      {
+        q: 'How can I keep a family home cleaner between visits?',
+        a: 'Use doormats at every entry, ask for shoes off at the door, and vacuum high-traffic areas a few times a week. Blot spills right away, keep a washable throw on the sofa, and consider fabric and carpet protection after cleaning.',
+      },
+      {
+        q: 'Is Scotchgard worth it for a family with young kids?',
+        a: 'For most families, yes. Protection helps juice, milk, and food spills bead up on carpet and fabric long enough to blot them away before they soak in. It doesn’t make anything stain-proof, but it makes daily spills much easier to deal with.',
+      },
+      {
+        q: 'Can you clean stuffed toys?',
+        a: 'No. Stuffed toys and soft play items aren’t part of our services, since they usually need full washing and drying. Many can go in a washing machine on a gentle cycle in a pillowcase. We’re happy to clean the rugs and sofas in the playroom.',
+      },
+      {
+        q: 'Can you clean a townhome with several floors?',
+        a: 'Yes. Our portable equipment is carried up and down stairs by hand, so multi-level townhomes are no problem and cost nothing extra. Carpeted stairs are priced at $5 per step, and we’ll confirm your total before starting.',
+      },
+      {
+        q: 'Can my family stay home during the cleaning?',
+        a: 'Yes. We plan the order of rooms so you can use part of the home while we work in another. Kids and pets should stay out of the rooms being cleaned until they’re dry, and we’ll let you know as each area is ready to use again.',
+      },
+    ],
+    servingHeading: 'Proudly Serving Culver City',
+    servingSegments: [
+      {
+        text: 'From Culver Crest to Fox Hills, we clean homes and condos across Culver City. Toward the coast, beach condos dealing with sand and mildew are covered by our ',
+      },
+      {
+        linkText: 'cleaning services in Santa Monica',
+        href: '/cleaning-services-in-santa-monica',
+        textAfter: ', and across the wider city, apartments and family homes are covered by our ',
+      },
+      {
+        linkText: 'cleaning services in Los Angeles',
+        href: '/cleaning-services-in-los-angeles',
+        textAfter: '.',
+      },
+    ],
+  },
+  torrance: {
+    title: 'Cleaning Services in Torrance, CA | Carpet & Sofa | IQORA',
+    description:
+      'IQORA cleans carpet, sofas, tile, rugs, mattresses, and curtains in Torrance family homes and townhomes. Pet-friendly, upfront prices, same-day appointments.',
+    heroBadge: 'Local service area',
+    heroHeading: 'Professional Cleaning Services in Torrance',
+    heroIntro:
+      'From ranch homes in Southwood to two-story houses in North Torrance and townhomes near Del Amo, Torrance families count on IQORA for pet-friendly carpet, upholstery, and tile cleaning.',
+    servicesBadge: 'Available in Torrance',
+    servicesHeading: 'Our Cleaning Services in Torrance',
+    servicesIntro:
+      'Busy South Bay family homes, often with a dog or two, need cleaning that removes odors at the source, and every service below is done in your home with the price confirmed first.',
+    serviceDescriptions: {
+      'carpet-cleaning':
+        'Bedrooms and carpeted stairs in two-story homes are refreshed with carpet cleaning in Torrance, with stairs at $5 per step.',
+      'upholstery-cleaning':
+        'Family sectionals, recliners, and dining chairs are cleaned with upholstery cleaning in Torrance, from $29 per seat.',
+      'tile-and-grout-cleaning':
+        'Entryways, mudrooms, and sooty hearths come clean with tile and grout cleaning in Torrance.',
+      'area-rug-cleaning':
+        'Family room rugs that catch spills and pet hair are cleaned in place with area rug cleaning, $120 for an 8×10.',
+      'mattress-cleaning':
+        'Kids’ beds and pet-shared mattresses are freshened with mattress cleaning, from $89 for a single.',
+      'leather-couch-cleaning':
+        'Leather recliners in family rooms are cleaned and conditioned through leather couch cleaning at $40 per seat.',
+      'scotchgard-protection':
+        'Carpet in busy homes stays cleaner between visits with Scotchgard protection at $27 per room.',
+      'curtain-cleaning':
+        'Living room drapes that hold dust and pet hair are freshened with curtain cleaning, from $80 per window.',
+    },
+    whyHeading: 'Why Torrance Chooses IQORA',
+    whyCards: [
+      {
+        title: 'Pet-Friendly Cleaning',
+        text: 'Enzyme treatment breaks down pet odors at the source, in carpet, sofas, rugs, and beds.',
+      },
+      {
+        title: 'Local Experts',
+        text: 'We know South Bay family homes, carpeted stairs, and the tile by the garage door that takes the most dirt.',
+      },
+      {
+        title: '7-Day Re-Treat Guarantee',
+        text: 'If a stain returns within 7 days of service, we come back and re-treat the area free of charge.',
+      },
+    ],
+    localHeading: 'Cleaning Homes in Torrance',
+    localParagraphs: [
+      [
+        {
+          text: 'Torrance is full of family homes that work hard. Single-story ranch houses in Southwood and West Torrance have well-used family rooms and rugs, two-story homes in North Torrance add carpeted stairs and bedrooms, and homes near the Hollywood Riviera bring in a little beach sand. Many households have pets, so odors in carpet, sofas, and mattresses are one of the most common reasons people call us.',
+        },
+      ],
+      [
+        {
+          text: 'A two-story home with four carpeted bedrooms, stairs, and a sofa comes to $317, using the figures on our ',
+        },
+        {
+          linkText: 'price list for carpet, upholstery, and tile cleaning',
+          href: '/cleaning-services-pricing',
+          textAfter:
+            '. There are no travel fees, and your total is confirmed before work begins.',
+        },
+      ],
+    ],
+    faqHeading: 'Torrance Cleaning Services FAQs',
+    faqs: [
+      {
+        q: 'What cleaning services do you offer in Torrance?',
+        a: 'In Torrance, we offer carpet, upholstery, tile and grout, area rug, mattress, leather couch, and curtain cleaning, plus Scotchgard protection. Every service is done in your home, and most families book two or three together.',
+      },
+      {
+        q: 'Do you serve other South Bay cities near Torrance?',
+        a: 'Torrance and Long Beach are both part of our regular service area. For nearby cities such as Redondo Beach or Lomita, send us your address and we’ll let you know whether we can come and when the earliest appointment would be.',
+      },
+      {
+        q: 'How much does it cost to clean a two-story family home?',
+        a: 'Four carpeted bedrooms at $160, 14 stairs at $70, and a three-seat sofa at $87 come to $317. Add tile, rugs, or mattresses as needed. Your exact price depends on what you choose, and it’s confirmed with you before we start.',
+      },
+      {
+        q: 'Can you clean a home before we move in?',
+        a: 'Yes, and it’s the easiest time to do it. With the home empty, we can reach every corner of the carpet, tile, and grout. Book a few days before your move so everything is dry and any grout sealing has time to cure before furniture arrives.',
+      },
+      {
+        q: 'Can you clean a home with several pets?',
+        a: 'Yes. Homes with more than one pet usually have odors in several places, so we check carpet, sofas, rugs, and mattresses and treat each with enzyme cleaner. Keep pets in a separate room or yard during the visit until areas are dry.',
+      },
+      {
+        q: 'Do you offer evening appointments?',
+        a: 'Our appointments run Monday to Friday, 9 AM to 5 PM, so we don’t offer evening visits. Many working families book a morning slot and arrange access with a key or a family member, so everything is dry by the time they’re home.',
+      },
+      {
+        q: 'Will cleaning leave a residue that attracts dirt?',
+        a: 'Not with our method. Sticky residue left by shampoos and home machines is what makes carpet and fabric get dirty again quickly. We rinse with hot water extraction, so very little residue remains and surfaces stay cleaner for longer.',
+      },
+      {
+        q: 'When can we put furniture back after cleaning?',
+        a: 'Light furniture can usually go back once carpet is dry to the touch, often in a few hours. If you need to replace it sooner, place foil or plastic blocks under the legs, which stops wood stain or metal rust from marking damp carpet.',
+      },
+      {
+        q: 'What does professional cleaning remove that vacuuming doesn’t?',
+        a: 'Vacuuming lifts loose dust and debris, but body oils, sticky spills, and fine soil cling to fibers and grout. Hot water extraction and pre-treatment break those down and rinse them out, which is why surfaces look brighter afterward.',
+      },
+      {
+        q: 'Will you let me know when you’re on the way?',
+        a: 'Yes. We’ll message you before we leave for your home, and again if traffic or an earlier job changes our arrival time. If you need to reach us, you can call or message us on WhatsApp at any point on the day of your appointment.',
+      },
+    ],
+    servingHeading: 'Proudly Serving Torrance',
+    servingSegments: [
+      {
+        text: 'From Old Torrance to Walteria, we clean homes across the city. Just east, bungalows, duplexes, and beach condos are covered by our ',
+      },
+      {
+        linkText: 'cleaning services in Long Beach',
+        href: '/cleaning-services-in-long-beach',
+        textAfter: ', and further north, family homes and condos are covered by our ',
+      },
+      {
+        linkText: 'cleaning services in Culver City',
+        href: '/cleaning-services-in-culver-city',
+        textAfter: '.',
+      },
+    ],
+  },
+  'long-beach': {
+    title: 'Cleaning Services in Long Beach, CA | Carpet & Sofa | IQORA',
+    description:
+      'IQORA cleans carpet, sofas, tile, rugs, mattresses, and curtains in Long Beach bungalows, duplexes, and beach condos. Upfront prices, same-day appointments.',
+    heroBadge: 'Local service area',
+    heroHeading: 'Professional Cleaning Services in Long Beach',
+    heroIntro:
+      'From California Heights bungalows to Belmont Shore cottages and Alamitos Beach apartments, Long Beach residents count on IQORA for carpet, upholstery, and tile cleaning done in their homes.',
+    servicesBadge: 'Available in Long Beach',
+    servicesHeading: 'Our Cleaning Services in Long Beach',
+    servicesIntro:
+      'Long Beach homes range from 1920s bungalows to beach condos, and every service below uses portable equipment that fits any of them, with the price confirmed before we start.',
+    serviceDescriptions: {
+      'carpet-cleaning':
+        'Bedrooms in older bungalows and duplexes are refreshed with carpet cleaning in Long Beach, from $40 per room.',
+      'upholstery-cleaning':
+        'Sofas that have turned gray over the years get their color back with upholstery cleaning in Long Beach.',
+      'tile-and-grout-cleaning':
+        'Checkerboard floors and vintage bathroom tile are cleaned gently through tile and grout cleaning in Long Beach.',
+      'area-rug-cleaning':
+        'Rugs over original hardwood are cleaned on a protective barrier with area rug cleaning, from $100 for a 5×8.',
+      'mattress-cleaning':
+        'Beach sand and everyday sweat come out of the bed with mattress cleaning, from $89 per mattress.',
+      'leather-couch-cleaning':
+        'Leather recliners and sofas are cleaned and conditioned with leather couch cleaning at $40 per seat.',
+      'scotchgard-protection':
+        'Freshly cleaned canvas and cotton sofas resist new spills with Scotchgard protection at $30 per seat.',
+      'curtain-cleaning':
+        'Drapes exposed to salty air are freshened while hanging with curtain cleaning, from $80 per window.',
+    },
+    whyHeading: 'Why Long Beach Chooses IQORA',
+    whyCards: [
+      {
+        title: 'Portable Equipment',
+        text: 'We carry our equipment in by hand, so upstairs units and homes without driveway access are no problem.',
+      },
+      {
+        title: 'Local Experts',
+        text: 'We know Long Beach bungalows, vintage tile, and street parking near the beach.',
+      },
+      {
+        title: '7-Day Re-Treat Guarantee',
+        text: 'If a stain returns within 7 days of service, we come back and re-treat the area free of charge.',
+      },
+    ],
+    localHeading: 'Cleaning Homes in Long Beach',
+    localParagraphs: [
+      [
+        {
+          text: 'Long Beach is a city of varied homes. Craftsman and Spanish-style bungalows in California Heights and Bixby Knolls keep original tile and older carpet, duplexes and fourplexes in Wrigley and Alamitos Beach turn over between tenants, and cottages in Belmont Shore and Naples deal with sand and salty air. Our portable equipment works in all of them, including upstairs units and homes with only street parking.',
+        },
+      ],
+      [
+        {
+          text: 'A one-bedroom bungalow with carpet, a sofa, a bathroom floor, and a shower comes to $657, using the figures on our ',
+        },
+        {
+          linkText: 'carpet, upholstery, and tile cleaning prices',
+          href: '/cleaning-services-pricing',
+          textAfter:
+            '. Your total is confirmed before work begins, with no travel fees.',
+        },
+      ],
+    ],
+    faqHeading: 'Long Beach Cleaning Services FAQs',
+    faqs: [
+      {
+        q: 'What cleaning services do you offer in Long Beach?',
+        a: 'In Long Beach, we offer carpet, upholstery, tile and grout, area rug, mattress, leather couch, and curtain cleaning, plus Scotchgard protection. Each service is done in your home, from bungalows and duplexes to beach condos.',
+      },
+      {
+        q: 'How much does it cost to clean a one-bedroom bungalow?',
+        a: 'Two carpeted rooms at the $120 minimum, a three-seat sofa at $87, a 45 sq ft bathroom floor at $225, and a shower at $225 come to $657. Your exact price depends on what you choose, and it’s confirmed with you before we start.',
+      },
+      {
+        q: 'Do you serve Signal Hill and Lakewood?',
+        a: 'Long Beach is part of our regular service area, and Signal Hill sits right inside it. For Lakewood and other nearby cities, send us your address and we’ll let you know whether we can come and when the earliest appointment would be.',
+      },
+      {
+        q: 'Can you help if I can’t move furniture myself?',
+        a: 'Yes. We can move light pieces like chairs, side tables, and ottomans, and clean around heavy furniture that stays in place. Let us know about any limits when booking, and we’ll plan the visit so you don’t need to lift anything.',
+      },
+      {
+        q: 'How can I leave a review after my cleaning?',
+        a: 'We’d be grateful for one. After your visit, we’ll send you a link where you can share your experience. Honest feedback helps other Long Beach homeowners choose a cleaner, and it helps us keep improving our service.',
+      },
+      {
+        q: 'Do you use truck-mounted equipment?',
+        a: 'No. We use portable hot water extraction equipment that we carry into your home. It works well in apartments, upstairs units, and homes without driveway access, and it doesn’t need long hoses running through doors or windows.',
+      },
+      {
+        q: 'Will hot water damage my carpet or upholstery?',
+        a: 'No. We adjust the temperature and moisture for each material, using lower heat on wool, delicate fabrics, and natural fibers. Every surface is tested first, so the cleaning lifts dirt without shrinking, fading, or weakening fibers.',
+      },
+      {
+        q: 'Is this the same as a regular house cleaning service?',
+        a: 'No. House cleaners handle dusting, kitchens, and general tidying. We specialize in deep cleaning carpet, upholstery, rugs, mattresses, curtains, and tile and grout, using extraction equipment and treatments made for those surfaces.',
+      },
+      {
+        q: 'Can you clean after losing a pet?',
+        a: 'Yes, and we’re sorry for your loss. Many people want their home freshened after a pet has passed, including carpet, sofas, rugs, and beds where hair and odors remain. We’ll work gently and at whatever pace feels right for you.',
+      },
+      {
+        q: 'Can I watch while you clean?',
+        a: 'Of course. You’re welcome to watch, ask questions, and point out spots you’d like us to focus on. We’ll explain what we’re doing on each surface and show you the results before we finish, so you know exactly what was done.',
+      },
+    ],
+    servingHeading: 'Proudly Serving Long Beach',
+    servingSegments: [
+      {
+        text: 'From Los Altos to Bluff Park, we clean homes across Long Beach. Just west, South Bay family homes with pets and carpeted stairs are covered by our ',
+      },
+      {
+        linkText: 'cleaning services in Torrance',
+        href: '/cleaning-services-in-torrance',
+        textAfter: ', and down the coast, beach homes with sandy entries are covered by our ',
+      },
+      {
+        linkText: 'cleaning services in Huntington Beach',
+        href: '/cleaning-services-in-huntington-beach',
+        textAfter: '.',
+      },
+    ],
+  },
+  'santa-clarita': {
+    title: 'Cleaning Services in Santa Clarita | Carpet & Sofa | IQORA',
+    description:
+      'IQORA cleans carpet, sofas, tile, rugs, mattresses, and curtains in Santa Clarita family homes. Same prices as LA, no travel fees, and same-day appointments.',
+    heroBadge: 'Local service area',
+    heroHeading: 'Professional Cleaning Services in Santa Clarita',
+    heroIntro:
+      'From Valencia family homes to Saugus, Newhall, and Canyon Country, Santa Clarita residents count on IQORA for carpet, upholstery, and tile cleaning at the same prices as Los Angeles.',
+    servicesBadge: 'Available in Santa Clarita',
+    servicesHeading: 'Our Cleaning Services in Santa Clarita',
+    servicesIntro:
+      'Santa Clarita homes tend to be larger and busier, with kids, pets, and valley dust, so every service below can be combined into one visit and priced before we begin.',
+    serviceDescriptions: {
+      'carpet-cleaning':
+        'Upstairs bedrooms and stairs in two-story homes are refreshed with carpet cleaning in Santa Clarita, from $40 per room.',
+      'upholstery-cleaning':
+        'Family sectionals and nursery gliders get grass, food, and baby stains treated with upholstery cleaning in Santa Clarita.',
+      'tile-and-grout-cleaning':
+        'Builder-grade grout and hard water showers come clean with tile and grout cleaning in Santa Clarita.',
+      'area-rug-cleaning':
+        'Large rugs on tiled living areas are cleaned in place with area rug cleaning, at $60 when added to another service.',
+      'mattress-cleaning':
+        'Dust and sweat from hot valley summers come out of beds with mattress cleaning, from $99 for a queen.',
+      'leather-couch-cleaning':
+        'Dry heat is hard on leather, so leather couch cleaning includes conditioning at $40 per seat.',
+      'scotchgard-protection':
+        'Busy family carpet and sofas resist spills better with Scotchgard protection after cleaning.',
+      'curtain-cleaning':
+        'Valley dust settles into drapes, which curtain cleaning removes while they hang, from $120 per standard window.',
+    },
+    whyHeading: 'Why Santa Clarita Chooses IQORA',
+    whyCards: [
+      {
+        title: 'Same Prices as LA',
+        text: 'Santa Clarita homes pay exactly the same rates as Los Angeles, with no travel fees for the drive.',
+      },
+      {
+        title: 'Local Experts',
+        text: 'We know Santa Clarita’s newer homes, builder-grade grout, hard water, and dusty summer winds.',
+      },
+      {
+        title: '7-Day Re-Treat Guarantee',
+        text: 'If a stain returns within 7 days of service, we come back and re-treat the area free of charge.',
+      },
+    ],
+    localHeading: 'Cleaning Homes in Santa Clarita',
+    localParagraphs: [
+      [
+        {
+          text: 'Santa Clarita homes are built for family life, and they get used that way. Two-story houses in Valencia and Saugus have carpeted bedrooms and stairs, large family rooms with sectionals, and tiled downstairs floors with grout that was never sealed. Dry winds carry dust through the valley, hard water marks showers, and many families book carpet, sofa, and tile together in one visit.',
+        },
+      ],
+      [
+        {
+          text: 'A family home with four carpeted bedrooms, stairs, a sectional, and two showers comes to $880, using the figures on our ',
+        },
+        {
+          linkText: 'carpet, upholstery, and tile price list',
+          href: '/cleaning-services-pricing',
+          textAfter:
+            '. There are no travel fees, and your total is confirmed before work begins.',
+        },
+      ],
+    ],
+    faqHeading: 'Santa Clarita Cleaning Services FAQs',
+    faqs: [
+      {
+        q: 'What cleaning services do you offer in Santa Clarita?',
+        a: 'In Santa Clarita, we offer carpet, upholstery, tile and grout, area rug, mattress, leather couch, and curtain cleaning, plus Scotchgard protection. Every service is done in your home, and families often book several in one visit.',
+      },
+      {
+        q: 'How much does it cost to clean a family home in Santa Clarita?',
+        a: 'Four carpeted bedrooms at $160, 14 stairs at $70, a U-shaped sectional at $200, and two showers at $450 come to $880. Your exact price depends on what you choose, and it’s confirmed with you before any cleaning begins.',
+      },
+      {
+        q: 'Do you serve Stevenson Ranch and Castaic?',
+        a: 'Yes. Along with Valencia, Saugus, Newhall, and Canyon Country, we serve nearby Stevenson Ranch and Castaic at the same prices, with no travel fees. Send us your address, and we’ll confirm the earliest appointment we can offer.',
+      },
+      {
+        q: 'Can you clean my old home and my new home on the same day?',
+        a: 'Often, yes, if both are in our service area. Many movers book a move-out clean at the old home and a move-in clean at the new one. Tell us both addresses and your moving dates, and we’ll plan the order and timing with you.',
+      },
+      {
+        q: 'What should I expect at my first appointment?',
+        a: 'We’ll walk through the rooms with you, look at stains and materials, and confirm the price. Then we clean, show you the results, and explain drying times and care tips. You pay only after you’ve seen the finished work.',
+      },
+      {
+        q: 'Do you leave care instructions after cleaning?',
+        a: 'Yes. Before we leave, we’ll explain drying times, when furniture can go back, and how to keep each surface clean longer. If you have questions later, you can message us at any time, and we’re always happy to help.',
+      },
+      {
+        q: 'How can I reduce pet hair throughout my home?',
+        a: 'Brush pets regularly, ideally outdoors, and vacuum carpet and sofas a few times a week with a pet-hair attachment. Wash pet bedding often and use washable throws on favorite seats. A deep cleaning removes the hair that’s worked into the fibers.',
+      },
+      {
+        q: 'Can neighbors book cleaning on the same day?',
+        a: 'Yes. If you and your neighbors want cleaning, we can often schedule visits back-to-back on the same street. Each home is priced separately at our standard rates, so just let us know the addresses when you message us.',
+      },
+      {
+        q: 'Can I add a service on the day of my appointment?',
+        a: 'Usually, yes. If you decide to add a rug, mattress, or extra room once we’re there, we’ll confirm the added price before starting. If the extra work won’t fit in that visit, we’ll book a follow-up time that suits you.',
+      },
+      {
+        q: 'Will my carpet get dusty again quickly?',
+        a: 'Clean carpet resists dust better than dirty carpet, since there’s no sticky residue holding it. Dusty winds still bring in fine grit, so keep doors and windows closed on windy days, use doormats, and vacuum often to keep it fresh.',
+      },
+    ],
+    servingHeading: 'Proudly Serving Santa Clarita',
+    servingSegments: [
+      {
+        text: 'From Valencia to Canyon Country, we clean homes across the Santa Clarita Valley. To the west, larger Conejo Valley homes are covered by our ',
+      },
+      {
+        linkText: 'cleaning services in Thousand Oaks',
+        href: '/cleaning-services-in-thousand-oaks',
+        textAfter: ', and south over the pass, mid-century homes are covered by our ',
+      },
+      {
+        linkText: 'cleaning services in Burbank',
+        href: '/cleaning-services-in-burbank',
+        textAfter: '.',
+      },
+    ],
+  },
+  pomona: {
+    title: 'Cleaning Services in Pomona, CA | Carpet & Sofa | IQORA',
+    description:
+      'IQORA cleans carpet, sofas, tile, rugs, mattresses, and curtains in Pomona historic homes, student rentals, and family houses. Upfront prices, no travel fees',
+    heroBadge: 'Local service area',
+    heroHeading: 'Professional Cleaning Services in Pomona',
+    heroIntro:
+      'From Victorian homes in Lincoln Park to student apartments near Cal Poly and family houses in Phillips Ranch, Pomona residents count on IQORA for carpet, upholstery, and tile cleaning.',
+    servicesBadge: 'Available in Pomona',
+    servicesHeading: 'Our Cleaning Services in Pomona',
+    servicesIntro:
+      'Whether it’s a historic home, a student apartment before move-out, or a busy family house, every service below has a set price that’s confirmed before we start, never charged by the hour.',
+    serviceDescriptions: {
+      'carpet-cleaning':
+        'Student rentals and older homes are refreshed with carpet cleaning in Pomona, with up to three rooms at the $120 minimum.',
+      'upholstery-cleaning':
+        'Jacquard chairs and student sofas are tested first with upholstery cleaning in Pomona.',
+      'tile-and-grout-cleaning':
+        'Never-sealed grout and sticky rental floors come clean with tile and grout cleaning in Pomona.',
+      'area-rug-cleaning':
+        'Older wool rugs in historic homes are cleaned in place with area rug cleaning, from $100 for a 5×8.',
+      'mattress-cleaning':
+        'Shared student apartments often need beds freshened before move-out, and mattress cleaning for a full is $95.',
+      'leather-couch-cleaning':
+        'Leather sofas and recliners are cleaned and conditioned through leather couch cleaning at $40 per seat.',
+      'scotchgard-protection':
+        'Family sectionals used for daily meals stay cleaner with Scotchgard protection at $30 per seat.',
+      'curtain-cleaning':
+        'Heavy drapes in older homes hold dust and odors, which curtain cleaning removes without taking them down.',
+    },
+    whyHeading: 'Why Pomona Chooses IQORA',
+    whyCards: [
+      {
+        title: 'Set Prices, Never Hourly',
+        text: 'Every service has a fixed price, so your total doesn’t change if a stain takes longer.',
+      },
+      {
+        title: 'Local Experts',
+        text: 'We know Pomona’s historic homes, student move-out weeks, and family homes in the hills.',
+      },
+      {
+        title: '7-Day Re-Treat Guarantee',
+        text: 'If a stain returns within 7 days of service, we come back and re-treat the area free of charge.',
+      },
+    ],
+    localHeading: 'Cleaning Homes in Pomona',
+    localParagraphs: [
+      [
+        {
+          text: 'Pomona’s homes cover a wide range. Victorian and Craftsman houses in Lincoln Park and Wilton Heights hold older rugs, inherited furniture, and grout that has never been sealed. Student apartments near Cal Poly Pomona need carpet, mattresses, and bathrooms cleaned before move-out, while family homes in Phillips Ranch and Ganesha Hills see daily spills on sectionals and kitchen tile.',
+        },
+      ],
+      [
+        {
+          text: 'A shared student apartment with carpet, two mattresses, and a bathroom floor comes to $485, using the figures on our ',
+        },
+        {
+          linkText: 'price list for carpet, upholstery, and tile cleaning',
+          href: '/cleaning-services-pricing',
+          textAfter:
+            '. Pomona homes pay no travel fees, and your total is confirmed before work begins.',
+        },
+      ],
+    ],
+    faqHeading: 'Pomona Cleaning Services FAQs',
+    faqs: [
+      {
+        q: 'What cleaning services do you offer in Pomona?',
+        a: 'In Pomona, we offer carpet, upholstery, tile and grout, area rug, mattress, leather couch, and curtain cleaning, plus Scotchgard protection. Every service is done in your home, from historic houses to student apartments near campus.',
+      },
+      {
+        q: 'How much does it cost to clean a shared student apartment?',
+        a: 'Two carpeted bedrooms at the $120 minimum, two full mattresses at $95 each, and a 35 sq ft bathroom floor at $175 come to $485. Your exact price depends on what you choose, and it’s confirmed with you before any cleaning starts.',
+      },
+      {
+        q: 'Do you serve Claremont, La Verne, and Diamond Bar?',
+        a: 'Pomona is part of our regular service area. For nearby cities like Claremont, La Verne, and Diamond Bar, send us your address and we’ll let you know whether we can come and when the earliest appointment would be.',
+      },
+      {
+        q: 'Can you clean a home I’ve inherited?',
+        a: 'Yes. Inherited homes often have stale odors, dust, and older furniture that haven’t been cleaned in years. We can clean carpet, upholstery, rugs, and tile before you move in, rent, or sell, and help you decide which pieces are worth cleaning.',
+      },
+      {
+        q: 'Should I clean furniture before putting it into storage?',
+        a: 'Yes. Food crumbs, body oils, and moisture left in fabric can cause odors, mildew, or pests while furniture sits in storage. Clean it, make sure it’s completely dry, and cover it with breathable fabric rather than plastic.',
+      },
+      {
+        q: 'Do you charge by the hour?',
+        a: 'No. Every service has a set price, by the room, the seat, the piece, or the square foot. That means you know the total before we start, and it won’t change if a stain takes longer to treat or the job runs longer than expected.',
+      },
+      {
+        q: 'Can I spread cleaning over several visits?',
+        a: 'Yes. Some customers clean the carpet one month and the sofa or tile the next, to spread the cost. Each visit is priced on its own, and the $120 carpet minimum applies whenever carpet is cleaned, so plan rooms together where you can.',
+      },
+      {
+        q: 'Can you clean a home with a lot of clutter?',
+        a: 'We can clean the areas that are clear. Carpet and tile need floors to be open, and sofas need cushions free of items. If clearing space is hard, let us know which rooms matter most, and we’ll focus the visit there.',
+      },
+      {
+        q: 'What mistakes should I avoid when removing stains myself?',
+        a: 'Avoid rubbing, which spreads stains and frays fibers, and using too much product, which leaves residue. Hot water and heat can set protein stains like blood and milk. Blot gently, use cool water, and test any product in a hidden spot.',
+      },
+      {
+        q: 'How far ahead should students book for move-out week?',
+        a: 'Book one to two weeks ahead for the end of the semester, since many students in the same buildings move out at once. Earlier booking gives you more choice of times and leaves room for drying before your inspection.',
+      },
+    ],
+    servingHeading: 'Proudly Serving Pomona',
+    servingSegments: [
+      {
+        text: 'From Westmont to the Downtown Arts Colony, we clean homes across Pomona. Just east, newer homes in Ontario Ranch are covered by our ',
+      },
+      {
+        linkText: 'cleaning services in Ontario',
+        href: '/cleaning-services-in-ontario',
+        textAfter: ', and to the west, Craftsman homes and antique furniture are covered by our ',
+      },
+      {
+        linkText: 'cleaning services in Pasadena',
+        href: '/cleaning-services-in-pasadena',
+        textAfter: '.',
+      },
+    ],
+  },
+  'thousand-oaks': {
+    title: 'Cleaning Services in Thousand Oaks | Carpet & Sofa | IQORA',
+    description:
+      'IQORA cleans carpet, sofas, tile, rugs, mattresses, and curtains in Thousand Oaks homes across the Conejo Valley. Same prices as LA, and no travel fees ever.',
+    heroBadge: 'Local service area',
+    heroHeading: 'Professional Cleaning Services in Thousand Oaks',
+    heroIntro:
+      'From North Ranch and Lynn Ranch to Newbury Park and Dos Vientos, Conejo Valley homeowners count on IQORA for carpet, upholstery, and tile cleaning at the same prices as Los Angeles.',
+    servicesBadge: 'Available in Thousand Oaks',
+    servicesHeading: 'Our Cleaning Services in Thousand Oaks',
+    servicesIntro:
+      'Thousand Oaks homes are often large, with several rooms of carpet, big sectionals, and tiled great rooms, so every service below can be combined into one well-planned visit.',
+    serviceDescriptions: {
+      'carpet-cleaning':
+        'Bedrooms, stairs, and media rooms in larger homes are refreshed with carpet cleaning in Thousand Oaks.',
+      'upholstery-cleaning':
+        'Great-room sectionals and wingback chairs are tested and cleaned with upholstery cleaning in Thousand Oaks.',
+      'tile-and-grout-cleaning':
+        'Polished porcelain, tumbled stone, and granite get surface-matched care with tile and grout cleaning in Thousand Oaks.',
+      'area-rug-cleaning':
+        'Large rugs and the carpet beneath them are cleaned in one visit with area rug cleaning, $120 for an 8×10.',
+      'mattress-cleaning':
+        'King and Cal King beds in primary suites are freshened with mattress cleaning at $119 each.',
+      'leather-couch-cleaning':
+        'Leather sectionals and media room recliners are cleaned and conditioned through leather couch cleaning.',
+      'scotchgard-protection':
+        'Light carpet and family sofas resist spills better with Scotchgard protection after cleaning.',
+      'curtain-cleaning':
+        'Tall great-room drapes are cleaned while they hang with curtain cleaning, from $135 per window for lined panels.',
+    },
+    whyHeading: 'Why Thousand Oaks Chooses IQORA',
+    whyCards: [
+      {
+        title: 'Same Prices, No Travel Fees',
+        text: 'Conejo Valley homes pay the same rates as Los Angeles, with no charge for the drive.',
+      },
+      {
+        title: 'Local Experts',
+        text: 'We know large Thousand Oaks homes, natural stone floors, and how to plan a big visit around your day.',
+      },
+      {
+        title: '7-Day Re-Treat Guarantee',
+        text: 'If a stain returns within 7 days of service, we come back and re-treat the area free of charge.',
+      },
+    ],
+    localHeading: 'Cleaning Homes in Thousand Oaks',
+    localParagraphs: [
+      [
+        {
+          text: 'Homes in Thousand Oaks tend to be spacious, and that means more to clean. Houses in North Ranch and Lynn Ranch have several carpeted bedrooms, wide staircases, and great rooms with two sectionals, while newer homes in Dos Vientos feature polished porcelain and tall windows with long drapes. Many homeowners clean the busiest rooms every year and formal rooms less often to manage cost.',
+        },
+      ],
+      [
+        {
+          text: 'A large home with five carpeted bedrooms, stairs, two sectionals, and three showers comes to $1,355, using the figures on our ',
+        },
+        {
+          linkText: 'carpet, upholstery, and tile cleaning rates',
+          href: '/cleaning-services-pricing',
+          textAfter:
+            '. There are no travel fees, and your total is confirmed before work begins.',
+        },
+      ],
+    ],
+    faqHeading: 'Thousand Oaks Cleaning Services FAQs',
+    faqs: [
+      {
+        q: 'What cleaning services do you offer in Thousand Oaks?',
+        a: 'In Thousand Oaks, we offer carpet, upholstery, tile and grout, area rug, mattress, leather couch, and curtain cleaning, plus Scotchgard protection. Every service is done in your home, and larger homes often book several in one visit.',
+      },
+      {
+        q: 'How much does it cost to clean a large Thousand Oaks home?',
+        a: 'Five carpeted bedrooms at $200, 16 stairs at $80, two U-shaped sectionals at $400, and three showers at $675 come to $1,355. Your exact price depends on what you choose, and it’s confirmed with you before any cleaning begins.',
+      },
+      {
+        q: 'Do you serve Westlake Village and Agoura Hills?',
+        a: 'We serve Thousand Oaks, including Newbury Park and the Thousand Oaks side of Westlake Village. For Agoura Hills and other nearby areas, send us your address and we’ll let you know whether we can come and the earliest time available.',
+      },
+      {
+        q: 'What if you’re running late?',
+        a: 'We’ll message you as soon as we know. Thousand Oaks is a longer drive from our base, so we plan extra time, but traffic on the 101 can still change things. If a delay doesn’t work for you, we’ll offer the next available time.',
+      },
+      {
+        q: 'Which areas of a large home usually need cleaning most?',
+        a: 'The family room, main stairs, and primary bedroom usually show the most wear, along with the kitchen tile. Formal rooms and guest bedrooms often need cleaning less often, so they can be done every other visit to manage cost.',
+      },
+      {
+        q: 'Can you clean a home while it’s listed for sale?',
+        a: 'Yes. We can schedule around showings and open houses, cleaning on a day with no visits so everything has time to dry. Let us know your agent’s schedule, and we’ll plan the visit so the home looks its best for the next showing.',
+      },
+      {
+        q: 'Can you work within a set budget?',
+        a: 'Yes. Tell us your budget and the rooms or pieces that matter most, and we’ll suggest what to clean now and what can wait. Because every price is fixed, you’ll know exactly what fits before we start, with no surprises later.',
+      },
+      {
+        q: 'What makes IQORA different from other cleaning companies?',
+        a: 'IQORA is owner-led by Gurbaj Singh, who has 5 years of experience. We test every surface first, publish our prices, confirm your total before starting, charge no travel fees, and back our work with a 7-day re-treat guarantee.',
+      },
+      {
+        q: 'Can you clean a large rug and the carpet under it in one visit?',
+        a: 'Yes. We move the rug aside, clean the carpet beneath it, and clean the rug separately so both dry properly. Once the carpet is dry, the rug goes back in place. Each is priced on its own, and we confirm the total first.',
+      },
+      {
+        q: 'How do I contact you after the cleaning if I have a question?',
+        a: 'Message us on WhatsApp or call us anytime during business hours. If a spot reappears within 7 days, send a photo and we’ll arrange a re-treat visit. We’re also happy to answer care questions long after your appointment.',
+      },
+    ],
+    servingHeading: 'Proudly Serving Thousand Oaks',
+    servingSegments: [
+      {
+        text: 'From Wildwood to Newbury Park, we clean homes across Thousand Oaks. Across the hills to the northeast, family homes are covered by our ',
+      },
+      {
+        linkText: 'cleaning services in Santa Clarita',
+        href: '/cleaning-services-in-santa-clarita',
+        textAfter: ', and down the 101, homes and apartments across the city are covered by our ',
+      },
+      {
+        linkText: 'cleaning services in Los Angeles',
+        href: '/cleaning-services-in-los-angeles',
+        textAfter: '.',
+      },
+    ],
+  },
+  anaheim: {
+    title: 'Cleaning Services in Anaheim, CA | Carpet & Sofa | IQORA',
+    description:
+      'IQORA cleans carpet, sofas, tile, rugs, mattresses, and curtains in Anaheim family homes and condos. Same prices as Los Angeles, with no travel fees at all.',
+    heroBadge: 'Local service area',
+    heroHeading: 'Professional Cleaning Services in Anaheim',
+    heroIntro:
+      'From family homes in Anaheim Hills to the historic Colony District and condos in the Platinum Triangle, Anaheim residents count on IQORA for carpet, upholstery, and tile cleaning at LA prices.',
+    servicesBadge: 'Available in Anaheim',
+    servicesHeading: 'Our Cleaning Services in Anaheim',
+    servicesIntro:
+      'Busy Orange County family homes need cleaning that handles kitchens, kids, and pets, and every service below is done in your home with the price confirmed before we start.',
+    serviceDescriptions: {
+      'carpet-cleaning':
+        'Bedrooms and family rooms are refreshed with carpet cleaning in Anaheim, from $40 per room.',
+      'upholstery-cleaning':
+        'Family sectionals near open kitchens lose cooking odors and food stains with upholstery cleaning in Anaheim.',
+      'tile-and-grout-cleaning':
+        '1990s beige tile and kids’ bathrooms look new again with tile and grout cleaning in Anaheim.',
+      'area-rug-cleaning':
+        'Several rugs can be done in one visit with area rug cleaning, each priced by size from $100.',
+      'mattress-cleaning':
+        'Guest beds for visiting family are freshened with mattress cleaning, from $89 for a single.',
+      'leather-couch-cleaning':
+        'Leather sofas and recliners are cleaned and conditioned through leather couch cleaning at $40 per seat.',
+      'scotchgard-protection':
+        'Sofas that see daily meals and snacks resist spills with Scotchgard protection at $30 per seat.',
+      'curtain-cleaning':
+        'Kitchen-adjacent drapes holding cooking smells are freshened with curtain cleaning, from $80 per window.',
+    },
+    whyHeading: 'Why Anaheim Chooses IQORA',
+    whyCards: [
+      {
+        title: 'Same Prices as LA',
+        text: 'Orange County homes pay exactly the same as Los Angeles, with no travel fees.',
+      },
+      {
+        title: 'Local Experts',
+        text: 'We know Anaheim’s family kitchens, 1990s tile, and the pets that share the sofa.',
+      },
+      {
+        title: '7-Day Re-Treat Guarantee',
+        text: 'If a stain returns within 7 days of service, we come back and re-treat the area free of charge.',
+      },
+    ],
+    localHeading: 'Cleaning Homes in Anaheim',
+    localParagraphs: [
+      [
+        {
+          text: 'Many Anaheim homes were built or remodeled in the 1980s and 1990s, with beige tile, open kitchens, and family rooms that see daily use. Homes in West and East Anaheim often have a sectional a few steps from the stove, while Anaheim Hills houses add more bedrooms and stairs. Historic homes in the Colony District and newer condos near the Platinum Triangle round out the mix.',
+        },
+      ],
+      [
+        {
+          text: 'A typical family home with three carpeted bedrooms, a sectional, and a kitchen floor comes to $920, using the figures on our ',
+        },
+        {
+          linkText: 'carpet, upholstery, and tile cleaning prices',
+          href: '/cleaning-services-pricing',
+          textAfter:
+            '. Your total is confirmed before work begins, with no travel fees.',
+        },
+      ],
+    ],
+    faqHeading: 'Anaheim Cleaning Services FAQs',
+    faqs: [
+      {
+        q: 'What cleaning services do you offer in Anaheim?',
+        a: 'In Anaheim, we offer carpet, upholstery, tile and grout, area rug, mattress, leather couch, and curtain cleaning, plus Scotchgard protection. Every service is done in your home, from Anaheim Hills houses to Platinum Triangle condos.',
+      },
+      {
+        q: 'How much does it cost to clean a typical Anaheim family home?',
+        a: 'Three carpeted bedrooms at the $120 minimum, a U-shaped sectional at $200, and a 120 sq ft kitchen floor at $600 come to $920. Your exact price depends on what you choose, and it’s confirmed with you before any cleaning begins.',
+      },
+      {
+        q: 'Which Orange County cities do you serve?',
+        a: 'In Orange County, we serve Anaheim, Santa Ana, Irvine, and Huntington Beach, all at the same prices as Los Angeles and with no travel fees. We also serve cities across LA County, Ventura County, and the Inland Empire.',
+      },
+      {
+        q: 'Do you serve Fullerton, Orange, and Garden Grove?',
+        a: 'Anaheim is part of our regular service area. For nearby cities like Fullerton, Orange, and Garden Grove, send us your address and we’ll let you know whether we can come and when the earliest appointment would be.',
+      },
+      {
+        q: 'How do I book a cleaning?',
+        a: 'Message us on WhatsApp, call us, or use the quote form on our website. Tell us what needs cleaning and send a few photos if you can. We’ll reply with a price and available times, and confirm everything again when we arrive.',
+      },
+      {
+        q: 'When is your busiest time of year?',
+        a: 'Spring and the weeks before Thanksgiving and the winter holidays fill up fastest, along with the end of the month when renters move out. If you need a specific date in those periods, booking a week or two ahead gives you the most choice.',
+      },
+      {
+        q: 'What should I do about a stain before you arrive?',
+        a: 'Blot up as much as you can with a clean, dry cloth, then leave it alone. Avoid household spot cleaners, which can set some stains or leave residue. If you’ve already tried something, tell us what it was so we can choose the right treatment.',
+      },
+      {
+        q: 'Can you clean several rugs in one visit?',
+        a: 'Yes. Each rug is priced by size, such as $100 for a 5×8 or $120 for an 8×10, or $60 when added to another service. Rugs are cleaned in your home and left to dry flat, and we confirm the total for all of them before we start.',
+      },
+      {
+        q: 'Do you need a lot of space to park?',
+        a: 'No. We use portable equipment rather than a truck-mounted system, so a regular parking space on the street or in your driveway is enough. If your community has visitor parking rules, let us know when you book so we can follow them.',
+      },
+      {
+        q: 'How long should I wait before vacuuming after cleaning?',
+        a: 'Wait until the carpet or fabric is fully dry, usually by the next day. Vacuuming damp fibers can pull them out of shape and leave marks. Once dry, a regular vacuum helps fluff the pile and keeps it looking fresh for longer.',
+      },
+    ],
+    servingHeading: 'Proudly Serving Anaheim',
+    servingSegments: [
+      {
+        text: 'From the Colony District to Anaheim Hills, we clean homes across the city. Just south, historic homes and rentals are covered by our ',
+      },
+      {
+        linkText: 'cleaning services in Santa Ana',
+        href: '/cleaning-services-in-santa-ana',
+        textAfter: ', and further south, newer homes and townhomes are covered by our ',
+      },
+      {
+        linkText: 'cleaning services in Irvine',
+        href: '/cleaning-services-in-irvine',
+        textAfter: '.',
+      },
+    ],
+  },
+};
 
 export const CARPET_CLEANING_PAGE = {
   title: 'Carpet Cleaning Services in Los Angeles & SoCal | IQORA',
@@ -5680,6 +7626,852 @@ export const UPHOLSTERY_CLEANING_CITY_PAGES = {
       '7-day re-treat guarantee',
     ],
   },
+  'beverly-hills': {
+    title: 'Upholstery Cleaning in Beverly Hills, CA | IQORA Cleaning',
+    description:
+      'Careful upholstery cleaning in Beverly Hills from $29 per seat, for mohair, linen, designer sofas, and theater seating. Every fabric tested before cleaning.',
+    heroBadge: 'Fiber-tested, finish-safe',
+    breadcrumbServiceLabel: 'Upholstery Cleaning',
+    heroCtaMode: 'whatsapp-call',
+    trustStrip: [
+      'Every fabric tested',
+      'Mixed-material pieces',
+      'Same-day appointments',
+      '7-day re-treat guarantee',
+    ],
+    introBadge: 'Beverly Hills upholstery cleaning',
+    introHeading: 'Upholstery Cleaning Services in Beverly Hills',
+    intro:
+      'Upholstery in Beverly Hills homes is rarely simple. Formal living rooms in the Flats often have mohair and linen sofas that are used a few times a year, custom pieces reupholstered without a care tag, and accent chairs finished with fringe and decorative trim. Media rooms in Trousdale Estates add power recliners with built-in motors, and many designer pieces combine leather arms with fabric cushions in a single frame.',
+    introSecondarySegments: [
+      { text: 'Every one of those needs its own approach, which is why IQORA’s ' },
+      {
+        linkText: 'careful upholstery cleaning',
+        href: 'https://iqoracleaningservices.com/upholstery-cleaning-services/',
+      },
+      {
+        textAfter:
+          ' begins with identifying the fabric and testing a hidden area on each piece before any product touches the visible surface. Pricing stays simple at $29 per seat, the same as every city we serve, however large or formal the home.',
+      },
+    ],
+    ownerNote:
+      'Owner Gurbaj Singh has spent 5 years cleaning upholstery in Southern California homes, from apartments south of Wilshire to formal living rooms filled with designer and custom pieces.',
+    priceSummary: '$29 per seat',
+    imageAlt: 'Mohair sofa cleaning in a Beverly Hills living room by IQORA Cleaning Services',
+    benefitsHeading: 'What’s Included in Every Beverly Hills Upholstery Cleaning',
+    benefits: [
+      {
+        title: 'Fabric Identification and Testing',
+        text: 'Mohair, silk, linen, and custom fabrics are identified and tested in a hidden area before cleaning begins.',
+      },
+      {
+        title: 'Pile-Safe Cleaning',
+        text: 'Mohair and velvet are cleaned with low moisture and brushed in the pile’s natural direction, so they keep their sheen.',
+      },
+      {
+        title: 'Trim and Fringe by Hand',
+        text: 'Fringe, cording, and decorative trim are tested for color bleed and cleaned by hand, separately from the main fabric.',
+      },
+      {
+        title: 'Leather and Fabric, Each Done Right',
+        text: 'On pieces that combine both, fabric cleaners stay off the leather, which is cleaned and conditioned through our',
+        linkText: 'leather couch cleaning service',
+        linkHref: 'https://iqoracleaningservices.com/leather-couch-cleaning-services/',
+        linkSuffix: ' at $40 per seat.',
+      },
+      {
+        title: 'Electronics-Safe Theater Seating',
+        text: 'Power recliners are cleaned with low moisture kept well away from motors, wiring, and charging ports.',
+      },
+      {
+        title: '7-Day Re-Treat Guarantee',
+        text: 'If a treated spot reappears within 7 days, we come back to re-treat it free.',
+      },
+    ],
+    pricingHeading: 'Upholstery Cleaning Prices in Beverly Hills',
+    pricingIntro:
+      'A U-shaped sectional is $200 and loveseats are $149 each, so a large living room with a sectional and two loveseats comes to $498. Beverly Hills homes pay exactly the same ',
+    pricingLinkText: 'upholstery and carpet cleaning rates',
+    pricingLinkHref: 'https://iqoracleaningservices.com/cleaning-services-pricing/',
+    pricingOutro: ' as every other city we serve, and your total is confirmed before we start.',
+    pricingChecklist: [
+      'Price confirmed before work starts',
+      'No hourly charges',
+      'Same-day appointments often available',
+    ],
+    pricingRows: UPHOLSTERY_CLEANING_PAGE.pricingRows,
+    areasHeading: 'Upholstery Cleaning Across Beverly Hills and Nearby Cities',
+    hideCityCards: true,
+    hideRelated: true,
+    areasParagraphs: [
+      [
+        {
+          text: 'Within Beverly Hills, we clean sofas and chairs in the Flats, Trousdale Estates, the Beverly Hills Post Office area, South of Wilshire, and the neighborhoods around Roxbury Park. Apartments south of Wilshire and large estates receive the same fabric-first care.',
+        },
+      ],
+      [
+        { text: 'Just east, designer showroom pieces and pet-friendly apartments make ' },
+        {
+          linkText: 'upholstery cleaning in West Hollywood',
+          href: 'https://iqoracleaningservices.com/upholstery-cleaning-services-in-west-hollywood/',
+        },
+        { textAfter: ' about following care labels and removing pet odors at the source.' },
+      ],
+      [
+        { text: 'Toward the coast, sand from beach towels and damp sea air settle into sofa fabric, which shapes how ' },
+        {
+          linkText: 'upholstery cleaning in Santa Monica',
+          href: 'https://iqoracleaningservices.com/upholstery-cleaning-services-in-santa-monica/',
+        },
+        { textAfter: ' is done.' },
+      ],
+    ],
+    faqHeading: 'Beverly Hills Upholstery Cleaning FAQs',
+    faqs: [
+      {
+        q: 'Which Beverly Hills neighborhoods do you serve for upholstery cleaning?',
+        a: 'We clean sofas and upholstery throughout Beverly Hills, including the Flats, Trousdale Estates, the Beverly Hills Post Office area, South of Wilshire, and the neighborhoods around Roxbury Park. Send us your address if you’re not sure we cover it.',
+      },
+      {
+        q: 'Can you clean mohair upholstery?',
+        a: 'Yes. Mohair is a durable, luxurious pile fabric, but it can crush, felt, or lose its sheen if it’s over-wet or scrubbed. We use low moisture and gentle agitation, then brush the pile in its natural direction so it dries soft and even.',
+      },
+      {
+        q: 'Can you clean silk upholstery?',
+        a: 'Sometimes. Silk weakens and loses its sheen when wet, and many silk fabrics are labeled for solvent or specialist cleaning only. We check the care code and test a hidden area. If water-based cleaning would put the silk at risk, we’ll tell you before we start.',
+      },
+      {
+        q: 'Does furniture in a rarely used formal room still need cleaning?',
+        a: 'Yes, though less often. Even unused sofas collect dust, airborne oils, and sun exposure that slowly dull the fabric. Formal living room pieces usually do well with a cleaning every 18 to 24 months, which also keeps dust from settling deep into the fibers.',
+      },
+      {
+        q: 'How much does it cost to clean a large living room?',
+        a: 'A U-shaped sectional is $200, and two loveseats are $149 each, so the room comes to $498. Adding Scotchgard protection is $30 per seat. Pricing stays simple however large the home is, and we confirm your exact total before any cleaning begins.',
+      },
+      {
+        q: 'Can you clean upholstery with fringe or decorative trim?',
+        a: 'Yes. Fringe, cording, and decorative trim can tangle or bleed color if cleaned like the main fabric. We clean trim by hand with gentle products, test it for color bleed first, and groom it straight as it dries, so it keeps its shape and color.',
+      },
+      {
+        q: 'Can you clean a custom sofa with no care tag?',
+        a: 'Yes. Custom and reupholstered pieces often have no care tag. We identify the fabric as best we can, test a hidden area, and treat it as delicate until we know how it reacts. If the fabric can’t be identified safely, we’ll explain the risk before cleaning.',
+      },
+      {
+        q: 'Can you clean furniture that mixes leather and fabric?',
+        a: 'Yes. Many designer pieces combine leather arms or trim with fabric cushions. Each material is cleaned with its own method, and we keep water-based fabric cleaners away from the leather, so both surfaces come out clean without marks or dry spots.',
+      },
+      {
+        q: 'Can you clean power recliners in a home theater?',
+        a: 'Yes. Power recliners and theater seats often have motors, wiring, and charging ports built in. We clean the fabric with low moisture and keep it well away from the electronics, so the seating is clean without any risk to the motors or controls.',
+      },
+      {
+        q: 'Do you clean outdoor and poolside cushions?',
+        a: 'No. We focus on indoor upholstery, carpet, and rugs. Outdoor cushions with removable covers are usually best washed following the care tag. If your home has indoor sunroom or patio-room furniture with standard upholstery, we’re happy to clean that.',
+      },
+    ],
+    ctaTitle: 'Book Upholstery Cleaning in Beverly Hills Today',
+    ctaIntro:
+      'Tell us which rooms and pieces need cleaning, or have your house manager send photos, and we’ll confirm your exact price before any work begins.',
+    ctaHideLink: true,
+    ctaActionsMode: 'whatsapp-call',
+    ctaTrustBadges: [
+      'Every fabric tested',
+      'No travel fees',
+      '7-day re-treat guarantee',
+    ],
+  },
+  'west-hollywood': {
+    title: 'West Hollywood Upholstery Cleaning Services | IQORA Cleaning',
+    description:
+      'Sofa and upholstery cleaning in West Hollywood from $29 per seat, for apartment sofas, designer pieces, and pet-friendly homes. Fabric-safe, same-day visits',
+    heroBadge: 'Apartments & designer pieces',
+    breadcrumbServiceLabel: 'Upholstery Cleaning',
+    heroCtaMode: 'whatsapp-call',
+    trustStrip: [
+      'Care labels followed',
+      'Pet odor treatment',
+      'Same-day appointments',
+      '7-day re-treat guarantee',
+    ],
+    introBadge: 'West Hollywood upholstery cleaning',
+    introHeading: 'Upholstery Cleaning Services in West Hollywood',
+    intro:
+      'In West Hollywood, the sofa is often the centerpiece of a small apartment and a big investment. Many residents furnish their homes from the showrooms along the Design District, with modular sofas, white and cream fabrics, and pieces that come with their own care instructions. Add one of the area’s many dogs or cats, and that sofa ends up holding drool, fur, and odors alongside everyday spills and glitter from nights out.',
+    introSecondarySegments: [
+      { text: 'IQORA’s ' },
+      {
+        linkText: 'sofa and upholstery cleaning',
+        href: 'https://iqoracleaningservices.com/upholstery-cleaning-services/',
+      },
+      {
+        textAfter:
+          ' follows each maker’s care label, tests delicate fabrics first, and uses enzyme treatment on pet odors at their source. Our equipment is carried up by hand, so walk-up and courtyard apartments are no problem, and same-day appointments are often available across West Hollywood.',
+      },
+    ],
+    ownerNote:
+      'Owner Gurbaj Singh has spent 5 years cleaning upholstery in apartment homes across Los Angeles, from designer sofas to the couch the dog has quietly claimed.',
+    priceSummary: '$29 per seat',
+    imageAlt: 'Designer sofa cleaning in a West Hollywood apartment by IQORA Cleaning Services',
+    benefitsHeading: 'What’s Included in Every West Hollywood Upholstery Cleaning',
+    benefits: [
+      {
+        title: 'Care Labels Followed',
+        text: 'Designer and showroom pieces are cleaned according to the maker’s care label and instructions, with a hidden-spot test first.',
+      },
+      {
+        title: 'Pet Odor and Drool Treatment',
+        text: 'Dog drool, cat spray, and urine get enzyme pre-treatment that breaks down the proteins and uric acid behind the smell.',
+      },
+      {
+        title: 'Glitter and Fur Removal',
+        text: 'Fur and glitter are vacuumed from cushions, seams, and crevices with narrow tools before any cleaning begins.',
+      },
+      {
+        title: 'Light Fabric Care',
+        text: 'White and cream fabrics get thorough rinsing so no residue is left behind to yellow or attract dirt.',
+      },
+      {
+        title: 'Protection for Light Sofas',
+        text: 'A freshly cleaned white or cream sofa stays brighter for longer with',
+        linkText: 'Scotchgard protection',
+        linkHref: 'https://iqoracleaningservices.com/scotchgard-protection-services/',
+        linkSuffix: ', applied in the same visit at $30 per seat.',
+      },
+      {
+        title: '7-Day Re-Treat Guarantee',
+        text: 'If a treated spot reappears within 7 days, we come back to re-treat it free.',
+      },
+    ],
+    processHeading: 'How We Clean Upholstery in West Hollywood Homes',
+    process: [
+      {
+        title: 'Care Label Check and Spot Test',
+        text: 'We read care labels and maker instructions, then test delicate or unusual fabrics in a hidden area.',
+      },
+      {
+        title: 'Fur, Glitter, and Debris Removal',
+        text: 'Seams, crevices, and cushions are vacuumed thoroughly to remove fur, glitter, and crumbs.',
+      },
+      {
+        title: 'Pre-Treatment and Extraction',
+        text: 'Pet spots, drool, and spills are pre-treated, then the fabric is cleaned with controlled moisture.',
+      },
+      {
+        title: 'Grooming and Drying',
+        text: 'We brush the fabric for even drying and explain how long before the sofa, and your pets, can return to it.',
+      },
+    ],
+    pricingHeading: 'Upholstery Cleaning Prices in West Hollywood',
+    pricingIntro:
+      'In a studio, a loveseat at $149 and an ottoman at $30 come to $179, while a three-seat sofa is $87 and each modular section is $29. These figures come straight from our ',
+    pricingLinkText: 'posted upholstery and carpet cleaning prices',
+    pricingLinkHref: 'https://iqoracleaningservices.com/cleaning-services-pricing/',
+    pricingOutro: ', and your total is confirmed before any cleaning starts.',
+    pricingChecklist: [
+      'Price confirmed before work starts',
+      'No hourly charges',
+      'Same-day appointments often available',
+    ],
+    pricingRows: UPHOLSTERY_CLEANING_PAGE.pricingRows,
+    areasHeading: 'Upholstery Cleaning Across West Hollywood and Nearby Cities',
+    hideCityCards: true,
+    hideRelated: true,
+    areasParagraphs: [
+      [
+        {
+          text: 'Within West Hollywood, we clean sofas and chairs in the Norma Triangle, West Hollywood West, West Hollywood North, the Rainbow District, the Sunset Strip area, and the Design District. Walk-up apartments are cleaned at no extra charge, since our equipment is carried in by hand.',
+        },
+      ],
+      [
+        { text: 'Just west, larger homes with mohair, silk, and designer pieces need fabric-by-fabric testing, which is central to ' },
+        {
+          linkText: 'upholstery cleaning in Beverly Hills',
+          href: 'https://iqoracleaningservices.com/upholstery-cleaning-services-in-beverly-hills/',
+        },
+        { textAfter: '.' },
+      ],
+      [
+        { text: 'To the east, apartment sofas that double as guest beds and home offices keep ' },
+        {
+          linkText: 'upholstery cleaning in Los Angeles',
+          href: 'https://iqoracleaningservices.com/upholstery-cleaning-services-in-los-angeles/',
+        },
+        { textAfter: ' focused on body oils, spills, and secondhand couches.' },
+      ],
+    ],
+    faqHeading: 'West Hollywood Upholstery Cleaning FAQs',
+    faqs: [
+      {
+        q: 'Which West Hollywood neighborhoods do you serve for upholstery cleaning?',
+        a: 'We clean sofas and upholstery throughout West Hollywood, including the Norma Triangle, West Hollywood West, West Hollywood North, the Rainbow District, the Sunset Strip area, and the Design District. Send us your address if you’re unsure.',
+      },
+      {
+        q: 'How much does it cost to clean a loveseat and ottoman in a studio?',
+        a: 'In a studio or small apartment, a loveseat at $149 and an ottoman at $30 come to $179. A three-seat sofa instead of a loveseat would be $87. Adding Scotchgard protection is $30 per seat, and your exact total is confirmed before we start.',
+      },
+      {
+        q: 'Can you clean designer furniture with special care instructions?',
+        a: 'Yes. Designer and showroom pieces often come with their own care instructions or unusual fabric blends. We follow the maker’s care label and instructions, test a hidden area, and match our method to them. If a piece is labeled for specialist cleaning only, we’ll tell you.',
+      },
+      {
+        q: 'Can you remove dog drool stains from a sofa?',
+        a: 'Usually, yes. Dog drool leaves dull, sticky patches on sofa arms and cushions that attract dirt and hold odor. Enzyme pre-treatment breaks down the proteins in saliva before extraction. Fresh spots come out well, while older patches may need a second pass.',
+      },
+      {
+        q: 'Can you clean a white fabric sofa?',
+        a: 'Yes. White fabric shows body oils, dust, and spills faster than any other color, so it gets careful pre-treatment and thorough rinsing to avoid leaving residue that can yellow. Fabric protection right after cleaning helps a white sofa stay bright longer.',
+      },
+      {
+        q: 'Can you remove glitter from a sofa?',
+        a: 'Mostly, yes. Glitter clings to fabric fibers and hides in seams. We vacuum the cushions and crevices with narrow tools before cleaning, and extraction lifts much of the rest. Very fine glitter in textured fabrics can take a little extra effort to fully remove.',
+      },
+      {
+        q: 'Can you clean a modular sofa?',
+        a: 'Yes. Modular sofas are cleaned section by section, and each seat section is priced like a sofa seat at $29. We clean the sides where sections join, since crumbs and dust collect there, and let you know before starting what the total will be.',
+      },
+      {
+        q: 'Can you remove smoke smell from a sofa?',
+        a: 'It helps a lot. Smoke from cigarettes, incense, or candles settles into upholstery fibers and cushions over time. Cleaning removes much of that residue and the smell with it. Long-term heavy smoke can soak into the foam, so it may take more than one cleaning.',
+      },
+      {
+        q: 'Can you remove cat spray odor from upholstery?',
+        a: 'Often, yes. Cat spray is more concentrated than regular urine, so the odor is strong and cats tend to return to the same spot. Enzyme treatment breaks down the uric acid behind the smell. Spray that soaked deep into the cushion foam may need repeat treatment.',
+      },
+      {
+        q: 'Can cleaning remove pilling from a sofa?',
+        a: 'No. Pilling, the small fuzz balls on fabric, comes from fibers rubbing and breaking over time, so it’s wear rather than dirt. Cleaning won’t remove pills. A fabric shaver used gently can tidy them, and we can clean the sofa afterward so it looks fresh.',
+      },
+    ],
+    ctaTitle: 'Book Upholstery Cleaning in West Hollywood Today',
+    ctaIntro:
+      'Send us a photo of your sofa and tell us about any pets or care labels, and we’ll confirm your exact price before any work begins.',
+    ctaHideLink: true,
+    ctaActionsMode: 'whatsapp-call',
+    ctaTrustBadges: [
+      'Same-day appointments',
+      'No travel fees',
+      '7-day re-treat guarantee',
+    ],
+  },
+  'culver-city': {
+    title: 'Upholstery Cleaning in Culver City, CA | IQORA Cleaning',
+    description:
+      'Upholstery cleaning in Culver City from $29 per seat, for velvet, microfiber, and busy family sofas. Coffee, marker, and potty accident stains handled gently.',
+    heroBadge: 'Family & home office sofas',
+    breadcrumbServiceLabel: 'Upholstery Cleaning',
+    heroCtaMode: 'whatsapp-call',
+    trustStrip: [
+      'Kid and pet safe',
+      'Care codes followed',
+      'Same-day appointments',
+      '7-day re-treat guarantee',
+    ],
+    introBadge: 'Culver City upholstery cleaning',
+    introHeading: 'Upholstery Cleaning Services in Culver City',
+    intro:
+      'Many Culver City homes ask a lot of one sofa. In the family houses of Carlson Park and Sunkist Park, the couch is a play area, a snack table, and a spot for potty training mishaps. In condos around Downtown Culver City and Fox Hills, it often doubles as a home office seat where morning coffee gets spilled between video calls. Velvet and microfiber sofas are popular here, and both need the right method to avoid water marks and crushed pile.',
+    introSecondarySegments: [
+      { text: 'IQORA’s ' },
+      {
+        linkText: 'sofa and upholstery cleaning',
+        href: 'https://iqoracleaningservices.com/upholstery-cleaning-services/',
+      },
+      {
+        textAfter:
+          ' checks each fabric’s care code, uses enzyme treatment on urine and food residue, and rinses thoroughly so little residue is left behind where kids and pets sit. Most sofas are dry and ready to use again within 2 to 6 hours, and same-day appointments are often available across Culver City.',
+      },
+    ],
+    ownerNote:
+      'Owner Gurbaj Singh has spent 5 years cleaning upholstery in Southern California homes, and family sofas with kids’ stains are some of the most common pieces he cleans.',
+    priceSummary: '$29 per seat',
+    imageAlt: 'Family sofa cleaning in a Culver City home by IQORA Cleaning Services',
+    benefitsHeading: 'What’s Included in Every Culver City Upholstery Cleaning',
+    benefits: [
+      {
+        title: 'Care Code Check',
+        text: 'Velvet, microfiber, and blended fabrics are checked for their care code and tested in a hidden area first.',
+      },
+      {
+        title: 'Kid Stain Treatment',
+        text: 'Washable marker, juice, food, and potty accidents get targeted pre-treatment matched to each stain.',
+      },
+      {
+        title: 'Coffee and Spill Removal',
+        text: 'Coffee, tea, and drink spills are treated to lift both the stain and the brown edge that older spills leave behind.',
+      },
+      {
+        title: 'Arm and Headrest Brightening',
+        text: 'Dark, shiny patches from body oils and hair products get a degreasing pre-treatment before extraction.',
+      },
+      {
+        title: 'Protection for Busy Sofas',
+        text: 'In homes where spills happen weekly,',
+        linkText: 'Scotchgard fabric protection',
+        linkHref: 'https://iqoracleaningservices.com/scotchgard-protection-services/',
+        linkSuffix: ' at $30 per seat helps new spills bead up long enough to blot them away.',
+      },
+      {
+        title: '7-Day Re-Treat Guarantee',
+        text: 'If a treated spot reappears within 7 days, we come back to re-treat it free.',
+      },
+    ],
+    processHeading: 'How We Clean Upholstery in Culver City Homes',
+    process: [
+      {
+        title: 'Inspection and Spot Test',
+        text: 'We check the care code, ask what caused each stain and how old it is, and test the fabric in a hidden spot.',
+      },
+      {
+        title: 'Vacuuming and Pre-Treatment',
+        text: 'Crumbs and dust are vacuumed out, then each stain is pre-treated with a product matched to it.',
+      },
+      {
+        title: 'Extraction and Rinse',
+        text: 'The fabric is cleaned with controlled moisture and rinsed thoroughly, so no sticky residue is left to attract new dirt.',
+      },
+      {
+        title: 'Grooming and Ready Time',
+        text: 'Velvet and microfiber are brushed for a soft finish, and we tell you when the sofa is safe for kids and pets again.',
+      },
+    ],
+    pricingHeading: 'Upholstery Cleaning Prices in Culver City',
+    pricingIntro:
+      'A three-seat sofa is $87, a loveseat is $149, and a recliner is $80 when cleaned alongside other furniture, so the set comes to $316. Those prices match our ',
+    pricingLinkText: 'full list of upholstery and carpet cleaning prices',
+    pricingLinkHref: 'https://iqoracleaningservices.com/cleaning-services-pricing/',
+    pricingOutro: ', and your total is confirmed before any cleaning starts.',
+    pricingChecklist: [
+      'Price confirmed before work starts',
+      'No hourly charges',
+      'Same-day appointments often available',
+    ],
+    pricingRows: UPHOLSTERY_CLEANING_PAGE.pricingRows,
+    areasHeading: 'Upholstery Cleaning Across Culver City and Nearby Cities',
+    hideCityCards: true,
+    hideRelated: true,
+    areasParagraphs: [
+      [
+        {
+          text: 'Within Culver City, we clean sofas and chairs in Downtown Culver City, Carlson Park, Blair Hills, Culver Crest, Fox Hills, Sunkist Park, Lindberg Park, and Culver West. Hillside homes in Blair Hills and Culver Crest and condos near the Expo Line get the same careful service.',
+        },
+      ],
+      [
+        { text: 'Toward the coast, beach sand, salt marks, and musty cushions from damp marine air make ' },
+        {
+          linkText: 'upholstery cleaning in Santa Monica',
+          href: 'https://iqoracleaningservices.com/upholstery-cleaning-services-in-santa-monica/',
+        },
+        { textAfter: ' a little different from cleaning inland.' },
+      ],
+      [
+        { text: 'Across the wider city, apartment sofas that serve as guest beds and secondhand couches that need a fresh start keep ' },
+        {
+          linkText: 'upholstery cleaning in Los Angeles',
+          href: 'https://iqoracleaningservices.com/upholstery-cleaning-services-in-los-angeles/',
+        },
+        { textAfter: ' focused on body oils and everyday wear.' },
+      ],
+    ],
+    faqHeading: 'Culver City Upholstery Cleaning FAQs',
+    faqs: [
+      {
+        q: 'Which Culver City neighborhoods do you serve for upholstery cleaning?',
+        a: 'We clean sofas and upholstery throughout Culver City, including Downtown Culver City, Carlson Park, Blair Hills, Culver Crest, Fox Hills, Sunkist Park, Lindberg Park, and Culver West. Send us your address if you’re not sure we cover it.',
+      },
+      {
+        q: 'Can you clean a velvet sofa?',
+        a: 'Yes. Velvet’s short pile can crush, mark, or show water spots if it’s cleaned the wrong way. We test a hidden area, use low moisture, and brush the pile in one direction as it dries, so the velvet keeps its soft, even sheen and color.',
+      },
+      {
+        q: 'Can you clean a microfiber sofa?',
+        a: 'Yes. Many microfiber sofas are solvent-code fabrics that water-mark easily, while others clean well with water. We check the care code and test first, then use the right method and brush the fibers afterward so they dry soft rather than stiff.',
+      },
+      {
+        q: 'Can you remove coffee stains from a sofa?',
+        a: 'Usually, yes. Fresh coffee spills come out well, while older stains, especially with milk or sugar, can leave a brown edge that takes extra treatment. Blot a fresh spill with a dry cloth, avoid rubbing, and let us know how old the stain is.',
+      },
+      {
+        q: 'Can you clean dark marks on sofa arms and headrests?',
+        a: 'Yes. The dark, shiny patches on sofa arms and headrests come from body oils, hair products, and skin contact building up over time. A degreasing pre-treatment breaks down the oils before extraction, and these areas usually brighten noticeably.',
+      },
+      {
+        q: 'How much does it cost to clean a sofa, loveseat, and recliner?',
+        a: 'A three-seat sofa is $87, a loveseat is $149, and a recliner is $80 when it’s cleaned with other furniture, so the set comes to $316. A recliner on its own is $120. Your exact total is confirmed with you before any cleaning starts.',
+      },
+      {
+        q: 'Can you clean a sofa after a potty training accident?',
+        a: 'Yes. Urine soaks into the cushion quickly, so blot it right away and don’t add water. We use enzyme treatment to break down the urine and its odor, then extract it. If it soaked deep into the foam, a second treatment may be needed.',
+      },
+      {
+        q: 'Can you remove washable marker from a sofa?',
+        a: 'Usually, yes. Washable marker is designed to release with water, so it often comes out completely with pre-treatment and extraction. Permanent marker is much harder. Let us know which kind it was, and avoid scrubbing, which can spread the color.',
+      },
+      {
+        q: 'Should I take off my cushion covers and wash them myself?',
+        a: 'It’s usually better not to. Many zippered covers shrink or fade in a washing machine, and a washed cover rarely matches the rest of the sofa afterward. Zippers are often there to help with manufacturing, not washing, so check the care tag first.',
+      },
+      {
+        q: 'Is your upholstery cleaning safe for kids and pets?',
+        a: 'Yes. We use products made for home upholstery and rinse thoroughly so little residue stays in the fabric. Keep children and pets off the sofa until it’s dry, usually 2 to 6 hours, and we’ll let you know when it’s ready to use again.',
+      },
+    ],
+    ctaTitle: 'Book Upholstery Cleaning in Culver City Today',
+    ctaIntro:
+      'Send us a photo of your sofa and tell us what caused the stains, and we’ll confirm your exact price before any work begins.',
+    ctaHideLink: true,
+    ctaActionsMode: 'whatsapp-call',
+    ctaTrustBadges: [
+      'Kid and pet safe',
+      'No travel fees',
+      '7-day re-treat guarantee',
+    ],
+  },
+  'glendale': {
+    title: 'Upholstery Cleaning Services in Glendale | IQORA Cleaning',
+    description:
+      'Sofa and upholstery cleaning in Glendale from $29 per seat, for apartment sofas, dining chairs, and older homes. Fabric code checked before every cleaning.',
+    heroBadge: 'A short drive from our base',
+    breadcrumbServiceLabel: 'Upholstery Cleaning',
+    heroCtaMode: 'whatsapp-call',
+    trustStrip: [
+      'Fabric code checked first',
+      'Dining chair sets',
+      'Same-day appointments',
+      '7-day re-treat guarantee',
+    ],
+    introBadge: 'Glendale upholstery cleaning',
+    introHeading: 'Upholstery Cleaning Services in Glendale',
+    intro:
+      'Glendale’s upholstery is as varied as its homes. Downtown apartments often have a compact sofa and a storage ottoman doing double duty in a small living room. Older homes in Rossmoyne and Adams Hill tend to have formal dining rooms with full sets of upholstered chairs, plus armchairs and accent pieces that have been in the family for years, often in wool, chenille, or older fabrics that need a careful touch.',
+    introSecondarySegments: [
+      { text: 'IQORA’s ' },
+      {
+        linkText: 'upholstery cleaning for sofas, sectionals, and chairs',
+        href: 'https://iqoracleaningservices.com/upholstery-cleaning-services/',
+      },
+      {
+        textAfter:
+          ' starts with the fabric code on every piece, so chenille, wool, and older fabrics get the low-moisture, fabric-matched care they need. Glendale is a short drive from our base, so same-day appointments are often available.',
+      },
+    ],
+    ownerNote:
+      'Owner Gurbaj Singh has spent 5 years cleaning upholstery in Southern California homes, from apartment sofas to full sets of dining chairs passed down through families.',
+    priceSummary: '$29 per seat',
+    imageAlt: 'Upholstered dining chair cleaning in a Glendale home by IQORA Cleaning Services',
+    benefitsHeading: 'What’s Included in Every Glendale Upholstery Cleaning',
+    benefits: [
+      {
+        title: 'Fabric Code and Spot Test',
+        text: 'Care tags are checked on every piece, and older or inherited fabrics are tested in a hidden spot before cleaning.',
+      },
+      {
+        title: 'Pile-Safe Cleaning',
+        text: 'Chenille, velvet, and other raised-pile fabrics are cleaned with low moisture and brushed in one direction so they dry soft.',
+      },
+      {
+        title: 'Dining Chair Sets',
+        text: 'Upholstered seats and backs are cleaned at $25 per chair, with wood frames protected throughout.',
+      },
+      {
+        title: 'Dust Mite Removal',
+        text: 'Sofas collect the same dust mites and skin cells as beds, which is why many allergy-prone households pair their sofa with',
+        linkText: 'mattress cleaning',
+        linkHref: 'https://iqoracleaningservices.com/mattress-cleaning-services/',
+        linkSuffix: ' in a single visit.',
+      },
+      {
+        title: 'Careful Work Around Damage',
+        text: 'Pet scratches and pulled threads are cleaned around gently, so loose loops don’t catch and get worse.',
+      },
+      {
+        title: '7-Day Re-Treat Guarantee',
+        text: 'If a treated spot reappears within 7 days, we come back to re-treat it free.',
+      },
+    ],
+    processHeading: 'How We Clean Upholstery in Glendale Homes',
+    process: [
+      {
+        title: 'Fabric Check and Testing',
+        text: 'We read each care tag and test older, inherited, or delicate fabrics in a hidden area before cleaning.',
+      },
+      {
+        title: 'Vacuuming and Pre-Treatment',
+        text: 'Dust and debris are vacuumed from seams and crevices, then spills, ink, and worn areas are pre-treated.',
+      },
+      {
+        title: 'Gentle Extraction',
+        text: 'Each piece is cleaned with controlled moisture, protecting wood frames, raised pile, and older seams.',
+      },
+      {
+        title: 'Brushing and Drying',
+        text: 'We brush the fabric so the pile dries evenly and explain how long each piece needs before you sit on it.',
+      },
+    ],
+    pricingHeading: 'Upholstery Cleaning Prices in Glendale',
+    pricingIntro:
+      'Upholstered dining chairs are $25 each, so a set of six is $150 and a set of eight is $200. Sofas, loveseats, and sectionals follow our ',
+    pricingLinkText: 'upholstery and carpet cleaning prices',
+    pricingLinkHref: 'https://iqoracleaningservices.com/cleaning-services-pricing/',
+    pricingOutro: ', and your total is confirmed before any cleaning starts.',
+    pricingChecklist: [
+      'Price confirmed before work starts',
+      'No hourly charges',
+      'Same-day appointments often available',
+    ],
+    pricingRows: UPHOLSTERY_CLEANING_PAGE.pricingRows,
+    areasHeading: 'Upholstery Cleaning Across Glendale and Nearby Cities',
+    hideCityCards: true,
+    hideRelated: true,
+    areasParagraphs: [
+      [
+        {
+          text: 'Within Glendale, we clean sofas and chairs Downtown and in Adams Hill, Rossmoyne, Verdugo Woodlands, Montrose, Sparr Heights, Kenneth Village, and Glenoaks Canyon. Downtown apartment sofas are cleaned right where they sit, with no need to move furniture through tight hallways.',
+        },
+      ],
+      [
+        { text: 'A short drive east, many historic Craftsman homes pair hardwood floors with upholstered armchairs and window seats, and ' },
+        {
+          linkText: 'upholstery cleaning in Pasadena',
+          href: 'https://iqoracleaningservices.com/upholstery-cleaning-services-in-pasadena/',
+        },
+        { textAfter: ' often means caring for vintage fabrics like these.' },
+      ],
+      [
+        { text: 'To the west, family rooms built around big sectionals and recliners keep ' },
+        {
+          linkText: 'upholstery cleaning in Burbank',
+          href: 'https://iqoracleaningservices.com/upholstery-cleaning-services-in-burbank/',
+        },
+        { textAfter: ' focused on crumbs, grease, and recliner wear.' },
+      ],
+    ],
+    faqHeading: 'Glendale Upholstery Cleaning FAQs',
+    faqs: [
+      {
+        q: 'Which Glendale neighborhoods do you serve for upholstery cleaning?',
+        a: 'We clean sofas and upholstery throughout Glendale, including Downtown, Adams Hill, Rossmoyne, Verdugo Woodlands, Montrose, Sparr Heights, Kenneth Village, and Glenoaks Canyon. If you’re not sure we cover your street, send us your address.',
+      },
+      {
+        q: 'How much does it cost to clean a set of dining chairs?',
+        a: 'Upholstered dining chairs are $25 each, so a set of six costs $150 and a set of eight costs $200. We clean the seat and any upholstered back, and protect the wood frames while we work. Your total is confirmed before we start cleaning.',
+      },
+      {
+        q: 'Do you clean sofa slipcovers?',
+        a: 'It depends on the slipcover. Removable slipcovers labeled machine washable are usually best washed following the care tag. Fitted slipcovers that can’t come off are cleaned in place like regular upholstery. We check the tag and advise you before cleaning.',
+      },
+      {
+        q: 'Can you clean chenille upholstery?',
+        a: 'Yes. Chenille has a soft, raised pile that can crush or lose its texture if it’s over-wet or scrubbed. We use low moisture and gentle agitation, then brush the pile in one direction so it dries soft and even instead of matted or patchy.',
+      },
+      {
+        q: 'Can you clean wool upholstery?',
+        a: 'Yes. Wool upholstery is durable but sensitive to heat and harsh cleaners, which can cause shrinking or a rough feel. We clean it with lower temperatures and wool-safe products, and control moisture carefully so the fabric dries soft and keeps its shape.',
+      },
+      {
+        q: 'Can you remove ink from a fabric sofa?',
+        a: 'Sometimes. Ink from pens or markers is designed to stain, so results depend on the ink and fabric. Don’t rub it or use rubbing alcohol at home, since that can spread it or damage the fabric. A targeted treatment often lightens ink a lot, even if it won’t fully disappear.',
+      },
+      {
+        q: 'Can you clean a storage ottoman?',
+        a: 'Yes. Storage ottomans are cleaned on the top, sides, and any upholstered lid, at $30 each. Please empty the storage area before we arrive, since we’ll need to open the lid and clean around the hinges without anything inside getting damp.',
+      },
+      {
+        q: 'Does sofa cleaning remove dust mites?',
+        a: 'It removes a large share of them. Sofas collect dead skin, dust, and dust mite debris much like mattresses do. Vacuuming and cleaning lift most of that buildup out, which helps people with dust allergies. Regular vacuuming afterward keeps it from building back up.',
+      },
+      {
+        q: 'Can cleaning fix cat scratches on a sofa?',
+        a: 'No. Scratches and pulled threads are physical damage, so cleaning won’t repair them. We clean carefully around snagged areas so loose loops don’t catch and get worse. Trimming loose threads with small scissors, not pulling them, keeps scratched areas neater.',
+      },
+      {
+        q: 'Can you clean upholstered chairs from an older Glendale home?',
+        a: 'Yes. Older homes in Rossmoyne and Adams Hill often have upholstered armchairs and accent chairs passed down for years. We check the fabric and test a hidden area first, since older dyes and fabrics can react differently than modern upholstery.',
+      },
+    ],
+    ctaTitle: 'Book Upholstery Cleaning in Glendale Today',
+    ctaIntro:
+      'Tell us which sofas, chairs, or dining sets need cleaning, or send a photo, and we’ll confirm your exact price before any work begins.',
+    ctaHideLink: true,
+    ctaActionsMode: 'whatsapp-call',
+    ctaTrustBadges: [
+      'Same-day appointments',
+      'No travel fees',
+      '7-day re-treat guarantee',
+    ],
+  },
+  'burbank': {
+    title: 'Upholstery Cleaning Services in Burbank, CA | IQORA Cleaning',
+    description:
+      'Upholstery and sofa cleaning in Burbank from $29 per seat, for mid-century sofas, family sectionals, and recliners. Fabric-safe methods and same-day visits',
+    heroBadge: 'Next door to our base',
+    breadcrumbServiceLabel: 'Upholstery Cleaning',
+    heroCtaMode: 'whatsapp-call',
+    trustStrip: [
+      'Vintage-safe testing',
+      'Recliners & sectionals',
+      'Same-day appointments',
+      '7-day re-treat guarantee',
+    ],
+    introBadge: 'Burbank upholstery cleaning',
+    introHeading: 'Upholstery Cleaning Services in Burbank',
+    intro:
+      'Burbank living rooms tend to fall into two camps. Some are filled with mid-century sofas and armchairs that suit the city’s 1940s and 1950s ranch homes, sometimes original pieces with decades of history in the fabric. Others are built around a big family sectional with a recliner or two, where weekend movie nights, takeout dinners, and the kids’ crumbs all end up between the cushions.',
+    introSecondarySegments: [
+      { text: 'Both need different handling. Vintage fabric needs a spot test and gentle cleaning, while a busy sectional needs crevice vacuuming and grease-breaking pre-treatment. IQORA’s ' },
+      {
+        linkText: 'professional upholstery cleaning',
+        href: 'https://iqoracleaningservices.com/upholstery-cleaning-services/',
+      },
+      {
+        textAfter:
+          ' adjusts to each piece, and since Burbank sits right next to our base, same-day appointments are often available.',
+      },
+    ],
+    ownerNote:
+      'Owner Gurbaj Singh has spent 5 years cleaning upholstery in Burbank-area homes, from vintage armchairs to family sectionals that take every bit of daily use.',
+    priceSummary: '$29 per seat',
+    imageAlt: 'Sectional sofa cleaning in a Burbank family room by IQORA Cleaning Services',
+    benefitsHeading: 'What’s Included in Every Burbank Upholstery Cleaning',
+    benefits: [
+      {
+        title: 'Spot Testing for Vintage Fabric',
+        text: 'Older and vintage upholstery is tested in a hidden area first, so fragile fabric and old dyes are never put at risk.',
+      },
+      {
+        title: 'Deep Crevice Vacuuming',
+        text: 'Crumbs, coins, and pet hair are pulled from between cushions and along the frame before any cleaning begins.',
+      },
+      {
+        title: 'Recliner Wear Areas',
+        text: 'Arms, headrests, and footrests get extra pre-treatment, with moisture kept well away from the reclining mechanism.',
+      },
+      {
+        title: 'Grease and Food Spill Treatment',
+        text: 'Takeout grease and food spills get a degreasing pre-treatment matched to the fabric before extraction.',
+      },
+      {
+        title: 'Protection for the Busiest Pieces',
+        text: 'A family sectional that sees daily snacks and spills stays cleaner longer with',
+        linkText: 'Scotchgard fabric protection',
+        linkHref: 'https://iqoracleaningservices.com/scotchgard-protection-services/',
+        linkSuffix: ', applied right after cleaning at $30 per seat.',
+      },
+      {
+        title: '7-Day Re-Treat Guarantee',
+        text: 'If a treated spot reappears within 7 days, we come back to re-treat it free.',
+      },
+    ],
+    processHeading: 'How We Clean Upholstery in Burbank Homes',
+    process: [
+      {
+        title: 'Fabric Check and Spot Test',
+        text: 'We read care tags, check the age and condition of each piece, and test vintage fabrics before cleaning the visible surface.',
+      },
+      {
+        title: 'Crevice Vacuuming and Pre-Treatment',
+        text: 'Crevices and seams are vacuumed out, then arms, footrests, and food spills are pre-treated.',
+      },
+      {
+        title: 'Gentle Extraction',
+        text: 'We clean with controlled moisture, keeping it away from recliner mechanisms and fragile seams.',
+      },
+      {
+        title: 'Grooming and Drying',
+        text: 'We brush the fabric for even drying. In Burbank’s dry summer months, most furniture is ready to use within a few hours.',
+      },
+    ],
+    pricingHeading: 'Upholstery Cleaning Prices in Burbank',
+    pricingIntro:
+      'A U-shaped sectional is a flat $200, and two recliners cleaned in the same visit are $80 each instead of $120, bringing a typical family room to $360. That recliner discount is one of the bundle savings listed alongside every other service in our ',
+    pricingLinkText: 'complete upholstery and carpet cleaning prices',
+    pricingLinkHref: 'https://iqoracleaningservices.com/cleaning-services-pricing/',
+    pricingOutro: '.',
+    pricingChecklist: [
+      'Price confirmed before work starts',
+      'No hourly charges',
+      'Same-day appointments often available',
+    ],
+    pricingRows: UPHOLSTERY_CLEANING_PAGE.pricingRows,
+    areasHeading: 'Upholstery Cleaning Across Burbank and Nearby Cities',
+    hideCityCards: true,
+    hideRelated: true,
+    areasParagraphs: [
+      [
+        {
+          text: 'Within Burbank, we clean sofas and chairs in Magnolia Park, the Rancho Equestrian District, the Media District, Downtown Burbank, the Burbank Hills, and the neighborhoods near Toluca Lake. Rancho homes often need horse hair and arena dust lifted from the fabric along with everyday soil.',
+        },
+      ],
+      [
+        { text: 'Over the hill to the south, apartment sofas that double as guest beds and home offices keep ' },
+        {
+          linkText: 'upholstery cleaning in Los Angeles',
+          href: 'https://iqoracleaningservices.com/upholstery-cleaning-services-in-los-angeles/',
+        },
+        { textAfter: ' focused on body oils, spills, and secondhand couches.' },
+      ],
+      [
+        { text: 'Just east, older homes in the foothills often have inherited armchairs and dining sets, and ' },
+        {
+          linkText: 'upholstery cleaning in Glendale',
+          href: 'https://iqoracleaningservices.com/upholstery-cleaning-services-in-glendale/',
+        },
+        { textAfter: ' starts every one of them with a careful fabric test.' },
+      ],
+    ],
+    faqHeading: 'Burbank Upholstery Cleaning FAQs',
+    faqs: [
+      {
+        q: 'Which Burbank neighborhoods do you serve for upholstery cleaning?',
+        a: 'We clean sofas and upholstery across Burbank, including Magnolia Park, the Rancho Equestrian District, the Media District, Downtown Burbank, the Burbank Hills, and the neighborhoods near Toluca Lake. Send us your address if you’re unsure.',
+      },
+      {
+        q: 'Can you clean a vintage mid-century sofa?',
+        a: 'Yes, with extra care. Older sofas may have original fabric, fragile seams, or dyes that bleed, so we check the fabric and test a hidden spot first. If a piece is too fragile to clean safely, we’ll tell you before starting rather than risk damage.',
+      },
+      {
+        q: 'How much does it cost to clean a family sectional with recliners?',
+        a: 'A U-shaped sectional is $200, and two recliners added in the same visit are $80 each, bringing the total to $360. An ottoman adds $30. Booked on its own, a recliner is $120, so pairing recliners with the sectional saves $80. We confirm every price first.',
+      },
+      {
+        q: 'Can you clean the footrest and handle areas of a recliner?',
+        a: 'Yes. Recliners get the heaviest wear on the arms, headrest, and footrest, where hands and feet leave oils and dirt. We give those areas extra pre-treatment and clean carefully around the mechanism, so no moisture reaches the moving parts.',
+      },
+      {
+        q: 'Can you clean a chaise lounge?',
+        a: 'Yes. Chaise lounges, whether freestanding or part of a sectional, are cleaned the same way as the rest of the sofa. A chaise attached to a sectional is included in the sectional price, while a standalone chaise is quoted when you book.',
+      },
+      {
+        q: 'Can you clean a futon?',
+        a: 'Yes. We clean the futon mattress cover and frame upholstery in place. Thick futon mattresses take longer to dry, so we use controlled moisture and recommend standing the futon upright or running a fan afterward to help air flow through it.',
+      },
+      {
+        q: 'Can you clean crumbs and debris between sofa cushions?',
+        a: 'Yes. Crumbs, coins, pet hair, and dust collect in the crevices between cushions and the frame, where they grind into the fabric. We vacuum every crevice and seam with narrow tools before cleaning, which is often where most of the dirt is hiding.',
+      },
+      {
+        q: 'Can you remove grease stains from takeout food on a sofa?',
+        a: 'Usually, yes. Pizza, fries, and other takeout leave oily spots that darken as they attract dust. A degreasing pre-treatment matched to the fabric breaks down the oil before cleaning. Fresh grease lifts best, so blot spills right away without rubbing.',
+      },
+      {
+        q: 'Can you clean upholstered banquettes and built-in bench seats?',
+        a: 'Yes. Built-in dining banquettes and window benches with upholstered cushions are cleaned in place, since the seating can’t be moved. We protect nearby woodwork and floors, and quote the price by seat or section when you book.',
+      },
+      {
+        q: 'Can you remove horse hair and barn dust from upholstery?',
+        a: 'Yes. In the Rancho Equestrian District, riding clothes bring horse hair, hay, and arena dust onto sofas and chairs. We vacuum it out thoroughly before cleaning, then lift the fine dust from deep in the fabric so the furniture feels clean again.',
+      },
+    ],
+    ctaTitle: 'Book Upholstery Cleaning in Burbank Today',
+    ctaIntro:
+      'Tell us which sofas, sectionals, or recliners need cleaning, or send a photo, and we’ll confirm your exact price before any work begins.',
+    ctaHideLink: true,
+    ctaActionsMode: 'whatsapp-call',
+    ctaTrustBadges: [
+      'Same-day appointments',
+      'No travel fees',
+      '7-day re-treat guarantee',
+    ],
+  },
 };
 
 export const TILE_AND_GROUT_CLEANING_PAGE = {
@@ -5797,6 +8589,3512 @@ export const TILE_AND_GROUT_CLEANING_PAGE = {
     'No travel fees',
     '7-day re-treat guarantee',
   ],
+};
+
+/** City-specific overrides for tile and grout cleaning service pages. */
+export const TILE_AND_GROUT_CLEANING_CITY_PAGES = {
+  'beverly-hills': {
+    title: 'Tile and Grout Cleaning in Beverly Hills | IQORA Cleaning',
+    description:
+      'Tile and grout cleaning in Beverly Hills from $5 per sq ft, for marble foyers, limestone baths, and stone showers. pH-neutral, stone-safe care in every room',
+    heroBadge: 'Marble, limestone & stone',
+    breadcrumbServiceLabel: 'Tile and Grout Cleaning',
+    heroCtaMode: 'whatsapp-call',
+    trustStrip: [
+      'pH-neutral stone care',
+      'Whole-home visits',
+      'Same-day appointments',
+      '7-day re-treat guarantee',
+    ],
+    introBadge: 'Beverly Hills tile and grout cleaning',
+    introHeading: 'Tile and Grout Cleaning Services in Beverly Hills',
+    intro:
+      'Natural stone is everywhere in Beverly Hills homes. Large marble foyers greet guests in the Flats, limestone floors and marble showers fill primary bathrooms in Trousdale Estates, and some homes feature onyx vanities or accent walls. Many of these floors also have radiant heating underneath. Stone like this is beautiful but sensitive, and the acidic cleaners in most bathroom sprays can etch it in seconds.',
+    introSecondarySegments: [
+      { text: 'IQORA’s ' },
+      {
+        linkText: 'stone-safe tile and grout cleaning',
+        href: 'https://iqoracleaningservices.com/tile-and-grout-cleaning-services/',
+      },
+      {
+        textAfter:
+          ' uses pH-neutral products on marble, limestone, and onyx, scrubs the grout between them, and rinses so no residue dulls the stone. We’re clear about the difference between cleaning and restoration, so you’ll know when polishing or a poultice from a stone specialist is the better choice.',
+      },
+    ],
+    ownerNote:
+      'Owner Gurbaj Singh has spent 5 years cleaning homes in Southern California, from marble foyers in the Flats to stone showers in hillside estates.',
+    priceSummary: '$5 per sq ft',
+    imageAlt: 'Marble foyer and grout cleaning in a Beverly Hills home by IQORA Cleaning Services',
+    benefitsHeading: 'What’s Included in Every Beverly Hills Tile and Grout Cleaning',
+    benefits: [
+      {
+        title: 'Stone Identification',
+        text: 'Marble, limestone, onyx, and porcelain are identified first, with a hidden-area test on delicate stone.',
+      },
+      {
+        title: 'pH-Neutral Cleaning',
+        text: 'Stone-safe products clean marble and limestone without etching, dulling, or soaking into the surface.',
+      },
+      {
+        title: 'Marble Shower Care',
+        text: 'Soap scum and minerals are removed with products made for stone, never acidic shower cleaners.',
+      },
+      {
+        title: 'Heated Floor Awareness',
+        text: 'Radiant-heated floors are cleaned once the heat is off, so solution doesn’t dry too fast and streak.',
+      },
+      {
+        title: 'Rugs on Stone Floors',
+        text: 'Fine rugs over marble foyers catch grit before it scratches the stone, and',
+        linkText: 'area rug cleaning',
+        linkHref: 'https://iqoracleaningservices.com/area-rug-cleaning-services/',
+        linkSuffix: ' includes silk and wool rugs, with silk priced at $5.85 per sq ft.',
+      },
+      {
+        title: '7-Day Re-Treat Guarantee',
+        text: 'If a treated spot reappears within 7 days, we come back to re-treat it free.',
+      },
+    ],
+    processHeading: 'How We Clean Tile and Grout in Beverly Hills Homes',
+    process: [
+      {
+        title: 'Walkthrough and Stone Testing',
+        text: 'We walk each room with you or your house manager, identify every surface, and test delicate stone.',
+      },
+      {
+        title: 'Measuring and Price Confirmation',
+        text: 'Foyers, baths, and showers are measured, and your total is confirmed before any cleaning begins.',
+      },
+      {
+        title: 'Stone-Safe Cleaning and Rinsing',
+        text: 'Stone and grout are cleaned with pH-neutral products and gentle agitation, then rinsed thoroughly.',
+      },
+      {
+        title: 'Sealing and Care Advice',
+        text: 'Grout can be sealed if you’d like, and we share daily care tips for your housekeeper.',
+      },
+    ],
+    pricingHeading: 'Tile and Grout Cleaning Prices in Beverly Hills',
+    pricingIntro:
+      'A 300 sq ft marble foyer is $1,500, or $1,770 with clear grout sealing, and each marble shower is $225. Beverly Hills homes pay the same ',
+    pricingLinkText: 'tile, carpet, and upholstery cleaning rates',
+    pricingLinkHref: 'https://iqoracleaningservices.com/cleaning-services-pricing/',
+    pricingOutro: ' as every city we serve, and your total is confirmed before any cleaning starts.',
+    pricingChecklist: [
+      'Measured and confirmed before work starts',
+      'No hourly charges',
+      'Same-day appointments often available',
+    ],
+    pricingRows: TILE_AND_GROUT_CLEANING_PAGE.pricingRows,
+    areasHeading: 'Tile and Grout Cleaning Across Beverly Hills and Nearby Cities',
+    hideCityCards: true,
+    hideRelated: true,
+    areasParagraphs: [
+      [
+        {
+          text: 'We clean tile and grout throughout Beverly Hills, including the Flats, Trousdale Estates, the Beverly Hills Post Office area, South of Wilshire, and the neighborhoods around Roxbury Park. Apartments and large estates get the same stone-safe care.',
+        },
+      ],
+      [
+        { text: 'Just east, apartment bathrooms with subway tile, glass mosaics, and steam showers make ' },
+        {
+          linkText: 'tile and grout cleaning in West Hollywood',
+          href: 'https://iqoracleaningservices.com/tile-and-grout-cleaning-services-in-west-hollywood/',
+        },
+        { textAfter: ' mostly about soap scum and move-out deadlines.' },
+      ],
+      [
+        { text: 'Toward the coast, damp ocean air keeps shower grout humid and prone to mildew, which shapes ' },
+        {
+          linkText: 'tile and grout cleaning in Santa Monica',
+          href: 'https://iqoracleaningservices.com/tile-and-grout-cleaning-services-in-santa-monica/',
+        },
+        { textAfter: '.' },
+      ],
+    ],
+    faqHeading: 'Beverly Hills Tile and Grout Cleaning FAQs',
+    faqs: [
+      {
+        q: 'Which Beverly Hills neighborhoods do you serve for tile and grout cleaning?',
+        a: 'We clean tile and grout throughout Beverly Hills, including the Flats, Trousdale Estates, the Beverly Hills Post Office area, South of Wilshire, and the neighborhoods around Roxbury Park. Send us your address if you’re not sure we cover it.',
+      },
+      {
+        q: 'Can you clean limestone floors?',
+        a: 'Yes. Limestone is softer and more porous than marble, so it stains and etches easily. We use pH-neutral, stone-safe products, gentle agitation, and controlled water, then rinse thoroughly so no residue dulls the surface or soaks into the stone.',
+      },
+      {
+        q: 'Can you clean onyx?',
+        a: 'Sometimes. Onyx is very soft and often translucent, so it scratches, etches, and stains more easily than marble. We’d test a hidden area with stone-safe products first. For onyx that’s already damaged or very delicate, a stone specialist may be best.',
+      },
+      {
+        q: 'Can you polish marble?',
+        a: 'No. We deep clean marble and the grout around it, which removes dirt and restores much of its look. Polishing and honing are stone restoration work that removes a thin layer of the surface, so for dull or scratched marble, a restoration specialist is best.',
+      },
+      {
+        q: 'How much does it cost to clean a large marble foyer?',
+        a: 'Stone cleaning is $5 per sq ft, so a 300 sq ft marble foyer is $1,500. Adding clear grout sealing at $0.90 per sq ft brings it to $1,770. We measure the space with you and confirm your exact total before any cleaning begins.',
+      },
+      {
+        q: 'Can you clean a marble shower?',
+        a: 'Yes. Marble showers collect soap scum and minerals, but acidic shower cleaners can etch the stone. We use stone-safe products that break down soap scum without harming marble, then scrub the grout and rinse. A marble shower is priced at $225.',
+      },
+      {
+        q: 'Can you remove stains from marble?',
+        a: 'Sometimes. Cleaning removes surface grime, but oil, coffee, or rust that has soaked into marble may need a poultice applied over time by a stone specialist. We’ll tell you which stains cleaning can lift and which need restoration.',
+      },
+      {
+        q: 'Can you clean all the bathrooms in a large home in one visit?',
+        a: 'Usually, yes. We can clean several bathroom floors and showers in a single visit. Showers are $225 each and floors are $5 per sq ft, so a home with four showers starts at $900 before floors. Larger homes may take a full day.',
+      },
+      {
+        q: 'What should my housekeeper use on marble between cleanings?',
+        a: 'A pH-neutral cleaner made for natural stone and a soft mop or cloth. Avoid vinegar, lemon, bleach, and most bathroom sprays, which can etch marble. Wiping spills quickly and using mats at entries helps the stone stay clean much longer.',
+      },
+      {
+        q: 'Can you clean heated tile floors?',
+        a: 'Yes. Radiant floor heating doesn’t change how tile is cleaned, but please turn the heat off a few hours before we arrive. Heated tile can dry cleaning solution too fast and leave streaks. You can turn it back on once the floor is fully dry.',
+      },
+    ],
+    ctaTitle: 'Book Tile and Grout Cleaning in Beverly Hills Today',
+    ctaIntro:
+      'Tell us which rooms and surfaces need cleaning, or have your house manager send photos, and we’ll confirm your exact price before any work begins.',
+    ctaHideLink: true,
+    ctaActionsMode: 'whatsapp-call',
+    ctaTrustBadges: [
+      'Stone-safe products',
+      'No travel fees',
+      '7-day re-treat guarantee',
+    ],
+  },
+  'west-hollywood': {
+    title: 'West Hollywood Tile and Grout Cleaning | IQORA Cleaning',
+    description:
+      'Tile and grout cleaning in West Hollywood from $5 per sq ft, for apartment bathrooms, subway tile, and glass mosaics. Move-out ready, with showers from $225',
+    heroBadge: 'Apartment bathrooms & kitchens',
+    breadcrumbServiceLabel: 'Tile and Grout Cleaning',
+    heroCtaMode: 'whatsapp-call',
+    trustStrip: [
+      'Move-out ready',
+      'Showers from $225',
+      'Same-day appointments',
+      '7-day re-treat guarantee',
+    ],
+    introBadge: 'West Hollywood tile and grout cleaning',
+    introHeading: 'Tile and Grout Cleaning Services in West Hollywood',
+    intro:
+      'Most tile in West Hollywood lives in small spaces that get used hard. Apartment bathrooms in the Norma Triangle and West Hollywood West have subway tile walls with long grout lines that hold soap scum, and newer condos along the Sunset Strip add glass mosaic accents and steam showers. With so many renters, tile and grout cleaning often comes up right before move-out, when dark grout and hair dye stains can affect an inspection.',
+    introSecondarySegments: [
+      { text: 'IQORA’s ' },
+      {
+        linkText: 'tile and grout cleaning',
+        href: 'https://iqoracleaningservices.com/tile-and-grout-cleaning-services/',
+      },
+      {
+        textAfter:
+          ' breaks down soap scum and minerals, scrubs each grout line, and uses non-abrasive products on glass tile so it doesn’t scratch. Our portable equipment is carried in by hand, so walk-up apartments are no problem, and same-day appointments are often available.',
+      },
+    ],
+    ownerNote:
+      'Owner Gurbaj Singh has spent 5 years cleaning apartment homes across Los Angeles, including many West Hollywood bathrooms cleaned just before a move-out inspection.',
+    priceSummary: '$5 per sq ft',
+    imageAlt:
+      'Subway tile shower and grout cleaning in a West Hollywood apartment by IQORA Cleaning Services',
+    benefitsHeading: 'What’s Included in Every West Hollywood Tile and Grout Cleaning',
+    benefits: [
+      {
+        title: 'Soap Scum and Mineral Removal',
+        text: 'Shower walls and floors are treated to break down soap film, body oils, and hard water minerals.',
+      },
+      {
+        title: 'Glass Tile Care',
+        text: 'Glass mosaics are cleaned with soft brushes and non-abrasive products that won’t scratch them.',
+      },
+      {
+        title: 'Stain Treatment in Grout',
+        text: 'Hair dye and other bathroom stains are pre-treated, with color sealing as an option for stains that won’t lift.',
+      },
+      {
+        title: 'Steam Shower Cleaning',
+        text: 'Walls, ceilings, and benches in steam showers are cleaned, with care taken around the steam outlet.',
+      },
+      {
+        title: 'Honest Caulk Check',
+        text: 'We point out caulk that has mildew growing behind it, since that needs replacing rather than cleaning.',
+      },
+      {
+        title: '7-Day Re-Treat Guarantee',
+        text: 'If a treated spot reappears within 7 days, we come back to re-treat it free, as part of our',
+        linkText: 'satisfaction guarantee',
+        linkHref: 'https://iqoracleaningservices.com/satisfaction-guarantee/',
+        linkSuffix: '.',
+      },
+    ],
+    processHeading: 'How We Clean Tile and Grout in West Hollywood Homes',
+    process: [
+      {
+        title: 'Inspection and Measuring',
+        text: 'We check tile type, grout, and caulk, measure each area, and confirm your price.',
+      },
+      {
+        title: 'Pre-Treatment',
+        text: 'Soap scum, minerals, grease, and stains are pre-treated with products matched to the tile.',
+      },
+      {
+        title: 'Scrubbing and Rinsing',
+        text: 'Every grout line is scrubbed, then the tile is rinsed and extracted so no film is left behind.',
+      },
+      {
+        title: 'Sealing and Move-Out Check',
+        text: 'Grout can be sealed if you’d like, and we walk through the results with you before inspection day.',
+      },
+    ],
+    pricingHeading: 'Tile and Grout Cleaning Prices in West Hollywood',
+    pricingIntro:
+      'A 35 sq ft apartment bathroom floor with a shower comes to $400, and a kitchen backsplash is priced at $5 per sq ft. These figures match our ',
+    pricingLinkText: 'posted prices for tile, carpet, and upholstery cleaning',
+    pricingLinkHref: 'https://iqoracleaningservices.com/cleaning-services-pricing/',
+    pricingOutro: ', and your total is confirmed before any cleaning starts.',
+    pricingChecklist: [
+      'Measured and confirmed before work starts',
+      'No hourly charges',
+      'Same-day appointments often available',
+    ],
+    pricingRows: TILE_AND_GROUT_CLEANING_PAGE.pricingRows,
+    areasHeading: 'Tile and Grout Cleaning Across West Hollywood and Nearby Cities',
+    hideCityCards: true,
+    hideRelated: true,
+    areasParagraphs: [
+      [
+        {
+          text: 'We clean tile and grout throughout West Hollywood, including the Norma Triangle, West Hollywood West, West Hollywood North, the Rainbow District, the Sunset Strip area, and the Design District. Walk-ups, courtyard buildings, and high-rise condos all get the same service.',
+        },
+      ],
+      [
+        { text: 'Just west, marble foyers, limestone baths, and stone showers make ' },
+        {
+          linkText: 'tile and grout cleaning in Beverly Hills',
+          href: 'https://iqoracleaningservices.com/tile-and-grout-cleaning-services-in-beverly-hills/',
+        },
+        { textAfter: ' all about pH-neutral, stone-safe care.' },
+      ],
+      [
+        { text: 'To the east, Spanish Revival bathrooms and Saltillo floors keep ' },
+        {
+          linkText: 'tile and grout cleaning in Los Angeles',
+          href: 'https://iqoracleaningservices.com/tile-and-grout-cleaning-services-in-los-angeles/',
+        },
+        { textAfter: ' focused on vintage tile and fragile older grout.' },
+      ],
+    ],
+    faqHeading: 'West Hollywood Tile and Grout Cleaning FAQs',
+    faqs: [
+      {
+        q: 'Which West Hollywood neighborhoods do you serve for tile and grout cleaning?',
+        a: 'We clean tile and grout throughout West Hollywood, including the Norma Triangle, West Hollywood West, West Hollywood North, the Rainbow District, the Sunset Strip area, and the Design District. Send us your address if you’re unsure.',
+      },
+      {
+        q: 'Can tile and grout cleaning help me get my deposit back?',
+        a: 'It can help. Dark grout and soap scum in bathrooms and kitchens are common reasons for move-out cleaning charges. Clean tile and grout make a better impression at inspection, though your landlord decides what’s deducted under your lease.',
+      },
+      {
+        q: 'How much does it cost to clean a small apartment bathroom?',
+        a: 'Tile cleaning is $5 per sq ft, so a 35 sq ft bathroom floor is $175, and a shower adds $225, for a total of $400. Clear grout sealing on the floor adds $0.90 per sq ft. Your exact total is confirmed with you before any cleaning starts.',
+      },
+      {
+        q: 'Can you clean glass mosaic tile?',
+        a: 'Yes. Glass mosaic tile scratches more easily than ceramic, and its small pieces leave lots of grout to clean. We use soft brushes and non-abrasive products on the glass, scrub the grout lines carefully, and rinse so no film is left on the surface.',
+      },
+      {
+        q: 'Can you clean subway tile?',
+        a: 'Yes. Subway tile is glazed ceramic that’s easy to clean, but its long grout lines collect soap scum in showers and grease on backsplashes. We pre-treat and scrub each line, then rinse, so white grout looks white again against the tile.',
+      },
+      {
+        q: 'Can you remove hair dye stains from bathroom grout?',
+        a: 'Sometimes. Hair dye stains porous grout quickly, and older stains can be permanent. Fresh dye often lightens a lot with pre-treatment and scrubbing. If a stain won’t lift fully, color sealing can cover it with a uniform shade across the grout.',
+      },
+      {
+        q: 'Can you clean a steam shower?',
+        a: 'Yes. Steam showers stay damp longer than standard showers, so mildew and mineral deposits build up on walls, ceilings, and benches. We clean the tile and grout like a standard shower, priced at $225, and avoid getting cleaner into the steam outlet.',
+      },
+      {
+        q: 'Why does my dark grout have a white haze?',
+        a: 'White haze on dark grout is usually soap residue, hard water minerals, or efflorescence, which is salt rising from the grout itself. Cleaning removes residue and minerals. Efflorescence can return if moisture keeps moving through the grout.',
+      },
+      {
+        q: 'Do I need to clear my bathroom before you arrive?',
+        a: 'It helps. Please remove toiletries, bath mats, shower caddies, and anything stored on the floor or in the shower. That lets us reach every tile and grout line, and keeps your products safe from water and cleaning solution during the visit.',
+      },
+      {
+        q: 'Can you remove mildew from shower caulk?',
+        a: 'Only from the surface. Mildew often grows behind or inside caulk, where cleaning can’t reach. If black spots remain after cleaning, the caulk usually needs to be cut out and replaced. We’ll point this out so you know what cleaning can do.',
+      },
+    ],
+    ctaTitle: 'Book Tile and Grout Cleaning in West Hollywood Today',
+    ctaIntro:
+      'Send us a photo of your bathroom or kitchen tile and your move-out date if you have one, and we’ll confirm your exact price before any work begins.',
+    ctaHideLink: true,
+    ctaActionsMode: 'whatsapp-call',
+    ctaTrustBadges: [
+      'Move-out ready',
+      'No travel fees',
+      '7-day re-treat guarantee',
+    ],
+  },
+  'culver-city': {
+    title: 'Tile and Grout Cleaning in Culver City, CA | IQORA Cleaning',
+    description:
+      'Tile and grout cleaning in Culver City from $5 per sq ft, for busy family kitchens, laundry rooms, and condo baths. Food stains and grime lifted, sealing too.',
+    heroBadge: 'Family kitchens & condos',
+    breadcrumbServiceLabel: 'Tile and Grout Cleaning',
+    heroCtaMode: 'whatsapp-call',
+    trustStrip: [
+      'Kid and pet safe',
+      'Grout sealing available',
+      'Same-day appointments',
+      '7-day re-treat guarantee',
+    ],
+    introBadge: 'Culver City tile and grout cleaning',
+    introHeading: 'Tile and Grout Cleaning in Culver City',
+    intro:
+      'In Culver City’s family homes, the kitchen floor takes the most punishment. Coffee, juice, and pasta sauce land on the tile in Carlson Park and Sunkist Park kitchens, kids leave crayon and marker in the grout, and laundry rooms collect detergent spills and lint. Newer condos near Downtown Culver City and Fox Hills add textured non-slip tile and epoxy grout, which look different and need different care.',
+    introSecondarySegments: [
+      { text: 'IQORA’s ' },
+      {
+        linkText: 'tile and grout cleaning',
+        href: 'https://iqoracleaningservices.com/tile-and-grout-cleaning-services/',
+      },
+      {
+        textAfter:
+          ' pre-treats food, drink, and kids’ stains in the grout, uses stiffer brushes on textured tile, and rinses thoroughly so floors are safe for little feet and paws within about an hour. Sealing can be added in the same visit to make the next spill easier to wipe up.',
+      },
+    ],
+    ownerNote:
+      'Owner Gurbaj Singh has spent 5 years cleaning homes across Southern California, and family kitchens with food-stained grout are some of the most common floors he cleans.',
+    priceSummary: '$5 per sq ft',
+    imageAlt:
+      'Family kitchen tile and grout cleaning in a Culver City home by IQORA Cleaning Services',
+    benefitsHeading: 'What’s Included in Every Culver City Tile and Grout Cleaning',
+    benefits: [
+      {
+        title: 'Food and Drink Stain Treatment',
+        text: 'Coffee, wine, juice, and sauce stains in kitchen grout get pre-treatment before scrubbing.',
+      },
+      {
+        title: 'Kids’ Mess Removal',
+        text: 'Crayon and marker are lifted from grout lines with spotters matched to wax or dye.',
+      },
+      {
+        title: 'Textured Tile Scrubbing',
+        text: 'Non-slip and textured tile is scrubbed with stiffer brushes that reach into every ridge.',
+      },
+      {
+        title: 'Epoxy and Sealed Grout Care',
+        text: 'Epoxy and previously sealed grout are cleaned with products that won’t strip or dull them.',
+      },
+      {
+        title: 'Laundry Room Floors',
+        text: 'Detergent spills and lint are cleaned from laundry room tile, leaving no sticky residue.',
+      },
+      {
+        title: '7-Day Re-Treat Guarantee',
+        text: 'If a treated spot reappears within 7 days, we come back to re-treat it free under our',
+        linkText: 'satisfaction guarantee',
+        linkHref: 'https://iqoracleaningservices.com/satisfaction-guarantee/',
+        linkSuffix: '.',
+      },
+    ],
+    processHeading: 'How We Clean Tile and Grout in Culver City Homes',
+    process: [
+      {
+        title: 'Inspection and Measuring',
+        text: 'We check tile and grout type, note stains, measure each room, and confirm your price.',
+      },
+      {
+        title: 'Stain-Specific Pre-Treatment',
+        text: 'Food, drink, crayon, and marker stains each get a pre-treatment matched to them.',
+      },
+      {
+        title: 'Scrubbing and Rinsing',
+        text: 'Grout and textured tile are scrubbed, then rinsed and extracted so no residue is left.',
+      },
+      {
+        title: 'Sealing and Ready Time',
+        text: 'Grout can be sealed if you’d like, and we tell you when the floor is safe for kids and pets again.',
+      },
+    ],
+    pricingHeading: 'Tile and Grout Cleaning Prices in Culver City',
+    pricingIntro:
+      'A 200 sq ft kitchen and dining area is $1,000, or $1,180 with clear grout sealing, and a laundry room is priced at the same $5 per sq ft. These figures come straight from our ',
+    pricingLinkText: 'price list for tile, carpet, and upholstery cleaning',
+    pricingLinkHref: 'https://iqoracleaningservices.com/cleaning-services-pricing/',
+    pricingOutro: ', and your total is confirmed before any cleaning starts.',
+    pricingChecklist: [
+      'Measured and confirmed before work starts',
+      'No hourly charges',
+      'Same-day appointments often available',
+    ],
+    pricingRows: TILE_AND_GROUT_CLEANING_PAGE.pricingRows,
+    areasHeading: 'Tile and Grout Cleaning Across Culver City and Nearby Cities',
+    hideCityCards: true,
+    hideRelated: true,
+    areasParagraphs: [
+      [
+        {
+          text: 'We clean tile and grout throughout Culver City, including Downtown Culver City, Carlson Park, Blair Hills, Culver Crest, Fox Hills, Sunkist Park, Lindberg Park, and Culver West. Family homes, townhomes, and condos all get the same service.',
+        },
+      ],
+      [
+        { text: 'Toward the coast, humid bathrooms with mildew-prone grout and patterned cement tile make ' },
+        {
+          linkText: 'tile and grout cleaning in Santa Monica',
+          href: 'https://iqoracleaningservices.com/tile-and-grout-cleaning-services-in-santa-monica/',
+        },
+        { textAfter: ' a little different from cleaning inland.' },
+      ],
+      [
+        { text: 'Down in the South Bay, family kitchens, entryways, and tiled hearths shape ' },
+        {
+          linkText: 'tile and grout cleaning in Torrance',
+          href: 'https://iqoracleaningservices.com/tile-and-grout-cleaning-services-in-torrance/',
+        },
+        { textAfter: '.' },
+      ],
+    ],
+    faqHeading: 'Culver City Tile and Grout Cleaning FAQs',
+    faqs: [
+      {
+        q: 'Which Culver City neighborhoods do you serve for tile and grout cleaning?',
+        a: 'We clean tile and grout throughout Culver City, including Downtown Culver City, Carlson Park, Blair Hills, Culver Crest, Fox Hills, Sunkist Park, Lindberg Park, and Culver West. Send us your address if you’re not sure we cover it.',
+      },
+      {
+        q: 'Can you remove food and drink stains from kitchen grout?',
+        a: 'Usually, yes. Coffee, wine, juice, and tomato sauce soak into porous grout and leave dark spots. We pre-treat each stain and scrub the grout lines before rinsing. Older stains may lighten rather than vanish, and color sealing can even them out.',
+      },
+      {
+        q: 'How much does it cost to clean a kitchen and dining area?',
+        a: 'Tile cleaning is $5 per sq ft, so a 200 sq ft kitchen and dining area comes to $1,000. Adding clear grout sealing at $0.90 per sq ft brings it to $1,180. We measure the floor with you and confirm your exact total before any work begins.',
+      },
+      {
+        q: 'Can you clean textured or non-slip tile?',
+        a: 'Yes. Textured and non-slip tile has a rough surface that grabs dirt and holds it in tiny ridges, so it looks dingy even after mopping. We use stiffer brushes that reach into the texture, then rinse and extract so the dirt doesn’t settle back.',
+      },
+      {
+        q: 'Can you clean epoxy grout?',
+        a: 'Yes. Epoxy grout is much less porous than standard cement grout, so it resists stains and doesn’t need sealing. It can still collect surface grime and soap film. We clean it with products safe for epoxy and rinse well so it keeps its color.',
+      },
+      {
+        q: 'Can you remove crayon or marker from grout?',
+        a: 'Usually, yes. Crayon is waxy and marker is dye-based, and both can sink into grout lines. We use a spotter matched to each one before scrubbing and rinsing. Permanent marker in light grout may lighten rather than fully disappear.',
+      },
+      {
+        q: 'Can you clean tile in a laundry room?',
+        a: 'Yes. Laundry room floors collect detergent spills, lint, and dirt from shoes and baskets, which build up in the grout. We clean them like any tile floor, at $5 per sq ft, and make sure no soapy residue is left behind to make the floor sticky.',
+      },
+      {
+        q: 'Is tile and grout cleaning safe for kids and pets?',
+        a: 'Yes. We rinse and extract after cleaning so little residue is left on the floor. Keep kids and pets off the area until it’s dry, usually about an hour. If grout sealing is applied, keep them off it for the rest of the day while it cures.',
+      },
+      {
+        q: 'Can you clean grout that’s already been sealed?',
+        a: 'Yes. Sealer slows staining, but sealed grout still collects surface dirt and wears unevenly over time. We clean it with products that won’t strip a healthy sealer, and if the old sealer has mostly worn away, resealing can be added in the same visit.',
+      },
+      {
+        q: 'Is a steam mop safe for my grout?',
+        a: 'Use it with caution. Frequent steam can soften or wear away grout sealer and may loosen older grout over time. It’s also not safe for some natural stone. A damp mop with a pH-neutral cleaner is usually the safer choice for regular cleaning.',
+      },
+    ],
+    ctaTitle: 'Book Tile and Grout Cleaning in Culver City Today',
+    ctaIntro:
+      'Send us a photo of your kitchen or laundry room floor and a rough size of each room, and we’ll confirm your exact price before any work begins.',
+    ctaHideLink: true,
+    ctaActionsMode: 'whatsapp-call',
+    ctaTrustBadges: [
+      'Kid and pet safe',
+      'No travel fees',
+      '7-day re-treat guarantee',
+    ],
+  },
+  glendale: {
+    title: 'Tile and Grout Cleaning in Glendale, CA | IQORA Cleaning',
+    description:
+      'Tile and grout cleaning in Glendale from $5 per sq ft, for marble, travertine, and porcelain in homes and condos. Stone-safe products, plus grout color sealing.',
+    heroBadge: 'Marble & stone-safe',
+    breadcrumbServiceLabel: 'Tile and Grout Cleaning',
+    heroCtaMode: 'whatsapp-call',
+    trustStrip: [
+      'pH-neutral stone care',
+      'Color sealing available',
+      'Same-day appointments',
+      '7-day re-treat guarantee',
+    ],
+    introBadge: 'Glendale tile and grout cleaning',
+    introHeading: 'Tile and Grout Cleaning in Glendale',
+    intro:
+      'Glendale homes often have more natural stone than people expect. Spanish-style houses in Rossmoyne and Adams Hill pair original tile with travertine and marble added in later remodels, while high-rise condos in Downtown Glendale feature large-format porcelain with thin grout lines that show every bit of dirt. Marble entries and kitchens are common across the city, and they’re easily damaged by the acidic cleaners many people use at home.',
+    introSecondarySegments: [
+      { text: 'IQORA’s ' },
+      {
+        linkText: 'stone-safe tile and grout cleaning',
+        href: 'https://iqoracleaningservices.com/tile-and-grout-cleaning-services/',
+      },
+      {
+        textAfter:
+          ' uses pH-neutral products on marble and travertine, degreasers only where the surface can take them, and color sealing when stained grout needs a uniform, fresh look. We’re also honest about what cleaning can’t fix, such as etching, which needs a stone restoration specialist.',
+      },
+    ],
+    ownerNote:
+      'Owner Gurbaj Singh has spent 5 years cleaning homes in Glendale and nearby cities, from marble condo entries to original tile in Verdugo Woodlands homes.',
+    priceSummary: '$5 per sq ft',
+    imageAlt:
+      'Marble entryway and grout cleaning in a Glendale home by IQORA Cleaning Services',
+    benefitsHeading: 'What’s Included in Every Glendale Tile and Grout Cleaning',
+    benefits: [
+      {
+        title: 'Stone Identification',
+        text: 'Marble, travertine, limestone, and porcelain are identified first, since stone reacts to the wrong cleaner.',
+      },
+      {
+        title: 'pH-Neutral Stone Cleaning',
+        text: 'Natural stone is cleaned with stone-safe products and soft agitation that won’t etch or scratch it.',
+      },
+      {
+        title: 'Travertine Pit Cleaning',
+        text: 'Brushes reach into travertine’s natural holes and filled areas, where dirt collects and darkens.',
+      },
+      {
+        title: 'Kitchen Grease Removal',
+        text: 'Grout near the stove gets a degreasing pre-treatment on tile that can safely take it.',
+      },
+      {
+        title: 'Rugs on Stone Entries',
+        text: 'A rug over a marble entry catches grit before it can scratch the stone, and',
+        linkText: 'area rug cleaning',
+        linkHref: 'https://iqoracleaningservices.com/area-rug-cleaning-services/',
+        linkSuffix: ' is $60 when done in the same visit as your floors.',
+      },
+      {
+        title: '7-Day Re-Treat Guarantee',
+        text: 'If a treated spot reappears within 7 days, we come back to re-treat it free.',
+      },
+    ],
+    processHeading: 'How We Clean Tile and Grout in Glendale Homes',
+    process: [
+      {
+        title: 'Inspection and Measuring',
+        text: 'We identify each surface, note etching or damage, measure the area, and confirm your price.',
+      },
+      {
+        title: 'Surface-Matched Pre-Treatment',
+        text: 'Stone gets pH-neutral cleaner, while porcelain and ceramic can take stronger degreasers.',
+      },
+      {
+        title: 'Scrubbing and Rinsing',
+        text: 'Grout lines are scrubbed, then the floor is rinsed and extracted so no residue is left to streak.',
+      },
+      {
+        title: 'Color or Clear Sealing',
+        text: 'If you choose sealing, we apply it to dry grout and explain how to care for the floor while it cures.',
+      },
+    ],
+    pricingHeading: 'Tile and Grout Cleaning Prices in Glendale',
+    pricingIntro:
+      'A 120 sq ft entryway and hallway is $600, or $786 with color sealing, and marble and travertine are cleaned at the same $5 per sq ft as porcelain. These figures come from our ',
+    pricingLinkText: 'tile, carpet, and upholstery cleaning price list',
+    pricingLinkHref: 'https://iqoracleaningservices.com/cleaning-services-pricing/',
+    pricingOutro: ', and your total is confirmed before any cleaning starts.',
+    pricingChecklist: [
+      'Measured and confirmed before work starts',
+      'No hourly charges',
+      'Same-day appointments often available',
+    ],
+    pricingRows: TILE_AND_GROUT_CLEANING_PAGE.pricingRows,
+    areasHeading: 'Tile and Grout Cleaning Across Glendale and Nearby Cities',
+    hideCityCards: true,
+    hideRelated: true,
+    areasParagraphs: [
+      [
+        {
+          text: 'We clean tile and grout throughout Glendale, including Adams Hill, Rossmoyne, Verdugo Woodlands, Sparr Heights, Chevy Chase Canyon, Glenoaks Canyon, Kenneth Village, and Downtown Glendale. Single-family homes and high-rise condos all get the same stone-safe care.',
+        },
+      ],
+      [
+        { text: 'Just east, original 1920s kitchen and bathroom tile in Craftsman homes makes ' },
+        {
+          linkText: 'tile and grout cleaning in Pasadena',
+          href: 'https://iqoracleaningservices.com/tile-and-grout-cleaning-services-in-pasadena/',
+        },
+        { textAfter: ' about lifting decades of grime from vintage grout.' },
+      ],
+      [
+        { text: 'To the west, tile countertops, mosaic shower floors, and hard water spots shape ' },
+        {
+          linkText: 'tile and grout cleaning in Burbank',
+          href: 'https://iqoracleaningservices.com/tile-and-grout-cleaning-services-in-burbank/',
+        },
+        { textAfter: '.' },
+      ],
+    ],
+    faqHeading: 'Glendale Tile and Grout Cleaning FAQs',
+    faqs: [
+      {
+        q: 'Which Glendale neighborhoods do you serve for tile and grout cleaning?',
+        a: 'We clean tile and grout throughout Glendale, including Adams Hill, Rossmoyne, Verdugo Woodlands, Sparr Heights, Chevy Chase Canyon, Glenoaks Canyon, Kenneth Village, and Downtown Glendale. Send us your address if you’re unsure.',
+      },
+      {
+        q: 'Can you clean marble floors?',
+        a: 'Yes. Marble is soft and reacts with acids, so vinegar or many store cleaners can etch it. We use pH-neutral, stone-safe products and soft agitation, then rinse thoroughly. Cleaning removes dirt and grime, though it doesn’t polish the stone.',
+      },
+      {
+        q: 'Can you remove etching from marble?',
+        a: 'No. Etching is a dull mark where acid from lemon, wine, or cleaners has eaten into the marble’s surface. It’s damage rather than a stain, so cleaning won’t remove it. A stone restoration specialist can hone and polish etched areas.',
+      },
+      {
+        q: 'Can you clean travertine tile?',
+        a: 'Yes. Travertine has natural pits and holes, often filled at the factory, that trap dirt. We use stone-safe products and brushes that reach into the surface without scratching it, and we’ll point out any fill that has come loose or worn away.',
+      },
+      {
+        q: 'How much does it cost to clean an entryway and hallway?',
+        a: 'Tile and grout cleaning is $5 per sq ft, so a 120 sq ft entryway and hallway is $600. Adding color sealing at $1.55 per sq ft brings it to $786. We measure the area with you and confirm your exact total before any work begins.',
+      },
+      {
+        q: 'Can color sealing change the color of my grout?',
+        a: 'Yes. Color sealing coats the grout in a uniform shade, so you can match the original color or choose a new one, like going from stained white to a soft gray. It also hides permanent stains and protects the grout from new ones.',
+      },
+      {
+        q: 'Can you clean large-format porcelain tile with thin grout lines?',
+        a: 'Yes. Large porcelain tiles are dense and easy to clean, but the thin grout lines between them still trap dirt and show it clearly. We clean the tile surface and scrub each grout line, then rinse so no residue leaves streaks.',
+      },
+      {
+        q: 'Do I need to move furniture off my tile floors?',
+        a: 'It helps to move small items like chairs, rugs, and side tables. We can work around large furniture or move lighter pieces with you. Anything left in place stays protected, though the tile directly underneath won’t be cleaned.',
+      },
+      {
+        q: 'Can you remove cooking grease from grout near the stove?',
+        a: 'Usually, yes. Grease splatter settles into grout around the stove and on kitchen floors, turning it dark and sticky. A degreasing pre-treatment breaks it down before scrubbing and rinsing. Sealing afterward helps grout resist the next splatter.',
+      },
+      {
+        q: 'Will tile cleaning make my floor slippery?',
+        a: 'No. We rinse the tile thoroughly after cleaning so no soap or residue is left behind, which is often what makes tile feel slick. Floors are walkable once dry, and properly cleaned tile usually feels less slippery than it did before.',
+      },
+    ],
+    ctaTitle: 'Book Tile and Grout Cleaning in Glendale Today',
+    ctaIntro:
+      'Send us a photo of your tile or stone and a rough size of the area, and we’ll confirm your exact price before any work begins.',
+    ctaHideLink: true,
+    ctaActionsMode: 'whatsapp-call',
+    ctaTrustBadges: [
+      'Stone-safe products',
+      'No travel fees',
+      '7-day re-treat guarantee',
+    ],
+  },
+  burbank: {
+    title: 'Tile and Grout Cleaning in Burbank, CA | IQORA Cleaning',
+    description:
+      'Tile and grout cleaning in Burbank from $5 per sq ft, for mid-century bathrooms, tile countertops, and kitchen floors. Hard water and grime lifted, sealing too.',
+    heroBadge: 'Mid-century tile specialists',
+    breadcrumbServiceLabel: 'Tile and Grout Cleaning',
+    heroCtaMode: 'whatsapp-call',
+    trustStrip: [
+      'Countertops and floors',
+      'Hard water treatment',
+      'Same-day appointments',
+      '7-day re-treat guarantee',
+    ],
+    introBadge: 'Burbank tile and grout cleaning',
+    introHeading: 'Tile and Grout Cleaning in Burbank',
+    intro:
+      'Burbank’s mid-century homes are full of original tile. Ranch houses in Magnolia Park and the Burbank Hills often still have 1950s pastel bathrooms, tiled kitchen countertops with grout lines that trap coffee and grease, and small mosaic or penny tile on shower floors. Hot valley summers add another problem: hard water evaporates quickly on shower walls, leaving white mineral spots that build up year after year.',
+    introSecondarySegments: [
+      { text: 'IQORA’s ' },
+      {
+        linkText: 'tile and grout cleaning',
+        href: 'https://iqoracleaningservices.com/tile-and-grout-cleaning-services/',
+      },
+      {
+        textAfter:
+          ' checks the condition of older grout before scrubbing, uses descaling treatments safe for glazed ceramic, and works narrow brushes into mosaic joints. Countertops, backsplashes, showers, and floors can all be cleaned in one visit, with sealing to keep them clean longer.',
+      },
+    ],
+    ownerNote:
+      'Owner Gurbaj Singh has spent 5 years cleaning homes in Burbank and across the San Fernando Valley, where original mid-century tile is still common.',
+    priceSummary: '$5 per sq ft',
+    imageAlt:
+      'Mid-century tile countertop cleaning in a Burbank kitchen by IQORA Cleaning Services',
+    benefitsHeading: 'What’s Included in Every Burbank Tile and Grout Cleaning',
+    benefits: [
+      {
+        title: 'Grout Condition Check',
+        text: 'Older grout and caulk are checked first, and any loose areas are pointed out before cleaning.',
+      },
+      {
+        title: 'Countertop Grout Cleaning',
+        text: 'Tiled countertops are pre-treated for food and grease, then each grout line is scrubbed and rinsed.',
+      },
+      {
+        title: 'Hard Water Treatment',
+        text: 'White mineral deposits on shower tile get a descaling treatment safe for ceramic and porcelain.',
+      },
+      {
+        title: 'Mosaic and Penny Tile',
+        text: 'Narrow brushes reach the extra grout between small tiles, so mosaic floors look even again.',
+      },
+      {
+        title: 'Pet Odor in Grout',
+        text: 'Urine soaked into porous grout gets enzyme treatment to break down the source of the smell.',
+      },
+      {
+        title: '7-Day Re-Treat Guarantee',
+        text: 'If a treated spot reappears within 7 days, we come back to re-treat it free under our',
+        linkText: 'satisfaction guarantee',
+        linkHref: 'https://iqoracleaningservices.com/satisfaction-guarantee/',
+        linkSuffix: '.',
+      },
+    ],
+    processHeading: 'How We Clean Tile and Grout in Burbank Homes',
+    process: [
+      {
+        title: 'Inspection and Measuring',
+        text: 'We check tile and grout condition, measure each area with you, and confirm your price.',
+      },
+      {
+        title: 'Targeted Pre-Treatment',
+        text: 'Degreasers go on countertops and kitchen floors, descalers in showers, and enzymes where pets have had accidents.',
+      },
+      {
+        title: 'Scrubbing and Rinsing',
+        text: 'Grout lines are scrubbed by machine or by hand, then rinsed and extracted with hot water.',
+      },
+      {
+        title: 'Sealing and Care Tips',
+        text: 'Clear or color sealer is applied if you choose it, and we explain how to keep showers dry and mineral-free.',
+      },
+    ],
+    pricingHeading: 'Tile and Grout Cleaning Prices in Burbank',
+    pricingIntro:
+      'A 150 sq ft kitchen floor is $750, or $885 with clear grout sealing, and a shower is $225. Every price is taken from our ',
+    pricingLinkText: 'standard tile, carpet, and upholstery cleaning prices',
+    pricingLinkHref: 'https://iqoracleaningservices.com/cleaning-services-pricing/',
+    pricingOutro:
+      ', and we measure with you and confirm your total before any cleaning starts.',
+    pricingChecklist: [
+      'Measured and confirmed before work starts',
+      'No hourly charges',
+      'Same-day appointments often available',
+    ],
+    pricingRows: TILE_AND_GROUT_CLEANING_PAGE.pricingRows,
+    areasHeading: 'Tile and Grout Cleaning Across Burbank and Nearby Cities',
+    hideCityCards: true,
+    hideRelated: true,
+    areasParagraphs: [
+      [
+        {
+          text: 'We clean tile and grout throughout Burbank, including Magnolia Park, the Rancho Equestrian area, the Burbank Hills, the Media District, Downtown Burbank, and the neighborhoods near Toluca Lake. Ranch homes, townhomes, and condos all get the same careful service.',
+        },
+      ],
+      [
+        { text: 'Just east, marble, travertine, and large-format porcelain in homes and high-rise condos make ' },
+        {
+          linkText: 'tile and grout cleaning in Glendale',
+          href: 'https://iqoracleaningservices.com/tile-and-grout-cleaning-services-in-glendale/',
+        },
+        { textAfter: ' about stone-safe products and color sealing.' },
+      ],
+      [
+        { text: 'To the south, 1920s bathrooms, Saltillo floors, and Talavera accents shape ' },
+        {
+          linkText: 'tile and grout cleaning in Los Angeles',
+          href: 'https://iqoracleaningservices.com/tile-and-grout-cleaning-services-in-los-angeles/',
+        },
+        { textAfter: '.' },
+      ],
+    ],
+    faqHeading: 'Burbank Tile and Grout Cleaning FAQs',
+    faqs: [
+      {
+        q: 'Which Burbank neighborhoods do you serve for tile and grout cleaning?',
+        a: 'We clean tile and grout throughout Burbank, including Magnolia Park, the Rancho Equestrian area, the Burbank Hills, the Media District, Downtown Burbank, and the neighborhoods near Toluca Lake. Send us your address if you’re unsure.',
+      },
+      {
+        q: 'Can you clean tile countertops?',
+        a: 'Yes. Tile countertops, common in mid-century Burbank kitchens, have grout lines that trap food, grease, and coffee. We pre-treat and scrub each line, then rinse thoroughly. Sealing afterward helps countertop grout resist new stains from daily use.',
+      },
+      {
+        q: 'Can you remove hard water spots from shower tile?',
+        a: 'Usually, yes. Hard water leaves white mineral deposits on tile and glass, especially in hot valley summers when water evaporates fast. We use a descaling treatment safe for ceramic and porcelain. Heavy, years-old buildup may lighten rather than fully clear.',
+      },
+      {
+        q: 'How much does it cost to clean and seal a kitchen floor?',
+        a: 'Tile and grout cleaning is $5 per sq ft, so a 150 sq ft kitchen floor is $750. Adding clear grout sealing at $0.90 per sq ft brings it to $885. We measure the area with you and confirm your exact total before any cleaning starts.',
+      },
+      {
+        q: 'Can you clean small mosaic or penny tile?',
+        a: 'Yes. Mosaic and penny tile have far more grout than standard tile, so they hold more dirt and look gray faster. We use narrow brushes to work the grout between each small piece, then rinse well so no cleaner is left in the joints.',
+      },
+      {
+        q: 'Can you remove pink or orange stains in the shower?',
+        a: 'Usually, yes. The pink or orange film in shower corners is usually airborne bacteria that thrive on soap residue and moisture. We clean it from the tile and grout, and keeping the shower dry and well-ventilated helps stop it coming back.',
+      },
+      {
+        q: 'Should I seal my grout after cleaning?',
+        a: 'It’s usually worth it. Clean grout is porous and absorbs spills and mop water again quickly. Sealing slows that down, so the grout stays clean longer. Floors in kitchens and entryways, and grout in showers, benefit the most from sealing.',
+      },
+      {
+        q: 'Can you remove pet urine odor from tile grout?',
+        a: 'Often, yes. Urine soaks into porous grout and can keep smelling long after the tile is wiped. We use an enzyme treatment that breaks down the urine in the grout, then rinse. Heavily soaked grout may need treatment more than once, or replacing.',
+      },
+      {
+        q: 'How often should tile and grout be professionally cleaned?',
+        a: 'For most kitchens and busy floors, every 12 to 24 months keeps grout from darkening. Showers may need it more often in homes with hard water. Sealed grout stays cleaner longer, so you may be able to go longer between cleanings.',
+      },
+      {
+        q: 'Can you clean tile in older Burbank homes without damaging it?',
+        a: 'Yes. Original tile in 1940s and 1950s homes is usually tough glazed ceramic, but older grout and caulk can be fragile. We check the grout first, use controlled agitation, and point out any loose areas before we start cleaning them.',
+      },
+    ],
+    ctaTitle: 'Book Tile and Grout Cleaning in Burbank Today',
+    ctaIntro:
+      'Send us a photo of your floors, countertops, or shower and a rough size of each area, and we’ll confirm your exact price before any work begins.',
+    ctaHideLink: true,
+    ctaActionsMode: 'whatsapp-call',
+    ctaTrustBadges: [
+      'Mid-century tile care',
+      'No travel fees',
+      '7-day re-treat guarantee',
+    ],
+  },
+  'santa-ana': {
+    title: 'Tile and Grout Cleaning in Santa Ana, CA | IQORA Cleaning',
+    description:
+      'Tile and grout cleaning in Santa Ana from $5 per sq ft, for historic bathrooms, rental units, and handmade tile. DIY grout fixes corrected, sealing available.',
+    heroBadge: 'Historic homes & rentals',
+    breadcrumbServiceLabel: 'Tile and Grout Cleaning',
+    heroCtaMode: 'whatsapp-call',
+    trustStrip: [
+      'Handmade tile care',
+      'Landlord turnovers',
+      'No travel fees',
+      '7-day re-treat guarantee',
+    ],
+    introBadge: 'Santa Ana tile and grout cleaning',
+    introHeading: 'Tile and Grout Cleaning in Santa Ana',
+    intro:
+      'Santa Ana has a lot of tile that’s been lived with for a long time. Historic homes in Floral Park and French Park often have handmade, crackle-glazed tile in bathrooms and kitchens, and some older bathrooms have been refinished with a painted coating over the original tile. Rental units across the city turn over regularly, and many owners have tried grout pens, paint kits, or bleach, leaving grout patchy or peeling.',
+    introSecondarySegments: [
+      { text: 'IQORA’s ' },
+      {
+        linkText: 'tile and grout cleaning service',
+        href: 'https://iqoracleaningservices.com/tile-and-grout-cleaning-services/',
+      },
+      {
+        textAfter:
+          ' uses gentle, pH-neutral products on handmade and coated tile, removes loose flakes of DIY grout paint, and evens out patchy grout before color sealing gives it one fresh shade. Landlords can book around turnover dates, and single rooms are welcome too.',
+      },
+    ],
+    ownerNote:
+      'Owner Gurbaj Singh has spent 5 years cleaning homes across Southern California, from historic Santa Ana bathrooms to rental units between tenants.',
+    priceSummary: '$5 per sq ft',
+    imageAlt:
+      'Handmade bathroom tile and grout cleaning in a historic Santa Ana home by IQORA Cleaning Services',
+    benefitsHeading: 'What’s Included in Every Santa Ana Tile and Grout Cleaning',
+    benefits: [
+      {
+        title: 'Handmade Tile Care',
+        text: 'Crackle-glazed and handmade tile is cleaned with low moisture and pH-neutral products.',
+      },
+      {
+        title: 'Coated Tile Protection',
+        text: 'Refinished or epoxy-coated tile gets mild products and soft brushes that won’t lift the coating.',
+      },
+      {
+        title: 'DIY Grout Correction',
+        text: 'Loose grout paint and pen marks are removed so the grout can be cleaned and sealed evenly.',
+      },
+      {
+        title: 'Honest Odor Check',
+        text: 'Urine in grout is treated, and we tell you when a smell points to a drain or toilet seal instead.',
+      },
+      {
+        title: 'Rugs on Older Floors',
+        text: 'Many historic homes pair tile with a vintage wool rug, and',
+        linkText: 'area rug cleaning',
+        linkHref: 'https://iqoracleaningservices.com/area-rug-cleaning-services/',
+        linkSuffix: ' is $60 when it’s done in the same visit as your floors.',
+      },
+      {
+        title: '7-Day Re-Treat Guarantee',
+        text: 'If a treated spot reappears within 7 days, we come back to re-treat it free.',
+      },
+    ],
+    processHeading: 'How We Clean Tile and Grout in Santa Ana Homes',
+    process: [
+      {
+        title: 'Inspection and Measuring',
+        text: 'We identify the tile and any coatings or DIY products, measure each area, and confirm your price.',
+      },
+      {
+        title: 'Gentle Pre-Treatment',
+        text: 'Grime, old residue, and stains are pre-treated with products safe for handmade or coated tile.',
+      },
+      {
+        title: 'Scrubbing and Rinsing',
+        text: 'Grout is scrubbed evenly to remove patchiness, then the tile is rinsed and extracted.',
+      },
+      {
+        title: 'Color Sealing',
+        text: 'Color sealing gives grout one even shade, ready for the next tenant or your own daily use.',
+      },
+    ],
+    pricingHeading: 'Tile and Grout Cleaning Prices in Santa Ana',
+    pricingIntro:
+      'Two 40 sq ft bathroom floors come to $400, or $472 with clear grout sealing, and each shower is $225. Every figure comes from our ',
+    pricingLinkText: 'published price list for tile, carpet, and upholstery cleaning',
+    pricingLinkHref: 'https://iqoracleaningservices.com/cleaning-services-pricing/',
+    pricingOutro: ', and your total is confirmed before any cleaning starts.',
+    pricingChecklist: [
+      'Measured and confirmed before work starts',
+      'No travel fees',
+      'Single rooms welcome',
+    ],
+    pricingRows: TILE_AND_GROUT_CLEANING_PAGE.pricingRows,
+    areasHeading: 'Tile and Grout Cleaning Across Santa Ana and Nearby Cities',
+    hideCityCards: true,
+    hideRelated: true,
+    areasParagraphs: [
+      [
+        {
+          text: 'We clean tile and grout throughout Santa Ana, including Floral Park, French Park, Washington Square, Wilshire Square, Park Santiago, Morrison Park, Downtown Santa Ana, and South Coast Metro. Historic houses, rental units, and condos all get the same care.',
+        },
+      ],
+      [
+        { text: 'Just north, family kitchens with 1990s beige tile and kids’ bathrooms make ' },
+        {
+          linkText: 'tile and grout cleaning in Anaheim',
+          href: 'https://iqoracleaningservices.com/tile-and-grout-cleaning-services-in-anaheim/',
+        },
+        { textAfter: ' about lifting everyday grime.' },
+      ],
+      [
+        { text: 'Toward the coast, pebble showers, pool-door tile, and sandy entries shape ' },
+        {
+          linkText: 'tile and grout cleaning in Huntington Beach',
+          href: 'https://iqoracleaningservices.com/tile-and-grout-cleaning-services-in-huntington-beach/',
+        },
+        { textAfter: '.' },
+      ],
+    ],
+    faqHeading: 'Santa Ana Tile and Grout Cleaning FAQs',
+    faqs: [
+      {
+        q: 'Which Santa Ana neighborhoods do you serve for tile and grout cleaning?',
+        a: 'We clean tile and grout throughout Santa Ana, including Floral Park, French Park, Washington Square, Wilshire Square, Park Santiago, Morrison Park, Downtown Santa Ana, and South Coast Metro. Send us your address if you’re unsure.',
+      },
+      {
+        q: 'How much does it cost to clean two small bathroom floors?',
+        a: 'Tile cleaning is $5 per sq ft, so two 40 sq ft bathroom floors come to $400. Adding clear grout sealing at $0.90 per sq ft brings it to $472. Showers are $225 each if you’d like them included, and we confirm your total before starting.',
+      },
+      {
+        q: 'Can you clean handmade tile with a crackle glaze?',
+        a: 'Yes, carefully. Crackle-glazed tile has tiny cracks in the glaze that can absorb dirt and stains. We use pH-neutral products and gentle agitation, and avoid over-wetting. Stains already deep in the crackle lines may lighten rather than vanish.',
+      },
+      {
+        q: 'Do you clean tile for landlords between tenants?',
+        a: 'Yes. Cleaning bathroom and kitchen tile between tenants makes a unit look much fresher for showings and the next move-in. We can schedule around your turnover dates, and sealing the grout helps it stay cleaner through the next lease.',
+      },
+      {
+        q: 'Can you clean tile that has been refinished or coated?',
+        a: 'Gently, yes. Refinished or epoxy-coated tile has a painted surface that can scratch or peel with strong cleaners or stiff brushes. We use mild products and soft brushes. If the coating is already peeling, cleaning can’t fix it, and we’ll tell you.',
+      },
+      {
+        q: 'Should I use a grout pen or marker to fix stained grout?',
+        a: 'Grout pens can cover small areas, but they wear off unevenly, especially on floors and in showers, and can look patchy. Cleaning first and then professional color sealing gives a more even, longer-lasting color across all the grout.',
+      },
+      {
+        q: 'Can you fix peeling grout paint from a DIY kit?',
+        a: 'Often, yes. Grout paint from home kits can peel or wear off in patches. During cleaning, we remove loose flakes and evenly clean the grout. Color sealing can then give it a uniform shade again, as long as the grout underneath is solid.',
+      },
+      {
+        q: 'Why does my grout look patchy after I cleaned it myself?',
+        a: 'Patchy grout usually comes from uneven scrubbing, bleach that lightened some areas, or cleaner residue left in the lines. A professional cleaning evens out the soil removal, and color sealing can fix areas where the grout’s color has changed.',
+      },
+      {
+        q: 'Can you get rid of a sewer smell in my bathroom?',
+        a: 'Usually not with cleaning alone. A sewer smell often comes from a dried-out floor drain, a failing toilet wax ring, or a venting problem. We can clean urine from the grout, but if the smell remains, a plumber should check the drain and toilet seal.',
+      },
+      {
+        q: 'Can you clean just one small area, like a single bathroom floor?',
+        a: 'Yes. You don’t need to book a whole home. We can clean one bathroom floor, a shower, or a small entry, priced by the area at $5 per sq ft or $225 per shower. We’ll measure with you and confirm the total before starting.',
+      },
+    ],
+    ctaTitle: 'Book Tile and Grout Cleaning in Santa Ana Today',
+    ctaIntro:
+      'Send us a photo of your tile, tell us about any coatings or DIY products used on it, and we’ll confirm your exact price before any work begins.',
+    ctaHideLink: true,
+    ctaActionsMode: 'whatsapp-call',
+    ctaTrustBadges: [
+      'Handmade tile care',
+      'No travel fees',
+      '7-day re-treat guarantee',
+    ],
+  },
+  irvine: {
+    title: 'Irvine Tile and Grout Cleaning Services | IQORA Cleaning',
+    description:
+      'Tile and grout cleaning in Irvine from $5 per sq ft, for porcelain floors, zellige backsplashes, and modern showers. Color sealing and home-sale prep available',
+    heroBadge: 'Modern tile & new homes',
+    breadcrumbServiceLabel: 'Tile and Grout Cleaning',
+    heroCtaMode: 'whatsapp-call',
+    trustStrip: [
+      'Handmade tile safe',
+      'Color sealing available',
+      'No travel fees',
+      '7-day re-treat guarantee',
+    ],
+    introBadge: 'Irvine tile and grout cleaning',
+    introHeading: 'Tile and Grout Cleaning Services in Irvine',
+    intro:
+      'Irvine’s tile tends to be modern, and modern tile has its own quirks. Newer homes in Portola Springs and Orchard Hills feature matte porcelain floors that show every footprint, handmade zellige backsplashes with uneven glazes, and walk-in showers with long runs of wall grout. Homes in Woodbridge and University Park often get refreshed before listing, when dark grout in the primary bathroom is one of the first things buyers notice.',
+    introSecondarySegments: [
+      { text: 'IQORA’s ' },
+      {
+        linkText: 'tile and grout cleaning',
+        href: 'https://iqoracleaningservices.com/tile-and-grout-cleaning-services/',
+      },
+      {
+        textAfter:
+          ' identifies each material before cleaning, uses soft brushes on zellige and other handmade tile, and rinses matte porcelain so no film is left to show. Clear or color sealing on floors and shower walls is available in the same visit, with no travel fees.',
+      },
+    ],
+    ownerNote:
+      'Owner Gurbaj Singh has spent 5 years cleaning homes across Southern California, including newer Irvine homes being prepared for sale.',
+    priceSummary: '$5 per sq ft',
+    imageAlt: 'Walk-in shower tile and grout cleaning in an Irvine home by IQORA Cleaning Services',
+    benefitsHeading: 'What’s Included in Every Irvine Tile and Grout Cleaning',
+    benefits: [
+      {
+        title: 'Material Identification',
+        text: 'Ceramic, porcelain, stone, and handmade tile are identified before any cleaner is chosen.',
+      },
+      {
+        title: 'Zellige and Handmade Tile',
+        text: 'Uneven glazes and wide grout joints are cleaned with soft brushes and pH-neutral products.',
+      },
+      {
+        title: 'Matte Floor Rinse',
+        text: 'Matte porcelain is rinsed and extracted thoroughly so footprints and film don’t show.',
+      },
+      {
+        title: 'Shower Wall Sealing',
+        text: 'Wall grout in walk-in showers can be color or clear sealed for even color and moisture protection.',
+      },
+      {
+        title: 'Scheduling Around Listings',
+        text: 'Listing dates can move, and our',
+        linkText: 'cancellation policy',
+        linkHref: 'https://iqoracleaningservices.com/cancellation-policy/',
+        linkSuffix: ' lets you reschedule free with at least 24 hours’ notice.',
+      },
+      {
+        title: '7-Day Re-Treat Guarantee',
+        text: 'If a treated spot reappears within 7 days, we come back to re-treat it free.',
+      },
+    ],
+    processHeading: 'How We Clean Tile and Grout in Irvine Homes',
+    process: [
+      {
+        title: 'Inspection and Measuring',
+        text: 'We identify each tile, measure floors and showers, and confirm your total before starting.',
+      },
+      {
+        title: 'Pre-Treatment',
+        text: 'Soap scum, film, and grime are pre-treated with products matched to each material.',
+      },
+      {
+        title: 'Scrubbing and Rinsing',
+        text: 'Grout is scrubbed, handmade tile is cleaned gently, and everything is rinsed and extracted.',
+      },
+      {
+        title: 'Sealing and Cure Time',
+        text: 'Floors and shower walls can be sealed, and we plan the 24-hour cure around your schedule.',
+      },
+    ],
+    pricingHeading: 'Tile and Grout Cleaning Prices in Irvine',
+    pricingIntro:
+      'A primary bathroom with an 80 sq ft floor and shower comes to $625, or $749 with the floor grout color sealed. These prices match our ',
+    pricingLinkText: 'standard tile, carpet, and upholstery cleaning rates',
+    pricingLinkHref: 'https://iqoracleaningservices.com/cleaning-services-pricing/',
+    pricingOutro: ', with no travel fees, and your total is confirmed before any cleaning starts.',
+    pricingChecklist: [
+      'Measured and confirmed before work starts',
+      'No travel fees',
+      'No hourly charges',
+    ],
+    pricingRows: TILE_AND_GROUT_CLEANING_PAGE.pricingRows,
+    areasHeading: 'Tile and Grout Cleaning Across Irvine and Nearby Cities',
+    hideCityCards: true,
+    hideRelated: true,
+    areasParagraphs: [
+      [
+        {
+          text: 'We clean tile and grout in villages across Irvine, including Woodbridge, Northwood, Turtle Rock, University Park, Quail Hill, Portola Springs, Westpark, and Orchard Hills. Single-family homes, townhomes, and apartments all get the same care.',
+        },
+      ],
+      [
+        { text: 'To the north, 1990s beige tile and busy family kitchens make ' },
+        {
+          linkText: 'tile and grout cleaning in Anaheim',
+          href: 'https://iqoracleaningservices.com/tile-and-grout-cleaning-services-in-anaheim/',
+        },
+        { textAfter: ' about bringing older floors back to life.' },
+      ],
+      [
+        { text: 'Toward the coast, sand, pool doors, and pebble shower floors shape ' },
+        {
+          linkText: 'tile and grout cleaning in Huntington Beach',
+          href: 'https://iqoracleaningservices.com/tile-and-grout-cleaning-services-in-huntington-beach/',
+        },
+        { textAfter: '.' },
+      ],
+    ],
+    faqHeading: 'Irvine Tile and Grout Cleaning FAQs',
+    faqs: [
+      {
+        q: 'Which Irvine villages do you serve for tile and grout cleaning?',
+        a: 'We clean tile and grout in villages across Irvine, including Woodbridge, Northwood, Turtle Rock, University Park, Quail Hill, Portola Springs, Westpark, and Orchard Hills. Send us your address if you’re not sure we cover your village.',
+      },
+      {
+        q: 'How much does it cost to clean and color seal a primary bathroom?',
+        a: 'Tile cleaning is $5 per sq ft, so an 80 sq ft bathroom floor is $400, and the shower adds $225. Color sealing the floor grout at $1.55 per sq ft adds $124, for a total of $749. We confirm your exact total with you before any cleaning starts.',
+      },
+      {
+        q: 'Can you clean zellige tile?',
+        a: 'Yes, carefully. Zellige is handmade tile with an uneven surface, glossy glaze, and irregular edges that leave wider grout gaps. We use pH-neutral products and soft brushes so the glaze isn’t scratched, and clean the deeper grout joints by hand.',
+      },
+      {
+        q: 'Can you clean matte porcelain tile?',
+        a: 'Yes. Matte porcelain hides scratches but shows footprints, smudges, and cleaner residue more than glossy tile. We clean and rinse thoroughly so no film is left behind, which is often what makes matte floors look patchy or dull after mopping.',
+      },
+      {
+        q: 'Does porcelain tile itself need to be sealed?',
+        a: 'Usually not. Porcelain is dense and absorbs very little water, so the tile itself rarely needs sealing. The grout between the tiles is porous, though, and that’s what benefits from clear or color sealing to resist stains and moisture.',
+      },
+      {
+        q: 'Should I clean tile before selling my home?',
+        a: 'It’s worth it. Clean, bright grout makes kitchens and bathrooms look newer in listing photos and showings, and buyers often notice dark grout first. Book cleaning a few days before photos so any sealing has time to cure.',
+      },
+      {
+        q: 'How can I tell if my tile is ceramic, porcelain, or stone?',
+        a: 'Porcelain is usually dense, with color running through the tile. Ceramic often has a glazed top over a different-colored clay body. Natural stone has natural veining and varies from tile to tile. We identify the material before choosing any cleaner.',
+      },
+      {
+        q: 'Can you color seal grout on shower walls?',
+        a: 'Yes. Color sealing works on shower wall grout as well as floors, giving it an even shade and added protection from soap and water. The shower needs to stay dry for about 24 hours afterward, so we’ll plan the timing with you.',
+      },
+      {
+        q: 'Does sealing prevent mildew in a shower?',
+        a: 'It helps but doesn’t prevent it completely. Sealed grout absorbs less water, so mildew has a harder time growing deep inside. Mildew can still form on the surface where soap and moisture sit, so ventilation and wiping down the shower still matter.',
+      },
+      {
+        q: 'Should I seal my shower grout or just the floors?',
+        a: 'Both benefit, but showers often need it most, since their grout is wet every day. Kitchen and entry floors come next because of spills and foot traffic. If you’re choosing one area, the shower usually shows the biggest difference over time.',
+      },
+    ],
+    ctaTitle: 'Book Tile and Grout Cleaning in Irvine Today',
+    ctaIntro:
+      'Send us a photo of your tile and your listing or move date if you have one, and we’ll confirm your exact price before any work begins.',
+    ctaHideLink: true,
+    ctaActionsMode: 'whatsapp-call',
+    ctaTrustBadges: [
+      'Same prices as LA',
+      'No travel fees',
+      '7-day re-treat guarantee',
+    ],
+  },
+  riverside: {
+    title: 'Tile and Grout Cleaning in Riverside, CA | IQORA Cleaning',
+    description:
+      'Tile and grout cleaning in Riverside from $5 per sq ft, for Spanish-style homes, dusty floors, and older tile worth saving. Same prices as LA, no travel fees.',
+    heroBadge: 'Inland Empire homes',
+    breadcrumbServiceLabel: 'Tile and Grout Cleaning',
+    heroCtaMode: 'whatsapp-call',
+    trustStrip: [
+      'Heat-smart cleaning',
+      'Same prices as LA',
+      'No travel fees',
+      '7-day re-treat guarantee',
+    ],
+    introBadge: 'Riverside tile and grout cleaning',
+    introHeading: 'Tile and Grout Cleaning in Riverside',
+    intro:
+      'Riverside’s climate is tough on tile floors. Dry winds push fine dust under doors in Orangecrest and Mission Grove, summer heat dries cleaning solution almost as soon as it hits the floor, and older Spanish-style homes in the Wood Streets and around Downtown often hold decades of grime, smoke film, or old leak stains in their grout. Many homeowners wonder whether their older tile is worth saving at all.',
+    introSecondarySegments: [
+      { text: 'IQORA’s ' },
+      {
+        linkText: 'tile and grout cleaning service',
+        href: 'https://iqoracleaningservices.com/tile-and-grout-cleaning-services/',
+      },
+      {
+        textAfter:
+          ' works in smaller sections on hot days so solution never dries before it’s rinsed, degreases smoke and dust film, and gives you an honest view of whether cleaning and color sealing can make older tile look new again. Riverside pays the same prices as Los Angeles, with no travel fees.',
+      },
+    ],
+    ownerNote:
+      'Owner Gurbaj Singh has spent 5 years cleaning homes across Southern California, from historic Wood Streets houses to newer Orangecrest homes.',
+    priceSummary: '$5 per sq ft',
+    imageAlt: 'Spanish-style home tile and grout cleaning in Riverside by IQORA Cleaning Services',
+    benefitsHeading: 'What’s Included in Every Riverside Tile and Grout Cleaning',
+    benefits: [
+      {
+        title: 'Heat-Smart Cleaning',
+        text: 'Floors are cleaned in smaller sections on hot days, so solution is always rinsed before it dries.',
+      },
+      {
+        title: 'Dust Film Removal',
+        text: 'Fine wind-blown dust is vacuumed first, then lifted from grout that mopping only moves around.',
+      },
+      {
+        title: 'Smoke Residue Degreasing',
+        text: 'Yellow, sticky smoke film is broken down on floors and bathroom and kitchen walls.',
+      },
+      {
+        title: 'Leak and Vacancy Cleanup',
+        text: 'Mineral stains, mildew, and dust from leaks or empty homes are cleaned before move-in or listing.',
+      },
+      {
+        title: 'Honest Save-or-Replace Advice',
+        text: 'We’ll tell you plainly whether cleaning and sealing can bring your older tile back.',
+      },
+      {
+        title: '7-Day Re-Treat Guarantee',
+        text: 'If a treated spot reappears within 7 days, we come back to re-treat it free, as outlined in our',
+        linkText: 'satisfaction guarantee',
+        linkHref: 'https://iqoracleaningservices.com/satisfaction-guarantee/',
+        linkSuffix: '.',
+      },
+    ],
+    processHeading: 'How We Clean Tile and Grout in Riverside Homes',
+    process: [
+      {
+        title: 'Inspection and Measuring',
+        text: 'We check tile condition and any leak damage, measure each area, and confirm your price.',
+      },
+      {
+        title: 'Dust Removal and Pre-Treatment',
+        text: 'Loose dust is vacuumed, then smoke film, grime, and stains are pre-treated.',
+      },
+      {
+        title: 'Section-by-Section Cleaning',
+        text: 'Grout is scrubbed and rinsed in manageable sections, so nothing dries on the floor in the heat.',
+      },
+      {
+        title: 'Sealing and Sun Shading',
+        text: 'Grout can be sealed, and we’ll suggest shading windows where direct sun hits fresh sealer.',
+      },
+    ],
+    pricingHeading: 'Tile and Grout Cleaning Prices in Riverside',
+    pricingIntro:
+      'A 260 sq ft living room and kitchen is $1,300, or $1,534 with clear grout sealing, and each shower is $225. Riverside homes pay the same ',
+    pricingLinkText: 'tile, carpet, and upholstery cleaning rates',
+    pricingLinkHref: 'https://iqoracleaningservices.com/cleaning-services-pricing/',
+    pricingOutro: ' as Los Angeles, and your total is confirmed before any cleaning starts.',
+    pricingChecklist: [
+      'Measured and confirmed before work starts',
+      'No travel fees',
+      'No hourly charges',
+    ],
+    pricingRows: TILE_AND_GROUT_CLEANING_PAGE.pricingRows,
+    areasHeading: 'Tile and Grout Cleaning Across Riverside and Nearby Cities',
+    hideCityCards: true,
+    areasParagraphs: [
+      [
+        {
+          text: 'We clean tile and grout throughout Riverside, including Mission Grove, Orangecrest, Canyon Crest, the Wood Streets, Arlington, La Sierra, Magnolia Center, and Downtown near the Mission Inn. Historic homes, family houses, and condos all get the same care.',
+        },
+      ],
+      [
+        { text: 'Just northeast, post-remodel dust, home gyms, and laundry rooms make ' },
+        {
+          linkText: 'tile and grout cleaning in San Bernardino',
+          href: 'https://iqoracleaningservices.com/tile-and-grout-cleaning-services-in-san-bernardino/',
+        },
+        { textAfter: ' about everyday family grime.' },
+      ],
+      [
+        { text: 'To the west, newer homes with builder-grade grout and tiled stairs shape ' },
+        {
+          linkText: 'tile and grout cleaning in Ontario',
+          href: 'https://iqoracleaningservices.com/tile-and-grout-cleaning-services-in-ontario/',
+        },
+        { textAfter: '.' },
+      ],
+    ],
+    relatedHeading: 'More Cleaning Services in Riverside',
+    relatedSegments: [
+      {
+        text: 'Dust that settles on tile also works deep into bedroom carpet, and ',
+      },
+      {
+        linkText: 'carpet cleaning in Riverside',
+        href: 'https://iqoracleaningservices.com/carpet-cleaning-services-in-riverside/',
+        textAfter:
+          ' removes it in the same visit. Sofas in hot inland homes can hold odors that return every summer, and ',
+      },
+      {
+        linkText: 'upholstery cleaning in Riverside',
+        href: 'https://iqoracleaningservices.com/upholstery-cleaning-services-in-riverside/',
+        textAfter: ' removes them at the source with enzyme treatment.',
+      },
+    ],
+    faqHeading: 'Riverside Tile and Grout Cleaning FAQs',
+    faqs: [
+      {
+        q: 'Which Riverside neighborhoods do you serve for tile and grout cleaning?',
+        a: 'We clean tile and grout throughout Riverside, including Mission Grove, Orangecrest, Canyon Crest, the Wood Streets, Arlington, La Sierra, Magnolia Center, and Downtown near the Mission Inn. Send us your address if you’re unsure.',
+      },
+      {
+        q: 'How much does it cost to clean a living room and kitchen floor?',
+        a: 'Tile cleaning is $5 per sq ft, so a 260 sq ft living room and kitchen comes to $1,300. Adding clear grout sealing at $0.90 per sq ft brings it to $1,534. We measure the space with you and confirm your exact total before any work begins.',
+      },
+      {
+        q: 'Does hot weather affect tile cleaning or sealing?',
+        a: 'A little. In very hot weather, cleaning solution can dry before it’s rinsed, so we work in smaller sections and keep the floor wet until extraction. Sealer also dries faster, which is fine, but direct sun through windows should be shaded if possible.',
+      },
+      {
+        q: 'Can you clean dust film off tile after windy days?',
+        a: 'Yes. Dry winds push fine dust under doors and through windows, leaving a gritty film on tile and in grout. Sweeping or vacuuming first prevents scratching, and a deep cleaning lifts the fine dust that mopping just moves around.',
+      },
+      {
+        q: 'Can you remove smoke residue from tile and grout?',
+        a: 'Usually, yes. Cigarette or indoor smoke leaves a yellow, sticky film on tile, especially on bathroom and kitchen walls. A degreasing pre-treatment breaks it down before scrubbing and rinsing. Heavily stained grout may need color sealing to look even.',
+      },
+      {
+        q: 'Can you clean tile after a water leak?',
+        a: 'Yes, once the leak is fixed and the area has dried. Leaks can leave mineral stains, mildew, and dirt in the grout. We clean and rinse the tile. If tiles sound hollow or feel loose, the subfloor should be checked before the floor is sealed.',
+      },
+      {
+        q: 'Can you clean tile in a home that’s been vacant?',
+        a: 'Yes. Vacant homes collect dust, dead insects, and stale odors, and dry drains can make bathrooms smell. We deep clean the tile and grout before move-in or listing. Running water in each drain for a minute also helps clear out any sewer smell.',
+      },
+      {
+        q: 'Is it worth cleaning old tile, or should I replace it?',
+        a: 'If the tile is intact and you like the look, cleaning and color sealing usually costs a small fraction of replacement and can make it look close to new. If many tiles are cracked, loose, or outdated for your plans, replacing may make more sense.',
+      },
+      {
+        q: 'Can you remove nail polish from tile?',
+        a: 'Usually, yes. Nail polish often comes off glazed tile with a careful solvent treatment, though it can stain porous grout. Don’t use remover on natural stone yourself, since it can dull the surface. Let us know what’s been tried before we start.',
+      },
+      {
+        q: 'Does tile and grout cleaning help with allergies?',
+        a: 'It can help. Dirty grout can hold dust, mildew, and other allergens that regular mopping doesn’t remove. Deep cleaning lifts much of that buildup, and sealing makes it harder for new dirt and moisture to settle into the grout.',
+      },
+    ],
+    ctaTitle: 'Book Tile and Grout Cleaning in Riverside Today',
+    ctaIntro:
+      'Send us a photo of your tile and a rough size of each area, and we’ll tell you honestly what cleaning can do and confirm your exact price before any work begins.',
+    ctaHideLink: true,
+    ctaActionsMode: 'whatsapp-call',
+    ctaTrustBadges: [
+      'Same prices as LA',
+      'No travel fees',
+      '7-day re-treat guarantee',
+    ],
+  },
+  'san-bernardino': {
+    title: 'Tile and Grout Cleaning in San Bernardino | IQORA Cleaning',
+    description:
+      'Tile and grout cleaning in San Bernardino from $5 per sq ft, for family bathrooms, laundry rooms, and post-remodel floors. Same prices as LA, no travel fees.',
+    heroBadge: 'Family homes, fair prices',
+    breadcrumbServiceLabel: 'Tile and Grout Cleaning',
+    heroCtaMode: 'whatsapp-call',
+    trustStrip: [
+      'Pay after cleaning',
+      'No deposit',
+      'No travel fees',
+      '7-day re-treat guarantee',
+    ],
+    introBadge: 'San Bernardino tile and grout cleaning',
+    introHeading: 'Tile and Grout Cleaning in San Bernardino',
+    intro:
+      'San Bernardino homes keep their tile working hard. Family bathrooms and laundry rooms in Del Rosa and Verdemont collect soap, detergent, and everyday spills, while kitchens see turmeric, sauces, and the occasional accident. Many homes have also been updated in recent years, leaving drywall dust, tape residue, and grout that sits lower than the tile after years of wear, and some have tiled home gyms covered in chalk and rubber marks.',
+    introSecondarySegments: [
+      { text: 'IQORA’s ' },
+      {
+        linkText: 'tile and grout cleaning service',
+        href: 'https://iqoracleaningservices.com/tile-and-grout-cleaning-services/',
+      },
+      {
+        textAfter:
+          ' clears post-remodel dust and adhesive, scrubs down into recessed grout, and treats protein and pigment stains like blood and turmeric with the right products. Prices match Los Angeles with no travel fees, and you pay only after the work is done.',
+      },
+    ],
+    ownerNote:
+      'Owner Gurbaj Singh has spent 5 years cleaning homes across Southern California, including San Bernardino family homes freshly finished with a remodel.',
+    priceSummary: '$5 per sq ft',
+    imageAlt:
+      'Bathroom and laundry room tile cleaning in a San Bernardino home by IQORA Cleaning Services',
+    benefitsHeading: 'What’s Included in Every San Bernardino Tile and Grout Cleaning',
+    benefits: [
+      {
+        title: 'Post-Remodel Cleanup',
+        text: 'Drywall dust, tape, and adhesive residue are lifted from tile and grout after renovations.',
+      },
+      {
+        title: 'Recessed Grout Scrubbing',
+        text: 'Worn or low grout lines get brushes that reach down into them instead of skimming over.',
+      },
+      {
+        title: 'Protein and Pigment Stains',
+        text: 'Blood gets enzyme treatment and turmeric gets pigment pre-treatment before scrubbing.',
+      },
+      {
+        title: 'Home Gym Floors',
+        text: 'Sweat, chalk, and rubber marks are cleaned from tiled workout spaces.',
+      },
+      {
+        title: 'Rugs Over Tile',
+        text: 'A rug by the laundry or bathroom door catches drips and grit, and',
+        linkText: 'area rug cleaning',
+        linkHref: 'https://iqoracleaningservices.com/area-rug-cleaning-services/',
+        linkSuffix: ' is $60 when added to the same visit as your tile.',
+      },
+      {
+        title: '7-Day Re-Treat Guarantee',
+        text: 'If a treated spot reappears within 7 days, we come back to re-treat it free.',
+      },
+    ],
+    processHeading: 'How We Clean Tile and Grout in San Bernardino Homes',
+    process: [
+      {
+        title: 'Inspection and Measuring',
+        text: 'We check each area, note residue and worn grout, measure, and confirm your price.',
+      },
+      {
+        title: 'Dust Removal and Pre-Treatment',
+        text: 'Loose dust is vacuumed, then adhesive, stains, and grime get matched pre-treatments.',
+      },
+      {
+        title: 'Scrubbing and Rinsing',
+        text: 'Grout is scrubbed down into each line, then rinsed and extracted with hot water.',
+      },
+      {
+        title: 'Review and Payment',
+        text: 'We walk through the results with you, and you pay by cash, card, Zelle, or Venmo once you’re happy.',
+      },
+    ],
+    pricingHeading: 'Tile and Grout Cleaning Prices in San Bernardino',
+    pricingIntro:
+      'A 40 sq ft bathroom with its shower and a 30 sq ft laundry room come to $575 together. Each price follows our ',
+    pricingLinkText: 'complete rates for tile, carpet, and upholstery cleaning',
+    pricingLinkHref: 'https://iqoracleaningservices.com/cleaning-services-pricing/',
+    pricingOutro: ', with no deposit, and your total is confirmed before any cleaning starts.',
+    pricingChecklist: [
+      'Measured and confirmed before work starts',
+      'No deposit',
+      'No travel fees',
+    ],
+    pricingRows: TILE_AND_GROUT_CLEANING_PAGE.pricingRows,
+    areasHeading: 'Tile and Grout Cleaning Across San Bernardino and Nearby Cities',
+    hideCityCards: true,
+    hideRelated: true,
+    areasParagraphs: [
+      [
+        {
+          text: 'We clean tile and grout throughout San Bernardino, including Verdemont, Del Rosa, Shandin Hills, Arrowhead Farms, the University District, and Downtown San Bernardino. Family homes, apartments, and older houses all get the same service.',
+        },
+      ],
+      [
+        { text: 'Just southwest, heat, wind-blown dust, and older Spanish-style homes make ' },
+        {
+          linkText: 'tile and grout cleaning in Riverside',
+          href: 'https://iqoracleaningservices.com/tile-and-grout-cleaning-services-in-riverside/',
+        },
+        { textAfter: ' about working carefully in hot conditions.' },
+      ],
+      [
+        { text: 'Further west, historic homes and student rentals near campus shape ' },
+        {
+          linkText: 'tile and grout cleaning in Pomona',
+          href: 'https://iqoracleaningservices.com/tile-and-grout-cleaning-services-in-pomona/',
+        },
+        { textAfter: '.' },
+      ],
+    ],
+    faqHeading: 'San Bernardino Tile and Grout Cleaning FAQs',
+    faqs: [
+      {
+        q: 'Which San Bernardino neighborhoods do you serve for tile and grout cleaning?',
+        a: 'We clean tile and grout throughout San Bernardino, including Verdemont, Del Rosa, Shandin Hills, Arrowhead Farms, the University District, and Downtown San Bernardino. Send us your address if you’re not sure we cover it.',
+      },
+      {
+        q: 'How much does it cost to clean a bathroom, shower, and laundry room?',
+        a: 'Tile cleaning is $5 per sq ft, so a 40 sq ft bathroom floor and 30 sq ft laundry room come to $350, and the shower adds $225, for a total of $575. We measure each area with you and confirm your exact price before any cleaning starts.',
+      },
+      {
+        q: 'Can you clean drywall or construction dust from tile?',
+        a: 'Yes. Fine construction dust settles into grout and leaves a chalky film that mopping smears around. We vacuum loose dust first, then clean and rinse the tile and grout thoroughly. It’s best to book after all sanding and painting is finished.',
+      },
+      {
+        q: 'Can you clean grout that sits lower than the tile?',
+        a: 'Yes. Recessed grout, common in older floors or where grout has worn down, collects more dirt because mops skim over it. We scrub down into each line with brushes that reach the grout. Very low or worn grout may need regrouting later.',
+      },
+      {
+        q: 'Can you remove blood stains from grout?',
+        a: 'Often, yes. Blood is a protein stain, so it should be rinsed with cold water, never hot. We use an enzyme treatment that breaks it down in the grout before scrubbing and rinsing. Older stains may lighten rather than fully disappear.',
+      },
+      {
+        q: 'Can you remove turmeric or curry stains from grout?',
+        a: 'Sometimes. Turmeric has a strong yellow pigment that binds to porous grout quickly. Fresh stains often lighten a lot with pre-treatment and scrubbing. If a yellow tint remains, color sealing can give the grout an even shade again.',
+      },
+      {
+        q: 'Can you clean tile in a home gym?',
+        a: 'Yes. Home gym floors collect sweat, chalk, and rubber marks from equipment and shoes. We pre-treat the tile and grout, scrub, and rinse. Rubber mats left in place for a long time can leave marks that may lighten rather than fully lift.',
+      },
+      {
+        q: 'Can you remove tape or adhesive residue from tile?',
+        a: 'Usually, yes. Tape, sticker, and adhesive residue from renovations, moving, or floor protection can be softened with a solvent safe for the tile, then lifted without scratching. Residue in porous grout or on natural stone takes more care.',
+      },
+      {
+        q: 'Does tile cleaning sanitize my floors?',
+        a: 'Our cleaning removes dirt, grime, and much of the bacteria that live in it, using hot water extraction and thorough rinsing. It isn’t a certified disinfection service, though, so for specific health concerns, a disinfecting product may be needed.',
+      },
+      {
+        q: 'What’s the difference between sanded and unsanded grout?',
+        a: 'Sanded grout has fine sand mixed in and is used for wider joints, often on floors. Unsanded grout is smoother and used for thin joints, often on walls. Both are porous and clean the same way, though sanded grout has more texture that holds dirt.',
+      },
+    ],
+    ctaTitle: 'Book Tile and Grout Cleaning in San Bernardino Today',
+    ctaIntro:
+      'Send us a photo of your tile and a rough size of each area, and we’ll confirm your exact price before any work begins. You only pay once the cleaning is done.',
+    ctaHideLink: true,
+    ctaActionsMode: 'whatsapp-call',
+    ctaTrustBadges: [
+      'Pay after cleaning',
+      'No travel fees',
+      '7-day re-treat guarantee',
+    ],
+  },
+  ontario: {
+    title: 'Tile and Grout Cleaning in Ontario, CA | IQORA Cleaning',
+    description:
+      'Tile and grout cleaning in Ontario from $5 per sq ft, for new-home kitchens, bathrooms, and tiled stairs. Clear or color sealing to protect builder-grade grout.',
+    heroBadge: 'New homes & builder grout',
+    breadcrumbServiceLabel: 'Tile and Grout Cleaning',
+    heroCtaMode: 'whatsapp-call',
+    trustStrip: [
+      'Clean-then-seal method',
+      'Same prices as LA',
+      'No travel fees',
+      '7-day re-treat guarantee',
+    ],
+    introBadge: 'Ontario tile and grout cleaning',
+    introHeading: 'Tile and Grout Cleaning in Ontario',
+    intro:
+      'Many Ontario homes are only a few years old, and their grout is already showing it. New construction in Ontario Ranch and Creekside often comes with light builder-grade grout that was never sealed, so kitchens, bathrooms, and tiled stairs start looking gray within a year or two. Two-story homes add upstairs bathrooms and laundry rooms, where careful water control matters as much as the cleaning itself.',
+    introSecondarySegments: [
+      { text: 'IQORA’s ' },
+      {
+        linkText: 'tile and grout cleaning service',
+        href: 'https://iqoracleaningservices.com/tile-and-grout-cleaning-services/',
+      },
+      {
+        textAfter:
+          ' always cleans before sealing, so dirt is never locked in, and offers color sealing in a shade that hides everyday dirt better than bright white. Upstairs rooms are cleaned with extraction rather than flooding, and Ontario homes pay the same prices as Los Angeles.',
+      },
+    ],
+    ownerNote:
+      'Owner Gurbaj Singh has spent 5 years cleaning homes across Southern California, including newer Inland Empire homes where builder grout needs protecting early.',
+    priceSummary: '$5 per sq ft',
+    imageAlt:
+      'New-home kitchen tile and grout cleaning in Ontario Ranch by IQORA Cleaning Services',
+    benefitsHeading: 'What’s Included in Every Ontario Tile and Grout Cleaning',
+    benefits: [
+      {
+        title: 'Clean Before Sealing',
+        text: 'Grout is always deep cleaned and dried before any sealer goes on, so nothing gets trapped under it.',
+      },
+      {
+        title: 'Grout Color Guidance',
+        text: 'We help you choose a color sealing shade that matches your floor and hides everyday dirt.',
+      },
+      {
+        title: 'Complete Shower Cleaning',
+        text: 'Walls, floor, curb, bench, and niches are all cleaned as part of the $225 shower service.',
+      },
+      {
+        title: 'Tiled Stairs by Hand',
+        text: 'Treads and risers are cleaned one step at a time so water never runs down the staircase.',
+      },
+      {
+        title: 'Upstairs Water Control',
+        text: 'Second-floor bathrooms and laundry rooms are cleaned with extraction to protect ceilings below.',
+      },
+      {
+        title: '7-Day Re-Treat Guarantee',
+        text: 'If a treated spot reappears within 7 days, we come back to re-treat it free under our',
+        linkText: 'satisfaction guarantee',
+        linkHref: 'https://iqoracleaningservices.com/satisfaction-guarantee/',
+        linkSuffix: '.',
+      },
+    ],
+    processHeading: 'How We Clean Tile and Grout in Ontario Homes',
+    process: [
+      {
+        title: 'Walkthrough and Measuring',
+        text: 'We check every tiled room and staircase, measure each area, and confirm your price.',
+      },
+      {
+        title: 'Pre-Treatment',
+        text: 'Soap, grease, and grime are pre-treated on floors, showers, and stairs.',
+      },
+      {
+        title: 'Controlled Scrubbing and Extraction',
+        text: 'Grout is scrubbed and rinsed with extraction, keeping water off stairs and upstairs ceilings.',
+      },
+      {
+        title: 'Clear or Color Sealing',
+        text: 'Once the grout is dry, sealer is applied in the shade you choose, with cure-time guidance.',
+      },
+    ],
+    pricingHeading: 'Tile and Grout Cleaning Prices in Ontario',
+    pricingIntro:
+      'A 150 sq ft kitchen and two 40 sq ft bathrooms come to $1,150, or $1,357 with clear grout sealing. These figures come from our ',
+    pricingLinkText: 'posted rates for tile, carpet, and upholstery cleaning',
+    pricingLinkHref: 'https://iqoracleaningservices.com/cleaning-services-pricing/',
+    pricingOutro: ', with no travel fees, and your total is confirmed before any cleaning starts.',
+    pricingChecklist: [
+      'Measured and confirmed before work starts',
+      'No travel fees',
+      'No hourly charges',
+    ],
+    pricingRows: TILE_AND_GROUT_CLEANING_PAGE.pricingRows,
+    areasHeading: 'Tile and Grout Cleaning Across Ontario and Nearby Cities',
+    hideCityCards: true,
+    hideRelated: true,
+    areasParagraphs: [
+      [
+        {
+          text: 'We clean tile and grout throughout Ontario, including Ontario Ranch, Creekside, Edenglen, Downtown Ontario, the Euclid Avenue area, and the neighborhoods around Ontario Airport. New homes, townhomes, and older houses all get the same service.',
+        },
+      ],
+      [
+        { text: 'Just west, never-sealed grout in historic homes and sticky student rental floors make ' },
+        {
+          linkText: 'tile and grout cleaning in Pomona',
+          href: 'https://iqoracleaningservices.com/tile-and-grout-cleaning-services-in-pomona/',
+        },
+        { textAfter: ' a mix of deep cleaning and quick turnarounds.' },
+      ],
+      [
+        { text: 'To the southeast, summer heat and wind-blown dust shape ' },
+        {
+          linkText: 'tile and grout cleaning in Riverside',
+          href: 'https://iqoracleaningservices.com/tile-and-grout-cleaning-services-in-riverside/',
+        },
+        { textAfter: '.' },
+      ],
+    ],
+    faqHeading: 'Ontario Tile and Grout Cleaning FAQs',
+    faqs: [
+      {
+        q: 'Which Ontario neighborhoods do you serve for tile and grout cleaning?',
+        a: 'We clean tile and grout throughout Ontario, including Ontario Ranch, Creekside, Edenglen, Downtown Ontario, the Euclid Avenue area, and the neighborhoods around Ontario Airport. Send us your address if you’re unsure we cover it.',
+      },
+      {
+        q: 'How much does it cost to clean a kitchen and two bathroom floors?',
+        a: 'Tile cleaning is $5 per sq ft, so a 150 sq ft kitchen and two 40 sq ft bathrooms come to $1,150. Adding clear grout sealing at $0.90 per sq ft brings it to $1,357. We measure each room with you and confirm your exact total before starting.',
+      },
+      {
+        q: 'Should I choose a darker grout color to hide dirt?',
+        a: 'It often helps. Mid-tone grays and beiges hide everyday dirt better than bright white, while very dark grout can show soap residue and dust. With color sealing, we can match your current color or move to a shade that’s easier to live with.',
+      },
+      {
+        q: 'Can you seal grout without cleaning it first?',
+        a: 'No. Sealing dirty grout locks the dirt in and can trap stains under the sealer. Grout needs to be deep cleaned and fully dry before any clear or color sealer is applied, which is why we always clean and seal in the same visit.',
+      },
+      {
+        q: 'Does color sealing peel or wear off?',
+        a: 'Color sealing is designed to bond with the grout and last for years, though heavy traffic areas and showers will wear it faster. Peeling usually happens when it’s applied over dirty or damp grout, which is why cleaning first matters so much.',
+      },
+      {
+        q: 'What’s included in your shower cleaning?',
+        a: 'Our $225 shower cleaning covers the tile and grout on the walls, floor, curb, bench, and niches, including soap scum, minerals, and surface mildew. Glass doors, fixtures, and caulk replacement aren’t part of tile and grout cleaning.',
+      },
+      {
+        q: 'Is tile cleaning loud?',
+        a: 'Our equipment makes a steady machine noise while it’s running, similar to a vacuum, but not throughout the whole visit. If you work from home or have a sleeping baby, let us know and we’ll plan the order of rooms to keep noise away from you.',
+      },
+      {
+        q: 'Can you clean tile before guests arrive?',
+        a: 'Usually, yes. We work Monday to Friday, 9 AM to 5 PM, and same-day appointments are often available. Floors are walkable within about an hour, but if you’d like sealing, book at least a day ahead so it can cure before guests arrive.',
+      },
+      {
+        q: 'Do you clean tiled stairs?',
+        a: 'Yes. Tiled stair treads and risers collect dirt in the grout along the edges and corners. We clean each step by hand and rinse carefully so water doesn’t run down onto the steps below. Stairs are measured and priced at $5 per sq ft.',
+      },
+      {
+        q: 'Can you clean upstairs bathroom tile without leaks downstairs?',
+        a: 'Yes. We control water carefully on second-floor bathrooms and laundry rooms, using extraction rather than flooding the floor. If grout is cracked or missing near the tub or toilet, we’ll point it out, since water could reach the ceiling below.',
+      },
+    ],
+    ctaTitle: 'Book Tile and Grout Cleaning in Ontario Today',
+    ctaIntro:
+      'Tell us which rooms and stairs are tiled and roughly how large they are, or send a few photos, and we’ll confirm your exact price before any work begins.',
+    ctaHideLink: true,
+    ctaActionsMode: 'whatsapp-call',
+    ctaTrustBadges: [
+      'Same prices as LA',
+      'No travel fees',
+      '7-day re-treat guarantee',
+    ],
+  },
+  pomona: {
+    title: 'Pomona Tile and Grout Cleaning Services | IQORA Cleaning',
+    description:
+      'Tile and grout cleaning in Pomona from $5 per sq ft, for historic homes, student rentals, and family kitchens. Never-sealed grout cleaned, with sealing offered',
+    heroBadge: 'Historic homes & student rentals',
+    breadcrumbServiceLabel: 'Tile and Grout Cleaning',
+    heroCtaMode: 'whatsapp-call',
+    trustStrip: [
+      'Move-out ready',
+      'Grout sealing available',
+      'No travel fees',
+      '7-day re-treat guarantee',
+    ],
+    introBadge: 'Pomona tile and grout cleaning',
+    introHeading: 'Tile and Grout Cleaning Services in Pomona',
+    intro:
+      'Pomona’s tile tells the story of its homes. Victorian and Craftsman houses in Lincoln Park and Wilton Heights often have grout that has never been sealed, some loose or hollow-sounding tiles, and decades of grime in kitchens and bathrooms. Student rentals near Cal Poly Pomona need sticky floors and scuffed tile cleaned before move-out, while family homes in Phillips Ranch deal with everyday kitchen spills and rug dye that bleeds into grout.',
+    introSecondarySegments: [
+      { text: 'IQORA’s ' },
+      {
+        linkText: 'tile and grout cleaning service',
+        href: 'https://iqoracleaningservices.com/tile-and-grout-cleaning-services/',
+      },
+      {
+        textAfter:
+          ' deep cleans unsealed grout and seals it in the same visit, works gently around loose tiles, and handles sticky residue, scuffs, wax, and dye with treatments matched to each. Pomona homes pay no travel fees.',
+      },
+    ],
+    ownerNote:
+      'Owner Gurbaj Singh has spent 5 years cleaning homes across Southern California, from historic Lincoln Park houses to student apartments near campus.',
+    priceSummary: '$5 per sq ft',
+    imageAlt:
+      'Kitchen tile and grout cleaning in a historic Pomona home by IQORA Cleaning Services',
+    benefitsHeading: 'What’s Included in Every Pomona Tile and Grout Cleaning',
+    benefits: [
+      {
+        title: 'Unsealed Grout Deep Clean',
+        text: 'Grout that has never been sealed is scrubbed deep to lift years of absorbed spills and mop water.',
+      },
+      {
+        title: 'Loose Tile Awareness',
+        text: 'Loose and hollow-sounding tiles are cleaned around gently and pointed out for repair.',
+      },
+      {
+        title: 'Sticky Floor and Scuff Removal',
+        text: 'Sugary residue and black scuffs are pre-treated and lifted from the tile surface.',
+      },
+      {
+        title: 'Dye and Wax Treatment',
+        text: 'Rug dye bleed and candle wax get spotters matched to each stain before scrubbing.',
+      },
+      {
+        title: 'Flexible Move-Out Scheduling',
+        text: 'Move-out plans can shift, and our',
+        linkText: 'cancellation policy',
+        linkHref: 'https://iqoracleaningservices.com/cancellation-policy/',
+        linkSuffix: ' lets you reschedule free with at least 24 hours’ notice.',
+      },
+      {
+        title: '7-Day Re-Treat Guarantee',
+        text: 'If a treated spot reappears within 7 days, we come back to re-treat it free.',
+      },
+    ],
+    processHeading: 'How We Clean Tile and Grout in Pomona Homes',
+    process: [
+      {
+        title: 'Inspection and Measuring',
+        text: 'We check tile, grout, and any loose pieces, measure each area, and confirm your price.',
+      },
+      {
+        title: 'Pre-Treatment',
+        text: 'Sticky residue, scuffs, dye, and grime are pre-treated with products suited to the tile.',
+      },
+      {
+        title: 'Scrubbing and Rinsing',
+        text: 'Grout lines are scrubbed and the floor is rinsed and extracted, keeping water away from loose tiles.',
+      },
+      {
+        title: 'Sealing and Home Care',
+        text: 'Freshly cleaned grout can be sealed, and we share simple tips for cleaning it at home.',
+      },
+    ],
+    pricingHeading: 'Tile and Grout Cleaning Prices in Pomona',
+    pricingIntro:
+      'A student apartment kitchen and bathroom floor come to $475, or $700 with the shower included. Every figure comes from our ',
+    pricingLinkText: 'full rates for tile, carpet, and upholstery cleaning',
+    pricingLinkHref: 'https://iqoracleaningservices.com/cleaning-services-pricing/',
+    pricingOutro:
+      ', and we measure with you and confirm your total before any cleaning starts.',
+    pricingChecklist: [
+      'Measured and confirmed before work starts',
+      'No travel fees',
+      'No hourly charges',
+    ],
+    pricingRows: TILE_AND_GROUT_CLEANING_PAGE.pricingRows,
+    areasHeading: 'Tile and Grout Cleaning Across Pomona and Nearby Cities',
+    hideCityCards: true,
+    hideRelated: true,
+    areasParagraphs: [
+      [
+        {
+          text: 'We clean tile and grout throughout Pomona, including Lincoln Park, Wilton Heights, Phillips Ranch, Ganesha Hills, Westmont, and the Downtown Arts Colony. Historic houses, hillside homes, and student apartments all get the same careful approach.',
+        },
+      ],
+      [
+        { text: 'Just east, newer homes in Ontario Ranch with builder-grade grout and porcelain floors make ' },
+        {
+          linkText: 'tile and grout cleaning in Ontario',
+          href: 'https://iqoracleaningservices.com/tile-and-grout-cleaning-services-in-ontario/',
+        },
+        { textAfter: ' about protecting grout before it darkens.' },
+      ],
+      [
+        { text: 'To the west, Batchelder fireplaces and Craftsman bathrooms shape ' },
+        {
+          linkText: 'tile and grout cleaning in Pasadena',
+          href: 'https://iqoracleaningservices.com/tile-and-grout-cleaning-services-in-pasadena/',
+        },
+        { textAfter: '.' },
+      ],
+    ],
+    faqHeading: 'Pomona Tile and Grout Cleaning FAQs',
+    faqs: [
+      {
+        q: 'Which Pomona neighborhoods do you serve for tile and grout cleaning?',
+        a: 'We clean tile and grout throughout Pomona, including Lincoln Park, Wilton Heights, Phillips Ranch, Ganesha Hills, Westmont, and the Downtown Arts Colony. Send us your address if you’re not sure we cover your street.',
+      },
+      {
+        q: 'Can you clean grout that has never been sealed?',
+        a: 'Yes. Unsealed grout is often the dirtiest, since it has absorbed spills and mop water for years. Deep cleaning lifts much of that buildup. It’s the best time to seal, because sealing right after cleaning locks in the cleaner look and slows new staining.',
+      },
+      {
+        q: 'How much does it cost to clean a student apartment kitchen and bathroom?',
+        a: 'Tile cleaning is $5 per sq ft, so a 60 sq ft kitchen and 35 sq ft bathroom floor come to $475. Adding the shower at $225 brings the total to $700. We measure each area with you and confirm your exact price before any cleaning starts.',
+      },
+      {
+        q: 'Can you clean around loose or hollow-sounding tiles?',
+        a: 'Yes, carefully. Loose or hollow-sounding tiles usually mean the adhesive underneath has failed. We clean around them gently and keep water from seeping underneath, and we’ll point them out, since they should be reset by a tile installer.',
+      },
+      {
+        q: 'Can you clean sticky tile floors after a party?',
+        a: 'Yes. Spilled drinks and food leave sugary, sticky residue that grabs dirt and darkens grout quickly. We pre-treat the sticky areas, scrub the grout lines, and rinse thoroughly so the floor is clean rather than just wiped over.',
+      },
+      {
+        q: 'Can you remove scuff marks from tile floors?',
+        a: 'Usually, yes. Black scuffs from shoes, furniture, and rubber soles sit on the tile surface and often come off with the right pre-treatment and agitation. Marks on matte or textured tile can take a little more work than on glossy tile.',
+      },
+      {
+        q: 'How often should grout be resealed?',
+        a: 'Most grout sealers last about one to three years, depending on foot traffic and how often the floor is mopped. Showers and kitchens wear sealer faster. A simple test is to drop water on the grout: if it soaks in and darkens, it’s time to reseal.',
+      },
+      {
+        q: 'Can you remove dye that bled from a rug onto tile grout?',
+        a: 'Sometimes. Rug dye can bleed into grout when a rug gets wet, leaving colored stains. Fresh dye stains often lighten a lot with pre-treatment and scrubbing. If the color won’t fully lift, color sealing can cover it with an even shade across the floor.',
+      },
+      {
+        q: 'Can you remove candle wax from tile and grout?',
+        a: 'Usually, yes. We gently lift hardened wax from the tile surface without scratching, then use a spotter to break down the oily residue and any dye left in the grout. Avoid scraping with metal tools, which can scratch tile or damage grout.',
+      },
+      {
+        q: 'What’s the best way to clean grout at home?',
+        a: 'Use a stiff nylon brush and a pH-neutral grout cleaner, scrub along the grout lines, and rinse with clean water. Avoid bleach and vinegar, which can weaken grout or etch nearby stone. Sealed grout makes this routine cleaning much easier.',
+      },
+    ],
+    ctaTitle: 'Book Tile and Grout Cleaning in Pomona Today',
+    ctaIntro:
+      'Send us a photo of your floors or shower and your move-out date if you have one, and we’ll confirm your exact price before any work begins.',
+    ctaHideLink: true,
+    ctaActionsMode: 'whatsapp-call',
+    ctaTrustBadges: [
+      'Move-out ready',
+      'No travel fees',
+      '7-day re-treat guarantee',
+    ],
+  },
+  anaheim: {
+    title: 'Tile and Grout Cleaning in Anaheim, CA | IQORA Cleaning',
+    description:
+      'Tile and grout cleaning in Anaheim from $5 per sq ft, for family kitchens, kids’ bathrooms, and 1990s beige tile. Grime lifted, with clear or color sealing.',
+    heroBadge: 'Orange County family homes',
+    breadcrumbServiceLabel: 'Tile and Grout Cleaning',
+    heroCtaMode: 'whatsapp-call',
+    trustStrip: [
+      'Same prices as LA',
+      'No travel fees',
+      'Color sealing available',
+      '7-day re-treat guarantee',
+    ],
+    introBadge: 'Anaheim tile and grout cleaning',
+    introHeading: 'Tile and Grout Cleaning in Anaheim',
+    intro:
+      'Many Anaheim homes were tiled in the 1990s, and their beige and almond floors now look duller than they really are. Family kitchens in West Anaheim and East Anaheim open straight onto tiled family rooms, so grout picks up spills, grease, and dirty mop water every day. Kids’ bathrooms add toothpaste and bath crayon, and the floor around the litter box in many Anaheim Hills homes holds more odor than anyone would like.',
+    introSecondarySegments: [
+      { text: 'IQORA’s ' },
+      {
+        linkText: 'tile and grout cleaning',
+        href: 'https://iqoracleaningservices.com/tile-and-grout-cleaning-services/',
+      },
+      {
+        textAfter:
+          ' lifts the film that makes older tile look tired, pre-treats food, toothpaste, gum, and pet odors by type, and rinses thoroughly. Color sealing can then give older grout a fresher shade, and Anaheim homes pay the same prices as Los Angeles with no travel fees.',
+      },
+    ],
+    ownerNote:
+      'Owner Gurbaj Singh has spent 5 years cleaning homes across Southern California, and Orange County family kitchens with tired 1990s tile are a familiar job for him.',
+    priceSummary: '$5 per sq ft',
+    imageAlt:
+      'Family kitchen tile and grout cleaning in an Anaheim home by IQORA Cleaning Services',
+    benefitsHeading: 'What’s Included in Every Anaheim Tile and Grout Cleaning',
+    benefits: [
+      {
+        title: 'Older Tile Brightening',
+        text: 'Built-up dirt and cleaner film are lifted from beige and almond tile, so its real color shows again.',
+      },
+      {
+        title: 'Kitchen Grout Deep Clean',
+        text: 'Grease, spills, and mop water absorbed by kitchen grout are pre-treated and scrubbed out.',
+      },
+      {
+        title: 'Kids’ Bathroom Cleanup',
+        text: 'Toothpaste, bath crayon, and soap buildup are cleared from tile and grout around sinks and tubs.',
+      },
+      {
+        title: 'Litter Box Area Treatment',
+        text: 'Scattered litter is removed and urine in the grout gets enzyme treatment to break down odor.',
+      },
+      {
+        title: 'Gum and Sticky Spots',
+        text: 'Gum and sticky residue are lifted carefully, without scratching the tile or damaging grout.',
+      },
+      {
+        title: '7-Day Re-Treat Guarantee',
+        text: 'If a treated spot reappears within 7 days, we come back to re-treat it free under our',
+        linkText: 'satisfaction guarantee',
+        linkHref: 'https://iqoracleaningservices.com/satisfaction-guarantee/',
+        linkSuffix: '.',
+      },
+    ],
+    processHeading: 'How We Clean Tile and Grout in Anaheim Homes',
+    process: [
+      {
+        title: 'Walkthrough and Measuring',
+        text: 'We check each room, note stains and odor spots, measure the area, and confirm your price.',
+      },
+      {
+        title: 'Targeted Pre-Treatment',
+        text: 'Degreasers, enzymes, and spotters are applied where each type of mess needs them.',
+      },
+      {
+        title: 'Scrubbing and Rinsing',
+        text: 'Grout lines are scrubbed and the floor is rinsed and extracted so no film is left.',
+      },
+      {
+        title: 'Color or Clear Sealing',
+        text: 'Grout can be sealed in a matching or fresher shade, with tips on mopping without staining it again.',
+      },
+    ],
+    pricingHeading: 'Tile and Grout Cleaning Prices in Anaheim',
+    pricingIntro:
+      'A 300 sq ft kitchen and family room is $1,500, or $1,965 with color sealing, and each shower is $225. Anaheim pays the same ',
+    pricingLinkText: 'tile, carpet, and upholstery cleaning prices',
+    pricingLinkHref: 'https://iqoracleaningservices.com/cleaning-services-pricing/',
+    pricingOutro: ' as Los Angeles, and your total is confirmed before any cleaning starts.',
+    pricingChecklist: [
+      'Measured and confirmed before work starts',
+      'No travel fees',
+      'No hourly charges',
+    ],
+    pricingRows: TILE_AND_GROUT_CLEANING_PAGE.pricingRows,
+    areasHeading: 'Tile and Grout Cleaning Across Anaheim and Nearby Cities',
+    hideCityCards: true,
+    hideRelated: true,
+    areasParagraphs: [
+      [
+        {
+          text: 'We clean tile and grout throughout Anaheim, including Anaheim Hills, the Colony District, West Anaheim, East Anaheim, the Platinum Triangle, and the area around the Anaheim Resort. Family homes, townhomes, and apartments all get the same service.',
+        },
+      ],
+      [
+        { text: 'Just south, crackle-glazed tile in historic homes and rental units between tenants make ' },
+        {
+          linkText: 'tile and grout cleaning in Santa Ana',
+          href: 'https://iqoracleaningservices.com/tile-and-grout-cleaning-services-in-santa-ana/',
+        },
+        { textAfter: ' about careful cleaning and quick turnarounds.' },
+      ],
+      [
+        { text: 'Further south, zellige backsplashes, matte porcelain, and modern showers shape ' },
+        {
+          linkText: 'tile and grout cleaning in Irvine',
+          href: 'https://iqoracleaningservices.com/tile-and-grout-cleaning-services-in-irvine/',
+        },
+        { textAfter: '.' },
+      ],
+    ],
+    faqHeading: 'Anaheim Tile and Grout Cleaning FAQs',
+    faqs: [
+      {
+        q: 'Which Anaheim neighborhoods do you serve for tile and grout cleaning?',
+        a: 'We clean tile and grout throughout Anaheim, including Anaheim Hills, the Colony District, West Anaheim, East Anaheim, the Platinum Triangle, and the area around the Anaheim Resort. Send us your address if you’re unsure.',
+      },
+      {
+        q: 'How much does it cost to clean a kitchen and family room?',
+        a: 'Tile cleaning is $5 per sq ft, so a 300 sq ft kitchen and family room comes to $1,500. Adding color sealing at $1.55 per sq ft brings it to $1,965. We measure the space with you and confirm your exact total before any cleaning begins.',
+      },
+      {
+        q: 'Can you brighten beige or almond tile from the 1990s?',
+        a: 'Often, yes. Much of the dullness on older beige and almond tile is built-up dirt and cleaner film rather than the tile color itself. Deep cleaning lifts that layer, and color sealing the grout in a fresher shade can make the whole floor look updated.',
+      },
+      {
+        q: 'Can you clean tile around a cat litter box?',
+        a: 'Yes. Tile around litter boxes collects scattered litter, urine splashes, and odor in the grout. We remove grit, use enzyme treatment on urine in the grout, and rinse. Sealing afterward helps future accidents wipe up before they soak in.',
+      },
+      {
+        q: 'Can you clean toothpaste and bath crayon from a kids’ bathroom?',
+        a: 'Yes. Toothpaste dries hard on tile and grout around the sink, and bath crayons leave waxy color on shower walls. We pre-treat both, then scrub and rinse. Kids’ bathrooms often have the most stained grout, so sealing helps a lot afterward.',
+      },
+      {
+        q: 'Can you remove chewing gum from tile?',
+        a: 'Usually, yes. We harden the gum and lift it carefully from the tile surface without scratching, then remove any residue left in the grout. Avoid scraping with metal tools or knives, which can chip glaze or damage the grout lines.',
+      },
+      {
+        q: 'Why does my kitchen grout get dirty so fast?',
+        a: 'Mopping often spreads dirty water into the grout, which sits lower than the tile and absorbs it. Kitchen spills and grease add to it. Changing mop water often, using less cleaner, and sealing the grout all help it stay clean much longer.',
+      },
+      {
+        q: 'What should I do right after a spill on grout?',
+        a: 'Blot it up quickly with a clean cloth and rinse the area with warm water. Avoid colored cleaners and bleach, which can stain or weaken grout. The faster a spill is removed, the less it soaks into unsealed grout and the easier it comes out.',
+      },
+      {
+        q: 'Can you clean tile and carpet in the same visit?',
+        a: 'Yes. Many homes have tile downstairs and carpet in bedrooms, so we often clean both in one visit. Each service is priced on its own, and we’ll confirm your combined total before starting, so you know exactly what the whole visit costs.',
+      },
+      {
+        q: 'How should I prepare my kitchen for tile cleaning?',
+        a: 'Clear the floor of mats, chairs, pet bowls, trash cans, and anything stored along the walls. Wipe up any fresh spills. We can work around large furniture, and we’ll let you know when it’s safe to put everything back once the floor is dry.',
+      },
+    ],
+    ctaTitle: 'Book Tile and Grout Cleaning in Anaheim Today',
+    ctaIntro:
+      'Send us a photo of your kitchen, bathroom, or family room tile and a rough size of each area, and we’ll confirm your exact price before any work begins.',
+    ctaHideLink: true,
+    ctaActionsMode: 'whatsapp-call',
+    ctaTrustBadges: [
+      'Same prices as LA',
+      'No travel fees',
+      '7-day re-treat guarantee',
+    ],
+  },
+  'huntington-beach': {
+    title: 'Tile and Grout Cleaning in Huntington Beach | IQORA Cleaning',
+    description:
+      'Tile and grout cleaning in Huntington Beach from $5 per sq ft, for beach-home entries, pebble showers, and pool-door tile. Sand and grime lifted, sealing too.',
+    heroBadge: 'Beach-home tile care',
+    breadcrumbServiceLabel: 'Tile and Grout Cleaning',
+    heroCtaMode: 'whatsapp-call',
+    trustStrip: [
+      'Sand and salt removed',
+      'Stone-safe products',
+      'No travel fees',
+      '7-day re-treat guarantee',
+    ],
+    introBadge: 'Huntington Beach tile and grout cleaning',
+    introHeading: 'Tile and Grout Cleaning in Huntington Beach',
+    intro:
+      'Beach living keeps tile busy in Huntington Beach. Entries and kitchens in Downtown and Seacliff homes take in sand, wet footprints, and sunscreen from the pool or patio door, while pebble shower floors and glass block walls in many bathrooms collect soap and minerals between every stone. Some homes in Huntington Harbour also have dog wash stations and guest houses with tile of their own.',
+    introSecondarySegments: [
+      { text: 'IQORA’s ' },
+      {
+        linkText: 'tile and grout cleaning service',
+        href: 'https://iqoracleaningservices.com/tile-and-grout-cleaning-services/',
+      },
+      {
+        textAfter:
+          ' clears sand and grit before scrubbing, works narrow brushes between pebbles and glass blocks, and uses stone-safe products on natural stone showers where acidic hard water removers would etch. Guest houses and ADUs can be cleaned in the same visit.',
+      },
+    ],
+    ownerNote:
+      'Owner Gurbaj Singh has spent 5 years cleaning homes across Southern California, including beach homes where sand reaches every tiled floor.',
+    priceSummary: '$5 per sq ft',
+    imageAlt:
+      'Pebble shower floor cleaning in a Huntington Beach home by IQORA Cleaning Services',
+    benefitsHeading: 'What’s Included in Every Huntington Beach Tile and Grout Cleaning',
+    benefits: [
+      {
+        title: 'Sand and Grit Removal',
+        text: 'Sand is cleared from entries and pool doors first, so it isn’t ground into tile while scrubbing.',
+      },
+      {
+        title: 'Pebble and Glass Block Detailing',
+        text: 'Narrow brushes clean between pebbles and along glass block joints where buildup collects.',
+      },
+      {
+        title: 'Stone Shower Care',
+        text: 'Natural stone showers get stone-safe products instead of acidic removers that could etch them.',
+      },
+      {
+        title: 'Dog Wash Station Cleaning',
+        text: 'Pet showers are cleaned like regular showers, with odor treatment in the grout.',
+      },
+      {
+        title: 'Sandy Entry Rugs',
+        text: 'Rugs at the door catch the most sand, and',
+        linkText: 'area rug cleaning',
+        linkHref: 'https://iqoracleaningservices.com/area-rug-cleaning-services/',
+        linkSuffix: ' is $60 when it’s added to the same visit as your tile.',
+      },
+      {
+        title: '7-Day Re-Treat Guarantee',
+        text: 'If a treated spot reappears within 7 days, we come back to re-treat it free.',
+      },
+    ],
+    processHeading: 'How We Clean Tile and Grout in Huntington Beach Homes',
+    process: [
+      {
+        title: 'Walkthrough and Measuring',
+        text: 'We check the main home and any guest house, identify each surface, and confirm your price.',
+      },
+      {
+        title: 'Sand Removal and Pre-Treatment',
+        text: 'Loose sand is cleared, then soap, minerals, sunscreen, and grime are pre-treated.',
+      },
+      {
+        title: 'Scrubbing and Rinsing',
+        text: 'Grout, pebbles, and glass block joints are scrubbed, then rinsed and extracted.',
+      },
+      {
+        title: 'Sealing and Sun Advice',
+        text: 'Grout can be clear or color sealed, which also evens out grout faded by the sun near bright doors.',
+      },
+    ],
+    pricingHeading: 'Tile and Grout Cleaning Prices in Huntington Beach',
+    pricingIntro:
+      'A 180 sq ft entry and kitchen is $900, or $1,062 with clear grout sealing, and a pebble shower is $225. Huntington Beach homes pay the same ',
+    pricingLinkText: 'rates for tile, carpet, and upholstery cleaning',
+    pricingLinkHref: 'https://iqoracleaningservices.com/cleaning-services-pricing/',
+    pricingOutro: ' as Los Angeles, and your total is confirmed before any cleaning starts.',
+    pricingChecklist: [
+      'Measured and confirmed before work starts',
+      'No travel fees',
+      'No hourly charges',
+    ],
+    pricingRows: TILE_AND_GROUT_CLEANING_PAGE.pricingRows,
+    areasHeading: 'Tile and Grout Cleaning Across Huntington Beach and Nearby Cities',
+    hideCityCards: true,
+    hideRelated: true,
+    areasParagraphs: [
+      [
+        {
+          text: 'We clean tile and grout throughout Huntington Beach, including Huntington Harbour, Downtown, Seacliff, Sunset Beach, Southeast Huntington Beach, Central Park, and the Bolsa Chica area. Beach cottages, waterfront homes, and condos all get the same care.',
+        },
+      ],
+      [
+        { text: 'Up the coast, 1920s bungalow bathrooms and checkerboard floors make ' },
+        {
+          linkText: 'tile and grout cleaning in Long Beach',
+          href: 'https://iqoracleaningservices.com/tile-and-grout-cleaning-services-in-long-beach/',
+        },
+        { textAfter: ' about gentle care for original tile.' },
+      ],
+      [
+        { text: 'A short drive inland, zellige backsplashes and matte porcelain floors shape ' },
+        {
+          linkText: 'tile and grout cleaning in Irvine',
+          href: 'https://iqoracleaningservices.com/tile-and-grout-cleaning-services-in-irvine/',
+        },
+        { textAfter: '.' },
+      ],
+    ],
+    faqHeading: 'Huntington Beach Tile and Grout Cleaning FAQs',
+    faqs: [
+      {
+        q: 'Which Huntington Beach neighborhoods do you serve for tile and grout cleaning?',
+        a: 'We clean tile and grout throughout Huntington Beach, including Huntington Harbour, Downtown, Seacliff, Sunset Beach, Southeast Huntington Beach, Central Park, and the Bolsa Chica area. Send us your address if you’re unsure.',
+      },
+      {
+        q: 'How much does it cost to clean an entry and kitchen floor?',
+        a: 'Tile cleaning is $5 per sq ft, so a 180 sq ft entry and kitchen come to $900. Adding clear grout sealing at $0.90 per sq ft brings it to $1,062. We measure the area with you and confirm your exact total before any cleaning starts.',
+      },
+      {
+        q: 'Can you clean a pebble shower floor?',
+        a: 'Yes. Pebble and river rock shower floors have far more grout than standard tile, so soap scum, minerals, and mildew build up quickly. We scrub between the stones with narrow brushes and rinse well. Sealing afterward helps the grout stay cleaner.',
+      },
+      {
+        q: 'Can you clean tile by the pool or patio door?',
+        a: 'Yes. Tile by the pool or patio door collects wet footprints, sunscreen, chlorine water, and tracked-in dirt. We pre-treat the grout and tile, scrub, and rinse. A mat at the door and sealed grout help keep this busy area clean longer.',
+      },
+      {
+        q: 'Can you clean a tiled dog wash station?',
+        a: 'Yes. Dog wash stations and pet showers collect fur, shampoo residue, and dirt in the grout, and can smell musty. We clean the tile and grout like a shower and treat odors in the grout. Sealing helps, since these areas stay wet so often.',
+      },
+      {
+        q: 'Does sunlight fade grout?',
+        a: 'It can. Colored grout near bright windows or sliding doors can fade unevenly over years of direct sun, while grout in shaded areas stays darker. Cleaning won’t restore faded color, but color sealing can bring the whole floor back to one even shade.',
+      },
+      {
+        q: 'Can you remove hard water spots from a stone shower?',
+        a: 'Partly. Most hard water removers are acidic and can etch marble, travertine, and limestone, so on natural stone we use stone-safe products only. Light spots usually improve, while heavy mineral buildup on stone may need a stone restoration specialist.',
+      },
+      {
+        q: 'Can you clean glass block in a shower?',
+        a: 'Yes. Glass block walls collect soap scum and minerals on the glass and in the mortar joints between blocks. We use non-abrasive cleaners on the glass and scrub the joints, then rinse so the blocks look clear rather than cloudy.',
+      },
+      {
+        q: 'Can you clean tile in a guest house in the same visit?',
+        a: 'Yes. If your property has a guest house, ADU, or pool house with tile, we can clean it in the same visit as the main home. Each area is measured and priced the same way, and we’ll confirm your combined total before starting.',
+      },
+      {
+        q: 'Why does my grout look darker when it’s wet?',
+        a: 'Grout is porous, so it absorbs water and looks darker until it dries. That’s normal for unsealed grout. Sealed grout absorbs much less water, so it changes color less when wet, which is also a simple sign of whether your grout is still sealed.',
+      },
+    ],
+    ctaTitle: 'Book Tile and Grout Cleaning in Huntington Beach Today',
+    ctaIntro:
+      'Send us a photo of your entry, shower, or pool-door tile and a rough size of each area, and we’ll confirm your exact price before any work begins.',
+    ctaHideLink: true,
+    ctaActionsMode: 'whatsapp-call',
+    ctaTrustBadges: [
+      'Same prices as LA',
+      'No travel fees',
+      '7-day re-treat guarantee',
+    ],
+  },
+  'long-beach': {
+    title: 'Tile and Grout Cleaning in Long Beach, CA | IQORA Cleaning',
+    description:
+      'Tile and grout cleaning in Long Beach from $5 per sq ft, for bungalow bathrooms, checkerboard floors, and vintage wall tile. Gentle on old tile, sealing too',
+    heroBadge: 'Vintage bungalow tile',
+    breadcrumbServiceLabel: 'Tile and Grout Cleaning',
+    heroCtaMode: 'whatsapp-call',
+    trustStrip: [
+      'Gentle on original tile',
+      'Grout sealing available',
+      'Same-day appointments',
+      '7-day re-treat guarantee',
+    ],
+    introBadge: 'Long Beach tile and grout cleaning',
+    introHeading: 'Tile and Grout Cleaning in Long Beach',
+    intro:
+      'Many Long Beach homes still have their original tile. Bungalows in California Heights and Bixby Knolls built in the 1920s and 1930s often keep black and white checkerboard floors, glazed wall tile and wainscoting, and showers with small floor tiles that never quite dry. That tile is usually tough, but decades of wax, chipped glaze, and grout that smells musty around the tub or toilet are common.',
+    introSecondarySegments: [
+      { text: 'IQORA’s ' },
+      {
+        linkText: 'tile and grout cleaning service',
+        href: 'https://iqoracleaningservices.com/tile-and-grout-cleaning-services/',
+      },
+      {
+        textAfter:
+          ' cleans vintage floors and walls gently, lifts light wax buildup and rubber mat marks, and uses enzyme treatment on urine-soaked grout around the toilet. We’ll also tell you honestly when a smell or loose tile points to moisture behind the wall that cleaning can’t fix.',
+      },
+    ],
+    ownerNote:
+      'Owner Gurbaj Singh has spent 5 years cleaning homes across Southern California, including Long Beach bungalows where the original bathroom tile is part of the home’s charm.',
+    priceSummary: '$5 per sq ft',
+    imageAlt:
+      'Checkerboard bathroom tile and grout cleaning in a Long Beach bungalow by IQORA Cleaning Services',
+    benefitsHeading: 'What’s Included in Every Long Beach Tile and Grout Cleaning',
+    benefits: [
+      {
+        title: 'Vintage Tile Care',
+        text: 'Original floors, walls, and wainscoting are cleaned gently so chipped glaze doesn’t flake further.',
+      },
+      {
+        title: 'Wax and Film Removal',
+        text: 'Light wax, polish, and cleaner buildup is lifted so tile looks clearer and less blotchy.',
+      },
+      {
+        title: 'Toilet Base Odor Treatment',
+        text: 'Grout around the toilet gets enzyme treatment to break down urine that soaked in over time.',
+      },
+      {
+        title: 'Shower Floor Deep Clean',
+        text: 'Small shower floor tiles are scrubbed joint by joint to lift soap, minerals, and mildew.',
+      },
+      {
+        title: 'Honest Moisture Check',
+        text: 'Musty smells and hollow tiles are pointed out, since they can mean water behind the tile.',
+      },
+      {
+        title: '7-Day Re-Treat Guarantee',
+        text: 'If a treated spot reappears within 7 days, we come back to re-treat it free, as promised in our',
+        linkText: 'satisfaction guarantee',
+        linkHref: 'https://iqoracleaningservices.com/satisfaction-guarantee/',
+        linkSuffix: '.',
+      },
+    ],
+    processHeading: 'How We Clean Tile and Grout in Long Beach Homes',
+    process: [
+      {
+        title: 'Inspection and Measuring',
+        text: 'We check tile and grout condition, note chips and loose tiles, measure each area, and confirm your price.',
+      },
+      {
+        title: 'Pre-Treatment',
+        text: 'Soap, wax, mildew, and urine are pre-treated with products suited to older tile.',
+      },
+      {
+        title: 'Hand and Machine Scrubbing',
+        text: 'Floors and walls are scrubbed, with wall tile done by hand from top to bottom.',
+      },
+      {
+        title: 'Rinse and Optional Sealing',
+        text: 'Everything is rinsed and extracted, then grout can be sealed to slow moisture and staining.',
+      },
+    ],
+    pricingHeading: 'Tile and Grout Cleaning Prices in Long Beach',
+    pricingIntro:
+      'A 45 sq ft bungalow bathroom and 100 sq ft kitchen come to $725, and a shower is $225. Every price follows our ',
+    pricingLinkText: 'published rates for tile, carpet, and upholstery cleaning',
+    pricingLinkHref: 'https://iqoracleaningservices.com/cleaning-services-pricing/',
+    pricingOutro:
+      ', and we measure with you and confirm your total before any cleaning starts.',
+    pricingChecklist: [
+      'Measured and confirmed before work starts',
+      'No hourly charges',
+      'Same-day or next-day appointments',
+    ],
+    pricingRows: TILE_AND_GROUT_CLEANING_PAGE.pricingRows,
+    areasHeading: 'Tile and Grout Cleaning Across Long Beach and Nearby Cities',
+    hideCityCards: true,
+    hideRelated: true,
+    areasParagraphs: [
+      [
+        {
+          text: 'We clean tile and grout throughout Long Beach, including Belmont Shore, Naples, Bixby Knolls, California Heights, Los Altos, Alamitos Beach, Bluff Park, and Wrigley. Bungalows, duplexes, and beach condos all get the same careful service.',
+        },
+      ],
+      [
+        { text: 'Just west, busy entryways, garage mudrooms, and sooty fireplace hearths make ' },
+        {
+          linkText: 'tile and grout cleaning in Torrance',
+          href: 'https://iqoracleaningservices.com/tile-and-grout-cleaning-services-in-torrance/',
+        },
+        { textAfter: ' about family-home grime.' },
+      ],
+      [
+        { text: 'Down the coast, salty air and beach-home showers shape ' },
+        {
+          linkText: 'tile and grout cleaning in Huntington Beach',
+          href: 'https://iqoracleaningservices.com/tile-and-grout-cleaning-services-in-huntington-beach/',
+        },
+        { textAfter: '.' },
+      ],
+    ],
+    faqHeading: 'Long Beach Tile and Grout Cleaning FAQs',
+    faqs: [
+      {
+        q: 'Which Long Beach neighborhoods do you serve for tile and grout cleaning?',
+        a: 'We clean tile and grout throughout Long Beach, including Belmont Shore, Naples, Bixby Knolls, California Heights, Los Altos, Alamitos Beach, Bluff Park, and Wrigley. Send us your address if you’re not sure we cover your street.',
+      },
+      {
+        q: 'Can you clean original tile with chipped glaze?',
+        a: 'Yes. We clean chipped tile gently so the edges don’t flake further, and dirt that has settled into the chips usually lifts out. Cleaning won’t repair the chips themselves, so for badly damaged tiles, a tile installer can replace individual pieces.',
+      },
+      {
+        q: 'Can you clean black and white checkerboard tile floors?',
+        a: 'Yes. Checkerboard floors show everything, since dirt stands out on white tile and residue shows on black. We clean the tile and grout evenly, then rinse thoroughly so no film is left to dull the black squares or darken the white ones.',
+      },
+      {
+        q: 'How much does it cost to clean a bungalow bathroom and kitchen?',
+        a: 'Tile cleaning is $5 per sq ft, so a 45 sq ft bathroom and 100 sq ft kitchen come to $725. A shower adds $225, and clear grout sealing is $0.90 per sq ft. We measure each room with you and confirm your exact total before any work begins.',
+      },
+      {
+        q: 'Can you remove old wax buildup from tile floors?',
+        a: 'Light wax and polish buildup often comes off during deep cleaning, which can make tile look less yellow and blotchy. Thick layers built up over decades may need full stripping, which is a separate job. We’ll look at the floor and tell you honestly.',
+      },
+      {
+        q: 'Why does my grout smell musty?',
+        a: 'A musty smell from grout usually means moisture is trapped in or under it, often in showers or around tubs. Cleaning removes surface mildew and the smell it causes. If the odor returns quickly, water may be getting behind the tile and should be checked.',
+      },
+      {
+        q: 'Can you remove urine odor from grout around the toilet?',
+        a: 'Usually, yes. Urine splashes soak into the grout around the toilet base and cause lingering odors, even when the floor looks clean. Enzyme treatment breaks down the urine in the grout, and sealing afterward helps stop it from soaking in again.',
+      },
+      {
+        q: 'Why does the grout on my shower floor stay dark?',
+        a: 'Shower floor grout stays wet longer than wall grout, so it absorbs more soap, minerals, and dirt, and grows mildew faster. Deep cleaning lifts that buildup, and sealing slows water absorption. Squeegeeing the floor after showers also helps.',
+      },
+      {
+        q: 'Can you clean tiled bathroom walls and wainscoting?',
+        a: 'Yes. Wall tile and wainscoting in older bathrooms collect soap splash, dust, and grime in the grout lines. We clean them by hand, working top to bottom, and rinse carefully so water doesn’t run onto painted walls or wood trim above the tile.',
+      },
+      {
+        q: 'Can you remove marks left by a rubber bath mat?',
+        a: 'Often, yes. Rubber-backed bath mats can leave yellow or dark marks on tile and grout, especially on older floors. We pre-treat the marks and scrub the area. Some marks lighten rather than disappear, and a mat without a rubber back prevents new ones.',
+      },
+    ],
+    ctaTitle: 'Book Tile and Grout Cleaning in Long Beach Today',
+    ctaIntro:
+      'Send us a photo of your bathroom or kitchen tile and a rough size of each area, and we’ll confirm your exact price before any work begins.',
+    ctaHideLink: true,
+    ctaActionsMode: 'whatsapp-call',
+    ctaTrustBadges: [
+      'Gentle on original tile',
+      'No travel fees',
+      '7-day re-treat guarantee',
+    ],
+  },
+  torrance: {
+    title: 'Tile and Grout Cleaning in Torrance, CA | IQORA Cleaning',
+    description:
+      'Tile and grout cleaning in Torrance from $5 per sq ft, for family kitchens, entryways, laundry rooms, and hearths. Yellowed grout brightened, sealing available.',
+    heroBadge: 'South Bay family homes',
+    breadcrumbServiceLabel: 'Tile and Grout Cleaning',
+    heroCtaMode: 'whatsapp-call',
+    trustStrip: [
+      'Yellowed grout brightened',
+      'Color sealing available',
+      'Same-day appointments',
+      '7-day re-treat guarantee',
+    ],
+    introBadge: 'Torrance tile and grout cleaning',
+    introHeading: 'Tile and Grout Cleaning in Torrance',
+    intro:
+      'Torrance family homes put their tile to work. Entryways in Southwood and West Torrance take in dirt from yards, beach days, and sports practice, while mudrooms by the garage collect tire grime and oil. Kitchens and laundry rooms see daily spills, older homes often have grout that has yellowed over the years, and tiled fireplace hearths in North Torrance and Walteria build up soot from winter fires.',
+    introSecondarySegments: [
+      { text: 'IQORA’s ' },
+      {
+        linkText: 'tile and grout cleaning service',
+        href: 'https://iqoracleaningservices.com/tile-and-grout-cleaning-services/',
+      },
+      {
+        textAfter:
+          ' degreases garage-entry floors and sooty hearths, lifts years of buildup from yellowed grout, and offers color sealing when you want grout to look new again. It’s often a far cheaper option than regrouting, and same-day or next-day appointments are usually available.',
+      },
+    ],
+    ownerNote:
+      'Owner Gurbaj Singh has spent 5 years cleaning homes across Southern California, including South Bay family homes where the entryway gets the most traffic.',
+    priceSummary: '$5 per sq ft',
+    imageAlt:
+      'Entryway tile and grout cleaning in a Torrance family home by IQORA Cleaning Services',
+    benefitsHeading: 'What’s Included in Every Torrance Tile and Grout Cleaning',
+    benefits: [
+      {
+        title: 'Entryway and Mudroom Degreasing',
+        text: 'Tire grime, oil, and tracked-in dirt get a degreasing pre-treatment before scrubbing.',
+      },
+      {
+        title: 'Yellowed Grout Brightening',
+        text: 'Built-up soap, cooking oils, and aged sealer are cleaned out of grout to lift the yellow tone.',
+      },
+      {
+        title: 'Hearth Soot Removal',
+        text: 'Loose soot is lifted first, then the hearth is cleaned with a product suited to the tile.',
+      },
+      {
+        title: 'Paint Drip Removal',
+        text: 'Paint drips on glazed tile are softened and lifted without scratching the surface.',
+      },
+      {
+        title: 'Rugs by the Door',
+        text: 'Entry rugs catch the dirt before it reaches the grout, and',
+        linkText: 'area rug cleaning',
+        linkHref: 'https://iqoracleaningservices.com/area-rug-cleaning-services/',
+        linkSuffix: ' is $60 when added to the same visit as your tile floors.',
+      },
+      {
+        title: '7-Day Re-Treat Guarantee',
+        text: 'If a treated spot reappears within 7 days, we come back to re-treat it free.',
+      },
+    ],
+    processHeading: 'How We Clean Tile and Grout in Torrance Homes',
+    process: [
+      {
+        title: 'Walkthrough and Measuring',
+        text: 'We check each tile area, note stains and grout condition, measure the rooms, and confirm your price.',
+      },
+      {
+        title: 'Pre-Treatment',
+        text: 'Degreasers, soot cleaners, and stain treatments are applied where each one is needed.',
+      },
+      {
+        title: 'Scrubbing and Rinsing',
+        text: 'Grout lines are scrubbed and the floor is rinsed and extracted with portable equipment.',
+      },
+      {
+        title: 'Color or Clear Sealing',
+        text: 'Sealing is applied if you choose it, and we share tips for keeping the entryway clean.',
+      },
+    ],
+    pricingHeading: 'Tile and Grout Cleaning Prices in Torrance',
+    pricingIntro:
+      'A 120 sq ft kitchen with a 40 sq ft laundry room comes to $800, or $1,048 with color sealing. Each price comes from our ',
+    pricingLinkText: 'published rates for tile, carpet, and upholstery cleaning',
+    pricingLinkHref: 'https://iqoracleaningservices.com/cleaning-services-pricing/',
+    pricingOutro:
+      ', and we measure with you and confirm your total before any cleaning starts.',
+    pricingChecklist: [
+      'Measured and confirmed before work starts',
+      'No hourly charges',
+      'Same-day or next-day appointments',
+    ],
+    pricingRows: TILE_AND_GROUT_CLEANING_PAGE.pricingRows,
+    areasHeading: 'Tile and Grout Cleaning Across Torrance and Nearby Cities',
+    hideCityCards: true,
+    hideRelated: true,
+    areasParagraphs: [
+      [
+        {
+          text: 'We clean tile and grout throughout Torrance, including Old Torrance, North Torrance, West Torrance, Walteria, Southwood, Seaside, the Hollywood Riviera, and El Prado. Single-story ranch homes, two-story houses, and condos all get the same care.',
+        },
+      ],
+      [
+        { text: 'A short drive east, vintage bathroom tile in 1920s and 1930s bungalows makes ' },
+        {
+          linkText: 'tile and grout cleaning in Long Beach',
+          href: 'https://iqoracleaningservices.com/tile-and-grout-cleaning-services-in-long-beach/',
+        },
+        { textAfter: ' about lifting decades of grime without harming original tile.' },
+      ],
+      [
+        { text: 'Further north, busy kitchens with food-stained grout and textured condo tile shape ' },
+        {
+          linkText: 'tile and grout cleaning in Culver City',
+          href: 'https://iqoracleaningservices.com/tile-and-grout-cleaning-services-in-culver-city/',
+        },
+        { textAfter: '.' },
+      ],
+    ],
+    faqHeading: 'Torrance Tile and Grout Cleaning FAQs',
+    faqs: [
+      {
+        q: 'Which Torrance neighborhoods do you serve for tile and grout cleaning?',
+        a: 'We clean tile and grout throughout Torrance, including Old Torrance, North Torrance, West Torrance, Walteria, Southwood, Seaside, the Hollywood Riviera, and El Prado. Send us your address if you’re not sure we cover your street.',
+      },
+      {
+        q: 'How much does it cost to clean a kitchen and laundry room floor?',
+        a: 'Tile cleaning is $5 per sq ft, so a 120 sq ft kitchen and 40 sq ft laundry room come to $800. Adding color sealing at $1.55 per sq ft brings it to $1,048. We measure each room with you and confirm your exact total before any cleaning starts.',
+      },
+      {
+        q: 'Can you clean a mudroom or garage-entry tile floor?',
+        a: 'Yes. Tile by the garage door collects tire grime, oil, and dirt from shoes and sports gear. We use a degreasing pre-treatment on the tile and grout, scrub, and rinse. Heavy oil stains in porous grout may lighten rather than fully disappear.',
+      },
+      {
+        q: 'Can you remove soot from a tiled fireplace hearth?',
+        a: 'Usually, yes. Soot is oily and fine, so wiping often smears it deeper into grout and textured tile. We lift loose soot first, then use a degreasing cleaner suited to the tile. Unglazed or stone hearths are tested before any cleaner is used.',
+      },
+      {
+        q: 'Can cleaning fix yellowed grout?',
+        a: 'Often, yes. Yellowing usually comes from built-up soap, cooking oils, or old sealer that has aged, and cleaning removes much of it. If the grout itself has discolored permanently, color sealing can give it a uniform, fresh shade again.',
+      },
+      {
+        q: 'Do you clean vinyl or linoleum floors?',
+        a: 'No. We clean ceramic, porcelain, and natural stone tile and the grout between them. Vinyl, linoleum, and laminate need different products and methods. If your home has both, we can clean the tile areas and leave the rest untouched.',
+      },
+      {
+        q: 'Is tile and grout cleaning cheaper than regrouting?',
+        a: 'Usually, yes. Regrouting means removing and replacing grout, which takes much longer and costs more. If your grout is solid but stained, cleaning and color sealing can make it look close to new. Cracked or crumbling grout does need regrouting.',
+      },
+      {
+        q: 'Can you remove paint drips from tile?',
+        a: 'Often, yes. Latex paint drips on glazed tile can usually be softened and lifted without scratching the surface. Paint in grout lines is harder and may only lighten. Oil-based paint needs a solvent, so let us know which type of paint it was.',
+      },
+      {
+        q: 'Will my grout look brand new after cleaning?',
+        a: 'It will look much lighter and cleaner, but older grout may not match the color it was when installed, since grout ages and can stain permanently. If you want a fully even, like-new look, color sealing after cleaning is usually the answer.',
+      },
+      {
+        q: 'How do I keep my tile entryway clean between visits?',
+        a: 'Put a doormat outside and a washable rug inside each entry, sweep or vacuum grit often, and mop with a pH-neutral cleaner rather than soap. Sealed grout resists dirt much better, so an entryway stays clean longer between professional cleanings.',
+      },
+    ],
+    ctaTitle: 'Book Tile and Grout Cleaning in Torrance Today',
+    ctaIntro:
+      'Send us a photo of your entryway, kitchen, or hearth and a rough size of each area, and we’ll confirm your exact price before any work begins.',
+    ctaHideLink: true,
+    ctaActionsMode: 'whatsapp-call',
+    ctaTrustBadges: [
+      'Color sealing available',
+      'No travel fees',
+      '7-day re-treat guarantee',
+    ],
+  },
+  'santa-monica': {
+    title: 'Tile and Grout Cleaning in Santa Monica, CA | IQORA Cleaning',
+    description:
+      'Tile and grout cleaning in Santa Monica from $5 per sq ft, for coastal showers, cement tile, and condo kitchens. Mildew and grime lifted, with grout sealing.',
+    heroBadge: 'Coastal showers & condos',
+    breadcrumbServiceLabel: 'Tile and Grout Cleaning',
+    heroCtaMode: 'whatsapp-call',
+    trustStrip: [
+      'Mildew treatment',
+      'Grout sealing available',
+      'Same-day appointments',
+      '7-day re-treat guarantee',
+    ],
+    introBadge: 'Santa Monica tile and grout cleaning',
+    introHeading: 'Tile and Grout Cleaning in Santa Monica',
+    intro:
+      'Living by the ocean is hard on tile and grout. Damp marine air keeps bathrooms in Ocean Park and Mid-City condos humid, so shower grout grows mildew faster than it would inland. Sand tracked in from the beach grinds across kitchen and entry floors, and the patterned cement tile and wood-look porcelain popular in Santa Monica remodels each need their own careful approach to cleaning.',
+    introSecondarySegments: [
+      { text: 'IQORA’s ' },
+      {
+        linkText: 'tile and grout cleaning service',
+        href: 'https://iqoracleaningservices.com/tile-and-grout-cleaning-services/',
+      },
+      {
+        textAfter:
+          ' removes mildew, soap scum, and grime from showers, benches, and niches, uses pH-neutral products on cement tile, and rinses floors thoroughly so no residue is left to attract sand and dirt. Grout sealing in the same visit helps keep coastal moisture out.',
+      },
+    ],
+    ownerNote:
+      'Owner Gurbaj Singh has spent 5 years cleaning homes across Southern California, including beach condos where humidity and sand make tile care a constant job.',
+    priceSummary: '$5 per sq ft',
+    imageAlt:
+      'Shower tile and grout cleaning in a Santa Monica condo by IQORA Cleaning Services',
+    benefitsHeading: 'What’s Included in Every Santa Monica Tile and Grout Cleaning',
+    benefits: [
+      {
+        title: 'Mildew and Soap Scum Removal',
+        text: 'Shower walls, benches, and niches are treated for mildew and soap film that thrive in coastal humidity.',
+      },
+      {
+        title: 'Cement Tile Care',
+        text: 'Patterned cement and encaustic tile is tested first and cleaned with pH-neutral products and soft brushes.',
+      },
+      {
+        title: 'Sand and Grit Removal',
+        text: 'Floors are swept and pre-treated so sand is lifted out of grout lines rather than ground in further.',
+      },
+      {
+        title: 'Rust Ring Treatment',
+        text: 'Orange rings from shaving cans and metal shelves get a rust treatment matched to the tile type.',
+      },
+      {
+        title: 'Sandy Rugs Too',
+        text: 'Rugs at the entry and by the patio door hold the most beach sand, and',
+        linkText: 'area rug cleaning',
+        linkHref: 'https://iqoracleaningservices.com/area-rug-cleaning-services/',
+        linkSuffix: ' is $60 when it’s added to the same visit as your tile.',
+      },
+      {
+        title: '7-Day Re-Treat Guarantee',
+        text: 'If a treated spot reappears within 7 days, we come back to re-treat it free.',
+      },
+    ],
+    processHeading: 'How We Clean Tile and Grout in Santa Monica Homes',
+    process: [
+      {
+        title: 'Inspection and Measuring',
+        text: 'We identify each tile type, check grout and caulk for mildew, measure the area, and confirm your price.',
+      },
+      {
+        title: 'Pre-Treatment',
+        text: 'Mildew, soap scum, rust, and grime are pre-treated with products that are safe for the tile.',
+      },
+      {
+        title: 'Scrubbing and Rinsing',
+        text: 'Grout lines, benches, and niches are scrubbed, then everything is rinsed and extracted.',
+      },
+      {
+        title: 'Sealing and Ventilation Tips',
+        text: 'Grout can be sealed to slow moisture absorption, and we share simple habits that help keep mildew away.',
+      },
+    ],
+    pricingHeading: 'Tile and Grout Cleaning Prices in Santa Monica',
+    pricingIntro:
+      'A 100 sq ft condo kitchen and entry is $500, or $655 with color sealing, and a shower is $225. Each price follows our ',
+    pricingLinkText: 'standard rates for tile, carpet, and upholstery cleaning',
+    pricingLinkHref: 'https://iqoracleaningservices.com/cleaning-services-pricing/',
+    pricingOutro:
+      ', and we measure with you and confirm your total before any cleaning starts.',
+    pricingChecklist: [
+      'Measured and confirmed before work starts',
+      'No hourly charges',
+      'Same-day appointments often available',
+    ],
+    pricingRows: TILE_AND_GROUT_CLEANING_PAGE.pricingRows,
+    areasHeading: 'Tile and Grout Cleaning Across Santa Monica and Nearby Cities',
+    hideCityCards: true,
+    hideRelated: true,
+    areasParagraphs: [
+      [
+        {
+          text: 'We clean tile and grout throughout Santa Monica, including Ocean Park, Sunset Park, Mid-City, Wilshire Montana, North of Montana, the Pico neighborhood, and Downtown Santa Monica. Condos, apartments, and family homes all get the same careful service.',
+        },
+      ],
+      [
+        { text: 'Inland toward the hills, marble foyers and limestone baths make ' },
+        {
+          linkText: 'tile and grout cleaning in Beverly Hills',
+          href: 'https://iqoracleaningservices.com/tile-and-grout-cleaning-services-in-beverly-hills/',
+        },
+        { textAfter: ' about pH-neutral, stone-safe cleaning.' },
+      ],
+      [
+        { text: 'A few miles east, busy family kitchens with food-stained grout and laundry room floors shape ' },
+        {
+          linkText: 'tile and grout cleaning in Culver City',
+          href: 'https://iqoracleaningservices.com/tile-and-grout-cleaning-services-in-culver-city/',
+        },
+        { textAfter: '.' },
+      ],
+    ],
+    faqHeading: 'Santa Monica Tile and Grout Cleaning FAQs',
+    faqs: [
+      {
+        q: 'Which Santa Monica neighborhoods do you serve for tile and grout cleaning?',
+        a: 'We clean tile and grout throughout Santa Monica, including Ocean Park, Sunset Park, Mid-City, Wilshire Montana, North of Montana, the Pico neighborhood, and Downtown Santa Monica. Send us your address if you’re not sure we cover it.',
+      },
+      {
+        q: 'How can I keep shower grout from getting moldy in a humid home?',
+        a: 'Run the bathroom fan during showers and for 20 to 30 minutes after, squeegee the walls, and leave the door open so the room dries. Near the beach, damp air slows drying, so sealed grout and regular cleaning help a lot in keeping mildew away.',
+      },
+      {
+        q: 'Can beach sand scratch my tile floors?',
+        a: 'It can. Sand is abrasive, and grinding it underfoot can dull glazed tile, natural stone, and polished finishes over time. Doormats at every entry, a shoe-off habit, and regular sweeping help. Cleaning removes the sand but can’t undo scratches.',
+      },
+      {
+        q: 'Can you clean wood-look porcelain plank tile?',
+        a: 'Yes. Wood-look porcelain is dense and durable, but its textured surface holds dirt in the grain, and the long, thin grout lines darken over time. We pre-treat and scrub both the texture and grout, then rinse so the floor looks even again.',
+      },
+      {
+        q: 'How much does it cost to clean a condo kitchen and entry?',
+        a: 'Tile cleaning is $5 per sq ft, so a 100 sq ft kitchen and entry comes to $500. Adding color sealing at $1.55 per sq ft brings it to $655. We measure the area with you and confirm your exact total before any cleaning starts.',
+      },
+      {
+        q: 'Can you clean cement or encaustic tile?',
+        a: 'Yes, carefully. Patterned cement tile is porous and often protected by a sealer, so harsh or acidic cleaners can stain or dull it. We test first, use pH-neutral products and soft agitation, and let you know if the original sealer has worn away.',
+      },
+      {
+        q: 'Can you clean a shower bench and niche?',
+        a: 'Yes. Benches and niches are where shampoo, soap, and water sit longest, so they often have the worst soap scum and mildew in the shower. We clean them as part of every shower, along with the corners and grout lines that are hardest to reach.',
+      },
+      {
+        q: 'Can you remove rust stains from tile and grout?',
+        a: 'Often, yes. Rust from shaving cans, metal shelves, or furniture legs leaves orange rings on tile and grout. We use a rust-removing treatment that’s safe for the tile type. Rust on natural stone is harder to remove and may need a stone specialist.',
+      },
+      {
+        q: 'Should I use bleach to clean my grout?',
+        a: 'It’s best not to. Bleach can weaken grout over time, fade colored grout unevenly, and doesn’t remove the dirt that darkens it. A pH-appropriate grout cleaner and a stiff brush work better at home, and sealing makes regular cleaning easier.',
+      },
+      {
+        q: 'How long does tile and grout cleaning take?',
+        a: 'A typical bathroom floor and shower usually takes about one to two hours, including setup, scrubbing, and rinsing. Larger kitchens or several rooms take longer, and sealing adds drying time. We’ll give you a time estimate when you book.',
+      },
+    ],
+    ctaTitle: 'Book Tile and Grout Cleaning in Santa Monica Today',
+    ctaIntro:
+      'Send us a photo of your shower or floors and a rough size of each area, and we’ll confirm your exact price before any work begins.',
+    ctaHideLink: true,
+    ctaActionsMode: 'whatsapp-call',
+    ctaTrustBadges: [
+      'Mildew treatment',
+      'No travel fees',
+      '7-day re-treat guarantee',
+    ],
+  },
+  'los-angeles': {
+    title: 'Tile and Grout Cleaning in Los Angeles, CA | IQORA Cleaning',
+    description:
+      'Tile and grout cleaning in Los Angeles from $5 per sq ft, for vintage bathrooms, Saltillo floors, and kitchen grout. Sealing available. Same-day visits often.',
+    heroBadge: 'Vintage tile to new porcelain',
+    breadcrumbServiceLabel: 'Tile and Grout Cleaning',
+    heroCtaMode: 'whatsapp-call',
+    trustStrip: [
+      'Tile-safe cleaners',
+      'Grout sealing available',
+      'Same-day appointments',
+      '7-day re-treat guarantee',
+    ],
+    introBadge: 'Los Angeles tile and grout cleaning',
+    introHeading: 'Tile and Grout Cleaning in Los Angeles',
+    intro:
+      'Tile and grout cleaning in Los Angeles covers almost a century of tile. Spanish Revival homes in Silver Lake, Los Feliz, and Hancock Park still have original 1920s and 1930s bathrooms in pink, mint, and black glazed tile, along with Saltillo floors and hand-painted Talavera accents. Apartments in Koreatown and Downtown add porcelain kitchens and backsplashes, and in every one of them the grout has slowly gone from light to gray.',
+    introSecondarySegments: [
+      { text: 'IQORA’s ' },
+      {
+        linkText: 'tile and grout cleaning service',
+        href: 'https://iqoracleaningservices.com/tile-and-grout-cleaning-services/',
+      },
+      {
+        textAfter:
+          ' matches the cleaner to the tile, from pH-neutral products on hand-painted glaze to degreasers on kitchen grout, then scrubs each grout line and rinses the floor with portable hot water extraction. Clear or color sealing can be added in the same visit, and same-day appointments are often available across the city and the Valley.',
+      },
+    ],
+    ownerNote:
+      'Owner Gurbaj Singh has spent 5 years cleaning homes across Los Angeles, from vintage bathrooms in Spanish Revival houses to newer condo kitchens.',
+    priceSummary: '$5 per sq ft',
+    imageAlt:
+      'Vintage bathroom tile and grout cleaning in a Los Angeles home by IQORA Cleaning Services',
+    benefitsHeading: 'What’s Included in Every Los Angeles Tile and Grout Cleaning',
+    benefits: [
+      {
+        title: 'Tile Type Check',
+        text: 'We identify ceramic, porcelain, Saltillo, or natural stone first, since each needs a different cleaner.',
+      },
+      {
+        title: 'Grout Line Scrubbing',
+        text: 'Every grout line is pre-treated and scrubbed to lift the dirt and mop residue that turn it gray.',
+      },
+      {
+        title: 'Vintage and Hand-Painted Tile Care',
+        text: 'Original glazes and Talavera accents get soft brushes and pH-neutral products that won’t dull the finish.',
+      },
+      {
+        title: 'Hot Water Rinse',
+        text: 'Floors are rinsed and extracted with portable equipment, leaving no cleaner behind to make tile slick.',
+      },
+      {
+        title: 'Rugs on Tile Floors',
+        text: 'Saltillo and tile floors are often paired with a rug in LA living rooms, and',
+        linkText: 'area rug cleaning',
+        linkHref: 'https://iqoracleaningservices.com/area-rug-cleaning-services/',
+        linkSuffix: ' is $60 when it’s done in the same visit as your tile.',
+      },
+      {
+        title: '7-Day Re-Treat Guarantee',
+        text: 'If a treated spot reappears within 7 days, we come back to re-treat it free.',
+      },
+    ],
+    processHeading: 'How We Clean Tile and Grout in Los Angeles Homes',
+    process: [
+      {
+        title: 'Inspection and Measuring',
+        text: 'We identify the tile, check grout condition, measure the area with you, and confirm the price.',
+      },
+      {
+        title: 'Pre-Treatment',
+        text: 'A cleaner matched to the tile type is applied and left to loosen grease, soap scum, and dirt.',
+      },
+      {
+        title: 'Scrubbing and Extraction',
+        text: 'Grout lines are scrubbed, then the surface is rinsed with hot water and extracted.',
+      },
+      {
+        title: 'Optional Sealing',
+        text: 'Clear or color sealer is applied to dry grout if you choose it, with care tips for the first 24 hours.',
+      },
+    ],
+    pricingHeading: 'Tile and Grout Cleaning Prices in Los Angeles',
+    pricingIntro:
+      'A 50 sq ft bathroom floor with a shower comes to $475, since tile cleaning is $5 per sq ft and a shower is $225. All of these prices come from our ',
+    pricingLinkText: 'published cleaning rates for tile, carpet, and upholstery',
+    pricingLinkHref: 'https://iqoracleaningservices.com/cleaning-services-pricing/',
+    pricingOutro:
+      ', and we measure with you and confirm your total before any cleaning starts.',
+    pricingChecklist: [
+      'Measured and confirmed before work starts',
+      'No hourly charges',
+      'Same-day appointments often available',
+    ],
+    pricingRows: TILE_AND_GROUT_CLEANING_PAGE.pricingRows,
+    areasHeading: 'Tile and Grout Cleaning Across Los Angeles and Nearby Cities',
+    hideCityCards: true,
+    hideRelated: true,
+    areasParagraphs: [
+      [
+        {
+          text: 'We clean tile and grout across Los Angeles, including Silver Lake, Los Feliz, Echo Park, Hancock Park, Koreatown, Westwood, Highland Park, and Downtown, plus Sherman Oaks, Studio City, Van Nuys, and North Hollywood in the Valley.',
+        },
+      ],
+      [
+        { text: 'Just north, marble entries and travertine floors in Glendale’s homes and condos call for stone-safe products, which are central to ' },
+        {
+          linkText: 'tile and grout cleaning in Glendale',
+          href: 'https://iqoracleaningservices.com/tile-and-grout-cleaning-services-in-glendale/',
+        },
+        { textAfter: '.' },
+      ],
+      [
+        { text: 'On the Westside, busy family kitchens and newer condo bathrooms make ' },
+        {
+          linkText: 'tile and grout cleaning in Culver City',
+          href: 'https://iqoracleaningservices.com/tile-and-grout-cleaning-services-in-culver-city/',
+        },
+        { textAfter: ' mostly about grease, food, and everyday grime.' },
+      ],
+    ],
+    faqHeading: 'Los Angeles Tile and Grout Cleaning FAQs',
+    faqs: [
+      {
+        q: 'Which Los Angeles neighborhoods do you serve for tile and grout cleaning?',
+        a: 'We clean tile and grout across Los Angeles, including Silver Lake, Los Feliz, Echo Park, Hancock Park, Koreatown, Westwood, Highland Park, Downtown, and Valley areas like Sherman Oaks, Studio City, Van Nuys, and North Hollywood.',
+      },
+      {
+        q: 'Can you clean original 1920s or 1930s bathroom tile?',
+        a: 'Yes. Vintage pink, mint, black, and yellow tile in older LA bathrooms is usually durable glazed ceramic, but the old grout around it can be fragile. We use pH-appropriate cleaners and gentle agitation so decades of grime come out without loosening grout.',
+      },
+      {
+        q: 'Can you clean Saltillo tile?',
+        a: 'Yes, with care. Saltillo is a soft, porous clay tile that absorbs dirt and stains easily, and it’s often coated with an old sealer that wears unevenly. We test first, use gentle cleaners, and let you know if the old sealer needs stripping by a specialist.',
+      },
+      {
+        q: 'Can you clean hand-painted or Talavera tile?',
+        a: 'Yes. Hand-painted and Talavera tile has a glaze that can scratch or dull with harsh scrubbing or acidic cleaners. We use soft brushes and pH-neutral products on the tile face, and focus stronger cleaning on the grout lines around it.',
+      },
+      {
+        q: 'How much does it cost to clean a bathroom floor and shower?',
+        a: 'Tile and grout cleaning is $5 per sq ft, and a shower is $225. A 50 sq ft bathroom floor with a shower comes to $475. Clear grout sealing adds $0.90 per sq ft, and your exact total is confirmed with you before any cleaning begins.',
+      },
+      {
+        q: 'Why is my grout darker in some areas than others?',
+        a: 'Grout is porous, so it absorbs dirt, spills, and mop water. The busiest paths, around the stove, and in front of the sink darken first, while corners stay lighter. Deep cleaning lifts that buildup, and sealing helps the grout stay even longer.',
+      },
+      {
+        q: 'Can tile cleaning fix cracked or missing grout?',
+        a: 'No. Cleaning removes dirt, but cracked, crumbling, or missing grout needs to be repaired or replaced by a tile installer. We’ll point out any damaged areas before we start, since cleaning around loose grout should be done gently.',
+      },
+      {
+        q: 'Do you clean tile backsplashes?',
+        a: 'Yes. Kitchen backsplashes collect cooking grease and splatter in the grout lines, especially behind the stove. We clean them with a degreasing pre-treatment and careful agitation, priced at $5 per sq ft like other tile and grout cleaning.',
+      },
+      {
+        q: 'What’s the difference between clear and color grout sealing?',
+        a: 'Clear sealing, at $0.90 per sq ft, protects grout while keeping its current color. Color sealing, at $1.55 per sq ft, adds a uniform color coat that hides permanent stains and evens out patchy grout, while also protecting it from new stains.',
+      },
+      {
+        q: 'How soon can I walk on my tile floor after cleaning?',
+        a: 'Usually within about an hour, once the surface is dry. If grout sealing was applied, keep foot traffic light for the rest of the day and avoid mopping or getting it wet for 24 hours, so the sealer can cure properly and protect the grout.',
+      },
+    ],
+    ctaTitle: 'Book Tile and Grout Cleaning in Los Angeles Today',
+    ctaIntro:
+      'Send us a photo of your tile and a rough size of the area, and we’ll confirm your exact price before any work begins.',
+    ctaHideLink: true,
+    ctaActionsMode: 'whatsapp-call',
+    ctaTrustBadges: [
+      'Tile-safe cleaners',
+      'No travel fees',
+      '7-day re-treat guarantee',
+    ],
+  },
+  pasadena: {
+    title: 'Tile and Grout Cleaning in Pasadena, CA | IQORA Cleaning',
+    description:
+      'Tile and grout cleaning in Pasadena from $5 per sq ft, for Craftsman bathrooms, vintage kitchens, and Arts and Crafts tile. Gentle on old tile, sealing too.',
+    heroBadge: 'Historic tile, handled gently',
+    breadcrumbServiceLabel: 'Tile and Grout Cleaning',
+    heroCtaMode: 'whatsapp-call',
+    trustStrip: [
+      'Art tile tested first',
+      'Grout sealing available',
+      'Same-day appointments',
+      '7-day re-treat guarantee',
+    ],
+    introBadge: 'Pasadena tile and grout cleaning',
+    introHeading: 'Tile and Grout Cleaning in Pasadena',
+    intro:
+      'Pasadena has some of the most interesting tile in Southern California. Craftsman homes in Bungalow Heaven and Madison Heights often still have Arts and Crafts fireplace surrounds, including Batchelder tile made right here in Pasadena, alongside white hexagon bathroom floors and quarry tile in old breakfast nooks. Many of these homes have also been remodeled, leaving newer showers with grout haze and soap scum next to tile that’s nearly a hundred years old.',
+    introSecondarySegments: [
+      { text: 'IQORA’s ' },
+      {
+        linkText: 'tile and grout cleaning service',
+        href: 'https://iqoracleaningservices.com/tile-and-grout-cleaning-services/',
+      },
+      {
+        textAfter:
+          ' tests unglazed and art tile before any cleaning, uses minimal moisture and no acids on delicate surfaces, and saves stronger treatments for the grout lines and glazed tile that can take them. Clear or color sealing can be added in the same visit.',
+      },
+    ],
+    ownerNote:
+      'Owner Gurbaj Singh has spent 5 years cleaning homes across Southern California, including historic Pasadena houses where original tile is part of the home’s character.',
+    priceSummary: '$5 per sq ft',
+    imageAlt:
+      'Craftsman bathroom hexagon tile and grout cleaning in a Pasadena home by IQORA Cleaning Services',
+    benefitsHeading: 'What’s Included in Every Pasadena Tile and Grout Cleaning',
+    benefits: [
+      {
+        title: 'Art Tile Testing',
+        text: 'Matte, unglazed, and Arts and Crafts tile is tested in a hidden spot before any cleaner is used.',
+      },
+      {
+        title: 'Vintage Grout Care',
+        text: 'Hex, basketweave, and other small-tile floors are scrubbed joint by joint with narrow brushes.',
+      },
+      {
+        title: 'Soap Scum and Mildew Removal',
+        text: 'Showers and tub surrounds get cleaners that break down soap film and surface mildew without harming glaze.',
+      },
+      {
+        title: 'Quarry Tile Degreasing',
+        text: 'Porous kitchen quarry tile gets a degreasing pre-treatment for decades of cooking residue.',
+      },
+      {
+        title: 'Rugs on Tile and Hardwood',
+        text: 'Breakfast nooks and entries often have a rug over the floor, and',
+        linkText: 'area rug cleaning',
+        linkHref: 'https://iqoracleaningservices.com/area-rug-cleaning-services/',
+        linkSuffix: ' is $60 when it’s done in the same visit as your tile.',
+      },
+      {
+        title: '7-Day Re-Treat Guarantee',
+        text: 'If a treated spot reappears within 7 days, we come back to re-treat it free.',
+      },
+    ],
+    processHeading: 'How We Clean Tile and Grout in Pasadena Homes',
+    process: [
+      {
+        title: 'Inspection and Testing',
+        text: 'We identify each tile type, check older grout for weak spots, and test delicate tile in a hidden area.',
+      },
+      {
+        title: 'Measuring and Price Confirmation',
+        text: 'Each floor, shower, and surround is measured with you, and your total is confirmed before we start.',
+      },
+      {
+        title: 'Gentle Cleaning and Rinsing',
+        text: 'Grout is scrubbed and rinsed, while art tile and wood trim nearby stay as dry as possible.',
+      },
+      {
+        title: 'Optional Sealing',
+        text: 'Clear or color sealer is applied to dry grout if you choose it, with care tips while it cures.',
+      },
+    ],
+    pricingHeading: 'Tile and Grout Cleaning Prices in Pasadena',
+    pricingIntro:
+      'Two 40 sq ft bathroom floors with showers come to $850, since tile is $5 per sq ft and each shower is $225. Those numbers come from our ',
+    pricingLinkText: 'full price list for tile, carpet, and upholstery cleaning',
+    pricingLinkHref: 'https://iqoracleaningservices.com/cleaning-services-pricing/',
+    pricingOutro:
+      ', and we measure with you and confirm your total before any cleaning starts.',
+    pricingChecklist: [
+      'Measured and confirmed before work starts',
+      'No hourly charges',
+      'Same-day or next-day appointments',
+    ],
+    pricingRows: TILE_AND_GROUT_CLEANING_PAGE.pricingRows,
+    areasHeading: 'Tile and Grout Cleaning Across Pasadena and Nearby Cities',
+    hideCityCards: true,
+    hideRelated: true,
+    areasParagraphs: [
+      [
+        {
+          text: 'We clean tile and grout throughout Pasadena, including Bungalow Heaven, Madison Heights, Old Pasadena, Playhouse Village, Linda Vista, San Rafael, Hastings Ranch, and Lower Arroyo. Craftsman bungalows, Old Pasadena lofts, and foothill homes all get the same care.',
+        },
+      ],
+      [
+        { text: 'Just west, marble entries and travertine floors from later remodels make ' },
+        {
+          linkText: 'tile and grout cleaning in Glendale',
+          href: 'https://iqoracleaningservices.com/tile-and-grout-cleaning-services-in-glendale/',
+        },
+        { textAfter: ' about pH-neutral, stone-safe cleaning.' },
+      ],
+      [
+        { text: 'Further southwest, Saltillo floors and colorful 1920s bathrooms in Spanish Revival homes shape ' },
+        {
+          linkText: 'tile and grout cleaning in Los Angeles',
+          href: 'https://iqoracleaningservices.com/tile-and-grout-cleaning-services-in-los-angeles/',
+        },
+        { textAfter: '.' },
+      ],
+    ],
+    faqHeading: 'Pasadena Tile and Grout Cleaning FAQs',
+    faqs: [
+      {
+        q: 'Which Pasadena neighborhoods do you serve for tile and grout cleaning?',
+        a: 'We clean tile and grout throughout Pasadena, including Bungalow Heaven, Madison Heights, Old Pasadena, Playhouse Village, Linda Vista, San Rafael, Hastings Ranch, and Lower Arroyo. Send us your address if you’re not sure we cover it.',
+      },
+      {
+        q: 'Can you clean Batchelder or Arts and Crafts fireplace tile?',
+        a: 'Carefully, yes. Arts and Crafts tile, like the Batchelder tile found in many Pasadena homes, is often matte and unglazed, so it absorbs water and stains easily. We test first and use minimal moisture and soft brushes, with no acids, to protect the surface.',
+      },
+      {
+        q: 'Can you clean unglazed quarry tile?',
+        a: 'Yes. Quarry tile is tough but porous, so it soaks up grease and dirt, especially in older kitchens and breakfast nooks. We use a degreasing pre-treatment and scrub both the tile and grout, then rinse. Sealing afterward helps it resist new stains.',
+      },
+      {
+        q: 'Can you clean white hexagon or basketweave bathroom tile?',
+        a: 'Yes. Classic white hex and basketweave floors have small tiles and lots of grout, so they show dirt quickly. We scrub every joint with narrow brushes and rinse thoroughly. If grout is permanently stained, color sealing can make it look even again.',
+      },
+      {
+        q: 'How much does it cost to clean two bathrooms with showers?',
+        a: 'Tile cleaning is $5 per sq ft, and each shower is $225. Two 40 sq ft bathroom floors come to $400, and two showers add $450, for a total of $850. We measure each area with you and confirm your exact total before any cleaning starts.',
+      },
+      {
+        q: 'Can you remove soap scum from shower tile?',
+        a: 'Yes. Soap scum is a film of soap, body oils, and minerals that dulls tile and darkens grout. We use a cleaner that breaks it down without harming glazed tile or grout, then scrub and rinse. A squeegee after each shower helps slow it from coming back.',
+      },
+      {
+        q: 'Can you remove mildew from shower grout?',
+        a: 'Usually, yes. Mildew grows in damp grout and shows up as black or gray spots. Cleaning removes surface mildew, though stains that have grown deep into old grout may lighten rather than fully disappear. Sealing and good ventilation help prevent regrowth.',
+      },
+      {
+        q: 'Can you remove grout haze left after a remodel?',
+        a: 'Often, yes. Grout haze is a thin cement film that installers sometimes leave on new tile, making it look cloudy. It’s best treated a few weeks after installation, once the grout has cured. We test a small area first to make sure the tile surface stays safe.',
+      },
+      {
+        q: 'Can you clean the tile around my bathtub?',
+        a: 'Yes. Tile around a tub or a tub-and-shower combination collects soap scum and mildew like any shower. A tub-shower surround is priced as a shower at $225, and tiled floors around it are $5 per sq ft. We’ll confirm the total with you before starting.',
+      },
+      {
+        q: 'Can you clean decorative tile on stair risers?',
+        a: 'Yes. Decorative tile on stair risers gets scuffed by shoes and collects dust in the grout. We clean each riser by hand with soft brushes and products suited to the glaze, keeping water off the wood or concrete treads beside them.',
+      },
+    ],
+    ctaTitle: 'Book Tile and Grout Cleaning in Pasadena Today',
+    ctaIntro:
+      'Send us a photo of your tile, from the fireplace to the shower, and a rough size of each area, and we’ll confirm your exact price before any work begins.',
+    ctaHideLink: true,
+    ctaActionsMode: 'whatsapp-call',
+    ctaTrustBadges: [
+      'Art tile tested first',
+      'No travel fees',
+      '7-day re-treat guarantee',
+    ],
+  },
+  'santa-clarita': {
+    title: 'Tile and Grout Cleaning in Santa Clarita | IQORA Cleaning',
+    description:
+      'Tile and grout cleaning in Santa Clarita from $5 per sq ft, for newer home floors, hard water showers, and builder-grade grout. Clear and color sealing too.',
+    heroBadge: 'Newer homes, valley water',
+    breadcrumbServiceLabel: 'Tile and Grout Cleaning',
+    heroCtaMode: 'whatsapp-call',
+    trustStrip: [
+      'Whole-floor visits',
+      'Clear and color sealing',
+      'No travel fees',
+      '7-day re-treat guarantee',
+    ],
+    introBadge: 'Santa Clarita tile and grout cleaning',
+    introHeading: 'Tile and Grout Cleaning Services in Santa Clarita',
+    intro:
+      'Many Santa Clarita homes have tile running through most of the ground floor. Newer houses in Valencia, Saugus, and Canyon Country were often built with porcelain throughout the downstairs and builder-grade grout that was never sealed, so it starts darkening within a few years. Valley water leaves mineral buildup on shower tile and glass, and daily mopping with too much cleaner can leave porcelain looking cloudy rather than clean.',
+    introSecondarySegments: [
+      { text: 'IQORA’s ' },
+      {
+        linkText: 'tile and grout cleaning',
+        href: 'https://iqoracleaningservices.com/tile-and-grout-cleaning-services/',
+      },
+      {
+        textAfter:
+          ' removes the film, minerals, and grime that build up on porcelain and in unsealed grout, then rinses thoroughly so the floor dries clear. Adding clear or color sealing in the same visit protects builder-grade grout, and Santa Clarita homes never pay travel fees.',
+      },
+    ],
+    ownerNote:
+      'Owner Gurbaj Singh has spent 5 years cleaning homes across Southern California, including newer Santa Clarita homes where the whole downstairs is tiled.',
+    priceSummary: '$5 per sq ft',
+    imageAlt:
+      'Porcelain floor tile and grout cleaning in a Santa Clarita home by IQORA Cleaning Services',
+    benefitsHeading: 'What’s Included in Every Santa Clarita Tile and Grout Cleaning',
+    benefits: [
+      {
+        title: 'Porcelain Film Removal',
+        text: 'Cloudy residue from floor cleaners is lifted and rinsed away so porcelain dries clear again.',
+      },
+      {
+        title: 'Hard Water Treatment',
+        text: 'Mineral deposits on shower tile get a descaling treatment matched to the tile.',
+      },
+      {
+        title: 'Builder-Grade Grout Cleaning',
+        text: 'Unsealed grout is scrubbed deep to remove the dirt it’s been absorbing since the home was built.',
+      },
+      {
+        title: 'Pet Bowl Areas',
+        text: 'Grout around food and water bowls is pre-treated for spills, drool, and odor.',
+      },
+      {
+        title: 'Rugs on Tile Floors',
+        text: 'Large tiled living areas usually have a rug or two on them, and',
+        linkText: 'area rug cleaning',
+        linkHref: 'https://iqoracleaningservices.com/area-rug-cleaning-services/',
+        linkSuffix: ' is $60 when the rug is done in the same visit as your tile.',
+      },
+      {
+        title: '7-Day Re-Treat Guarantee',
+        text: 'If a treated spot reappears within 7 days, we come back to re-treat it free.',
+      },
+    ],
+    processHeading: 'How We Clean Tile and Grout in Santa Clarita Homes',
+    process: [
+      {
+        title: 'Walkthrough and Measuring',
+        text: 'We measure every tiled room with you, check the grout and sealer, and confirm your total.',
+      },
+      {
+        title: 'Pre-Treatment',
+        text: 'Film, minerals, and stains are pre-treated with products matched to porcelain, ceramic, or stone.',
+      },
+      {
+        title: 'Scrubbing and Rinsing',
+        text: 'Grout is scrubbed with brushes suited to the tile, then floors are rinsed and extracted.',
+      },
+      {
+        title: 'Sealing and Home Care Tips',
+        text: 'Grout can be sealed, and we explain how to mop porcelain at home without leaving a film.',
+      },
+    ],
+    pricingHeading: 'Tile and Grout Cleaning Prices in Santa Clarita',
+    pricingIntro:
+      'A 500 sq ft tiled downstairs is $2,500, or $2,950 with clear grout sealing, and each shower is $225. Santa Clarita homes pay the same ',
+    pricingLinkText: 'tile, carpet, and upholstery cleaning prices',
+    pricingLinkHref: 'https://iqoracleaningservices.com/cleaning-services-pricing/',
+    pricingOutro: ' as Los Angeles, and your total is confirmed before any cleaning starts.',
+    pricingChecklist: [
+      'Measured and confirmed before work starts',
+      'No travel fees',
+      'No hourly charges',
+    ],
+    pricingRows: TILE_AND_GROUT_CLEANING_PAGE.pricingRows,
+    areasHeading: 'Tile and Grout Cleaning Across Santa Clarita and Nearby Cities',
+    hideCityCards: true,
+    hideRelated: true,
+    areasParagraphs: [
+      [
+        {
+          text: 'We clean tile and grout throughout Santa Clarita, including Valencia, Saugus, Newhall, and Canyon Country, along with nearby Stevenson Ranch and Castaic. Single-family homes, townhomes, and condos all get the same service.',
+        },
+      ],
+      [
+        { text: 'To the west, travertine and porcelain floors in larger Conejo Valley homes make ' },
+        {
+          linkText: 'tile and grout cleaning in Thousand Oaks',
+          href: 'https://iqoracleaningservices.com/tile-and-grout-cleaning-services-in-thousand-oaks/',
+        },
+        { textAfter: ' about stone-safe care across big open spaces.' },
+      ],
+      [
+        { text: 'South over the pass, mid-century countertops, mosaic showers, and hard water shape ' },
+        {
+          linkText: 'tile and grout cleaning in Burbank',
+          href: 'https://iqoracleaningservices.com/tile-and-grout-cleaning-services-in-burbank/',
+        },
+        { textAfter: '.' },
+      ],
+    ],
+    faqHeading: 'Santa Clarita Tile and Grout Cleaning FAQs',
+    faqs: [
+      {
+        q: 'Which Santa Clarita neighborhoods do you serve for tile and grout cleaning?',
+        a: 'We clean tile and grout throughout Santa Clarita, including Valencia, Saugus, Newhall, and Canyon Country, plus nearby Stevenson Ranch and Castaic. Send us your address if you’re not sure we cover your neighborhood.',
+      },
+      {
+        q: 'Does a water softener help keep shower tile clean?',
+        a: 'It helps. Softened water leaves fewer mineral deposits on tile, grout, and glass, so showers stay cleaner longer and soap rinses away more easily. You’ll still get some soap scum and mildew, so regular cleaning and good ventilation still matter.',
+      },
+      {
+        q: 'Is builder-grade grout sealed in new homes?',
+        a: 'Often not, or only lightly. Many new homes are finished without grout sealing, so the grout starts absorbing dirt and spills right away. If your home is a few years old and the grout is darkening, cleaning and sealing together make a big difference.',
+      },
+      {
+        q: 'How much does it cost to clean a whole downstairs tile floor?',
+        a: 'Tile cleaning is $5 per sq ft, so 500 sq ft of downstairs tile comes to $2,500. Adding clear grout sealing at $0.90 per sq ft brings it to $2,950. We measure every room with you and confirm your exact total before any cleaning starts.',
+      },
+      {
+        q: 'Why does my porcelain tile look cloudy after mopping?',
+        a: 'Cloudiness usually comes from too much floor cleaner or soap that dries on the surface. Each mopping adds another thin layer. A deep cleaning with a thorough rinse removes the film, and using less cleaner at home stops it from building up again.',
+      },
+      {
+        q: 'What should I use to clean porcelain tile at home?',
+        a: 'Warm water with a small amount of pH-neutral floor cleaner and a microfiber mop works best. Avoid oil soaps, wax products, and too much cleaner, which leave a film. Rinse or change the mop water often so you’re not spreading dirt around.',
+      },
+      {
+        q: 'Can you clean grout around pet food and water bowls?',
+        a: 'Yes. Spilled water, food, and drool soak into the grout around pet bowls, leaving dark, sometimes smelly patches. We pre-treat and scrub those areas, then rinse. A washable mat under the bowls helps keep the grout clean afterward.',
+      },
+      {
+        q: 'Should I clean tile before or after moving into a home?',
+        a: 'Before moving in is ideal, since the floors are empty and every tile and grout line is easy to reach. It also gives sealing time to cure before furniture and foot traffic arrive. If you’re already moved in, we’ll work around your furniture.',
+      },
+      {
+        q: 'How soon can I use the shower after cleaning?',
+        a: 'Usually the same day, a few hours after cleaning, once the grout has dried. If the shower grout was sealed, wait 24 hours before using it, so water doesn’t interfere with the sealer while it cures. We’ll tell you the exact timing at the end of the visit.',
+      },
+      {
+        q: 'How do you clean grout without scratching the tile?',
+        a: 'We match the brush and cleaner to the tile. Glazed ceramic and porcelain can take firm brushes on the grout, while natural stone and glass tile get softer brushes and gentler products. Pre-treating does most of the work, so less scrubbing is needed.',
+      },
+    ],
+    ctaTitle: 'Book Tile and Grout Cleaning in Santa Clarita Today',
+    ctaIntro:
+      'Tell us which rooms are tiled and roughly how large they are, or send a few photos, and we’ll confirm your exact price before any work begins.',
+    ctaHideLink: true,
+    ctaActionsMode: 'whatsapp-call',
+    ctaTrustBadges: [
+      'Same prices as LA',
+      'No travel fees',
+      '7-day re-treat guarantee',
+    ],
+  },
+  'thousand-oaks': {
+    title: 'Tile and Grout Cleaning in Thousand Oaks | IQORA Cleaning',
+    description:
+      'Tile and grout cleaning in Thousand Oaks from $5 per sq ft, for great rooms, tumbled stone, granite, and polished porcelain. Stone-safe care, no travel fees',
+    heroBadge: 'Conejo Valley homes',
+    breadcrumbServiceLabel: 'Tile and Grout Cleaning',
+    heroCtaMode: 'whatsapp-call',
+    trustStrip: [
+      'Stone-safe products',
+      'No travel fees',
+      'Grout sealing available',
+      '7-day re-treat guarantee',
+    ],
+    introBadge: 'Thousand Oaks tile and grout cleaning',
+    introHeading: 'Tile and Grout Cleaning in Thousand Oaks',
+    intro:
+      'Thousand Oaks homes often have a lot of tile, and a lot of variety in it. Open great rooms in North Ranch and Dos Vientos run polished or marble-look porcelain across hundreds of square feet, while kitchens in Lynn Ranch and Wildwood feature tumbled travertine backsplashes and granite tile. Primary bathrooms add jetted tubs with tiled decks, and newer remodels bring herringbone and patterned layouts with grout lines running every direction.',
+    introSecondarySegments: [
+      { text: 'IQORA’s ' },
+      {
+        linkText: 'tile and grout cleaning service',
+        href: 'https://iqoracleaningservices.com/tile-and-grout-cleaning-services/',
+      },
+      {
+        textAfter:
+          ' identifies each surface first, uses stone-safe products on granite and tumbled stone, and rinses polished porcelain thoroughly so it dries clear instead of streaky. Large floors are measured with you up front, and Thousand Oaks homes never pay travel fees.',
+      },
+    ],
+    ownerNote:
+      'Owner Gurbaj Singh has spent 5 years cleaning homes across Southern California, including large Conejo Valley homes where tile runs through most of the ground floor.',
+    priceSummary: '$5 per sq ft',
+    imageAlt:
+      'Polished porcelain great room floor cleaning in a Thousand Oaks home by IQORA Cleaning Services',
+    benefitsHeading: 'What’s Included in Every Thousand Oaks Tile and Grout Cleaning',
+    benefits: [
+      {
+        title: 'Surface Identification',
+        text: 'Granite, tumbled stone, marble-look porcelain, and real marble are identified before any product is chosen.',
+      },
+      {
+        title: 'Tumbled Stone Care',
+        text: 'Pitted, rounded stone is cleaned with soft brushes that reach into the texture without scratching.',
+      },
+      {
+        title: 'Streak-Free Polished Floors',
+        text: 'Polished porcelain is rinsed and extracted thoroughly so no film dries on the surface.',
+      },
+      {
+        title: 'Patterned Layout Detailing',
+        text: 'Herringbone and chevron grout lines are scrubbed at every angle so the pattern looks crisp.',
+      },
+      {
+        title: 'Rugs Across Large Floors',
+        text: 'Great rooms usually anchor seating with a large rug, and',
+        linkText: 'area rug cleaning',
+        linkHref: 'https://iqoracleaningservices.com/area-rug-cleaning-services/',
+        linkSuffix:
+          ' is $120 for an 8×10 rug, or $60 when it’s added to the same visit as your tile.',
+      },
+      {
+        title: '7-Day Re-Treat Guarantee',
+        text: 'If a treated spot reappears within 7 days, we come back to re-treat it free.',
+      },
+    ],
+    processHeading: 'How We Clean Tile and Grout in Thousand Oaks Homes',
+    process: [
+      {
+        title: 'Walkthrough and Measuring',
+        text: 'We walk every tiled room with you, identify each surface, and confirm your total before starting.',
+      },
+      {
+        title: 'Surface-Matched Pre-Treatment',
+        text: 'Stone gets pH-neutral products, while porcelain and ceramic can take stronger cleaners where needed.',
+      },
+      {
+        title: 'Scrubbing and Extraction',
+        text: 'Grout lines are scrubbed and the floor is rinsed and extracted in sections across large rooms.',
+      },
+      {
+        title: 'Optional Sealing',
+        text: 'Clear or color sealer is applied to dry grout, with a test patch first if you’re unsure of the look.',
+      },
+    ],
+    pricingHeading: 'Tile and Grout Cleaning Prices in Thousand Oaks',
+    pricingIntro:
+      'A 400 sq ft great room is $2,000, or $2,360 with clear grout sealing, and a primary shower is $225. These prices follow our ',
+    pricingLinkText: 'standard rates for tile, carpet, and upholstery cleaning',
+    pricingLinkHref: 'https://iqoracleaningservices.com/cleaning-services-pricing/',
+    pricingOutro:
+      ', with no travel fees added, and your total is confirmed before any cleaning starts.',
+    pricingChecklist: [
+      'Measured and confirmed before work starts',
+      'No travel fees',
+      'No hourly charges',
+    ],
+    pricingRows: TILE_AND_GROUT_CLEANING_PAGE.pricingRows,
+    areasHeading: 'Tile and Grout Cleaning Across Thousand Oaks and Nearby Cities',
+    hideCityCards: true,
+    hideRelated: true,
+    areasParagraphs: [
+      [
+        {
+          text: 'We clean tile and grout throughout Thousand Oaks, including Newbury Park, Dos Vientos, Lynn Ranch, Wildwood, North Ranch, and the Thousand Oaks side of Westlake Village. Large family homes, townhomes, and condos all get the same care.',
+        },
+      ],
+      [
+        { text: 'Across the hills to the northeast, newer homes with builder-grade grout and hard valley water make ' },
+        {
+          linkText: 'tile and grout cleaning in Santa Clarita',
+          href: 'https://iqoracleaningservices.com/tile-and-grout-cleaning-services-in-santa-clarita/',
+        },
+        { textAfter: ' about protecting grout early.' },
+      ],
+      [
+        { text: 'Down the 101, Spanish Revival bathrooms and Saltillo floors shape ' },
+        {
+          linkText: 'tile and grout cleaning in Los Angeles',
+          href: 'https://iqoracleaningservices.com/tile-and-grout-cleaning-services-in-los-angeles/',
+        },
+        { textAfter: '.' },
+      ],
+    ],
+    faqHeading: 'Thousand Oaks Tile and Grout Cleaning FAQs',
+    faqs: [
+      {
+        q: 'Which Thousand Oaks neighborhoods do you serve for tile and grout cleaning?',
+        a: 'We clean tile and grout throughout Thousand Oaks, including Newbury Park, Dos Vientos, Lynn Ranch, Wildwood, North Ranch, and the Thousand Oaks side of Westlake Village. Send us your address if you’re not sure we cover it.',
+      },
+      {
+        q: 'How much does it cost to clean a large great room floor?',
+        a: 'Tile cleaning is $5 per sq ft, so a 400 sq ft great room comes to $2,000. Adding clear grout sealing at $0.90 per sq ft brings it to $2,360. We measure the space with you and confirm your exact total before any cleaning begins.',
+      },
+      {
+        q: 'Can you clean tumbled marble or tumbled travertine?',
+        a: 'Yes. Tumbled stone has a rough, pitted surface and rounded edges that trap dirt and grease, especially on backsplashes and floors. We use stone-safe products and soft brushes that reach into the texture, then rinse so nothing is left in the pits.',
+      },
+      {
+        q: 'Can you clean granite tile?',
+        a: 'Yes. Granite tile is harder and less porous than marble, but it can still stain and dull with acidic or harsh cleaners. We use pH-neutral, stone-safe products, scrub the grout lines between the tiles, and rinse so no residue clouds the polish.',
+      },
+      {
+        q: 'Can you clean marble-look porcelain tile?',
+        a: 'Yes. Marble-look porcelain gives the look of stone without its sensitivity, so it handles stronger cleaners than real marble. We still check that it’s porcelain before choosing products, since real marble and porcelain can look alike.',
+      },
+      {
+        q: 'Can you clean polished porcelain without leaving streaks?',
+        a: 'Yes. Polished porcelain shows every streak and film, often from too much floor cleaner. We clean and rinse thoroughly with extraction, so no residue is left to dry on the surface, and the floor looks clear rather than hazy or streaky.',
+      },
+      {
+        q: 'Will clear sealing make my grout look darker or wet?',
+        a: 'Usually not. Most clear grout sealers dry close to the grout’s natural color, though some grout may look slightly richer. We test a small area first if you’re concerned, so you can see the result before we seal the whole floor.',
+      },
+      {
+        q: 'Can you clean the tile deck around a jetted tub?',
+        a: 'Yes. Tile decks and surrounds on jetted tubs collect soap scum, hard water, and mildew in the grout. We clean the tile and grout around the tub like a shower. Cleaning the jets and plumbing inside the tub isn’t part of tile and grout cleaning.',
+      },
+      {
+        q: 'Can I schedule regular tile and grout cleaning?',
+        a: 'Yes. Many homeowners book tile and grout cleaning once a year, or more often for busy kitchens and showers. Regular visits keep grout from darkening deeply, which makes each cleaning easier. Just message us when you’d like to set up a schedule.',
+      },
+      {
+        q: 'Can you clean herringbone or patterned tile layouts?',
+        a: 'Yes. Herringbone, chevron, and other patterned layouts have grout lines running in many directions, so dirt collects at every angle. We scrub each line by hand where needed, so the pattern looks crisp and even rather than patchy.',
+      },
+    ],
+    ctaTitle: 'Book Tile and Grout Cleaning in Thousand Oaks Today',
+    ctaIntro:
+      'Tell us which rooms are tiled and roughly how large they are, or send a few photos, and we’ll confirm your exact price before any work begins.',
+    ctaHideLink: true,
+    ctaActionsMode: 'whatsapp-call',
+    ctaTrustBadges: [
+      'Stone-safe products',
+      'No travel fees',
+      '7-day re-treat guarantee',
+    ],
+  },
 };
 
 export const SERVICES = [
@@ -6681,6 +12979,7 @@ export const getSpecialty = (id) => SPECIALTY_SERVICES.find((s) => s.id === id);
 export const getCity = (slug) => CITIES.find((c) => c.slug === slug);
 export const getParentCity = () => CITIES.find((c) => c.isParent);
 export const getAreaPath = (citySlug) => `${AREA_ROUTE_PREFIX}${citySlug}`;
+export const getAreaCityPage = (citySlug) => AREA_CITY_PAGES[citySlug] || null;
 export const getBlogPost = (slug) => BLOG_POSTS.find((p) => p.slug === slug);
 
 export const PRERENDER_ROUTES = [
