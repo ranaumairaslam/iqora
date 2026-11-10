@@ -3,7 +3,7 @@ import { MapPin, ArrowRight, CheckCircle2, BadgeCheck, Sparkles } from 'lucide-r
 import Hero from '../components/Hero';
 import CTABand from '../components/shared/CTABand';
 import FaqAccordion from '../components/shared/FaqAccordion';
-import { SERVICES, CITIES, CARPET_CLEANING_PAGE, CARPET_CLEANING_CITY_PAGES, UPHOLSTERY_CLEANING_PAGE, UPHOLSTERY_CLEANING_CITY_PAGES, TILE_AND_GROUT_CLEANING_PAGE, getParentCity, getServicePath, getServiceCityPath, BRAND } from '../data/siteData';
+import { SERVICES, CITIES, CARPET_CLEANING_PAGE, CARPET_CLEANING_CITY_PAGES, UPHOLSTERY_CLEANING_PAGE, UPHOLSTERY_CLEANING_CITY_PAGES, TILE_AND_GROUT_CLEANING_PAGE, TILE_AND_GROUT_CLEANING_CITY_PAGES, getParentCity, getServicePath, getServiceCityPath, BRAND } from '../data/siteData';
 import WhatsAppIcon from '../components/shared/WhatsAppIcon';
 
 const fill = (text, city) => (text ? text.replace(/\{city\}/g, city) : text);
@@ -16,6 +16,7 @@ const ABOUT_STYLE_LINK_CLASS = 'font-semibold text-primary hover:underline';
 const SERVICE_CITY_PAGES = {
   'carpet-cleaning': CARPET_CLEANING_CITY_PAGES,
   'upholstery-cleaning': UPHOLSTERY_CLEANING_CITY_PAGES,
+  'tile-and-grout-cleaning': TILE_AND_GROUT_CLEANING_CITY_PAGES,
 };
 
 export default function ServicePage({ service, city, onNavigate, onOpenQuote, useLandingContent = false }) {

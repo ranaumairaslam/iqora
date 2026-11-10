@@ -1,5 +1,6 @@
 import React, { useEffect } from 'react';
 import { ArrowRight, MapPin, Phone } from 'lucide-react';
+import FaqAccordion from '../components/shared/FaqAccordion';
 import { BRAND, CITIES, PORTFOLIO, getCity, getServiceCityPath, getSpecialtyPath } from '../data/siteData';
 import { BASE_URL } from '../config';
 
