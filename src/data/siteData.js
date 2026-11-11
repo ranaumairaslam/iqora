@@ -2127,6 +2127,754 @@ export const AREA_CITY_PAGES = {
       },
     ],
   },
+  'santa-ana': {
+    title: 'Cleaning Services in Santa Ana, CA | Carpet & Sofa | IQORA',
+    description:
+      'IQORA cleans carpet, sofas, tile, rugs, mattresses, and curtains in Santa Ana historic homes, rentals, and condos. Published prices, confirmed before we start',
+    heroBadge: 'Local service area',
+    heroHeading: 'Professional Cleaning Services in Santa Ana',
+    heroIntro:
+      'From historic homes in Floral Park and French Park to rentals and South Coast Metro condos, Santa Ana residents count on IQORA for carpet, upholstery, and tile cleaning at published prices.',
+    servicesBadge: 'Available in Santa Ana',
+    servicesHeading: 'Our Cleaning Services in Santa Ana',
+    servicesIntro:
+      'Whether you own a historic home or rent an apartment, every service below follows our published prices and is confirmed with you before any work begins.',
+    serviceDescriptions: {
+      'carpet-cleaning':
+        'Older carpet and rental units are refreshed with carpet cleaning in Santa Ana, with up to three rooms at the $120 minimum.',
+      'upholstery-cleaning':
+        'Vintage armchairs and patterned sofas are color-tested first with upholstery cleaning in Santa Ana.',
+      'tile-and-grout-cleaning':
+        'Handmade tile and DIY grout fixes are handled carefully through tile and grout cleaning in Santa Ana.',
+      'area-rug-cleaning':
+        'Vintage wool rugs in historic homes are cleaned in place with area rug cleaning, from $100 for a 5×8.',
+      'mattress-cleaning':
+        'Beds in rental units and family homes are freshened with mattress cleaning, from $89 per mattress.',
+      'leather-couch-cleaning':
+        'Leather recliners and loveseats are cleaned and conditioned through leather couch cleaning.',
+      'scotchgard-protection':
+        'Freshly cleaned carpet and sofas stay cleaner longer with Scotchgard protection, applied in the same visit.',
+      'curtain-cleaning':
+        'Drapes in older homes are freshened while hanging with curtain cleaning, from $80 per window.',
+    },
+    whyHeading: 'Why Santa Ana Chooses IQORA',
+    whyCards: [
+      {
+        title: 'Published, Honest Prices',
+        text: 'Our full price list is online, and the price you see is the price you pay.',
+      },
+      {
+        title: 'Local Experts',
+        text: 'We know Santa Ana’s historic homes, handmade tile, and rentals that need quick turnovers.',
+      },
+      {
+        title: '7-Day Re-Treat Guarantee',
+        text: 'If a stain returns within 7 days of service, we come back and re-treat the area free of charge.',
+      },
+    ],
+    localHeading: 'Cleaning Homes in Santa Ana',
+    localParagraphs: [
+      [
+        {
+          text: 'Santa Ana’s historic districts are full of homes with character, from Floral Park’s Spanish Revival houses to French Park’s Victorians, many with handmade tile, vintage furniture, and older wool rugs. Across the rest of the city, renters and landlords book cleaning between leases, often with before-and-after photos for the inspection, while condos in South Coast Metro need quick, tidy visits.',
+        },
+      ],
+      [
+        {
+          text: 'A two-bedroom home with carpet, a loveseat, a bathroom floor, and a shower comes to $694, using the figures on our ',
+        },
+        {
+          linkText: 'published price list for carpet, upholstery, and tile cleaning',
+          href: '/cleaning-services-pricing',
+          textAfter: '. Your total is confirmed before work begins.',
+        },
+      ],
+    ],
+    faqHeading: 'Santa Ana Cleaning Services FAQs',
+    faqs: [
+      {
+        q: 'What cleaning services do you offer in Santa Ana?',
+        a: 'In Santa Ana, we offer carpet, upholstery, tile and grout, area rug, mattress, leather couch, and curtain cleaning, plus Scotchgard protection. Every service is done in your home, from historic houses in Floral Park to apartments and condos across the city.',
+      },
+      {
+        q: 'How much does it cost to clean a two-bedroom home in Santa Ana?',
+        a: 'Two carpeted bedrooms at the $120 minimum, a loveseat at $149, a 40 sq ft bathroom floor at $200, and a shower at $225 come to $694. Your exact price depends on what you choose, and it’s confirmed with you before any cleaning begins.',
+      },
+      {
+        q: 'What if I don’t agree with the price at the walkthrough?',
+        a: 'You’re never obligated to go ahead. We confirm the price before any work starts, and if it’s not right for you, you can choose fewer items or decline altogether, with no charge for the visit. Our prices are published, so there are no surprises.',
+      },
+      {
+        q: 'Why did my carpet look worse after another company cleaned it?',
+        a: 'That usually happens when soap residue is left in the fibers. Residue feels sticky, attracts dirt, and can make spots reappear within days. A thorough hot water rinse removes the old residue, which often fixes the problem.',
+      },
+      {
+        q: 'What isn’t covered by your re-treat guarantee?',
+        a: 'The 7-day guarantee covers spots we treated that reappear as carpet or fabric dries. It doesn’t cover new spills or accidents after our visit, or stains we told you in advance were permanent, such as bleach spots or sun fading.',
+      },
+      {
+        q: 'Are your prices published?',
+        a: 'Yes. Our full price list is on our website, from carpet per room to sofas per seat and tile per square foot. The price you see is the price you pay, and we confirm your total in person before any cleaning starts.',
+      },
+      {
+        q: 'What if my item isn’t on your price list?',
+        a: 'Send us a photo and a short description, and we’ll tell you whether we can clean it and what it costs. Items like chaise lounges or unusual furniture are priced individually, and the price is always confirmed before we begin.',
+      },
+      {
+        q: 'I rent my home. Do I need my landlord’s permission?',
+        a: 'Usually not for cleaning your own carpet, furniture, or bathroom. Cleaning is routine care, and many leases expect it before move-out. If your building has rules about service visits or parking, check those and let us know when you book.',
+      },
+      {
+        q: 'Can you take before-and-after photos for my landlord?',
+        a: 'Yes. If you’d like photos of the carpet, tile, or furniture before and after cleaning, just ask. We’ll take them during the visit and send them to you, so you have a record for your landlord or your move-out inspection.',
+      },
+      {
+        q: 'Do stain treatments cost extra?',
+        a: 'Standard pre-treatment for everyday spots and traffic areas is included in every cleaning. Pet urine enzyme treatment is an add-on at $36 per room, since it uses a separate process. We’ll tell you before starting if any add-on is needed.',
+      },
+    ],
+    servingHeading: 'Proudly Serving Santa Ana',
+    servingSegments: [
+      {
+        text: 'From Washington Square to Park Santiago, we clean homes across Santa Ana. Just north, family homes with open kitchens are covered by our ',
+      },
+      {
+        linkText: 'cleaning services in Anaheim',
+        href: '/cleaning-services-in-anaheim',
+        textAfter: ', and toward the coast, beach homes and condos are covered by our ',
+      },
+      {
+        linkText: 'cleaning services in Huntington Beach',
+        href: '/cleaning-services-in-huntington-beach',
+        textAfter: '.',
+      },
+    ],
+  },
+  irvine: {
+    title: 'Cleaning Services in Irvine, CA | Carpet & Sofa | IQORA',
+    description:
+      'IQORA cleans carpet, sofas, tile, rugs, mattresses, and curtains in Irvine homes and townhomes. Ideal for newer homes and home sales, with prices set upfront.',
+    heroBadge: 'Local service area',
+    heroHeading: 'Professional Cleaning Services in Irvine',
+    heroIntro:
+      'From Woodbridge and Northwood to newer homes in Portola Springs and Orchard Hills, Irvine homeowners count on IQORA to keep carpet, upholstery, and tile looking new.',
+    servicesBadge: 'Available in Irvine',
+    servicesHeading: 'Our Cleaning Services in Irvine',
+    servicesIntro:
+      'Irvine homes are often newer, with light carpet, light fabrics, and modern tile, and every service below helps keep them that way, with the price confirmed before we start.',
+    serviceDescriptions: {
+      'carpet-cleaning':
+        'Light carpet in newer homes stays bright with carpet cleaning in Irvine, using the hot water extraction many warranties require.',
+      'upholstery-cleaning':
+        'Light sofas with worn factory finishes are cleaned with upholstery cleaning in Irvine.',
+      'tile-and-grout-cleaning':
+        'Zellige backsplashes and matte porcelain get careful treatment through tile and grout cleaning in Irvine.',
+      'area-rug-cleaning':
+        'Rugs on porcelain and hardwood floors are cleaned in place with area rug cleaning, $120 for an 8×10.',
+      'mattress-cleaning':
+        'Primary and guest beds are freshened with mattress cleaning, from $99 for a queen.',
+      'leather-couch-cleaning':
+        'Modern leather sofas are cleaned and conditioned through leather couch cleaning at $40 per seat.',
+      'scotchgard-protection':
+        'Newer carpet and light sofas get renewed spill resistance with Scotchgard protection after each cleaning.',
+      'curtain-cleaning':
+        'Sheer and standard panels in bright rooms are freshened with curtain cleaning, from $80 per window.',
+    },
+    whyHeading: 'Why Irvine Chooses IQORA',
+    whyCards: [
+      {
+        title: 'Keeps Newer Homes New',
+        text: 'Regular cleaning keeps soil from wearing down newer carpet, fabric, and grout.',
+      },
+      {
+        title: 'Local Experts',
+        text: 'We know Irvine’s townhomes, light-colored finishes, and home-sale timelines.',
+      },
+      {
+        title: '7-Day Re-Treat Guarantee',
+        text: 'If a stain returns within 7 days of service, we come back and re-treat the area free of charge.',
+      },
+    ],
+    localHeading: 'Cleaning Homes in Irvine',
+    localParagraphs: [
+      [
+        {
+          text: 'Many Irvine homes are less than 20 years old, and owners want them to stay looking that way. Townhomes in Portola Springs and Quail Hill have carpeted stairs and light-colored bedrooms, while homes in Turtle Rock and Woodbridge are often refreshed before listing or a final walkthrough. Light sofas, matte porcelain floors, and unsealed builder grout all benefit from cleaning early, before soil wears them down.',
+        },
+      ],
+      [
+        {
+          text: 'A townhome with three carpeted rooms, stairs, a sofa, and two showers comes to $727, using the figures on our ',
+        },
+        {
+          linkText: 'carpet, upholstery, and tile cleaning rates',
+          href: '/cleaning-services-pricing',
+          textAfter:
+            '. Your total is confirmed before work begins, with no travel fees.',
+        },
+      ],
+    ],
+    faqHeading: 'Irvine Cleaning Services FAQs',
+    faqs: [
+      {
+        q: 'What cleaning services do you offer in Irvine?',
+        a: 'In Irvine, we offer carpet, upholstery, tile and grout, area rug, mattress, leather couch, and curtain cleaning, plus Scotchgard protection. Every service is done in your home or townhome, and they can all be combined in a single visit.',
+      },
+      {
+        q: 'How much does it cost to clean an Irvine townhome?',
+        a: 'Three carpeted rooms at the $120 minimum, 14 stairs at $70, a three-seat sofa at $87, and two showers at $450 come to $727. Your exact price depends on what you choose, and it’s confirmed with you before any cleaning begins.',
+      },
+      {
+        q: 'Is professional cleaning worth it in a newer home?',
+        a: 'Yes. Newer homes often have light carpet, unsealed builder grout, and light fabrics that show dirt quickly. Cleaning within the first few years keeps soil from wearing fibers and grout down, so the home keeps its new look for longer.',
+      },
+      {
+        q: 'Can you clean before the final walkthrough on a home sale?',
+        a: 'Yes. Sellers often book carpet, tile, and any staged furniture a few days before the buyer’s final walkthrough. Tell us your closing date, and we’ll schedule the visit so everything is clean and fully dry in time.',
+      },
+      {
+        q: 'Will professional cleaning keep my carpet warranty valid?',
+        a: 'Many carpet warranties require professional hot water extraction every 12 to 18 months. That’s the method we use. Check your warranty for its exact terms, and keep a record of each professional cleaning in case you need it later.',
+      },
+      {
+        q: 'Can I get Scotchgard without cleaning first?',
+        a: 'We apply protection only to freshly cleaned carpet and fabric. Applying it over dirt seals the soil in and stops the protector from bonding properly. That’s why it’s added at the end of a cleaning, in the same visit.',
+      },
+      {
+        q: 'How long does Scotchgard protection last?',
+        a: 'It wears gradually with foot traffic, vacuuming, and cleaning, so busy areas lose it first. Most homes reapply protection after each professional cleaning, usually every 12 to 18 months, to keep spills easy to blot away.',
+      },
+      {
+        q: 'What time does your first appointment start?',
+        a: 'Our first appointments start at 9 AM, Monday to Friday. Morning visits are popular because carpet and furniture have the rest of the day to dry. Message us early, and we’ll tell you whether a same-day morning slot is open.',
+      },
+      {
+        q: 'How do you choose the right cleaning method for each surface?',
+        a: 'We read care codes, identify the fiber or stone, and test a hidden area. That tells us the right temperature, moisture, and products. Wool, delicate fabrics, and natural stone each get gentler methods than synthetic carpet or porcelain.',
+      },
+      {
+        q: 'Can you speed up the visit if I’m short on time?',
+        a: 'We can plan the order so the most important rooms are finished first, and we’ll tell you honestly how long the full job needs. We won’t rush cleaning in a way that leaves residue or uneven results, but we can split the work into two visits.',
+      },
+    ],
+    servingHeading: 'Proudly Serving Irvine',
+    servingSegments: [
+      {
+        text: 'From Westpark to Orchard Hills, we clean homes in villages across Irvine. To the north, busy family homes are covered by our ',
+      },
+      {
+        linkText: 'cleaning services in Anaheim',
+        href: '/cleaning-services-in-anaheim',
+        textAfter:
+          ', and toward the coast, beach homes dealing with sand and salt are covered by our ',
+      },
+      {
+        linkText: 'cleaning services in Huntington Beach',
+        href: '/cleaning-services-in-huntington-beach',
+        textAfter: '.',
+      },
+    ],
+  },
+  'huntington-beach': {
+    title: 'Huntington Beach Cleaning Services | Carpet & Sofa | IQORA',
+    description:
+      'IQORA cleans carpet, sofas, tile, rugs, mattresses, and curtains in Huntington Beach homes and condos. Sand and salt handled, same prices as LA, no travel fees.',
+    heroBadge: 'Local service area',
+    heroHeading: 'Professional Cleaning Services in Huntington Beach',
+    heroIntro:
+      'From beach cottages Downtown to waterfront homes in Huntington Harbour and family houses in Seacliff, Huntington Beach residents count on IQORA to clear sand, salt, and grime from every surface.',
+    servicesBadge: 'Available in Huntington Beach',
+    servicesHeading: 'Our Cleaning Services in Huntington Beach',
+    servicesIntro:
+      'Beach homes collect sand, salt, and sunscreen on almost everything, and every service below is set up to remove them, done in your home at the same prices as Los Angeles.',
+    serviceDescriptions: {
+      'carpet-cleaning':
+        'Sand is vacuumed out before washing with carpet cleaning in Huntington Beach, so it doesn’t cut the fibers.',
+      'upholstery-cleaning':
+        'Surf wax, tar, and bike grease come off sofas with upholstery cleaning in Huntington Beach.',
+      'tile-and-grout-cleaning':
+        'Pebble showers and pool-door tile get deep cleaned with tile and grout cleaning in Huntington Beach.',
+      'area-rug-cleaning':
+        'Entry rugs that catch the most sand are cleaned in place with area rug cleaning, $60 when added to another service.',
+      'mattress-cleaning':
+        'Sand and sunscreen that reach the bed come out with mattress cleaning, from $89 per mattress.',
+      'leather-couch-cleaning':
+        'Leather dried out by salty air is cleaned and conditioned through leather couch cleaning.',
+      'scotchgard-protection':
+        'Carpet and sofas resist sand and spills better with Scotchgard protection after cleaning.',
+      'curtain-cleaning':
+        'Drapes that hold salty air and cooking odors are freshened with curtain cleaning while they hang.',
+    },
+    whyHeading: 'Why Huntington Beach Chooses IQORA',
+    whyCards: [
+      {
+        title: 'Built for Beach Homes',
+        text: 'We remove sand before cleaning and treat wax, tar, and salt with the right products.',
+      },
+      {
+        title: 'Local Experts',
+        text: 'We know beach homes with no carpet, sandy entries, and the care rugs and drapes need near the ocean.',
+      },
+      {
+        title: '7-Day Re-Treat Guarantee',
+        text: 'If a stain returns within 7 days of service, we come back and re-treat the area free of charge.',
+      },
+    ],
+    localHeading: 'Cleaning Homes in Huntington Beach',
+    localParagraphs: [
+      [
+        {
+          text: 'In Huntington Beach, sand goes everywhere. Beach cottages Downtown and family homes in Seacliff often have tile or hardwood throughout, with area rugs, sofas, and mattresses catching most of the sand and salt. Waterfront homes in Huntington Harbour add tall drapes and leather furniture that dry out in salty air, and busy hallways in family homes need extra protection against grit.',
+        },
+      ],
+      [
+        {
+          text: 'A beach home with three carpeted rooms, a sofa, two showers, and an entry rug comes to $717, using the figures on our ',
+        },
+        {
+          linkText: 'carpet, upholstery, and tile price list',
+          href: '/cleaning-services-pricing',
+          textAfter:
+            '. Your total is confirmed before work begins, with no travel fees.',
+        },
+      ],
+    ],
+    faqHeading: 'Huntington Beach Cleaning Services FAQs',
+    faqs: [
+      {
+        q: 'What cleaning services do you offer in Huntington Beach?',
+        a: 'In Huntington Beach, we offer carpet, upholstery, tile and grout, area rug, mattress, leather couch, and curtain cleaning, plus Scotchgard protection. Every service is done in your home, from beach cottages to waterfront homes in Huntington Harbour.',
+      },
+      {
+        q: 'How much does it cost to clean a Huntington Beach home?',
+        a: 'Three carpeted rooms at the $120 minimum, a three-seat sofa at $87, two showers at $450, and an entry rug at $60 come to $717. Your exact price depends on what you choose, and it’s confirmed with you before any cleaning begins.',
+      },
+      {
+        q: 'Do you clean homes that have no carpet?',
+        a: 'Yes. Many beach homes have tile or hardwood throughout, and there’s still plenty to clean, including area rugs, sofas, mattresses, curtains, and tile and grout. Carpet’s $120 minimum only applies when carpet is part of the visit.',
+      },
+      {
+        q: 'What should I do if my pet has an accident right after cleaning?',
+        a: 'Blot it up right away with a clean cloth, without rubbing or adding cleaners. Fresh accidents usually come out easily from freshly cleaned carpet. If a smell or mark remains, send us a photo, and we’ll let you know the best next step.',
+      },
+      {
+        q: 'How can I protect carpet in busy hallways?',
+        a: 'Use a washable runner in the busiest stretch, vacuum it often, and keep doormats at every entry to catch sand. Carpet protection after cleaning helps spills and tracked-in dirt sit on top of the fibers, where vacuuming removes it.',
+      },
+      {
+        q: 'Does regular cleaning help carpet last longer?',
+        a: 'Yes. Sand and grit act like sandpaper, cutting carpet fibers each time someone walks over them. Removing that grit with regular vacuuming and professional cleaning slows the wear, so carpet looks good and lasts years longer.',
+      },
+      {
+        q: 'How can I make my area rugs last longer?',
+        a: 'Rotate rugs every few months so wear and sun spread evenly, use a good rug pad, and vacuum both sides now and then to remove grit. Have them cleaned every year or two, and blot spills right away rather than rubbing them.',
+      },
+      {
+        q: 'Will cleaning shrink my area rug?',
+        a: 'Not with the right method. Some wool and cotton rugs can shrink if they’re soaked or dried slowly. We test first, use controlled moisture, and dry rugs flat, so they keep their shape. Rugs at risk are pointed out before we start.',
+      },
+      {
+        q: 'Can I wash my curtains in a washing machine?',
+        a: 'Some unlined cotton or polyester curtains can be machine washed, but many shrink, fade, or lose their shape, especially lined, blackout, or pleated panels. Check the care label first. If in doubt, cleaning them while hanging is safer.',
+      },
+      {
+        q: 'Can curtain cleaning remove smoke or cooking odors?',
+        a: 'Usually, yes. Curtains act like filters, trapping smoke, cooking oils, and dust from the air. Cleaning removes much of that buildup and the smell with it. Very heavy smoke odor in thick, lined drapes may fade more over the following days.',
+      },
+    ],
+    servingHeading: 'Proudly Serving Huntington Beach',
+    servingSegments: [
+      {
+        text: 'From Sunset Beach to Southeast Huntington Beach, we clean homes across the city. Up the coast, bungalows and beach condos are covered by our ',
+      },
+      {
+        linkText: 'cleaning services in Long Beach',
+        href: '/cleaning-services-in-long-beach',
+        textAfter:
+          ', and a short drive inland, newer homes and townhomes are covered by our ',
+      },
+      {
+        linkText: 'cleaning services in Irvine',
+        href: '/cleaning-services-in-irvine',
+        textAfter: '.',
+      },
+    ],
+  },
+  riverside: {
+    title: 'Cleaning Services in Riverside, CA | Carpet & Sofa | IQORA',
+    description:
+      'IQORA cleans carpet, sofas, tile, rugs, mattresses, and leather in Riverside homes across the Inland Empire. Same prices as LA, no travel fees, upfront totals.',
+    heroBadge: 'Local service area',
+    heroHeading: 'Professional Cleaning Services in Riverside',
+    heroIntro:
+      'From historic Wood Streets homes to family houses in Orangecrest and Mission Grove, Riverside residents count on IQORA for carpet, upholstery, leather, and tile cleaning at LA prices.',
+    servicesBadge: 'Available in Riverside',
+    servicesHeading: 'Our Cleaning Services in Riverside',
+    servicesIntro:
+      'Inland heat and dust are hard on carpet, fabric, and leather, and every service below is done in your home with methods suited to the climate and a price confirmed first.',
+    serviceDescriptions: {
+      'carpet-cleaning':
+        'Dust and summer odors are lifted from bedrooms and family rooms with carpet cleaning in Riverside.',
+      'upholstery-cleaning':
+        'Odors that return every hot summer are removed at the source with upholstery cleaning in Riverside.',
+      'tile-and-grout-cleaning':
+        'Dusty floors and Spanish-style tile are cleaned section by section with tile and grout cleaning in Riverside.',
+      'area-rug-cleaning':
+        'Wool and synthetic rugs are cleaned in your home with area rug cleaning, from $100 for a 5×8.',
+      'mattress-cleaning':
+        'Sweat from hot summer nights comes out of the bed with mattress cleaning, from $89 per mattress.',
+      'leather-couch-cleaning':
+        'Dry inland heat pulls oils from leather, which leather couch cleaning replaces with conditioning at $40 per seat.',
+      'scotchgard-protection':
+        'Family carpet and sofas resist spills and dust better with Scotchgard protection after cleaning.',
+      'curtain-cleaning':
+        'Wind-blown dust that settles into drapes is removed with curtain cleaning, from $80 per window.',
+    },
+    whyHeading: 'Why Riverside Chooses IQORA',
+    whyCards: [
+      {
+        title: 'Same Prices as LA',
+        text: 'Inland Empire homes pay the same rates as Los Angeles, with no travel fees for the drive.',
+      },
+      {
+        title: 'Local Experts',
+        text: 'We know Riverside’s heat, dust, historic homes, and how to clean leather in dry air.',
+      },
+      {
+        title: '7-Day Re-Treat Guarantee',
+        text: 'If a stain returns within 7 days of service, we come back and re-treat the area free of charge.',
+      },
+    ],
+    localHeading: 'Cleaning Homes in Riverside',
+    localParagraphs: [
+      [
+        {
+          text: 'Riverside’s climate shapes how its homes need cleaning. Dry winds bring fine dust into homes in Orangecrest and Mission Grove, summer heat brings out old odors in carpet and sofas, and leather furniture dries out faster than it would near the coast. Historic homes in the Wood Streets and around the Mission Inn add older carpet, vintage furniture, and original tile.',
+        },
+      ],
+      [
+        {
+          text: 'A family home with four carpeted bedrooms, a sofa, a leather loveseat, and a shower comes to $552, using the figures on our ',
+        },
+        {
+          linkText: 'price list for carpet, upholstery, and tile cleaning',
+          href: '/cleaning-services-pricing',
+          textAfter:
+            '. Your total is confirmed before work begins, with no travel fees.',
+        },
+      ],
+    ],
+    faqHeading: 'Riverside Cleaning Services FAQs',
+    faqs: [
+      {
+        q: 'What cleaning services do you offer in Riverside?',
+        a: 'In Riverside, we offer carpet, upholstery, tile and grout, area rug, mattress, leather couch, and curtain cleaning, plus Scotchgard protection. Every service is done in your home, from historic Wood Streets houses to family homes in Orangecrest.',
+      },
+      {
+        q: 'How much does it cost to clean a Riverside family home?',
+        a: 'Four carpeted bedrooms at $160, a three-seat sofa at $87, a leather loveseat at $80, and a shower at $225 come to $552. Your exact price depends on what you choose, and it’s confirmed with you before any cleaning begins.',
+      },
+      {
+        q: 'Which Inland Empire cities do you serve?',
+        a: 'In the Inland Empire, we serve Riverside, San Bernardino, and Ontario, along with nearby Pomona in LA County. All of them pay the same prices as Los Angeles, with no travel fees, and same-day or next-day visits are often available.',
+      },
+      {
+        q: 'Do you serve Corona and Moreno Valley?',
+        a: 'Riverside is part of our regular service area. For nearby cities like Corona and Moreno Valley, send us your address and we’ll let you know whether we can come and when the earliest appointment would be.',
+      },
+      {
+        q: 'Should I keep the AC on during cleaning?',
+        a: 'Yes. Running the AC or fans during and after cleaning keeps the air moving and helps carpet and upholstery dry faster. On very hot days, it also stops rooms from feeling humid while everything dries, which keeps the home comfortable.',
+      },
+      {
+        q: 'How can I protect leather furniture in dry Inland heat?',
+        a: 'Keep leather out of direct sun and away from vents, dust it regularly with a soft cloth, and condition it every six to twelve months. Our leather cleaning includes conditioning, which helps replace the oils that dry heat pulls out.',
+      },
+      {
+        q: 'Can you fix leather that’s already cracked?',
+        a: 'No. Cracks mean the leather surface has broken, and cleaning or conditioning can’t repair it. Conditioning does help stop small cracks from spreading. For visible cracks or peeling, a leather repair specialist can restore the finish.',
+      },
+      {
+        q: 'Can you clean faux leather?',
+        a: 'Yes, gently. Faux and bonded leather can peel or flake, especially in heat, and harsh cleaners speed that up. We clean with mild products and soft cloths. If the surface is already peeling, cleaning won’t fix it, and we’ll tell you.',
+      },
+      {
+        q: 'How can I tell if my carpet needs cleaning?',
+        a: 'Gray traffic paths, spots that keep coming back, a dull or matted look, and odors that linger after vacuuming are all signs. If it’s been more than a year and a half, or you have pets or kids, it’s probably time for a deep clean.',
+      },
+      {
+        q: 'How can I tell if my sofa needs cleaning?',
+        a: 'Darker arms and headrests, a shiny or greasy feel, visible spills, and a smell when you sit down are all signs. A sofa used every day usually needs cleaning every 12 to 18 months, or sooner with pets and young kids.',
+      },
+    ],
+    servingHeading: 'Proudly Serving Riverside',
+    servingSegments: [
+      {
+        text: 'From La Sierra to Canyon Crest, we clean homes across Riverside. Just northeast, family homes and older couches worth saving are covered by our ',
+      },
+      {
+        linkText: 'cleaning services in San Bernardino',
+        href: '/cleaning-services-in-san-bernardino',
+        textAfter:
+          ', and to the west, newer Ontario Ranch homes are covered by our ',
+      },
+      {
+        linkText: 'cleaning services in Ontario',
+        href: '/cleaning-services-in-ontario',
+        textAfter: '.',
+      },
+    ],
+  },
+  'san-bernardino': {
+    title: 'Cleaning Services in San Bernardino | Carpet & Sofa | IQORA',
+    description:
+      'IQORA cleans carpet, sofas, tile, rugs, mattresses, and curtains in San Bernardino homes. Same prices as LA, no travel fees, and you pay after the cleaning.',
+    heroBadge: 'Local service area',
+    heroHeading: 'Professional Cleaning Services in San Bernardino',
+    heroIntro:
+      'From Verdemont and Shandin Hills to Del Rosa and the University District, San Bernardino families count on IQORA for honest, fairly priced carpet, upholstery, and mattress cleaning.',
+    servicesBadge: 'Available in San Bernardino',
+    servicesHeading: 'Our Cleaning Services in San Bernardino',
+    servicesIntro:
+      'Every service below is done in your home at the same prices as Los Angeles, with no deposit to book and payment only after you’ve seen the results.',
+    serviceDescriptions: {
+      'carpet-cleaning':
+        'Older and newer carpet alike is tested and refreshed with carpet cleaning in San Bernardino.',
+      'upholstery-cleaning':
+        'Family sofas and recliners worth saving are brought back with upholstery cleaning in San Bernardino.',
+      'tile-and-grout-cleaning':
+        'Bathrooms, laundry rooms, and post-remodel floors come clean with tile and grout cleaning in San Bernardino.',
+      'area-rug-cleaning':
+        'Living room and bedroom rugs are cleaned in place with area rug cleaning, $60 when added to another service.',
+      'mattress-cleaning':
+        'Twin, bunk, and family beds are freshened with mattress cleaning, from $89 per mattress.',
+      'leather-couch-cleaning':
+        'Leather recliners dried out by inland heat are conditioned through leather couch cleaning.',
+      'scotchgard-protection':
+        'Busy family carpet stays cleaner between visits with Scotchgard protection at $27 per room.',
+      'curtain-cleaning':
+        'Dusty drapes are cleaned while hanging with curtain cleaning, from $80 per window.',
+    },
+    whyHeading: 'Why San Bernardino Chooses IQORA',
+    whyCards: [
+      {
+        title: 'Pay After the Cleaning',
+        text: 'No deposit to book, and you pay only after you’ve seen the finished work.',
+      },
+      {
+        title: 'Local Experts',
+        text: 'We know San Bernardino’s family homes, older carpet, and the beds and recliners that work hardest.',
+      },
+      {
+        title: '7-Day Re-Treat Guarantee',
+        text: 'If a stain returns within 7 days of service, we come back and re-treat the area free of charge.',
+      },
+    ],
+    localHeading: 'Cleaning Homes in San Bernardino',
+    localParagraphs: [
+      [
+        {
+          text: 'Many San Bernardino homes have furniture and carpet with years of life left under the stains. Family homes in Del Rosa and Verdemont often have a recliner or two, kids’ bunk beds, and carpet that’s older but still solid, while homes near the University District see student renters come and go. Our approach is simple: test first, tell you honestly what cleaning can do, and charge fair, published prices.',
+        },
+      ],
+      [
+        {
+          text: 'A home with three carpeted bedrooms, two recliners, and two mattresses comes to $474, using the figures on our ',
+        },
+        {
+          linkText: 'carpet, upholstery, and tile cleaning prices',
+          href: '/cleaning-services-pricing',
+          textAfter:
+            '. There are no travel fees, and you pay only after the work is done.',
+        },
+      ],
+    ],
+    faqHeading: 'San Bernardino Cleaning Services FAQs',
+    faqs: [
+      {
+        q: 'What cleaning services do you offer in San Bernardino?',
+        a: 'In San Bernardino, we offer carpet, upholstery, tile and grout, area rug, mattress, leather couch, and curtain cleaning, plus Scotchgard protection. Every service is done in your home, and you can book one or several together in a single visit.',
+      },
+      {
+        q: 'How much does it cost to clean a San Bernardino home?',
+        a: 'Three carpeted bedrooms at the $120 minimum, two recliners at $80 each, and a queen and a full mattress at $99 and $95 come to $474. Your exact price depends on what you choose, and it’s confirmed with you before any cleaning begins.',
+      },
+      {
+        q: 'Do you come to the Inland Empire regularly?',
+        a: 'Yes. We schedule Inland Empire visits regularly, so San Bernardino homes get the same prices and the same quality as Los Angeles, with no travel fees. Message us with your address, and we’ll confirm the earliest appointment available.',
+      },
+      {
+        q: 'Do you serve Fontana, Redlands, and Highland?',
+        a: 'San Bernardino is part of our regular service area. For nearby cities like Fontana, Redlands, and Highland, send us your address and we’ll let you know whether we can come and when the earliest appointment would be.',
+      },
+      {
+        q: 'Can you work quietly around someone who works night shifts?',
+        a: 'We’ll do our best. Tell us which bedroom needs to stay quiet, and we’ll clean that area last or skip it, keeping our equipment as far away as possible. Our machines do make noise, so a fan or earplugs can help during the visit.',
+      },
+      {
+        q: 'Do you clean twin and bunk bed mattresses?',
+        a: 'Yes. Twin and single mattresses, including bunk beds, are $89 each. We clean the top and sides of each mattress and let you know how long it needs to dry before bedding goes back on, usually a few hours.',
+      },
+      {
+        q: 'How often should a mattress be cleaned?',
+        a: 'Every six months to a year is a good rule, more often for allergy sufferers, kids who have accidents, or pets that sleep on the bed. A mattress collects sweat, skin cells, and dust every night, even when it looks clean.',
+      },
+      {
+        q: 'How can I keep my mattress clean between cleanings?',
+        a: 'Use a washable mattress protector, wash sheets weekly, and rotate the mattress every few months. Let it air out with the bedding pulled back now and then. Keeping pets off the bed also cuts down on hair, dander, and odors.',
+      },
+      {
+        q: 'What if a stain is permanent?',
+        a: 'We’ll tell you before we start. Some stains, like bleach spots, dye transfers, or burns, change the fiber’s color or structure, so cleaning can’t remove them. Often they still lighten, and a color repair specialist may be able to help.',
+      },
+      {
+        q: 'Can you clean very old carpet safely?',
+        a: 'Usually, yes. Older carpet can have a weaker backing or worn fibers, so we test first and use controlled moisture and gentle agitation. If the carpet is too fragile to clean safely, we’ll explain the risk and let you decide.',
+      },
+    ],
+    servingHeading: 'Proudly Serving San Bernardino',
+    servingSegments: [
+      {
+        text: 'From Arrowhead Farms to Downtown, we clean homes across San Bernardino. Just southwest, homes dealing with heat and dust are covered by our ',
+      },
+      {
+        linkText: 'cleaning services in Riverside',
+        href: '/cleaning-services-in-riverside',
+        textAfter:
+          ', and further west, historic homes and student rentals are covered by our ',
+      },
+      {
+        linkText: 'cleaning services in Pomona',
+        href: '/cleaning-services-in-pomona',
+        textAfter: '.',
+      },
+    ],
+  },
+  ontario: {
+    title: 'Cleaning Services in Ontario, CA | Carpet & Sofa | IQORA',
+    description:
+      'IQORA cleans carpet, sofas, tile, rugs, mattresses, and curtains in Ontario homes, from Ontario Ranch to Downtown. Same prices as LA, no travel fees at all',
+    heroBadge: 'Local service area',
+    heroHeading: 'Professional Cleaning Services in Ontario',
+    heroIntro:
+      'From new builds in Ontario Ranch and Creekside to older homes near Downtown and Euclid Avenue, Ontario residents count on IQORA for carpet, upholstery, and tile cleaning at LA prices.',
+    servicesBadge: 'Available in Ontario',
+    servicesHeading: 'Our Cleaning Services in Ontario',
+    servicesIntro:
+      'Ontario’s newer homes have a lot of carpet, tile, and family furniture to protect, and every service below is done in your home with the price confirmed before we begin.',
+    serviceDescriptions: {
+      'carpet-cleaning':
+        'Bedrooms and carpeted stairs in two-story homes are refreshed with carpet cleaning in Ontario, from $40 per room.',
+      'upholstery-cleaning':
+        'Family sectionals collecting dander and everyday stains are cleaned with upholstery cleaning in Ontario.',
+      'tile-and-grout-cleaning':
+        'Builder-grade grout is cleaned and sealed through tile and grout cleaning in Ontario.',
+      'area-rug-cleaning':
+        'Rugs are cleaned in your home, and stored ones can be prepped too, with area rug cleaning from $100 for a 5×8.',
+      'mattress-cleaning':
+        'Kids’ and primary beds are freshened with mattress cleaning, from $89 for a single.',
+      'leather-couch-cleaning':
+        'Leather sofas in sunny family rooms are cleaned and conditioned through leather couch cleaning.',
+      'scotchgard-protection':
+        'New carpet and sofas stay cleaner longer with Scotchgard protection after cleaning.',
+      'curtain-cleaning':
+        'Lined and blackout bedroom curtains are cleaned while hanging with curtain cleaning, at $135 per window.',
+    },
+    whyHeading: 'Why Ontario Chooses IQORA',
+    whyCards: [
+      {
+        title: 'Same Prices as LA',
+        text: 'Ontario homes pay exactly the same rates as Los Angeles, with no travel fees.',
+      },
+      {
+        title: 'Local Experts',
+        text: 'We know Ontario’s newer homes, builder-grade finishes, and inland dust.',
+      },
+      {
+        title: '7-Day Re-Treat Guarantee',
+        text: 'If a stain returns within 7 days of service, we come back and re-treat the area free of charge.',
+      },
+    ],
+    localHeading: 'Cleaning Homes in Ontario',
+    localParagraphs: [
+      [
+        {
+          text: 'Ontario has grown quickly, and many of its homes are only a few years old. Two-story houses in Ontario Ranch and Creekside come with carpeted bedrooms and stairs, large family sectionals, and light builder-grade grout that darkens fast. Older homes near Downtown and Euclid Avenue, along with 55+ communities across the city, need careful cleaning of carpet, furniture, and drapes.',
+        },
+      ],
+      [
+        {
+          text: 'An Ontario Ranch home with four carpeted bedrooms, stairs, a sectional, and a kitchen floor comes to $1,180, using the figures on our ',
+        },
+        {
+          linkText: 'price list for carpet, upholstery, and tile cleaning',
+          href: '/cleaning-services-pricing',
+          textAfter:
+            '. There are no travel fees, and your total is confirmed before work begins.',
+        },
+      ],
+    ],
+    faqHeading: 'Ontario Cleaning Services FAQs',
+    faqs: [
+      {
+        q: 'What cleaning services do you offer in Ontario?',
+        a: 'In Ontario, we offer carpet, upholstery, tile and grout, area rug, mattress, leather couch, and curtain cleaning, plus Scotchgard protection. Every service is done in your home, from new builds in Ontario Ranch to older houses near Downtown.',
+      },
+      {
+        q: 'How much does it cost to clean an Ontario Ranch home?',
+        a: 'Four carpeted bedrooms at $160, 14 stairs at $70, a U-shaped sectional at $200, and a 150 sq ft kitchen floor at $750 come to $1,180. Your exact price depends on what you choose, and it’s confirmed with you before any cleaning begins.',
+      },
+      {
+        q: 'How do I know if my address is in your service area?',
+        a: 'We serve 20 cities across LA County, Orange County, Ventura County, and the Inland Empire, including Ontario. The simplest way to check is to send us your address on WhatsApp or by phone, and we’ll confirm right away.',
+      },
+      {
+        q: 'Do you serve Rancho Cucamonga and Chino?',
+        a: 'Ontario is part of our regular service area. For nearby cities like Rancho Cucamonga, Chino, and Upland, send us your address and we’ll let you know whether we can come and when the earliest appointment would be.',
+      },
+      {
+        q: 'Do you clean homes in 55+ communities?',
+        a: 'Yes. We clean homes in senior communities across our service area. We’re happy to move light furniture, follow any community check-in rules, and explain each step. Family members can also book and pay on a resident’s behalf.',
+      },
+      {
+        q: 'Do you offer a lighter, cheaper refresh?',
+        a: 'No. Every visit is a full deep clean, because a quick surface pass leaves soil in the fibers and residue behind. To keep costs down, you can clean only the rooms that need it most, or spread services over several visits.',
+      },
+      {
+        q: 'Can you clean blackout or lined curtains?',
+        a: 'Yes. Lined and blackout curtains are cleaned while hanging, at $135 per window. We test the lining and fabric first, since some backings can stiffen or crack if over-wet, and use controlled moisture so they keep their shape.',
+      },
+      {
+        q: 'Should I clean carpet before new furniture is delivered?',
+        a: 'Yes, if you can. With the room empty, every part of the carpet is reachable, and there’s no need to work around new pieces. Book a day or two before delivery so the carpet is fully dry when the furniture arrives.',
+      },
+      {
+        q: 'How should I store rugs I’m not using?',
+        a: 'Clean the rug first and make sure it’s completely dry. Roll it with the pile facing inward rather than folding it, wrap it in breathable fabric instead of plastic, and store it somewhere dry and off the floor, away from pests.',
+      },
+      {
+        q: 'How can I keep curtains clean longer?',
+        a: 'Vacuum them gently with a brush attachment every few weeks, open windows to air them out, and keep them away from cooking smoke when possible. Curtains near kitchens or in homes with smokers usually need cleaning more often.',
+      },
+    ],
+    servingHeading: 'Proudly Serving Ontario',
+    servingSegments: [
+      {
+        text: 'From Edenglen to the neighborhoods around Ontario Airport, we clean homes across the city. Just west, historic homes and student rentals are covered by our ',
+      },
+      {
+        linkText: 'cleaning services in Pomona',
+        href: '/cleaning-services-in-pomona',
+        textAfter:
+          ', and to the southeast, homes dealing with heat and dust are covered by our ',
+      },
+      {
+        linkText: 'cleaning services in Riverside',
+        href: '/cleaning-services-in-riverside',
+        textAfter: '.',
+      },
+    ],
+  },
 };
 
 export const CARPET_CLEANING_PAGE = {
