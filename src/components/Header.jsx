@@ -101,6 +101,7 @@ export default function Header({
   const [mobileSection, setMobileSection] = useState(null);
   const [mobileSubSection, setMobileSubSection] = useState(null);
   const [desktopSubSection, setDesktopSubSection] = useState(null);
+  const [desktopMenusLocked, setDesktopMenusLocked] = useState(false);
 
   const navbarRef = React.useRef(null);
 
@@ -115,6 +116,7 @@ export default function Header({
     setMobileSection(null);
     setMobileSubSection(null);
     setDesktopSubSection(null);
+    setDesktopMenusLocked(false);
   }, [currentPage]);
 
   /*
@@ -210,6 +212,11 @@ export default function Header({
     setMobileSection(null);
     setMobileSubSection(null);
     setDesktopSubSection(null);
+    setDesktopMenusLocked(true);
+
+    if (document.activeElement instanceof HTMLElement) {
+      document.activeElement.blur();
+    }
 
     let targetPath = path;
 
@@ -420,6 +427,7 @@ export default function Header({
                     <div
                       key={item.id}
                       className="relative group"
+                      onMouseEnter={() => setDesktopMenusLocked(false)}
                     >
                       <button
                         type="button"
@@ -450,7 +458,7 @@ export default function Header({
                       </button>
 
                       <div
-                        className="
+                        className={`
                           absolute
                           left-1/2
                           top-full
@@ -458,20 +466,27 @@ export default function Header({
                           w-80
                           -translate-x-1/2
                           pt-3
-                          opacity-0
-                          invisible
-                          translate-y-2
-                          group-hover:opacity-100
-                          group-hover:visible
-                          group-hover:translate-y-0
-                          group-focus-within:opacity-100
-                          group-focus-within:visible
-                          group-focus-within:translate-y-0
                           transition-all
                           duration-200
-                        "
+                          ${
+                            desktopMenusLocked
+                              ? 'pointer-events-none opacity-0 invisible translate-y-2'
+                              : `
+                                opacity-0
+                                invisible
+                                translate-y-2
+                                group-hover:opacity-100
+                                group-hover:visible
+                                group-hover:translate-y-0
+                                group-focus-within:opacity-100
+                                group-focus-within:visible
+                                group-focus-within:translate-y-0
+                              `
+                          }
+                        `}
+                        onMouseLeave={() => setDesktopSubSection(null)}
                       >
-                        <div className="bg-white dark:bg-dark-card rounded-2xl border border-slate-100 dark:border-slate-800 shadow-2xl p-3">
+                        <div className="overflow-visible rounded-2xl border border-slate-100 bg-white p-3 shadow-2xl dark:border-slate-800 dark:bg-dark-card">
                           {/* Main Services */}
                           {SERVICES.map((service) => {
                             const Icon = service.icon;
@@ -501,6 +516,11 @@ export default function Header({
                                       : getServicePath(service.id)
                                   );
                                 }}
+                                onMouseEnter={() =>
+                                  setDesktopSubSection(
+                                    hasSubmenu ? service.id : null
+                                  )
+                                }
                                 className="
                                   w-full
                                   flex
@@ -545,30 +565,31 @@ export default function Header({
                               <div
                                 key={service.id}
                                 className="relative group/sub"
-                                onMouseEnter={() =>
-                                  setDesktopSubSection(null)
-                                }
                               >
                                 {ServiceItem}
 
+                                {/*
+                                  Parent card has p-3, so left-full alone still sits under
+                                  that padding. pl-5 clears the card edge + leaves an 8px gap,
+                                  and the padding acts as a hover bridge between panels.
+                                */}
                                 <div
                                   className={`
                                     absolute
                                     left-full
                                     top-0
-                                    ml-2
-                                    z-50
-                                    w-64
+                                    z-[60]
+                                    pl-5
                                     ${
                                       isSubVisible
-                                        ? 'opacity-100 visible translate-x-0'
-                                        : 'opacity-0 invisible translate-x-2 group-hover/sub:opacity-100 group-hover/sub:visible group-hover/sub:translate-x-0 group-focus-within/sub:opacity-100 group-focus-within/sub:visible group-focus-within/sub:translate-x-0'
+                                        ? 'pointer-events-auto opacity-100 visible'
+                                        : 'pointer-events-none opacity-0 invisible group-hover/sub:pointer-events-auto group-hover/sub:opacity-100 group-hover/sub:visible group-focus-within/sub:pointer-events-auto group-focus-within/sub:opacity-100 group-focus-within/sub:visible'
                                     }
-                                    transition-all
+                                    transition-opacity
                                     duration-200
                                   `}
                                 >
-                                  <div className="bg-white dark:bg-dark-card rounded-2xl border border-slate-100 dark:border-slate-800 shadow-2xl p-3 max-h-[70vh] overflow-y-auto">
+                                  <div className="w-64 max-h-[70vh] overflow-y-auto rounded-2xl border border-slate-100 bg-white p-3 shadow-2xl dark:border-slate-800 dark:bg-dark-card">
                                     {CITIES.map((city) => (
                                       <button
                                         key={city.slug}
@@ -628,6 +649,9 @@ export default function Header({
                               <button
                                 key={service.id}
                                 type="button"
+                                onMouseEnter={() =>
+                                  setDesktopSubSection(null)
+                                }
                                 onClick={() => {
                                   const path = getSpecialtyPath(service.id);
 
@@ -685,6 +709,7 @@ export default function Header({
                     <div
                       key={item.id}
                       className="relative group"
+                      onMouseEnter={() => setDesktopMenusLocked(false)}
                     >
                       <button
                         type="button"
@@ -715,7 +740,7 @@ export default function Header({
                       </button>
 
                       <div
-                        className="
+                        className={`
                           absolute
                           left-1/2
                           top-full
@@ -723,18 +748,24 @@ export default function Header({
                           w-72
                           -translate-x-1/2
                           pt-3
-                          opacity-0
-                          invisible
-                          translate-y-2
-                          group-hover:opacity-100
-                          group-hover:visible
-                          group-hover:translate-y-0
-                          group-focus-within:opacity-100
-                          group-focus-within:visible
-                          group-focus-within:translate-y-0
                           transition-all
                           duration-200
-                        "
+                          ${
+                            desktopMenusLocked
+                              ? 'pointer-events-none opacity-0 invisible translate-y-2'
+                              : `
+                                opacity-0
+                                invisible
+                                translate-y-2
+                                group-hover:opacity-100
+                                group-hover:visible
+                                group-hover:translate-y-0
+                                group-focus-within:opacity-100
+                                group-focus-within:visible
+                                group-focus-within:translate-y-0
+                              `
+                          }
+                        `}
                       >
                         <div className="bg-white dark:bg-dark-card rounded-2xl border border-slate-100 dark:border-slate-800 shadow-2xl p-3 max-h-[calc(100vh-180px)] flex flex-col">
                           {/* Cities */}
