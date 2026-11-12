@@ -198,17 +198,20 @@ export default function ReviewsPage({ onNavigate, onOpenQuote }) {
         </div>
       </section>
 
-      <section className="bg-slate-50 py-16 dark:bg-dark-bg lg:py-20" data-reveal>
-        <div className="mx-auto max-w-4xl px-4 sm:px-6 lg:px-8">
-          <div className="mb-8"><div className="badge-tag">Reviews FAQ</div></div>
-          <div className="space-y-7">
-            {REVIEW_FAQS.map(({ question, answer }) => (
-              <div key={question} className="space-y-2">
-                <h3 className="text-xl font-heading font-bold text-slate-900 dark:text-white">{question}</h3>
-                <p className="text-sm leading-relaxed text-slate-600 dark:text-slate-400">{answer}</p>
-              </div>
-            ))}
+      <section className="py-16 lg:py-20 bg-white dark:bg-dark-surface" data-reveal>
+        <div className="max-w-3xl mx-auto px-4 sm:px-6 lg:px-8">
+          <div className="text-center mb-12">
+            <div className="badge-tag mb-4">Reviews FAQ</div>
+            <h2 className="text-3xl lg:text-4xl font-heading font-extrabold text-slate-900 dark:text-white tracking-tight">
+              Reviews FAQs
+            </h2>
           </div>
+          <FaqAccordion
+            faqs={REVIEW_FAQS.map(({ question, answer }) => ({
+              q: question,
+              a: answer,
+            }))}
+          />
         </div>
       </section>
 
