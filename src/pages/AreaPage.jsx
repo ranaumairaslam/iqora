@@ -8,7 +8,6 @@ import {
   SPECIALTY_SERVICES,
   getServiceCityPath,
   getSpecialtyPath,
-  getAreaPath,
   getAreaCityPage,
   BRAND,
 } from '../data/siteData';
@@ -79,14 +78,6 @@ export default function AreaPage({ city, onNavigate, onOpenQuote }) {
     metaDesc.content =
       page?.description ||
       `IQORA provides top-rated carpet, upholstery, tile, and fine furnishing cleaning services in ${city.name}. Eco-certified products and local experts.`;
-
-    let linkCanonical = document.querySelector('link[rel="canonical"]');
-    if (!linkCanonical) {
-      linkCanonical = document.createElement('link');
-      linkCanonical.rel = 'canonical';
-      document.head.appendChild(linkCanonical);
-    }
-    linkCanonical.href = `https://iqoracleaningservices.com${getAreaPath(city.slug)}`;
   }, [city, page]);
 
   if (!city) return null;

@@ -43,6 +43,7 @@ import {
   AREA_ROUTE_PREFIX,
   MAIN_PAGE_ROUTES,
 } from './data/siteData';
+import { setCanonicalUrl } from './utils/seo';
 
 export default function App() {
   const [theme, setTheme] = useState(() => {
@@ -64,6 +65,10 @@ export default function App() {
   const [currentPage, setCurrentPage] = useState(getCurrentPath());
 
   useRevealAnimations(currentPage);
+
+  useEffect(() => {
+    setCanonicalUrl(currentPage);
+  }, [currentPage]);
 
   useEffect(() => {
     const root = document.documentElement;
