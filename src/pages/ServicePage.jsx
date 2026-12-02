@@ -3,7 +3,7 @@ import { MapPin, ArrowRight, CheckCircle2, BadgeCheck, Sparkles } from 'lucide-r
 import Hero from '../components/Hero';
 import CTABand from '../components/shared/CTABand';
 import FaqAccordion from '../components/shared/FaqAccordion';
-import { SERVICES, CITIES, CARPET_CLEANING_PAGE, CARPET_CLEANING_CITY_PAGES, UPHOLSTERY_CLEANING_PAGE, UPHOLSTERY_CLEANING_CITY_PAGES, TILE_AND_GROUT_CLEANING_PAGE, getParentCity, getServicePath, getServiceCityPath, BRAND } from '../data/siteData';
+import { SERVICES, CITIES, CARPET_CLEANING_PAGE, CARPET_CLEANING_CITY_PAGES, UPHOLSTERY_CLEANING_PAGE, UPHOLSTERY_CLEANING_CITY_PAGES, TILE_AND_GROUT_CLEANING_PAGE, TILE_AND_GROUT_CLEANING_CITY_PAGES, getParentCity, getServicePath, getServiceCityPath, BRAND } from '../data/siteData';
 import WhatsAppIcon from '../components/shared/WhatsAppIcon';
 
 const fill = (text, city) => (text ? text.replace(/\{city\}/g, city) : text);
@@ -16,13 +16,15 @@ const ABOUT_STYLE_LINK_CLASS = 'font-semibold text-primary hover:underline';
 const SERVICE_CITY_PAGES = {
   'carpet-cleaning': CARPET_CLEANING_CITY_PAGES,
   'upholstery-cleaning': UPHOLSTERY_CLEANING_CITY_PAGES,
+  'tile-and-grout-cleaning': TILE_AND_GROUT_CLEANING_CITY_PAGES,
 };
 
-export default function ServicePage({ service, city, onNavigate, onOpenQuote }) {
+export default function ServicePage({ service, city, onNavigate, onOpenQuote, useLandingContent = false }) {
   const isParent = !!city.isParent;
-  const isCarpetLanding = service.id === 'carpet-cleaning' && isParent;
-  const isUpholsteryLanding = service.id === 'upholstery-cleaning' && isParent;
-  const isTileAndGroutLanding = service.id === 'tile-and-grout-cleaning' && isParent;
+  const cityPage = !useLandingContent ? SERVICE_CITY_PAGES[service.id]?.[city.slug] || null : null;
+  const isCarpetLanding = service.id === 'carpet-cleaning' && !cityPage && (useLandingContent || isParent);
+  const isUpholsteryLanding = service.id === 'upholstery-cleaning' && !cityPage && (useLandingContent || isParent);
+  const isTileAndGroutLanding = service.id === 'tile-and-grout-cleaning' && !cityPage && (useLandingContent || isParent);
   const pageContent = isCarpetLanding
     ? CARPET_CLEANING_PAGE
     : isUpholsteryLanding
@@ -30,7 +32,6 @@ export default function ServicePage({ service, city, onNavigate, onOpenQuote }) 
       : isTileAndGroutLanding
         ? TILE_AND_GROUT_CLEANING_PAGE
         : null;
-  const cityPage = !isParent ? SERVICE_CITY_PAGES[service.id]?.[city.slug] || null : null;
   const contentLinkClass = isUpholsteryLanding ? ABOUT_STYLE_LINK_CLASS : CONTENT_LINK_CLASS;
   const seoContent = cityPage || pageContent;
   const parentCity = getParentCity();

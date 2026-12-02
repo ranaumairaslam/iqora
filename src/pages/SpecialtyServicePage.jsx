@@ -8,6 +8,9 @@ import WhatsAppIcon from '../components/shared/WhatsAppIcon';
 
 const fill = (text, city) => (text ? text.replace(/\{city\}/g, city) : text);
 
+const CONTENT_LINK_CLASS =
+  'font-bold text-primary underline underline-offset-2 hover:text-primary-hover transition-colors';
+
 export default function SpecialtyServicePage({ service, onNavigate, onOpenQuote }) {
   const Icon = service.icon;
   const baseCity = getParentCity().name;
@@ -95,7 +98,7 @@ export default function SpecialtyServicePage({ service, onNavigate, onOpenQuote 
                 {pageContent.ownerNote}
               </p>
             )}
-            <div className="mt-8 flex flex-col sm:flex-row gap-4">
+            <div className="mt-8 flex flex-wrap items-center gap-4">
               <button onClick={onOpenQuote} className="btn-primary-tw">
                 <span>Get a Free Quote</span>
                 <ArrowRight size={16} />
@@ -110,9 +113,6 @@ export default function SpecialtyServicePage({ service, onNavigate, onOpenQuote 
                 <WhatsAppIcon size={16} />
                 <span>Get a Quote on WhatsApp</span>
               </a>
-              <button onClick={() => onNavigate('pricing')} className="btn-outline-tw">
-                <span>View Pricing</span>
-              </button>
             </div>
           </div>
           <div className="relative">
@@ -348,7 +348,7 @@ export default function SpecialtyServicePage({ service, onNavigate, onOpenQuote 
                 <React.Fragment key={index}>
                   {segment.text}
                   {segment.href && (
-                    <a href={segment.href} onClick={(event) => { event.preventDefault(); onNavigate(segment.href); }} className="underline">
+                    <a href={segment.href} onClick={(event) => { event.preventDefault(); onNavigate(segment.href); }} className={CONTENT_LINK_CLASS}>
                       {segment.linkText}
                     </a>
                   )}
@@ -371,7 +371,7 @@ export default function SpecialtyServicePage({ service, onNavigate, onOpenQuote 
             {pageContent && (
               <p className="text-slate-600 dark:text-slate-300 text-sm leading-relaxed mt-4">
                 {pageContent.faqIntro}{' '}
-                <a href={pageContent.faqLinkHref} onClick={(event) => { event.preventDefault(); onNavigate(pageContent.faqLinkHref); }} className="underline">
+                <a href={pageContent.faqLinkHref} onClick={(event) => { event.preventDefault(); onNavigate(pageContent.faqLinkHref); }} className={CONTENT_LINK_CLASS}>
                   {pageContent.faqLinkText}
                 </a>
                 {pageContent.faqOutro}
@@ -388,7 +388,7 @@ export default function SpecialtyServicePage({ service, onNavigate, onOpenQuote 
         text={pageContent ? (
           <>
             {pageContent.ctaIntro}{' '}
-            <a href={pageContent.ctaLinkHref} onClick={(event) => { event.preventDefault(); onNavigate(pageContent.ctaLinkHref); }} className="underline">
+            <a href={pageContent.ctaLinkHref} onClick={(event) => { event.preventDefault(); onNavigate(pageContent.ctaLinkHref); }} className={CONTENT_LINK_CLASS}>
               {pageContent.ctaLinkText}
             </a>
             {pageContent.ctaOutro}
