@@ -21,7 +21,7 @@ export const BRAND = {
   rating: '4.9',
   reviewCount: '320',
   legalName: 'IQORA Cleaning Services',
-  footerBlurb: 'IQORA is a family-run cleaning company serving North Hollywood and the San Fernando Valley with expert carpet, upholstery, and tile & grout cleaning — eco-friendly products, honest pricing, and a satisfaction guarantee on every job. We speak English, Spanish, Hindi, and Punjabi.',
+  footerBlurb: 'IQORA is a family-run cleaning company serving North Hollywood and the San Fernando Valley with expert carpet, upholstery, and tile & grout cleaning, eco-friendly products, honest pricing, and a satisfaction guarantee on every job. We speak English, Spanish, Hindi, and Punjabi.',
 };
 
 export const STATS = {
@@ -108,12 +108,12 @@ export const CITIES = [
   {
     slug: 'pomona',
     name: 'Pomona',
-    note: 'Pomona’s historic homes and rentals trust IQORA for careful fiber-id testing and pet-safe carpet and upholstery cleaning.',
+    note: 'From Victorian homes in Lincoln Park to student apartments near Cal Poly and family houses in Phillips Ranch, Pomona residents count on IQORA for carpet, upholstery, and tile cleaning.',
   },
   {
     slug: 'anaheim',
     name: 'Anaheim',
-    note: 'Anaheim households — from the Colony to Anaheim Hills — count on us for allergen-friendly carpet cleaning and grout restoration.',
+    note: 'From family homes in Anaheim Hills to the historic Colony District and condos in the Platinum Triangle, Anaheim residents count on IQORA for carpet, upholstery, and tile cleaning at LA prices.',
   },
   {
     slug: 'huntington-beach',
@@ -123,65 +123,2759 @@ export const CITIES = [
   {
     slug: 'long-beach',
     name: 'Long Beach',
-    note: 'From Bixby Knolls apartments to Naples Island homes, Long Beach customers trust our eco-certified carpet, rug, and tile cleaning.',
+    note: 'From California Heights bungalows to Belmont Shore cottages and Alamitos Beach apartments, Long Beach residents count on IQORA for carpet, upholstery, and tile cleaning done in their homes.',
   },
   {
     slug: 'torrance',
     name: 'Torrance',
-    note: 'Torrance families and South Bay offices book our same-week appointments for pet-safe carpet cleaning and gleaming tile floors.',
+    note: 'From ranch homes in Southwood to two-story houses in North Torrance and townhomes near Del Amo, Torrance families count on IQORA for pet-friendly carpet, upholstery, and tile cleaning.',
   },
   {
     slug: 'santa-monica',
     name: 'Santa Monica',
-    note: 'Santa Monica’s beachside apartments and boutiques need discreet, fast-drying cleaning — our low-moisture methods deliver exactly that.',
+    note: 'From Ocean Park cottages to North of Montana family homes and Downtown condos, Santa Monica residents count on IQORA to clear sand, salt, and mildew from carpet, upholstery, and tile.',
   },
   {
     slug: 'los-angeles',
     name: 'Los Angeles',
     isParent: true,
-    note: 'Our home base. From Hollywood apartments to Westside family homes, we clean carpets, upholstery, and tile across the city every week.',
+    note: 'From Silver Lake bungalows to Valley family homes and Koreatown apartments, Los Angeles residents count on IQORA for carpet, upholstery, and tile cleaning done right in their homes.',
   },
   {
     slug: 'pasadena',
     name: 'Pasadena',
-    note: 'From Old Pasadena businesses to Craftsman-era homes, we use heritage-safe methods on every floor and fabric.',
+    note: 'From Craftsman bungalows in Bungalow Heaven to Old Pasadena lofts and foothill homes in Hastings Ranch, Pasadena residents count on IQORA for careful carpet, upholstery, and tile cleaning.',
   },
   {
     slug: 'santa-clarita',
     name: 'Santa Clarita',
-    note: 'Santa Clarita’s family homes and new builds rely on us for whole-home carpet packages and grout sealing, usually within the same week.',
+    note: 'From Valencia family homes to Saugus, Newhall, and Canyon Country, Santa Clarita residents count on IQORA for carpet, upholstery, and tile cleaning at the same prices as Los Angeles.',
   },
   {
     slug: 'thousand-oaks',
     name: 'Thousand Oaks',
-    note: 'Thousand Oaks families refer us again and again for detail-obsessed upholstery care and deep carpet cleaning in the Conejo Valley.',
+    note: 'From North Ranch and Lynn Ranch to Newbury Park and Dos Vientos, Conejo Valley homeowners count on IQORA for carpet, upholstery, and tile cleaning at the same prices as Los Angeles.',
   },
   {
     slug: 'beverly-hills',
     name: 'Beverly Hills',
-    note: 'Beverly Hills estates and designer interiors receive white-glove care — from fine upholstery and delicate rugs to stone-safe tile cleaning.',
+    note: 'From homes in the Flats to Trousdale Estates and apartments south of Wilshire, Beverly Hills residents count on IQORA for discreet, fabric-tested cleaning of carpet, upholstery, stone, and fine rugs.',
   },
   {
     slug: 'west-hollywood',
     name: 'West Hollywood',
-    note: 'WeHo apartments, showrooms, and restaurants book us for discreet, after-hours carpet and upholstery cleaning that never interrupts business.',
+    note: 'From Norma Triangle apartments to Sunset Strip condos and Design District lofts, West Hollywood residents count on IQORA for pet-friendly carpet, upholstery, and tile cleaning.',
   },
   {
     slug: 'culver-city',
     name: 'Culver City',
-    note: 'From downtown lofts to studio offices, Culver City homes and businesses trust our eco-certified, fragrance-free cleaning.',
+    note: 'From family homes in Carlson Park and Sunkist Park to condos near Downtown Culver City, residents count on IQORA for kid-friendly carpet, upholstery, and tile cleaning.',
   },
   {
     slug: 'glendale',
     name: 'Glendale',
-    note: 'Serving Glendale families and businesses — from the Americana corridor to the Verdugo Woodlands — with eco-certified cleaning products.',
+    note: 'From Spanish-style homes in Rossmoyne to Downtown Glendale high-rises and foothill homes in Verdugo Woodlands, Glendale residents count on IQORA for careful carpet, upholstery, and tile cleaning.',
   },
   {
     slug: 'burbank',
     name: 'Burbank',
-    note: 'From Media District studios to Magnolia Park bungalows, Burbank homes and offices trust IQORA for fast-drying, low-moisture cleaning.',
+    note: 'From mid-century ranch homes in Magnolia Park to hillside houses and Media District condos, Burbank residents count on IQORA for carpet, upholstery, and tile cleaning just minutes from our base.',
   },
 ];
+
+export const AREAS_WE_SERVE_PAGE = {
+  title: 'Carpet & Upholstery Cleaning Service Areas in SoCal | IQORA',
+  description:
+    'Find IQORA carpet, upholstery, and tile cleaning in your city. We serve 20 cities across Los Angeles, Orange County, the Inland Empire, and in Thousand Oaks.',
+  heroBadge: 'Service area',
+  heroHeading: 'Carpet & Upholstery Cleaning Service Areas',
+  heroIntro:
+    'IQORA Cleaning Services is based in Los Angeles and serves 20 cities across Los Angeles County, Orange County, the Inland Empire, and Thousand Oaks. Find your city below for carpet, upholstery, and tile and grout cleaning with local details for your area.',
+  citiesBadge: 'Find your city',
+  citiesHeading: 'Our 20 Service Areas Across Southern California',
+  citiesIntro:
+    'Each city below has its own page for carpet, upholstery, and tile and grout cleaning, written around the homes and cleaning needs in that area. Area rugs, mattresses, leather couches, curtains, and Scotchgard protection are available in every city as well, and they can be combined with any of our carpet, upholstery, and specialty cleaning services in a single visit.',
+  regions: [
+    {
+      label: 'Los Angeles County',
+      cities: [
+        {
+          slug: 'los-angeles',
+          name: 'Los Angeles',
+          badge: 'Home base',
+          description:
+            'Los Angeles is our home base, and its homes cover nearly every cleaning challenge in one city: apartments with years-old carpet, 1920s bungalows with original tile, and hillside houses where sofas and rugs take daily wear. Being local also makes Los Angeles the easiest city for us to schedule.',
+        },
+        {
+          slug: 'burbank',
+          name: 'Burbank',
+          description:
+            'Burbank’s neighborhoods, from Magnolia Park to the Rancho, are full of mid-century ranch homes and bungalows, many with wall-to-wall carpet that has outlasted several owners. Deep extraction often revives that older carpet enough to put off replacing it, and Burbank is one of the closest cities to our base.',
+        },
+        {
+          slug: 'glendale',
+          name: 'Glendale',
+          description:
+            'Glendale mixes large apartment complexes with older Spanish-style homes in the hills. Renters here often need carpet cleaned before a move-out inspection, while older homes commonly have original tile and grout in kitchens and bathrooms that responds well to a deep cleaning.',
+        },
+        {
+          slug: 'pasadena',
+          name: 'Pasadena',
+          description:
+            'Pasadena’s Craftsman bungalows and historic homes often pair hardwood floors with area rugs, and older kitchens and baths with original tile. Wool rugs and vintage grout both need a gentler, material-specific approach than standard carpet, which is how we handle them.',
+        },
+        {
+          slug: 'west-hollywood',
+          name: 'West Hollywood',
+          description:
+            'Most West Hollywood residents live in apartments and condos, often on upper floors with limited street parking. Our portable extraction equipment comes right up to your unit, making carpet and sofa cleaning simple in buildings where truck-mounted systems can’t reach.',
+        },
+        {
+          slug: 'beverly-hills',
+          name: 'Beverly Hills',
+          description:
+            'Beverly Hills homes often feature designer upholstery, silk and wool rugs, and fine tile throughout. Those materials leave no room for guesswork, so we check fabric cleaning codes and fiber types before any cleaning solution touches them.',
+        },
+        {
+          slug: 'santa-monica',
+          name: 'Santa Monica',
+          description:
+            'Santa Monica’s coastal apartments and condos deal with sand tracked in from the beach and humid ocean air that can slow drying. Regular deep cleaning pulls abrasive sand out of carpet fibers before it wears them down, and running fans or AC helps rooms dry faster afterward.',
+        },
+        {
+          slug: 'culver-city',
+          name: 'Culver City',
+          description:
+            'Culver City blends 1940s bungalows with newer condos and townhomes around downtown and the Arts District. That mix means everything from older carpet that needs reviving to newer upholstery worth protecting with Scotchgard right after its first professional cleaning.',
+        },
+        {
+          slug: 'torrance',
+          name: 'Torrance',
+          description:
+            'Torrance is a South Bay city of single-family homes, many with carpeted bedrooms, tiled kitchens, and family rooms built around a big sectional. Booking carpet, tile, and upholstery cleaning together in one visit makes the most of our bundle pricing.',
+        },
+        {
+          slug: 'long-beach',
+          name: 'Long Beach',
+          description:
+            'Long Beach homes range from historic Craftsman houses in Bixby Knolls and Belmont Heights to apartments near the shoreline. Sand, sea air, and busy households all take a toll on carpet and upholstery, and older tile often hides years of grime in its grout lines.',
+        },
+        {
+          slug: 'santa-clarita',
+          name: 'Santa Clarita',
+          description:
+            'Santa Clarita’s family neighborhoods in Valencia, Saugus, and Canyon Country are mostly newer tract homes with carpeted bedrooms and busy living rooms. Dry, dusty air from the surrounding hills settles into fibers, so many families benefit from a deep cleaning every 6 to 12 months.',
+        },
+        {
+          slug: 'pomona',
+          name: 'Pomona',
+          description:
+            'Pomona has some of the Pomona Valley’s oldest neighborhoods, including historic homes around Lincoln Park, alongside apartments and family houses across the city. Older carpet and original tile respond well to deep cleaning, and inland dust makes regular cleaning worth scheduling.',
+        },
+      ],
+    },
+    {
+      label: 'Ventura County',
+      cities: [
+        {
+          slug: 'thousand-oaks',
+          name: 'Thousand Oaks',
+          description:
+            'Thousand Oaks, in the Conejo Valley, is known for spacious suburban homes with several carpeted rooms, large area rugs, and family sofas that get daily use. It sits at the western edge of our service area, so visits here are scheduled ahead for a clear arrival window.',
+        },
+      ],
+    },
+    {
+      label: 'Orange County',
+      cities: [
+        {
+          slug: 'anaheim',
+          name: 'Anaheim',
+          description:
+            'Anaheim’s neighborhoods, from the historic Colony district to Anaheim Hills, include everything from 1920s homes to newer hillside houses. Busy households, rental properties, and tiled entryways mean carpet, upholstery, and grout all see heavy wear across the city.',
+        },
+        {
+          slug: 'santa-ana',
+          name: 'Santa Ana',
+          description:
+            'Santa Ana’s historic neighborhoods, like Floral Park and French Park, sit alongside downtown lofts and busy family homes. Older houses often have original tile and well-used carpet, and larger households put extra wear on sofas and sectionals.',
+        },
+        {
+          slug: 'irvine',
+          name: 'Irvine',
+          description:
+            'Irvine’s master-planned villages are full of newer homes and condos, many with tiled kitchens and entryways alongside carpeted bedrooms. Renters make up a large share of residents, and many need a professional carpet cleaning before a move-out inspection.',
+        },
+        {
+          slug: 'huntington-beach',
+          name: 'Huntington Beach',
+          description:
+            'Huntington Beach homes see a steady stream of sand tracked in from the beach, plus salty, humid air near the coast. Tiled entryways and carpeted living areas both collect that grit, and deep cleaning keeps it from grinding down fibers and dulling grout.',
+        },
+      ],
+    },
+    {
+      label: 'Inland Empire',
+      cities: [
+        {
+          slug: 'riverside',
+          name: 'Riverside',
+          description:
+            'Riverside’s larger single-family homes often have several carpeted rooms, and the hot, dry inland climate carries fine dust indoors. Riverside sits farther from our Los Angeles base, so visits are scheduled in advance, and bundling rooms and furniture into one trip saves the most.',
+        },
+        {
+          slug: 'san-bernardino',
+          name: 'San Bernardino',
+          description:
+            'San Bernardino homes deal with dry winds and inland dust that settle deep into carpet, rugs, and upholstery, and hard water can leave a dull film on tile floors. Visits here are scheduled ahead, so booking a few days early gives you the widest choice of times.',
+        },
+        {
+          slug: 'ontario',
+          name: 'Ontario',
+          description:
+            'Ontario is growing fast, with new homes in Ontario Ranch alongside established neighborhoods near downtown. New carpet stays looking new longer when it’s cleaned before dirt builds up, and freshly cleaned sofas are ideal candidates for Scotchgard protection.',
+        },
+      ],
+    },
+  ],
+  coverageHeading: 'Not Sure If We Reach Your Address?',
+  coverageIntro:
+    'If you live near the edge of our service area or just outside one of our 20 cities, give us a call. We’ll check your address and tell you honestly whether we can schedule a visit.',
+  faqs: [
+    {
+      q: 'Which areas does IQORA serve?',
+      a: 'We serve 20 cities across four counties: 12 in Los Angeles County, 4 in Orange County, 3 in the Inland Empire, and Thousand Oaks in Ventura County. Each city has its own page for carpet, upholstery, and tile and grout cleaning with local details.',
+    },
+    {
+      q: 'What if my city isn’t listed?',
+      a: 'Call or message us with your address before booking. Nearby neighborhoods can often be added when the schedule allows, and we’ll tell you honestly if your location is outside the area we can reach reliably, rather than booking a visit we can’t keep.',
+    },
+    {
+      q: 'Are all services available in every city?',
+      a: 'Yes. Carpet, upholstery, and tile and grout cleaning are available in all 20 cities, and so are our specialty services: area rugs, mattresses, leather couches, curtains, and Scotchgard protection. You can combine several of them in a single visit to save.',
+    },
+    {
+      q: 'Do you clean apartments and condos?',
+      a: 'Yes. Our hot water extraction equipment is portable, so it goes right up to your unit instead of relying on hoses run from a truck on the street. That makes upper-floor apartments and condos in cities like West Hollywood and Santa Monica simple to clean.',
+    },
+    {
+      q: 'How does scheduling work for cities farther away?',
+      a: 'Visits to cities farther from our Los Angeles base, like Riverside, San Bernardino, and Huntington Beach, are scheduled in advance so you get a clear arrival window. Booking a few days ahead gives you the widest choice of times, especially on weekends.',
+    },
+    {
+      q: 'Does carpet dry differently near the coast than inland?',
+      a: 'Yes, a little. Most carpets dry in about 6 to 12 hours, but coastal humidity in Santa Monica, Long Beach, and Huntington Beach can slow drying, while dry inland air in Riverside and San Bernardino often speeds it up. Fans and AC help anywhere.',
+    },
+    {
+      q: 'Do homes in inland cities need carpet cleaned more often?',
+      a: 'Usually, yes. Dry inland air and wind carry fine dust into carpets and upholstery in cities like Riverside, San Bernardino, Ontario, and Santa Clarita. Homes there, especially with pets or kids, often do best with a professional cleaning every 6 to 12 months.',
+    },
+    {
+      q: 'Does beach sand damage carpet?',
+      a: 'Over time, yes. Sand is sharp and abrasive, and when it’s tracked indoors it settles deep in carpet fibers and wears them down with every step. Regular vacuuming near entryways plus periodic deep cleaning helps carpet in beach cities last much longer.',
+    },
+    {
+      q: 'Does hard water affect tile and grout?',
+      a: 'It can. Much of Southern California has hard water, and the minerals leave a dull film on tile and settle into grout lines when floors are mopped. Tile and grout cleaning lifts that buildup along with everyday grime, restoring a cleaner, brighter look.',
+    },
+    {
+      q: 'Can you clean homes in gated communities?',
+      a: 'Yes. Just let us know about gate codes, parking passes, guest registration, or elevator reservations when you book. Having access details sorted ahead of time keeps the visit on schedule and avoids delays at the gate or in the building lobby for everyone.',
+    },
+  ],
+  ctaTitle: 'Ready for Cleaner Carpets and Furniture?',
+  ctaIntro:
+    'Tell us your city and what needs cleaning, and we’ll confirm your exact price before any work begins, with no hidden fees. You can also reach us directly through IQORA’s phone, WhatsApp, and email contact options.',
+  ctaTrustBadges: ['Upfront, posted prices', 'No hidden fees', '20 cities served'],
+};
+
+export const AREA_CITY_PAGES = {
+  'los-angeles': {
+    title: 'Cleaning Services in Los Angeles, CA | Carpet & Sofa | IQORA',
+    description:
+      'IQORA cleans carpet, sofas, tile, rugs, mattresses, and curtains across Los Angeles and the Valley. Upfront prices, same-day appointments, and no travel fees',
+    heroBadge: 'Local service area',
+    heroHeading: 'Professional Cleaning Services in Los Angeles',
+    heroIntro:
+      'From Silver Lake bungalows to Valley family homes and Koreatown apartments, Los Angeles residents count on IQORA for carpet, upholstery, and tile cleaning done right in their homes.',
+    servicesBadge: 'Available in Los Angeles',
+    servicesHeading: 'Our Cleaning Services in Los Angeles',
+    servicesIntro:
+      'IQORA is a Los Angeles company, and every service below is done in your home with portable equipment, priced up front, and backed by our 7-day re-treat guarantee.',
+    serviceDescriptions: {
+      'carpet-cleaning':
+        'Hot water extraction that lifts traffic lanes and pet odors from apartments and family homes, with carpet cleaning in Los Angeles starting at $40 per room.',
+      'upholstery-cleaning':
+        'Fabric-tested upholstery cleaning in Los Angeles for sofas, sectionals, and dining chairs, from $29 per seat.',
+      'tile-and-grout-cleaning':
+        'From vintage 1920s bathrooms to Saltillo floors, tile and grout cleaning in Los Angeles brings gray grout back to life at $5 per sq ft.',
+      'area-rug-cleaning':
+        'Wool, synthetic, and silk rugs are cleaned in your home, and area rug cleaning starts at $100 for a 5×8.',
+      'mattress-cleaning':
+        'Sweat, dust, and stains come out of the bed you sleep on every night with mattress cleaning, from $89 for a single.',
+      'leather-couch-cleaning':
+        'Leather couch cleaning at $40 per seat cleans and conditions leather so it stays soft in dry LA heat.',
+      'scotchgard-protection':
+        'Fresh carpet and fabric stay cleaner for longer with Scotchgard protection, applied right after cleaning.',
+      'curtain-cleaning':
+        'Drapes are cleaned while they’re still hanging, so nothing comes down, with curtain cleaning from $80 per window.',
+    },
+    whyHeading: 'Why Los Angeles Chooses IQORA',
+    whyCards: [
+      {
+        title: 'Owner-Led Service',
+        text: 'Owner Gurbaj Singh has spent 5 years cleaning Southern California homes, and IQORA has cleaned over 1,000 of them.',
+      },
+      {
+        title: 'Local Experts',
+        text: 'We know LA homes, from fragile 1920s grout to walk-up apartments without elevators and Valley homes in summer heat.',
+      },
+      {
+        title: '7-Day Re-Treat Guarantee',
+        text: 'If a stain returns within 7 days of service, we come back and re-treat the area free of charge.',
+      },
+    ],
+    localHeading: 'Cleaning Homes in Los Angeles',
+    localParagraphs: [
+      [
+        {
+          text: 'Los Angeles homes come in every shape, and each one needs something a little different. Spanish Revival houses in Los Feliz and Hancock Park have original tile and older fabrics that need gentle products, while apartments in Koreatown and Downtown usually call for move-out carpet and bathroom cleaning on a deadline. In the Valley, family homes in Sherman Oaks and Van Nuys deal with summer dust, pets, and well-used sectionals.',
+        },
+      ],
+      [
+        {
+          text: 'Whatever the home, pricing works the same way: carpet is $40 per room with a $120 minimum, sofas are $29 per seat, and tile is $5 per sq ft, all listed on our ',
+        },
+        {
+          linkText: 'cleaning prices for carpet, upholstery, and tile',
+          href: '/cleaning-services-pricing',
+          textAfter: '. You get one confirmed total before work starts, and nothing is charged by the hour.',
+        },
+      ],
+    ],
+    faqHeading: 'Los Angeles Cleaning Services FAQs',
+    faqs: [
+      {
+        q: 'Is IQORA based in Los Angeles?',
+        a: 'Yes. IQORA Cleaning Services is a Los Angeles company based in North Hollywood and run by owner Gurbaj Singh. We come to you, so there’s no shop to visit. Every job is done in your home with portable equipment we carry in by hand.',
+      },
+      {
+        q: 'Do you serve the San Fernando Valley as well as central LA?',
+        a: 'Yes. We clean homes across central Los Angeles, the Westside, the Eastside, and the Valley, including Sherman Oaks, Studio City, Van Nuys, and North Hollywood. Prices are the same everywhere in the city, with no travel fees for any neighborhood.',
+      },
+      {
+        q: 'Which cleaning services can I book in Los Angeles?',
+        a: 'You can book carpet, upholstery, tile and grout, area rug, mattress, leather couch, and curtain cleaning, plus Scotchgard protection for carpet and fabric. Each one is done in your home, and any of them can be combined in a single visit.',
+      },
+      {
+        q: 'Can I book several cleaning services in one visit?',
+        a: 'Yes. Many customers book carpet, sofa, and tile cleaning together. Each service is priced on its own, and we add them up and confirm one total with you before starting. One visit also means less disruption to your day than separate appointments.',
+      },
+      {
+        q: 'How quickly can you come to a home in Los Angeles?',
+        a: 'Same-day appointments are often available, and next-day is usually easy to arrange. We work Monday to Friday, 9 AM to 5 PM. Message us in the morning with what needs cleaning, and we’ll tell you the earliest time we can be there.',
+      },
+      {
+        q: 'Do you charge for travel or parking in Los Angeles?',
+        a: 'We never charge travel fees. In neighborhoods with permit or metered parking, it helps to tell us when booking so we can plan, and a driveway spot or guest pass is always welcome. Parking never changes the price we quote you.',
+      },
+      {
+        q: 'Can you clean a whole apartment before I move out?',
+        a: 'Yes. A typical move-out visit covers carpet in the bedrooms, tile and grout in the kitchen and bathroom, and sometimes a mattress or sofa. Book a few days before your inspection so everything is dry, and we’ll confirm the full price up front.',
+      },
+      {
+        q: 'What languages do you speak?',
+        a: 'We speak English, Spanish, Hindi, and Punjabi, so you can book, ask questions, and walk through the job in the language you’re most comfortable with. Just let us know your preference when you message or call us.',
+      },
+      {
+        q: 'How do I get a price for my home?',
+        a: 'Send photos and a short description on WhatsApp, or call us. For most jobs, we can give you a clear price from the photos. Either way, we confirm your exact total in person before any cleaning starts, so there are no surprises.',
+      },
+      {
+        q: 'Which areas outside Los Angeles do you serve?',
+        a: 'Besides Los Angeles, we serve 19 other cities, including Burbank, Glendale, Pasadena, Santa Monica, and Long Beach, plus Thousand Oaks, Orange County cities like Irvine and Anaheim, and the Inland Empire, including Riverside and Ontario.',
+      },
+    ],
+    servingHeading: 'Proudly Serving Los Angeles',
+    servingSegments: [
+      {
+        text: 'From Echo Park apartments to Westwood condos and Valley family homes, we clean across the whole city. Just over the hills, mid-century homes are covered by our ',
+      },
+      {
+        linkText: 'cleaning services in Burbank',
+        href: '/cleaning-services-in-burbank',
+        textAfter: ', and to the northeast, Spanish-style homes and high-rise condos are covered by our ',
+      },
+      {
+        linkText: 'cleaning services in Glendale',
+        href: '/cleaning-services-in-glendale',
+        textAfter: '.',
+      },
+    ],
+  },
+  burbank: {
+    title: 'Cleaning Services in Burbank, CA | Carpet & Sofa | IQORA',
+    description:
+      'IQORA cleans carpet, sofas, tile, rugs, mattresses, and curtains in Burbank homes, from mid-century ranches to condos. Upfront prices and same-day appointments',
+    heroBadge: 'Local service area',
+    heroHeading: 'Professional Cleaning Services in Burbank',
+    heroIntro:
+      'From mid-century ranch homes in Magnolia Park to hillside houses and Media District condos, Burbank residents count on IQORA for carpet, upholstery, and tile cleaning just minutes from our base.',
+    servicesBadge: 'Available in Burbank',
+    servicesHeading: 'Our Cleaning Services in Burbank',
+    servicesIntro:
+      'IQORA is based next door in North Hollywood, so Burbank homes get quick appointments for every service below, all done in your home and priced before we start.',
+    serviceDescriptions: {
+      'carpet-cleaning':
+        'Bedroom and family room carpet in Burbank’s ranch homes is refreshed with carpet cleaning in Burbank, from $40 per room.',
+      'upholstery-cleaning':
+        'Mid-century sofas and well-used family sectionals are cleaned with upholstery cleaning in Burbank at $29 per seat.',
+      'tile-and-grout-cleaning':
+        'Original 1950s countertops, mosaic showers, and hard water spots are handled by tile and grout cleaning in Burbank.',
+      'area-rug-cleaning':
+        'Rugs over hardwood and tile are cleaned in place, and area rug cleaning is $120 for an 8×10.',
+      'mattress-cleaning':
+        'Hot valley summers mean more sweat in the bed, which mattress cleaning removes from $89 per mattress.',
+      'leather-couch-cleaning':
+        'Dry heat cracks untreated leather, so leather couch cleaning includes conditioning at $40 per seat.',
+      'scotchgard-protection':
+        'Busy family rooms stay cleaner between visits with Scotchgard protection on carpet and fabric.',
+      'curtain-cleaning':
+        'Valley dust settles into drapes, which curtain cleaning removes without taking them down, from $80 per window.',
+    },
+    whyHeading: 'Why Burbank Chooses IQORA',
+    whyCards: [
+      {
+        title: 'Minutes Away',
+        text: 'We’re based in neighboring North Hollywood, so same-day appointments in Burbank are often available.',
+      },
+      {
+        title: 'Local Experts',
+        text: 'We know mid-century tile, hillside access, and how quickly carpet dries in a Burbank summer.',
+      },
+      {
+        title: '7-Day Re-Treat Guarantee',
+        text: 'If a stain returns within 7 days of service, we come back and re-treat the area free of charge.',
+      },
+    ],
+    localHeading: 'Cleaning Homes in Burbank',
+    localParagraphs: [
+      [
+        {
+          text: 'Many Burbank homes were built in the 1940s and 1950s, and they still have the details that come with that age: original tile countertops, small mosaic shower floors, and carpet laid over hardwood. Newer condos in the Media District and Downtown Burbank add light carpet and modern sofas, while homes in the Rancho area deal with dust and tracked-in dirt from horse trails.',
+        },
+      ],
+      [
+        {
+          text: 'Burbank homes pay exactly the same as Los Angeles, with no travel fees, and every price comes from our ',
+        },
+        {
+          linkText: 'published rates for carpet, upholstery, and tile cleaning',
+          href: '/cleaning-services-pricing',
+          textAfter:
+            '. You get one confirmed total before work begins and pay only after you’ve seen the results.',
+        },
+      ],
+    ],
+    faqHeading: 'Burbank Cleaning Services FAQs',
+    faqs: [
+      {
+        q: 'How close is IQORA to Burbank?',
+        a: 'Very close. IQORA is based in neighboring North Hollywood, so Burbank is one of the quickest trips we make. That’s why same-day appointments in Burbank are often available, even when you message us later in the morning.',
+      },
+      {
+        q: 'What cleaning services are available in Burbank?',
+        a: 'In Burbank, we offer carpet, upholstery, tile and grout, area rug, mattress, leather couch, and curtain cleaning, along with Scotchgard protection. All of them are done in your home, and you can book one service or several together.',
+      },
+      {
+        q: 'Which service should I start with if my whole home needs cleaning?',
+        a: 'Start with the surfaces your family uses most, which is usually carpet and the main sofa. If the budget allows, add kitchen and bathroom tile. We can look at everything during one visit and help you choose what makes the biggest difference.',
+      },
+      {
+        q: 'Can you work around my work-from-home schedule?',
+        a: 'Yes. Let us know which rooms you need to stay in and when your calls are, and we’ll plan the order of work around them. Our equipment runs in short stretches, so we can pause the noisiest steps during important meetings.',
+      },
+      {
+        q: 'Are your Burbank prices the same as in Los Angeles?',
+        a: 'Yes. Every city we serve pays the same prices, so a Burbank home pays the same per room, per seat, or per square foot as a home anywhere in Los Angeles. There are no travel fees, and your total is confirmed before we start.',
+      },
+      {
+        q: 'What should I clean before selling a Burbank home?',
+        a: 'Carpet and tile make the biggest difference in listing photos and showings, followed by any sofa or rug that’s being staged. Book a few days before photos so everything is fully dry, and any grout sealing has time to cure.',
+      },
+      {
+        q: 'Do you require a deposit to book?',
+        a: 'No. There’s no deposit to book an appointment. You pay after the cleaning is finished and you’ve seen the results, by cash, card, Zelle, or Venmo. Your total is always confirmed with you before any work begins.',
+      },
+      {
+        q: 'Can you reach homes in the Burbank Hills?',
+        a: 'Yes. Hillside homes with steep driveways or long stairways are no problem, since our portable equipment is carried in by hand. Let us know about any parking limits on narrow hillside streets, so we can plan where to park.',
+      },
+      {
+        q: 'Is there a minimum charge?',
+        a: 'Carpet cleaning has a $120 minimum, which covers up to three rooms. Other services are priced by the piece or the area, such as $29 per sofa seat or $225 per shower. We’ll tell you the exact total before we start working.',
+      },
+      {
+        q: 'How often should a Burbank home get a full deep clean?',
+        a: 'Most homes do well with carpet and upholstery cleaned every 12 to 18 months, and tile and grout every 12 to 24 months. Homes with pets, young kids, or allergies may benefit from cleaning more often, especially carpet.',
+      },
+    ],
+    servingHeading: 'Proudly Serving Burbank',
+    servingSegments: [
+      {
+        text: 'From Magnolia Park to the Burbank Hills, we clean homes across the whole city. Just to the east, Spanish-style houses and marble-floored condos are covered by our ',
+      },
+      {
+        linkText: 'cleaning services in Glendale',
+        href: '/cleaning-services-in-glendale',
+        textAfter: ', and to the south, apartments and Valley homes are covered by our ',
+      },
+      {
+        linkText: 'cleaning services in Los Angeles',
+        href: '/cleaning-services-in-los-angeles',
+        textAfter: '.',
+      },
+    ],
+  },
+  glendale: {
+    title: 'Cleaning Services in Glendale, CA | Carpet & Sofa | IQORA',
+    description:
+      'IQORA cleans carpet, sofas, tile, rugs, mattresses, and curtains in Glendale homes and high-rise condos. Free quotes, upfront prices, and same-day appointments',
+    heroBadge: 'Local service area',
+    heroHeading: 'Professional Cleaning Services in Glendale',
+    heroIntro:
+      'From Spanish-style homes in Rossmoyne to Downtown Glendale high-rises and foothill homes in Verdugo Woodlands, Glendale residents count on IQORA for careful carpet, upholstery, and tile cleaning.',
+    servicesBadge: 'Available in Glendale',
+    servicesHeading: 'Our Cleaning Services in Glendale',
+    servicesIntro:
+      'Whether it’s a single sofa or a whole home before a family gathering, every service below is done in your home or condo, with the price confirmed before we begin.',
+    serviceDescriptions: {
+      'carpet-cleaning':
+        'Bedrooms in family homes and condos are refreshed with carpet cleaning in Glendale, from $40 per room.',
+      'upholstery-cleaning':
+        'Inherited chairs, formal sofas, and family sectionals are spot-tested first with upholstery cleaning in Glendale.',
+      'tile-and-grout-cleaning':
+        'Marble, travertine, and porcelain get pH-neutral care through tile and grout cleaning in Glendale.',
+      'area-rug-cleaning':
+        'Rugs in formal living rooms are cleaned in place, and area rug cleaning is $60 when added to another service.',
+      'mattress-cleaning':
+        'Guest beds get freshened before relatives arrive with mattress cleaning, from $99 for a queen.',
+      'leather-couch-cleaning':
+        'Leather sofas and recliners are cleaned and conditioned through leather couch cleaning, with a loveseat at $80.',
+      'scotchgard-protection':
+        'Light formal sofas stay brighter after cleaning with Scotchgard protection at $30 per seat.',
+      'curtain-cleaning':
+        'Lined and blackout drapes are cleaned while hanging with curtain cleaning, from $135 per window for lined panels.',
+    },
+    whyHeading: 'Why Glendale Chooses IQORA',
+    whyCards: [
+      {
+        title: 'Free, Honest Quotes',
+        text: 'Send photos for a free quote, and we confirm your exact total before any work begins.',
+      },
+      {
+        title: 'Local Experts',
+        text: 'We know Glendale’s marble entries, older Spanish-style tile, and high-rise building rules.',
+      },
+      {
+        title: '7-Day Re-Treat Guarantee',
+        text: 'If a stain returns within 7 days of service, we come back and re-treat the area free of charge.',
+      },
+    ],
+    localHeading: 'Cleaning Homes in Glendale',
+    localParagraphs: [
+      [
+        {
+          text: 'Glendale homes often hold more than one generation of furniture and flooring. Houses in Adams Hill and Rossmoyne pair original tile with marble from later remodels and inherited chairs that need careful testing, while Downtown Glendale condos have light carpet and large-format porcelain. Many families also book a whole-home cleaning before holidays and gatherings, so we often handle carpet, sofas, rugs, and tile in one visit.',
+        },
+      ],
+      [
+        {
+          text: 'A typical whole-home visit with three carpeted rooms, a sofa, and a shower comes to $432, using the same figures listed on our ',
+        },
+        {
+          linkText: 'carpet, upholstery, and tile cleaning prices',
+          href: '/cleaning-services-pricing',
+          textAfter:
+            '. Your total is confirmed before work begins, and you pay only after you’ve seen the results.',
+        },
+      ],
+    ],
+    faqHeading: 'Glendale Cleaning Services FAQs',
+    faqs: [
+      {
+        q: 'What cleaning services do you offer in Glendale?',
+        a: 'In Glendale, we offer carpet, upholstery, tile and grout, area rug, mattress, leather couch, and curtain cleaning, plus Scotchgard protection. Every service is done in your home or condo, and you can combine them in one visit.',
+      },
+      {
+        q: 'Can you get my home ready before a big family gathering?',
+        a: 'Yes. Before holidays or family events, many customers book carpet, sofa, and dining chair cleaning together, plus tile in the kitchen. Book a few days ahead so everything is dry and ready before your guests arrive.',
+      },
+      {
+        q: 'How do you price a whole-home cleaning?',
+        a: 'Each service is priced on its own and added together. For example, three carpeted rooms at $120, a three-seat sofa at $87, and one shower at $225 come to $432. We confirm your full total with you before any cleaning begins.',
+      },
+      {
+        q: 'What does your satisfaction guarantee cover?',
+        a: 'If a spot we treated reappears within 7 days of your cleaning, we come back and re-treat it free. Some stains wick back up as carpet or fabric dries, and the guarantee covers that. Just send us a photo and we’ll schedule a visit.',
+      },
+      {
+        q: 'Can I book cleaning for my parents’ home in Glendale?',
+        a: 'Yes. Many customers book cleaning for parents or relatives. You can send photos, confirm the price, and arrange access by message, and we’ll keep you updated. Payment can be made by you after the job, even if you aren’t there.',
+      },
+      {
+        q: 'How long does a visit with several services take?',
+        a: 'It depends on the size of the home. A few carpeted rooms, a sofa, and a bathroom usually take about three to four hours. We’ll give you a time estimate when you book and let you know if anything will take longer.',
+      },
+      {
+        q: 'Which do you clean first, carpet, furniture, or tile?',
+        a: 'We usually clean upholstery and tile first, then carpet last, so nothing gets tracked across freshly cleaned carpet. On a multi-service visit, we plan the order so you can keep using part of the home while each area dries.',
+      },
+      {
+        q: 'Can you remove pet odors from the whole house?',
+        a: 'In most homes, yes. Pet odors usually live in several places, including the carpet, sofa cushions, rugs, and grout. We use enzyme treatment on each one, which breaks down the source of the smell instead of covering it up.',
+      },
+      {
+        q: 'Can you clean only part of my home?',
+        a: 'Yes. You don’t need to book the whole home. We’re happy to clean a single room of carpet, one sofa, one shower, or a single rug. Carpet has a $120 minimum, and every other service is priced by the piece or the area.',
+      },
+      {
+        q: 'Do you offer free estimates?',
+        a: 'Yes. Quotes are always free. Send photos on WhatsApp for a quick price, or ask for an on-site estimate. Either way, we confirm your exact total in person before any cleaning starts, and you’re never charged for a visit you didn’t book.',
+      },
+    ],
+    servingHeading: 'Proudly Serving Glendale',
+    servingSegments: [
+      {
+        text: 'From Kenneth Village to Sparr Heights, we clean homes and condos across Glendale. Just east, Craftsman homes and antique furniture are covered by our ',
+      },
+      {
+        linkText: 'cleaning services in Pasadena',
+        href: '/cleaning-services-in-pasadena',
+        textAfter: ', and just west, mid-century ranch homes are covered by our ',
+      },
+      {
+        linkText: 'cleaning services in Burbank',
+        href: '/cleaning-services-in-burbank',
+        textAfter: '.',
+      },
+    ],
+  },
+  pasadena: {
+    title: 'Cleaning Services in Pasadena, CA | Carpet & Sofa | IQORA',
+    description:
+      'IQORA cleans carpet, sofas, tile, rugs, mattresses, and curtains in Pasadena’s historic homes and condos. Careful methods, upfront prices, same-day visits.',
+    heroBadge: 'Local service area',
+    heroHeading: 'Professional Cleaning Services in Pasadena',
+    heroIntro:
+      'From Craftsman bungalows in Bungalow Heaven to Old Pasadena lofts and foothill homes in Hastings Ranch, Pasadena residents count on IQORA for careful carpet, upholstery, and tile cleaning.',
+    servicesBadge: 'Available in Pasadena',
+    servicesHeading: 'Our Cleaning Services in Pasadena',
+    servicesIntro:
+      'Pasadena homes often hold original tile, antique furniture, and wool rugs, so every service below starts with testing and is done in your home with the price confirmed first.',
+    serviceDescriptions: {
+      'carpet-cleaning':
+        'Bedrooms and stairs in older homes are refreshed with carpet cleaning in Pasadena, keeping moisture off original woodwork.',
+      'upholstery-cleaning':
+        'Mission chairs, antique pieces, and family sofas get gentle, low-moisture upholstery cleaning in Pasadena.',
+      'tile-and-grout-cleaning':
+        'Batchelder fireplaces and hex-tile bathrooms are handled carefully through tile and grout cleaning in Pasadena.',
+      'area-rug-cleaning':
+        'Wool rugs over original hardwood are cleaned in place, and area rug cleaning is $60 when added to another service.',
+      'mattress-cleaning':
+        'Guest beds get a fresh start before visitors arrive with mattress cleaning, from $99 for a queen.',
+      'leather-couch-cleaning':
+        'Vintage club chairs and leather sofas are cleaned and conditioned through leather couch cleaning at $40 per seat.',
+      'scotchgard-protection':
+        'Freshly cleaned carpet and fabric resist new spills with Scotchgard protection, applied in the same visit.',
+      'curtain-cleaning':
+        'Heavy drapes in older homes hold dust and musty odors, which curtain cleaning removes while they hang.',
+    },
+    whyHeading: 'Why Pasadena Chooses IQORA',
+    whyCards: [
+      {
+        title: 'Test Before We Clean',
+        text: 'Antique fabrics, art tile, and wool are tested in a hidden spot before any product is used.',
+      },
+      {
+        title: 'Local Experts',
+        text: 'We know Pasadena’s Craftsman homes, original wood finishes, and the fragile grout that comes with them.',
+      },
+      {
+        title: '7-Day Re-Treat Guarantee',
+        text: 'If a stain returns within 7 days of service, we come back and re-treat the area free of charge.',
+      },
+    ],
+    localHeading: 'Cleaning Homes in Pasadena',
+    localParagraphs: [
+      [
+        {
+          text: 'Pasadena is full of homes where the details matter. Craftsman bungalows in Bungalow Heaven and Madison Heights have original wood trim, Batchelder tile, and furniture as old as the house, while condos in Old Pasadena and family homes in Hastings Ranch need everyday stain and pet odor removal. Some homes near the foothills also want help with lingering smoke odor and fine ash after wildfire seasons.',
+        },
+      ],
+      [
+        {
+          text: 'Prices are the same as everywhere we work: carpet at $40 per room with a $120 minimum, sofas at $29 per seat, and tile at $5 per sq ft, as shown in our ',
+        },
+        {
+          linkText: 'price list for carpet, upholstery, and tile cleaning',
+          href: '/cleaning-services-pricing',
+          textAfter: '. Your total is confirmed before work begins, with no travel fees.',
+        },
+      ],
+    ],
+    faqHeading: 'Pasadena Cleaning Services FAQs',
+    faqs: [
+      {
+        q: 'What cleaning services do you offer in Pasadena?',
+        a: 'In Pasadena, we offer carpet, upholstery, tile and grout, area rug, mattress, leather couch, and curtain cleaning, plus Scotchgard protection. Every service is done in your home, and you can book one or several in the same visit.',
+      },
+      {
+        q: 'Do you have experience cleaning historic Pasadena homes?',
+        a: 'Yes. Many of the homes we clean in Pasadena are Craftsman and older houses with original tile, wood trim, and antique furniture. We test before cleaning, keep moisture away from wood finishes, and point out anything fragile before we begin.',
+      },
+      {
+        q: 'Can you help with smoke odor after a nearby wildfire?',
+        a: 'Often, yes. Light smoke odor and fine ash in carpet, sofas, rugs, and curtains usually improve a lot with deep cleaning. Heavy smoke damage that has reached walls, ducts, or insulation needs a fire restoration company first, and we’ll tell you honestly.',
+      },
+      {
+        q: 'Should I book cleaning before or after a renovation?',
+        a: 'After. Sanding, drywall, and painting create fine dust that settles into carpet, upholstery, and grout. Cover furniture and floors during the work, then book cleaning once the dust has settled, so everything is cleaned only once.',
+      },
+      {
+        q: 'Can I book a cleaning as a gift?',
+        a: 'Yes. A cleaning makes a thoughtful gift for parents, new homeowners, or a friend with a new baby. You can arrange the booking and payment, and we’ll contact the recipient to schedule a time that suits them and confirm what needs cleaning.',
+      },
+      {
+        q: 'How should I prepare my home for a visit with several services?',
+        a: 'Clear small items off the floors, remove blankets and pillows from the sofa, and take toiletries out of the shower. Keep pets in a separate room. We’ll handle the rest and let you know when each area is ready to use again.',
+      },
+      {
+        q: 'Will cleaning remove the musty smell of an older home?',
+        a: 'It usually helps a lot. Older homes often smell musty because dust, body oils, and moisture build up in carpet, drapes, rugs, and upholstery. Cleaning those surfaces removes much of the source. If damp walls or crawl spaces are the cause, those need checking.',
+      },
+      {
+        q: 'What happens if you find damage before cleaning?',
+        a: 'We’ll point it out before we start. Worn carpet, loose seams, faded fabric, or cracked grout are noted with you, so you know what cleaning can and can’t change. If cleaning could make damage worse, we’ll explain the risk and let you decide.',
+      },
+      {
+        q: 'Can I see examples of your work?',
+        a: 'Yes. Our portfolio page shows before-and-after photos from real homes, and our reviews page has feedback from customers across Southern California. You’re also welcome to send us photos of your own home, and we’ll tell you what to expect.',
+      },
+      {
+        q: 'Is winter a good time to clean carpet and upholstery?',
+        a: 'Yes. Winter is a good time to clean, especially before or after holiday guests. Drying can take a little longer on cool, damp days, so running the heater or a fan helps. We use controlled moisture so carpet and fabric still dry the same day.',
+      },
+    ],
+    servingHeading: 'Proudly Serving Pasadena',
+    servingSegments: [
+      {
+        text: 'From Linda Vista to Hastings Ranch, we clean homes across Pasadena. Just west, Spanish-style homes and marble-floored condos are covered by our ',
+      },
+      {
+        linkText: 'cleaning services in Glendale',
+        href: '/cleaning-services-in-glendale',
+        textAfter: ', and further southwest, apartments, bungalows, and Valley homes are covered by our ',
+      },
+      {
+        linkText: 'cleaning services in Los Angeles',
+        href: '/cleaning-services-in-los-angeles',
+        textAfter: '.',
+      },
+    ],
+  },
+  'west-hollywood': {
+    title: 'Cleaning Services in West Hollywood | Carpet & Sofa | IQORA',
+    description:
+      'IQORA cleans carpet, sofas, tile, rugs, mattresses, and curtains in West Hollywood apartments and condos. Pet-friendly, upfront prices, same-day appointments.',
+    heroBadge: 'Local service area',
+    heroHeading: 'Professional Cleaning Services in West Hollywood',
+    heroIntro:
+      'From Norma Triangle apartments to Sunset Strip condos and Design District lofts, West Hollywood residents count on IQORA for pet-friendly carpet, upholstery, and tile cleaning.',
+    servicesBadge: 'Available in West Hollywood',
+    servicesHeading: 'Our Cleaning Services in West Hollywood',
+    servicesIntro:
+      'Most West Hollywood homes are apartments and condos, so every service below is carried in by hand, works in tight spaces, and can be done while you’re home or away.',
+    serviceDescriptions: {
+      'carpet-cleaning':
+        'Pet stains and move-out carpet are handled with carpet cleaning in West Hollywood, from the $120 minimum for up to three rooms.',
+      'upholstery-cleaning':
+        'Designer sofas and the couch your dog has claimed are both cleaned with upholstery cleaning in West Hollywood.',
+      'tile-and-grout-cleaning':
+        'Subway tile showers and apartment bathrooms come clean with tile and grout cleaning in West Hollywood.',
+      'area-rug-cleaning':
+        'Rugs over apartment hardwood are cleaned on a protective barrier, and area rug cleaning is $100 for a 5×8.',
+      'mattress-cleaning':
+        'Pets sleeping on the bed leave dander and odors that mattress cleaning removes, from $99 for a queen.',
+      'leather-couch-cleaning':
+        'Leather sofas are cleaned and conditioned through leather couch cleaning, with a loveseat at $80.',
+      'scotchgard-protection':
+        'White and cream sofas stay brighter with Scotchgard protection at $30 per seat.',
+      'curtain-cleaning':
+        'Tall loft drapes are cleaned without coming down through curtain cleaning, from $120 per standard window.',
+    },
+    whyHeading: 'Why West Hollywood Chooses IQORA',
+    whyCards: [
+      {
+        title: 'Pet-Friendly Cleaning',
+        text: 'Enzyme treatment breaks down pet urine and odors at the source, in carpet, sofas, and rugs.',
+      },
+      {
+        title: 'Local Experts',
+        text: 'We know walk-up apartments, tight parking, and building rules across West Hollywood.',
+      },
+      {
+        title: '7-Day Re-Treat Guarantee',
+        text: 'If a stain returns within 7 days of service, we come back and re-treat the area free of charge.',
+      },
+    ],
+    localHeading: 'Cleaning Homes in West Hollywood',
+    localParagraphs: [
+      [
+        {
+          text: 'West Hollywood living usually means a smaller space that works hard. Studios and one-bedrooms in the Norma Triangle and West Hollywood West often hold one sofa, one rug, and a dog who uses both, while condos along the Sunset Strip and lofts in the Design District add designer furniture and tall windows. With so many renters, cleaning often happens right before a move-out inspection or a photo shoot at home.',
+        },
+      ],
+      [
+        {
+          text: 'A typical studio with carpet, a loveseat, and a bathroom comes to $669, using the figures on our ',
+        },
+        {
+          linkText: 'carpet, upholstery, and tile price list',
+          href: '/cleaning-services-pricing',
+          textAfter:
+            '. Walk-ups cost nothing extra, and your total is confirmed before any cleaning begins.',
+        },
+      ],
+    ],
+    faqHeading: 'West Hollywood Cleaning Services FAQs',
+    faqs: [
+      {
+        q: 'What cleaning services do you offer in West Hollywood?',
+        a: 'In West Hollywood, we offer carpet, upholstery, tile and grout, area rug, mattress, leather couch, and curtain cleaning, plus Scotchgard protection. Each service is done in your apartment or home, and they can all be combined in one visit.',
+      },
+      {
+        q: 'How much does it cost to clean a studio apartment?',
+        a: 'A typical studio with one carpeted room at the $120 minimum, a loveseat at $149, a 35 sq ft bathroom floor at $175, and a shower at $225 comes to $669. Your exact price depends on what you choose, and it’s confirmed before we start.',
+      },
+      {
+        q: 'Can you clean my apartment while I’m away?',
+        a: 'Yes. Many customers arrange access through a key, a lockbox, or a building concierge. Send us photos and confirm the price ahead of time, and we’ll send photos of the finished work. You can pay after the job, even if you aren’t home.',
+      },
+      {
+        q: 'Can my dog stay home during the cleaning?',
+        a: 'Yes, as long as they can stay in a separate room or crate while we work. Our equipment and hoses can startle pets, and wet areas need time to dry before paws walk on them. We’ll tell you when each area is ready for your pet again.',
+      },
+      {
+        q: 'How long does it take to clean a studio apartment?',
+        a: 'A studio with carpet, a sofa, and a bathroom usually takes about two to three hours. Carpet and upholstery then need 2 to 6 hours to dry. We’ll give you a time estimate when you book, so you can plan your day around it.',
+      },
+      {
+        q: 'Which services matter most in a small apartment with a dog?',
+        a: 'Usually the sofa and the carpet or rug, since that’s where dogs nap and odors build up. Enzyme treatment handles urine and drool at the source. Scotchgard on the sofa helps future accidents wipe up before they soak in.',
+      },
+      {
+        q: 'Can you clean a rug that sits on hardwood floors?',
+        a: 'Yes. We clean area rugs in your apartment and place protective barriers underneath, so moisture never reaches the hardwood. Rugs are cleaned with controlled moisture and left to dry flat, and we’ll let you know when to put furniture back.',
+      },
+      {
+        q: 'Can you clean tall curtains in a loft?',
+        a: 'Yes. Curtains are cleaned while they’re still hanging, so even tall panels in lofts and high-ceiling apartments don’t need to come down. Let us know the height of your windows when booking, so we bring the right equipment.',
+      },
+      {
+        q: 'Can you clean my home before a photo shoot or filming?',
+        a: 'Yes. Clean carpet, sofas, and tile make a big difference on camera. Book at least a day before the shoot so everything is fully dry, and tell us which rooms will be in frame so we can focus on the areas that matter most.',
+      },
+      {
+        q: 'How should I describe stains so you can quote accurately?',
+        a: 'Tell us what caused the stain if you know, how old it is, and anything you’ve already tried on it. Photos taken in daylight, both close up and from a distance, help most. That lets us price the job accurately and bring the right products.',
+      },
+    ],
+    servingHeading: 'Proudly Serving West Hollywood',
+    servingSegments: [
+      {
+        text: 'From the Rainbow District to West Hollywood North, we clean apartments and homes across the city. Just west, formal living rooms and stone floors are covered by our ',
+      },
+      {
+        linkText: 'cleaning services in Beverly Hills',
+        href: '/cleaning-services-in-beverly-hills',
+        textAfter: ', and to the east, homes and apartments across the city are covered by our ',
+      },
+      {
+        linkText: 'cleaning services in Los Angeles',
+        href: '/cleaning-services-in-los-angeles',
+        textAfter: '.',
+      },
+    ],
+  },
+  'beverly-hills': {
+    title: 'Cleaning Services in Beverly Hills, CA | IQORA Cleaning',
+    description:
+      'IQORA cleans carpet, fine upholstery, stone, silk rugs, mattresses, and drapes in Beverly Hills homes. Discreet, fabric-tested care with prices set upfront.',
+    heroBadge: 'Local service area',
+    heroHeading: 'Professional Cleaning Services in Beverly Hills',
+    heroIntro:
+      'From homes in the Flats to Trousdale Estates and apartments south of Wilshire, Beverly Hills residents count on IQORA for discreet, fabric-tested cleaning of carpet, upholstery, stone, and fine rugs.',
+    servicesBadge: 'Available in Beverly Hills',
+    servicesHeading: 'Our Cleaning Services in Beverly Hills',
+    servicesIntro:
+      'Fine fabrics, natural stone, and silk rugs each need a different approach, so every service below starts with testing and is done in your home with discretion.',
+    serviceTitles: {
+      'tile-and-grout-cleaning': 'Tile & Stone Cleaning',
+    },
+    serviceDescriptions: {
+      'carpet-cleaning':
+        'Wool and natural-fiber carpet gets lower heat and wool-safe products through carpet cleaning in Beverly Hills.',
+      'upholstery-cleaning':
+        'Mohair, linen, and designer pieces are tested fiber by fiber with upholstery cleaning in Beverly Hills.',
+      'tile-and-grout-cleaning':
+        'Marble foyers, limestone baths, and stone showers get pH-neutral care through tile and grout cleaning in Beverly Hills.',
+      'area-rug-cleaning':
+        'Silk rugs at $5.85 per sq ft and fine wool rugs are tested first with area rug cleaning.',
+      'mattress-cleaning':
+        'King and Cal King mattresses are freshened at $119 each with mattress cleaning.',
+      'leather-couch-cleaning':
+        'Designer leather is cleaned and conditioned through leather couch cleaning, kept separate from any fabric on the same piece.',
+      'scotchgard-protection':
+        'Light formal sofas and wool carpet stay cleaner with Scotchgard protection after cleaning.',
+      'curtain-cleaning':
+        'Pleated and delicate drapes are cleaned in place with curtain cleaning, from $155 per window for pleated panels.',
+    },
+    whyHeading: 'Why Beverly Hills Chooses IQORA',
+    whyCards: [
+      {
+        title: 'Discreet Service',
+        text: 'We work only in the rooms you choose and never photograph your home without permission.',
+      },
+      {
+        title: 'Local Experts',
+        text: 'We know marble, mohair, silk, and the care each one needs in Beverly Hills homes.',
+      },
+      {
+        title: '7-Day Re-Treat Guarantee',
+        text: 'If a stain returns within 7 days of service, we come back and re-treat the area free of charge.',
+      },
+    ],
+    localHeading: 'Cleaning Homes in Beverly Hills',
+    localParagraphs: [
+      [
+        {
+          text: 'Homes in Beverly Hills often combine materials that each need their own care. Formal living rooms in the Flats pair mohair and linen sofas with silk rugs and marble floors, while estates in Trousdale and the Post Office area have media rooms, guest houses, and several floors of wool carpet. Many homes are coordinated by a house manager, and larger visits can be spread over more than one day.',
+        },
+      ],
+      [
+        {
+          text: 'Pricing stays simple and is the same as in every city we serve, as shown on our ',
+        },
+        {
+          linkText: 'carpet, upholstery, and tile cleaning rates',
+          href: '/cleaning-services-pricing',
+          textAfter:
+            '. A larger home costs more only because there’s more to clean, and every total is confirmed before work begins.',
+        },
+      ],
+    ],
+    faqHeading: 'Beverly Hills Cleaning Services FAQs',
+    faqs: [
+      {
+        q: 'What cleaning services do you offer in Beverly Hills?',
+        a: 'In Beverly Hills, we offer carpet, upholstery, tile and stone, area rug, mattress, leather couch, and curtain cleaning, plus Scotchgard protection. Every service is done in your home, from a single room to several floors in one visit.',
+      },
+      {
+        q: 'How do you protect our privacy in the home?',
+        a: 'We treat every home with discretion. We only work in the rooms you’ve asked us to clean, and we never photograph your home or share where we’ve worked without your permission. If you need to approve our visit details in advance, just tell us.',
+      },
+      {
+        q: 'Can you clean a large estate over more than one day?',
+        a: 'Yes. For large homes, we can split the work over consecutive days, room by room or floor by floor, so parts of the home stay usable. We’ll plan the schedule with you or your house manager and confirm the full price before starting.',
+      },
+      {
+        q: 'Can you clean silk and antique rugs?',
+        a: 'Yes, with testing first. Silk rugs are cleaned at $5.85 per sq ft, using low moisture and products made for delicate fibers. Antique rugs are checked for loose dyes and weak areas, and if one can’t be cleaned safely in the home, we’ll tell you.',
+      },
+      {
+        q: 'Do you charge more for larger or luxury homes?',
+        a: 'No. Pricing is the same in every home and every city we serve, based on rooms, seats, or square feet. A larger home costs more only because there’s more to clean, and your total is always confirmed before any work begins.',
+      },
+      {
+        q: 'How should I care for fine fabrics and rugs between cleanings?',
+        a: 'Vacuum gently and regularly, rotate rugs and cushions to spread wear, and keep fine fabrics out of strong direct sun. Blot spills right away rather than rubbing, and avoid home spot cleaners on silk, mohair, or wool, which can leave rings.',
+      },
+      {
+        q: 'What if a piece can’t be cleaned safely?',
+        a: 'We’ll tell you before we start. Some fabrics, dyes, or antique pieces can be damaged by any in-home cleaning. In that case, we explain the risk, suggest a specialist if one is better suited, and never clean a piece you haven’t approved.',
+      },
+      {
+        q: 'Can you clean a second home or a rental property I own?',
+        a: 'Yes. We clean second homes, guest houses, and rental properties across all the cities we serve. You can arrange access and approve the price remotely, and we’ll send photos of the finished work if you’re not there.',
+      },
+      {
+        q: 'Do you clean wall tapestries or textile art?',
+        a: 'No. Hanging tapestries, framed textiles, and fabric artwork need a textile conservator, since cleaning them in place can damage fibers and dyes. We’re happy to clean the rugs, furniture, and drapes in the same room instead.',
+      },
+      {
+        q: 'Can you work in gated homes and communities?',
+        a: 'Yes. Share any gate codes, guard check-in details, or parking instructions when you book, and we’ll arrive prepared. If your community requires visitor registration in advance, we can send our arrival time and vehicle details.',
+      },
+    ],
+    servingHeading: 'Proudly Serving Beverly Hills',
+    servingSegments: [
+      {
+        text: 'From Roxbury Park to the hills above Sunset, we clean homes across Beverly Hills. Just east, apartments with pets and designer sofas are covered by our ',
+      },
+      {
+        linkText: 'cleaning services in West Hollywood',
+        href: '/cleaning-services-in-west-hollywood',
+        textAfter: ', and toward the coast, beach condos and family homes are covered by our ',
+      },
+      {
+        linkText: 'cleaning services in Santa Monica',
+        href: '/cleaning-services-in-santa-monica',
+        textAfter: '.',
+      },
+    ],
+  },
+  'santa-monica': {
+    title: 'Cleaning Services in Santa Monica | Carpet & Sofa | IQORA',
+    description:
+      'IQORA cleans carpet, sofas, tile, rugs, mattresses, and curtains in Santa Monica homes and beach condos. Sand and mildew handled, upfront prices, fast visits.',
+    heroBadge: 'Local service area',
+    heroHeading: 'Professional Cleaning Services in Santa Monica',
+    heroIntro:
+      'From Ocean Park cottages to North of Montana family homes and Downtown condos, Santa Monica residents count on IQORA to clear sand, salt, and mildew from carpet, upholstery, and tile.',
+    servicesBadge: 'Available in Santa Monica',
+    servicesHeading: 'Our Cleaning Services in Santa Monica',
+    servicesIntro:
+      'Beach sand, salty air, and coastal humidity shape how Santa Monica homes need cleaning, and every service below is built around them, done in your home with the price confirmed first.',
+    serviceDescriptions: {
+      'carpet-cleaning':
+        'Sand is vacuumed out before washing with carpet cleaning in Santa Monica, so it isn’t ground deeper into the pile.',
+      'upholstery-cleaning':
+        'Linen sofas, salt marks, and musty cushions are handled with upholstery cleaning in Santa Monica.',
+      'tile-and-grout-cleaning':
+        'Mildew-prone shower grout and cement tile come clean with tile and grout cleaning in Santa Monica.',
+      'area-rug-cleaning':
+        'Entry and patio-door rugs hold the most sand, and area rug cleaning lifts it out from $100 for a 5×8.',
+      'mattress-cleaning':
+        'Sand and sunscreen reach the bed too, and mattress cleaning removes them from $89 per mattress.',
+      'leather-couch-cleaning':
+        'Salt air dries leather over time, so leather couch cleaning includes conditioning at $40 per seat.',
+      'scotchgard-protection':
+        'Freshly cleaned carpet resists sand and spills better with Scotchgard protection at $27 per room.',
+      'curtain-cleaning':
+        'Damp ocean air leaves drapes smelling stale, which curtain cleaning fixes without taking them down.',
+    },
+    whyHeading: 'Why Santa Monica Chooses IQORA',
+    whyCards: [
+      {
+        title: 'Built for Coastal Homes',
+        text: 'We remove sand first and use low moisture, so carpet and fabric dry well even on gray days.',
+      },
+      {
+        title: 'Local Experts',
+        text: 'We know Santa Monica condos, elevator rules, and how marine air affects mildew and drying.',
+      },
+      {
+        title: '7-Day Re-Treat Guarantee',
+        text: 'If a stain returns within 7 days of service, we come back and re-treat the area free of charge.',
+      },
+    ],
+    localHeading: 'Cleaning Homes in Santa Monica',
+    localParagraphs: [
+      [
+        {
+          text: 'Being close to the ocean changes how a home gets dirty. Sand travels from beach bags into carpet, sofas, rugs, and even mattresses, and damp marine air keeps condos in Ocean Park and Mid-City humid enough for mildew to grow in shower grout. North of Montana homes and Downtown condos also tend to have light fabrics and cement tile, which need gentle products.',
+        },
+      ],
+      [
+        {
+          text: 'A two-bedroom condo with carpet, a sofa, two bathroom floors, and a shower comes to $832, using the figures on our ',
+        },
+        {
+          linkText: 'carpet, upholstery, and tile cleaning price list',
+          href: '/cleaning-services-pricing',
+          textAfter:
+            '. There are no travel or parking fees, and every total is confirmed before work begins.',
+        },
+      ],
+    ],
+    faqHeading: 'Santa Monica Cleaning Services FAQs',
+    faqs: [
+      {
+        q: 'What cleaning services do you offer in Santa Monica?',
+        a: 'In Santa Monica, we offer carpet, upholstery, tile and grout, area rug, mattress, leather couch, and curtain cleaning, plus Scotchgard protection. Every service is done in your home or condo, and they can all be booked together.',
+      },
+      {
+        q: 'Which services matter most in a home near the beach?',
+        a: 'Carpet and upholstery usually come first, since sand and salt grind into fibers and wear them down. Shower tile is next, because damp coastal air helps mildew grow in grout. Sealing grout and protecting fabrics help both stay cleaner longer.',
+      },
+      {
+        q: 'How much does it cost to clean a two-bedroom condo?',
+        a: 'Two carpeted bedrooms fall under the $120 minimum, a three-seat sofa is $87, two 40 sq ft bathroom floors are $400, and one shower is $225, for a total of $832. Your price depends on what you choose and is confirmed before we start.',
+      },
+      {
+        q: 'Do you serve Brentwood and Pacific Palisades?',
+        a: 'Yes. Brentwood, Pacific Palisades, and the rest of the Westside are part of our Los Angeles service area, with the same prices and no travel fees. Send us your address, and we’ll confirm the earliest appointment we can offer.',
+      },
+      {
+        q: 'Do I need to reserve my building’s elevator?',
+        a: 'It’s a good idea if your building requires it. Our equipment is portable, but some condos ask service providers to use a freight elevator or book a time slot. Check with your building manager, and let us know any rules when you book.',
+      },
+      {
+        q: 'Can you clean a home with visible mold?',
+        a: 'Not until the mold is dealt with. Visible mold on walls, under carpet, or in furniture needs a mold remediation company to remove it and fix the moisture source. Once that’s done, we can clean carpet, upholstery, and tile throughout the home.',
+      },
+      {
+        q: 'Can I give you my own cleaning products to use?',
+        a: 'We use our own products, because we know how each one reacts with different fabrics, fibers, and stone, and we test them before cleaning. If you have a concern about a specific ingredient or allergy, let us know and we’ll discuss options.',
+      },
+      {
+        q: 'Do you clean windows or walls?',
+        a: 'No. We specialize in carpet, upholstery, rugs, mattresses, curtains, and tile and grout. Window washing and wall cleaning aren’t part of our services, though we’re careful to protect walls and baseboards while we work in each room.',
+      },
+      {
+        q: 'Do you clean hardwood or laminate floors?',
+        a: 'No. We clean carpet, rugs, and tile and stone floors, but hardwood and laminate need different methods and products. We do protect hardwood while cleaning rugs and furniture on top of it, so moisture never reaches the wood.',
+      },
+      {
+        q: 'What should I do after you leave?',
+        a: 'Keep air moving with fans, the AC, or open windows on a dry day, and stay off damp carpet in bare feet or socks. If furniture goes back before the carpet is dry, place foil or blocks under the legs to prevent marks or rust spots.',
+      },
+    ],
+    servingHeading: 'Proudly Serving Santa Monica',
+    servingSegments: [
+      {
+        text: 'From Sunset Park to Wilshire Montana, we clean homes and condos across Santa Monica. A few miles inland, family homes and busy kitchens are covered by our ',
+      },
+      {
+        linkText: 'cleaning services in Culver City',
+        href: '/cleaning-services-in-culver-city',
+        textAfter: ', and toward the hills, formal homes with fine fabrics are covered by our ',
+      },
+      {
+        linkText: 'cleaning services in Beverly Hills',
+        href: '/cleaning-services-in-beverly-hills',
+        textAfter: '.',
+      },
+    ],
+  },
+  'culver-city': {
+    title: 'Cleaning Services in Culver City, CA | Carpet & Sofa | IQORA',
+    description:
+      'IQORA cleans carpet, sofas, tile, rugs, mattresses, and curtains in Culver City family homes and condos. Kid-friendly, upfront prices, same-day appointments.',
+    heroBadge: 'Local service area',
+    heroHeading: 'Professional Cleaning Services in Culver City',
+    heroIntro:
+      'From family homes in Carlson Park and Sunkist Park to condos near Downtown Culver City, residents count on IQORA for kid-friendly carpet, upholstery, and tile cleaning.',
+    servicesBadge: 'Available in Culver City',
+    servicesHeading: 'Our Cleaning Services in Culver City',
+    servicesIntro:
+      'Busy family homes need cleaning that fits around school runs and nap times, so every service below is planned around your schedule and done in your home.',
+    serviceDescriptions: {
+      'carpet-cleaning':
+        'Playroom spills and bedroom traffic lanes are lifted with carpet cleaning in Culver City, from $40 per room.',
+      'upholstery-cleaning':
+        'Coffee, marker, and potty accidents on family sofas are treated with upholstery cleaning in Culver City.',
+      'tile-and-grout-cleaning':
+        'Food-stained kitchen grout and laundry room floors come clean with tile and grout cleaning in Culver City.',
+      'area-rug-cleaning':
+        'Playroom and nursery rugs are cleaned in place with area rug cleaning, at $60 when added to another service.',
+      'mattress-cleaning':
+        'Kids’ beds and allergy-prone bedrooms are freshened with mattress cleaning, from $89 for a single.',
+      'leather-couch-cleaning':
+        'Leather family sofas are cleaned and conditioned through leather couch cleaning at $40 per seat.',
+      'scotchgard-protection':
+        'Juice and snack spills bead up long enough to blot with Scotchgard protection on carpet and sofas.',
+      'curtain-cleaning':
+        'Kitchen and living room drapes that hold cooking smells are freshened with curtain cleaning, from $80 per window.',
+    },
+    whyHeading: 'Why Culver City Chooses IQORA',
+    whyCards: [
+      {
+        title: 'Family-Friendly Scheduling',
+        text: 'We plan visits around school pickup and nap times, and let you use other rooms while we work.',
+      },
+      {
+        title: 'Local Experts',
+        text: 'We know Culver City’s family homes, townhomes, and condos, and the stains that come with busy households.',
+      },
+      {
+        title: '7-Day Re-Treat Guarantee',
+        text: 'If a stain returns within 7 days of service, we come back and re-treat the area free of charge.',
+      },
+    ],
+    localHeading: 'Cleaning Homes in Culver City',
+    localParagraphs: [
+      [
+        {
+          text: 'Culver City is a family town, and its homes show it. Houses in Carlson Park, Sunkist Park, and Lindberg Park have playrooms, kitchens, and family rooms that see spills every day, while townhomes and condos near Downtown Culver City and Fox Hills add stairs and smaller spaces. Many families book carpet, sofa, and kitchen tile together, timed to finish before school pickup.',
+        },
+      ],
+      [
+        {
+          text: 'A three-bedroom home with carpet, a hallway, a sectional, and a kitchen floor comes to $1,100, using the figures on our ',
+        },
+        {
+          linkText: 'price list for carpet, upholstery, and tile cleaning',
+          href: '/cleaning-services-pricing',
+          textAfter:
+            '. There are no travel fees, and your total is confirmed before work begins.',
+        },
+      ],
+    ],
+    faqHeading: 'Culver City Cleaning Services FAQs',
+    faqs: [
+      {
+        q: 'What cleaning services do you offer in Culver City?',
+        a: 'In Culver City, we offer carpet, upholstery, tile and grout, area rug, mattress, leather couch, and curtain cleaning, plus Scotchgard protection. Every service is done in your home, and families often book several in one visit.',
+      },
+      {
+        q: 'How much does it cost to clean a three-bedroom family home?',
+        a: 'Three carpeted bedrooms at the $120 minimum plus a hallway at $30, a U-shaped sectional at $200, and a 150 sq ft kitchen floor at $750 come to $1,100. Your total depends on what you choose and is confirmed before we start.',
+      },
+      {
+        q: 'Can you finish before school pickup?',
+        a: 'Usually, yes. Our visits start from 9 AM, and most family homes with carpet, a sofa, and some tile are done in a few hours. Tell us your pickup time when booking, and we’ll schedule the visit so we’re finished and packed up before then.',
+      },
+      {
+        q: 'Do you serve Palms, Mar Vista, and Del Rey?',
+        a: 'Yes. Palms, Mar Vista, and Del Rey are part of our Los Angeles service area, right next to Culver City, with the same prices and no travel fees. Send us your address, and we’ll confirm the earliest appointment we can offer.',
+      },
+      {
+        q: 'What should I clean first if someone has allergies?',
+        a: 'Start with the mattress and bedroom carpet, since that’s where people spend the most hours breathing close to dust and dander. The sofa and any rugs come next. Regular vacuuming with a HEPA filter helps keep allergens down afterward.',
+      },
+      {
+        q: 'How can I keep a family home cleaner between visits?',
+        a: 'Use doormats at every entry, ask for shoes off at the door, and vacuum high-traffic areas a few times a week. Blot spills right away, keep a washable throw on the sofa, and consider fabric and carpet protection after cleaning.',
+      },
+      {
+        q: 'Is Scotchgard worth it for a family with young kids?',
+        a: 'For most families, yes. Protection helps juice, milk, and food spills bead up on carpet and fabric long enough to blot them away before they soak in. It doesn’t make anything stain-proof, but it makes daily spills much easier to deal with.',
+      },
+      {
+        q: 'Can you clean stuffed toys?',
+        a: 'No. Stuffed toys and soft play items aren’t part of our services, since they usually need full washing and drying. Many can go in a washing machine on a gentle cycle in a pillowcase. We’re happy to clean the rugs and sofas in the playroom.',
+      },
+      {
+        q: 'Can you clean a townhome with several floors?',
+        a: 'Yes. Our portable equipment is carried up and down stairs by hand, so multi-level townhomes are no problem and cost nothing extra. Carpeted stairs are priced at $5 per step, and we’ll confirm your total before starting.',
+      },
+      {
+        q: 'Can my family stay home during the cleaning?',
+        a: 'Yes. We plan the order of rooms so you can use part of the home while we work in another. Kids and pets should stay out of the rooms being cleaned until they’re dry, and we’ll let you know as each area is ready to use again.',
+      },
+    ],
+    servingHeading: 'Proudly Serving Culver City',
+    servingSegments: [
+      {
+        text: 'From Culver Crest to Fox Hills, we clean homes and condos across Culver City. Toward the coast, beach condos dealing with sand and mildew are covered by our ',
+      },
+      {
+        linkText: 'cleaning services in Santa Monica',
+        href: '/cleaning-services-in-santa-monica',
+        textAfter: ', and across the wider city, apartments and family homes are covered by our ',
+      },
+      {
+        linkText: 'cleaning services in Los Angeles',
+        href: '/cleaning-services-in-los-angeles',
+        textAfter: '.',
+      },
+    ],
+  },
+  torrance: {
+    title: 'Cleaning Services in Torrance, CA | Carpet & Sofa | IQORA',
+    description:
+      'IQORA cleans carpet, sofas, tile, rugs, mattresses, and curtains in Torrance family homes and townhomes. Pet-friendly, upfront prices, same-day appointments.',
+    heroBadge: 'Local service area',
+    heroHeading: 'Professional Cleaning Services in Torrance',
+    heroIntro:
+      'From ranch homes in Southwood to two-story houses in North Torrance and townhomes near Del Amo, Torrance families count on IQORA for pet-friendly carpet, upholstery, and tile cleaning.',
+    servicesBadge: 'Available in Torrance',
+    servicesHeading: 'Our Cleaning Services in Torrance',
+    servicesIntro:
+      'Busy South Bay family homes, often with a dog or two, need cleaning that removes odors at the source, and every service below is done in your home with the price confirmed first.',
+    serviceDescriptions: {
+      'carpet-cleaning':
+        'Bedrooms and carpeted stairs in two-story homes are refreshed with carpet cleaning in Torrance, with stairs at $5 per step.',
+      'upholstery-cleaning':
+        'Family sectionals, recliners, and dining chairs are cleaned with upholstery cleaning in Torrance, from $29 per seat.',
+      'tile-and-grout-cleaning':
+        'Entryways, mudrooms, and sooty hearths come clean with tile and grout cleaning in Torrance.',
+      'area-rug-cleaning':
+        'Family room rugs that catch spills and pet hair are cleaned in place with area rug cleaning, $120 for an 8×10.',
+      'mattress-cleaning':
+        'Kids’ beds and pet-shared mattresses are freshened with mattress cleaning, from $89 for a single.',
+      'leather-couch-cleaning':
+        'Leather recliners in family rooms are cleaned and conditioned through leather couch cleaning at $40 per seat.',
+      'scotchgard-protection':
+        'Carpet in busy homes stays cleaner between visits with Scotchgard protection at $27 per room.',
+      'curtain-cleaning':
+        'Living room drapes that hold dust and pet hair are freshened with curtain cleaning, from $80 per window.',
+    },
+    whyHeading: 'Why Torrance Chooses IQORA',
+    whyCards: [
+      {
+        title: 'Pet-Friendly Cleaning',
+        text: 'Enzyme treatment breaks down pet odors at the source, in carpet, sofas, rugs, and beds.',
+      },
+      {
+        title: 'Local Experts',
+        text: 'We know South Bay family homes, carpeted stairs, and the tile by the garage door that takes the most dirt.',
+      },
+      {
+        title: '7-Day Re-Treat Guarantee',
+        text: 'If a stain returns within 7 days of service, we come back and re-treat the area free of charge.',
+      },
+    ],
+    localHeading: 'Cleaning Homes in Torrance',
+    localParagraphs: [
+      [
+        {
+          text: 'Torrance is full of family homes that work hard. Single-story ranch houses in Southwood and West Torrance have well-used family rooms and rugs, two-story homes in North Torrance add carpeted stairs and bedrooms, and homes near the Hollywood Riviera bring in a little beach sand. Many households have pets, so odors in carpet, sofas, and mattresses are one of the most common reasons people call us.',
+        },
+      ],
+      [
+        {
+          text: 'A two-story home with four carpeted bedrooms, stairs, and a sofa comes to $317, using the figures on our ',
+        },
+        {
+          linkText: 'price list for carpet, upholstery, and tile cleaning',
+          href: '/cleaning-services-pricing',
+          textAfter:
+            '. There are no travel fees, and your total is confirmed before work begins.',
+        },
+      ],
+    ],
+    faqHeading: 'Torrance Cleaning Services FAQs',
+    faqs: [
+      {
+        q: 'What cleaning services do you offer in Torrance?',
+        a: 'In Torrance, we offer carpet, upholstery, tile and grout, area rug, mattress, leather couch, and curtain cleaning, plus Scotchgard protection. Every service is done in your home, and most families book two or three together.',
+      },
+      {
+        q: 'Do you serve other South Bay cities near Torrance?',
+        a: 'Torrance and Long Beach are both part of our regular service area. For nearby cities such as Redondo Beach or Lomita, send us your address and we’ll let you know whether we can come and when the earliest appointment would be.',
+      },
+      {
+        q: 'How much does it cost to clean a two-story family home?',
+        a: 'Four carpeted bedrooms at $160, 14 stairs at $70, and a three-seat sofa at $87 come to $317. Add tile, rugs, or mattresses as needed. Your exact price depends on what you choose, and it’s confirmed with you before we start.',
+      },
+      {
+        q: 'Can you clean a home before we move in?',
+        a: 'Yes, and it’s the easiest time to do it. With the home empty, we can reach every corner of the carpet, tile, and grout. Book a few days before your move so everything is dry and any grout sealing has time to cure before furniture arrives.',
+      },
+      {
+        q: 'Can you clean a home with several pets?',
+        a: 'Yes. Homes with more than one pet usually have odors in several places, so we check carpet, sofas, rugs, and mattresses and treat each with enzyme cleaner. Keep pets in a separate room or yard during the visit until areas are dry.',
+      },
+      {
+        q: 'Do you offer evening appointments?',
+        a: 'Our appointments run Monday to Friday, 9 AM to 5 PM, so we don’t offer evening visits. Many working families book a morning slot and arrange access with a key or a family member, so everything is dry by the time they’re home.',
+      },
+      {
+        q: 'Will cleaning leave a residue that attracts dirt?',
+        a: 'Not with our method. Sticky residue left by shampoos and home machines is what makes carpet and fabric get dirty again quickly. We rinse with hot water extraction, so very little residue remains and surfaces stay cleaner for longer.',
+      },
+      {
+        q: 'When can we put furniture back after cleaning?',
+        a: 'Light furniture can usually go back once carpet is dry to the touch, often in a few hours. If you need to replace it sooner, place foil or plastic blocks under the legs, which stops wood stain or metal rust from marking damp carpet.',
+      },
+      {
+        q: 'What does professional cleaning remove that vacuuming doesn’t?',
+        a: 'Vacuuming lifts loose dust and debris, but body oils, sticky spills, and fine soil cling to fibers and grout. Hot water extraction and pre-treatment break those down and rinse them out, which is why surfaces look brighter afterward.',
+      },
+      {
+        q: 'Will you let me know when you’re on the way?',
+        a: 'Yes. We’ll message you before we leave for your home, and again if traffic or an earlier job changes our arrival time. If you need to reach us, you can call or message us on WhatsApp at any point on the day of your appointment.',
+      },
+    ],
+    servingHeading: 'Proudly Serving Torrance',
+    servingSegments: [
+      {
+        text: 'From Old Torrance to Walteria, we clean homes across the city. Just east, bungalows, duplexes, and beach condos are covered by our ',
+      },
+      {
+        linkText: 'cleaning services in Long Beach',
+        href: '/cleaning-services-in-long-beach',
+        textAfter: ', and further north, family homes and condos are covered by our ',
+      },
+      {
+        linkText: 'cleaning services in Culver City',
+        href: '/cleaning-services-in-culver-city',
+        textAfter: '.',
+      },
+    ],
+  },
+  'long-beach': {
+    title: 'Cleaning Services in Long Beach, CA | Carpet & Sofa | IQORA',
+    description:
+      'IQORA cleans carpet, sofas, tile, rugs, mattresses, and curtains in Long Beach bungalows, duplexes, and beach condos. Upfront prices, same-day appointments.',
+    heroBadge: 'Local service area',
+    heroHeading: 'Professional Cleaning Services in Long Beach',
+    heroIntro:
+      'From California Heights bungalows to Belmont Shore cottages and Alamitos Beach apartments, Long Beach residents count on IQORA for carpet, upholstery, and tile cleaning done in their homes.',
+    servicesBadge: 'Available in Long Beach',
+    servicesHeading: 'Our Cleaning Services in Long Beach',
+    servicesIntro:
+      'Long Beach homes range from 1920s bungalows to beach condos, and every service below uses portable equipment that fits any of them, with the price confirmed before we start.',
+    serviceDescriptions: {
+      'carpet-cleaning':
+        'Bedrooms in older bungalows and duplexes are refreshed with carpet cleaning in Long Beach, from $40 per room.',
+      'upholstery-cleaning':
+        'Sofas that have turned gray over the years get their color back with upholstery cleaning in Long Beach.',
+      'tile-and-grout-cleaning':
+        'Checkerboard floors and vintage bathroom tile are cleaned gently through tile and grout cleaning in Long Beach.',
+      'area-rug-cleaning':
+        'Rugs over original hardwood are cleaned on a protective barrier with area rug cleaning, from $100 for a 5×8.',
+      'mattress-cleaning':
+        'Beach sand and everyday sweat come out of the bed with mattress cleaning, from $89 per mattress.',
+      'leather-couch-cleaning':
+        'Leather recliners and sofas are cleaned and conditioned with leather couch cleaning at $40 per seat.',
+      'scotchgard-protection':
+        'Freshly cleaned canvas and cotton sofas resist new spills with Scotchgard protection at $30 per seat.',
+      'curtain-cleaning':
+        'Drapes exposed to salty air are freshened while hanging with curtain cleaning, from $80 per window.',
+    },
+    whyHeading: 'Why Long Beach Chooses IQORA',
+    whyCards: [
+      {
+        title: 'Portable Equipment',
+        text: 'We carry our equipment in by hand, so upstairs units and homes without driveway access are no problem.',
+      },
+      {
+        title: 'Local Experts',
+        text: 'We know Long Beach bungalows, vintage tile, and street parking near the beach.',
+      },
+      {
+        title: '7-Day Re-Treat Guarantee',
+        text: 'If a stain returns within 7 days of service, we come back and re-treat the area free of charge.',
+      },
+    ],
+    localHeading: 'Cleaning Homes in Long Beach',
+    localParagraphs: [
+      [
+        {
+          text: 'Long Beach is a city of varied homes. Craftsman and Spanish-style bungalows in California Heights and Bixby Knolls keep original tile and older carpet, duplexes and fourplexes in Wrigley and Alamitos Beach turn over between tenants, and cottages in Belmont Shore and Naples deal with sand and salty air. Our portable equipment works in all of them, including upstairs units and homes with only street parking.',
+        },
+      ],
+      [
+        {
+          text: 'A one-bedroom bungalow with carpet, a sofa, a bathroom floor, and a shower comes to $657, using the figures on our ',
+        },
+        {
+          linkText: 'carpet, upholstery, and tile cleaning prices',
+          href: '/cleaning-services-pricing',
+          textAfter:
+            '. Your total is confirmed before work begins, with no travel fees.',
+        },
+      ],
+    ],
+    faqHeading: 'Long Beach Cleaning Services FAQs',
+    faqs: [
+      {
+        q: 'What cleaning services do you offer in Long Beach?',
+        a: 'In Long Beach, we offer carpet, upholstery, tile and grout, area rug, mattress, leather couch, and curtain cleaning, plus Scotchgard protection. Each service is done in your home, from bungalows and duplexes to beach condos.',
+      },
+      {
+        q: 'How much does it cost to clean a one-bedroom bungalow?',
+        a: 'Two carpeted rooms at the $120 minimum, a three-seat sofa at $87, a 45 sq ft bathroom floor at $225, and a shower at $225 come to $657. Your exact price depends on what you choose, and it’s confirmed with you before we start.',
+      },
+      {
+        q: 'Do you serve Signal Hill and Lakewood?',
+        a: 'Long Beach is part of our regular service area, and Signal Hill sits right inside it. For Lakewood and other nearby cities, send us your address and we’ll let you know whether we can come and when the earliest appointment would be.',
+      },
+      {
+        q: 'Can you help if I can’t move furniture myself?',
+        a: 'Yes. We can move light pieces like chairs, side tables, and ottomans, and clean around heavy furniture that stays in place. Let us know about any limits when booking, and we’ll plan the visit so you don’t need to lift anything.',
+      },
+      {
+        q: 'How can I leave a review after my cleaning?',
+        a: 'We’d be grateful for one. After your visit, we’ll send you a link where you can share your experience. Honest feedback helps other Long Beach homeowners choose a cleaner, and it helps us keep improving our service.',
+      },
+      {
+        q: 'Do you use truck-mounted equipment?',
+        a: 'No. We use portable hot water extraction equipment that we carry into your home. It works well in apartments, upstairs units, and homes without driveway access, and it doesn’t need long hoses running through doors or windows.',
+      },
+      {
+        q: 'Will hot water damage my carpet or upholstery?',
+        a: 'No. We adjust the temperature and moisture for each material, using lower heat on wool, delicate fabrics, and natural fibers. Every surface is tested first, so the cleaning lifts dirt without shrinking, fading, or weakening fibers.',
+      },
+      {
+        q: 'Is this the same as a regular house cleaning service?',
+        a: 'No. House cleaners handle dusting, kitchens, and general tidying. We specialize in deep cleaning carpet, upholstery, rugs, mattresses, curtains, and tile and grout, using extraction equipment and treatments made for those surfaces.',
+      },
+      {
+        q: 'Can you clean after losing a pet?',
+        a: 'Yes, and we’re sorry for your loss. Many people want their home freshened after a pet has passed, including carpet, sofas, rugs, and beds where hair and odors remain. We’ll work gently and at whatever pace feels right for you.',
+      },
+      {
+        q: 'Can I watch while you clean?',
+        a: 'Of course. You’re welcome to watch, ask questions, and point out spots you’d like us to focus on. We’ll explain what we’re doing on each surface and show you the results before we finish, so you know exactly what was done.',
+      },
+    ],
+    servingHeading: 'Proudly Serving Long Beach',
+    servingSegments: [
+      {
+        text: 'From Los Altos to Bluff Park, we clean homes across Long Beach. Just west, South Bay family homes with pets and carpeted stairs are covered by our ',
+      },
+      {
+        linkText: 'cleaning services in Torrance',
+        href: '/cleaning-services-in-torrance',
+        textAfter: ', and down the coast, beach homes with sandy entries are covered by our ',
+      },
+      {
+        linkText: 'cleaning services in Huntington Beach',
+        href: '/cleaning-services-in-huntington-beach',
+        textAfter: '.',
+      },
+    ],
+  },
+  'santa-clarita': {
+    title: 'Cleaning Services in Santa Clarita | Carpet & Sofa | IQORA',
+    description:
+      'IQORA cleans carpet, sofas, tile, rugs, mattresses, and curtains in Santa Clarita family homes. Same prices as LA, no travel fees, and same-day appointments.',
+    heroBadge: 'Local service area',
+    heroHeading: 'Professional Cleaning Services in Santa Clarita',
+    heroIntro:
+      'From Valencia family homes to Saugus, Newhall, and Canyon Country, Santa Clarita residents count on IQORA for carpet, upholstery, and tile cleaning at the same prices as Los Angeles.',
+    servicesBadge: 'Available in Santa Clarita',
+    servicesHeading: 'Our Cleaning Services in Santa Clarita',
+    servicesIntro:
+      'Santa Clarita homes tend to be larger and busier, with kids, pets, and valley dust, so every service below can be combined into one visit and priced before we begin.',
+    serviceDescriptions: {
+      'carpet-cleaning':
+        'Upstairs bedrooms and stairs in two-story homes are refreshed with carpet cleaning in Santa Clarita, from $40 per room.',
+      'upholstery-cleaning':
+        'Family sectionals and nursery gliders get grass, food, and baby stains treated with upholstery cleaning in Santa Clarita.',
+      'tile-and-grout-cleaning':
+        'Builder-grade grout and hard water showers come clean with tile and grout cleaning in Santa Clarita.',
+      'area-rug-cleaning':
+        'Large rugs on tiled living areas are cleaned in place with area rug cleaning, at $60 when added to another service.',
+      'mattress-cleaning':
+        'Dust and sweat from hot valley summers come out of beds with mattress cleaning, from $99 for a queen.',
+      'leather-couch-cleaning':
+        'Dry heat is hard on leather, so leather couch cleaning includes conditioning at $40 per seat.',
+      'scotchgard-protection':
+        'Busy family carpet and sofas resist spills better with Scotchgard protection after cleaning.',
+      'curtain-cleaning':
+        'Valley dust settles into drapes, which curtain cleaning removes while they hang, from $120 per standard window.',
+    },
+    whyHeading: 'Why Santa Clarita Chooses IQORA',
+    whyCards: [
+      {
+        title: 'Same Prices as LA',
+        text: 'Santa Clarita homes pay exactly the same rates as Los Angeles, with no travel fees for the drive.',
+      },
+      {
+        title: 'Local Experts',
+        text: 'We know Santa Clarita’s newer homes, builder-grade grout, hard water, and dusty summer winds.',
+      },
+      {
+        title: '7-Day Re-Treat Guarantee',
+        text: 'If a stain returns within 7 days of service, we come back and re-treat the area free of charge.',
+      },
+    ],
+    localHeading: 'Cleaning Homes in Santa Clarita',
+    localParagraphs: [
+      [
+        {
+          text: 'Santa Clarita homes are built for family life, and they get used that way. Two-story houses in Valencia and Saugus have carpeted bedrooms and stairs, large family rooms with sectionals, and tiled downstairs floors with grout that was never sealed. Dry winds carry dust through the valley, hard water marks showers, and many families book carpet, sofa, and tile together in one visit.',
+        },
+      ],
+      [
+        {
+          text: 'A family home with four carpeted bedrooms, stairs, a sectional, and two showers comes to $880, using the figures on our ',
+        },
+        {
+          linkText: 'carpet, upholstery, and tile price list',
+          href: '/cleaning-services-pricing',
+          textAfter:
+            '. There are no travel fees, and your total is confirmed before work begins.',
+        },
+      ],
+    ],
+    faqHeading: 'Santa Clarita Cleaning Services FAQs',
+    faqs: [
+      {
+        q: 'What cleaning services do you offer in Santa Clarita?',
+        a: 'In Santa Clarita, we offer carpet, upholstery, tile and grout, area rug, mattress, leather couch, and curtain cleaning, plus Scotchgard protection. Every service is done in your home, and families often book several in one visit.',
+      },
+      {
+        q: 'How much does it cost to clean a family home in Santa Clarita?',
+        a: 'Four carpeted bedrooms at $160, 14 stairs at $70, a U-shaped sectional at $200, and two showers at $450 come to $880. Your exact price depends on what you choose, and it’s confirmed with you before any cleaning begins.',
+      },
+      {
+        q: 'Do you serve Stevenson Ranch and Castaic?',
+        a: 'Yes. Along with Valencia, Saugus, Newhall, and Canyon Country, we serve nearby Stevenson Ranch and Castaic at the same prices, with no travel fees. Send us your address, and we’ll confirm the earliest appointment we can offer.',
+      },
+      {
+        q: 'Can you clean my old home and my new home on the same day?',
+        a: 'Often, yes, if both are in our service area. Many movers book a move-out clean at the old home and a move-in clean at the new one. Tell us both addresses and your moving dates, and we’ll plan the order and timing with you.',
+      },
+      {
+        q: 'What should I expect at my first appointment?',
+        a: 'We’ll walk through the rooms with you, look at stains and materials, and confirm the price. Then we clean, show you the results, and explain drying times and care tips. You pay only after you’ve seen the finished work.',
+      },
+      {
+        q: 'Do you leave care instructions after cleaning?',
+        a: 'Yes. Before we leave, we’ll explain drying times, when furniture can go back, and how to keep each surface clean longer. If you have questions later, you can message us at any time, and we’re always happy to help.',
+      },
+      {
+        q: 'How can I reduce pet hair throughout my home?',
+        a: 'Brush pets regularly, ideally outdoors, and vacuum carpet and sofas a few times a week with a pet-hair attachment. Wash pet bedding often and use washable throws on favorite seats. A deep cleaning removes the hair that’s worked into the fibers.',
+      },
+      {
+        q: 'Can neighbors book cleaning on the same day?',
+        a: 'Yes. If you and your neighbors want cleaning, we can often schedule visits back-to-back on the same street. Each home is priced separately at our standard rates, so just let us know the addresses when you message us.',
+      },
+      {
+        q: 'Can I add a service on the day of my appointment?',
+        a: 'Usually, yes. If you decide to add a rug, mattress, or extra room once we’re there, we’ll confirm the added price before starting. If the extra work won’t fit in that visit, we’ll book a follow-up time that suits you.',
+      },
+      {
+        q: 'Will my carpet get dusty again quickly?',
+        a: 'Clean carpet resists dust better than dirty carpet, since there’s no sticky residue holding it. Dusty winds still bring in fine grit, so keep doors and windows closed on windy days, use doormats, and vacuum often to keep it fresh.',
+      },
+    ],
+    servingHeading: 'Proudly Serving Santa Clarita',
+    servingSegments: [
+      {
+        text: 'From Valencia to Canyon Country, we clean homes across the Santa Clarita Valley. To the west, larger Conejo Valley homes are covered by our ',
+      },
+      {
+        linkText: 'cleaning services in Thousand Oaks',
+        href: '/cleaning-services-in-thousand-oaks',
+        textAfter: ', and south over the pass, mid-century homes are covered by our ',
+      },
+      {
+        linkText: 'cleaning services in Burbank',
+        href: '/cleaning-services-in-burbank',
+        textAfter: '.',
+      },
+    ],
+  },
+  pomona: {
+    title: 'Cleaning Services in Pomona, CA | Carpet & Sofa | IQORA',
+    description:
+      'IQORA cleans carpet, sofas, tile, rugs, mattresses, and curtains in Pomona historic homes, student rentals, and family houses. Upfront prices, no travel fees',
+    heroBadge: 'Local service area',
+    heroHeading: 'Professional Cleaning Services in Pomona',
+    heroIntro:
+      'From Victorian homes in Lincoln Park to student apartments near Cal Poly and family houses in Phillips Ranch, Pomona residents count on IQORA for carpet, upholstery, and tile cleaning.',
+    servicesBadge: 'Available in Pomona',
+    servicesHeading: 'Our Cleaning Services in Pomona',
+    servicesIntro:
+      'Whether it’s a historic home, a student apartment before move-out, or a busy family house, every service below has a set price that’s confirmed before we start, never charged by the hour.',
+    serviceDescriptions: {
+      'carpet-cleaning':
+        'Student rentals and older homes are refreshed with carpet cleaning in Pomona, with up to three rooms at the $120 minimum.',
+      'upholstery-cleaning':
+        'Jacquard chairs and student sofas are tested first with upholstery cleaning in Pomona.',
+      'tile-and-grout-cleaning':
+        'Never-sealed grout and sticky rental floors come clean with tile and grout cleaning in Pomona.',
+      'area-rug-cleaning':
+        'Older wool rugs in historic homes are cleaned in place with area rug cleaning, from $100 for a 5×8.',
+      'mattress-cleaning':
+        'Shared student apartments often need beds freshened before move-out, and mattress cleaning for a full is $95.',
+      'leather-couch-cleaning':
+        'Leather sofas and recliners are cleaned and conditioned through leather couch cleaning at $40 per seat.',
+      'scotchgard-protection':
+        'Family sectionals used for daily meals stay cleaner with Scotchgard protection at $30 per seat.',
+      'curtain-cleaning':
+        'Heavy drapes in older homes hold dust and odors, which curtain cleaning removes without taking them down.',
+    },
+    whyHeading: 'Why Pomona Chooses IQORA',
+    whyCards: [
+      {
+        title: 'Set Prices, Never Hourly',
+        text: 'Every service has a fixed price, so your total doesn’t change if a stain takes longer.',
+      },
+      {
+        title: 'Local Experts',
+        text: 'We know Pomona’s historic homes, student move-out weeks, and family homes in the hills.',
+      },
+      {
+        title: '7-Day Re-Treat Guarantee',
+        text: 'If a stain returns within 7 days of service, we come back and re-treat the area free of charge.',
+      },
+    ],
+    localHeading: 'Cleaning Homes in Pomona',
+    localParagraphs: [
+      [
+        {
+          text: 'Pomona’s homes cover a wide range. Victorian and Craftsman houses in Lincoln Park and Wilton Heights hold older rugs, inherited furniture, and grout that has never been sealed. Student apartments near Cal Poly Pomona need carpet, mattresses, and bathrooms cleaned before move-out, while family homes in Phillips Ranch and Ganesha Hills see daily spills on sectionals and kitchen tile.',
+        },
+      ],
+      [
+        {
+          text: 'A shared student apartment with carpet, two mattresses, and a bathroom floor comes to $485, using the figures on our ',
+        },
+        {
+          linkText: 'price list for carpet, upholstery, and tile cleaning',
+          href: '/cleaning-services-pricing',
+          textAfter:
+            '. Pomona homes pay no travel fees, and your total is confirmed before work begins.',
+        },
+      ],
+    ],
+    faqHeading: 'Pomona Cleaning Services FAQs',
+    faqs: [
+      {
+        q: 'What cleaning services do you offer in Pomona?',
+        a: 'In Pomona, we offer carpet, upholstery, tile and grout, area rug, mattress, leather couch, and curtain cleaning, plus Scotchgard protection. Every service is done in your home, from historic houses to student apartments near campus.',
+      },
+      {
+        q: 'How much does it cost to clean a shared student apartment?',
+        a: 'Two carpeted bedrooms at the $120 minimum, two full mattresses at $95 each, and a 35 sq ft bathroom floor at $175 come to $485. Your exact price depends on what you choose, and it’s confirmed with you before any cleaning starts.',
+      },
+      {
+        q: 'Do you serve Claremont, La Verne, and Diamond Bar?',
+        a: 'Pomona is part of our regular service area. For nearby cities like Claremont, La Verne, and Diamond Bar, send us your address and we’ll let you know whether we can come and when the earliest appointment would be.',
+      },
+      {
+        q: 'Can you clean a home I’ve inherited?',
+        a: 'Yes. Inherited homes often have stale odors, dust, and older furniture that haven’t been cleaned in years. We can clean carpet, upholstery, rugs, and tile before you move in, rent, or sell, and help you decide which pieces are worth cleaning.',
+      },
+      {
+        q: 'Should I clean furniture before putting it into storage?',
+        a: 'Yes. Food crumbs, body oils, and moisture left in fabric can cause odors, mildew, or pests while furniture sits in storage. Clean it, make sure it’s completely dry, and cover it with breathable fabric rather than plastic.',
+      },
+      {
+        q: 'Do you charge by the hour?',
+        a: 'No. Every service has a set price, by the room, the seat, the piece, or the square foot. That means you know the total before we start, and it won’t change if a stain takes longer to treat or the job runs longer than expected.',
+      },
+      {
+        q: 'Can I spread cleaning over several visits?',
+        a: 'Yes. Some customers clean the carpet one month and the sofa or tile the next, to spread the cost. Each visit is priced on its own, and the $120 carpet minimum applies whenever carpet is cleaned, so plan rooms together where you can.',
+      },
+      {
+        q: 'Can you clean a home with a lot of clutter?',
+        a: 'We can clean the areas that are clear. Carpet and tile need floors to be open, and sofas need cushions free of items. If clearing space is hard, let us know which rooms matter most, and we’ll focus the visit there.',
+      },
+      {
+        q: 'What mistakes should I avoid when removing stains myself?',
+        a: 'Avoid rubbing, which spreads stains and frays fibers, and using too much product, which leaves residue. Hot water and heat can set protein stains like blood and milk. Blot gently, use cool water, and test any product in a hidden spot.',
+      },
+      {
+        q: 'How far ahead should students book for move-out week?',
+        a: 'Book one to two weeks ahead for the end of the semester, since many students in the same buildings move out at once. Earlier booking gives you more choice of times and leaves room for drying before your inspection.',
+      },
+    ],
+    servingHeading: 'Proudly Serving Pomona',
+    servingSegments: [
+      {
+        text: 'From Westmont to the Downtown Arts Colony, we clean homes across Pomona. Just east, newer homes in Ontario Ranch are covered by our ',
+      },
+      {
+        linkText: 'cleaning services in Ontario',
+        href: '/cleaning-services-in-ontario',
+        textAfter: ', and to the west, Craftsman homes and antique furniture are covered by our ',
+      },
+      {
+        linkText: 'cleaning services in Pasadena',
+        href: '/cleaning-services-in-pasadena',
+        textAfter: '.',
+      },
+    ],
+  },
+  'thousand-oaks': {
+    title: 'Cleaning Services in Thousand Oaks | Carpet & Sofa | IQORA',
+    description:
+      'IQORA cleans carpet, sofas, tile, rugs, mattresses, and curtains in Thousand Oaks homes across the Conejo Valley. Same prices as LA, and no travel fees ever.',
+    heroBadge: 'Local service area',
+    heroHeading: 'Professional Cleaning Services in Thousand Oaks',
+    heroIntro:
+      'From North Ranch and Lynn Ranch to Newbury Park and Dos Vientos, Conejo Valley homeowners count on IQORA for carpet, upholstery, and tile cleaning at the same prices as Los Angeles.',
+    servicesBadge: 'Available in Thousand Oaks',
+    servicesHeading: 'Our Cleaning Services in Thousand Oaks',
+    servicesIntro:
+      'Thousand Oaks homes are often large, with several rooms of carpet, big sectionals, and tiled great rooms, so every service below can be combined into one well-planned visit.',
+    serviceDescriptions: {
+      'carpet-cleaning':
+        'Bedrooms, stairs, and media rooms in larger homes are refreshed with carpet cleaning in Thousand Oaks.',
+      'upholstery-cleaning':
+        'Great-room sectionals and wingback chairs are tested and cleaned with upholstery cleaning in Thousand Oaks.',
+      'tile-and-grout-cleaning':
+        'Polished porcelain, tumbled stone, and granite get surface-matched care with tile and grout cleaning in Thousand Oaks.',
+      'area-rug-cleaning':
+        'Large rugs and the carpet beneath them are cleaned in one visit with area rug cleaning, $120 for an 8×10.',
+      'mattress-cleaning':
+        'King and Cal King beds in primary suites are freshened with mattress cleaning at $119 each.',
+      'leather-couch-cleaning':
+        'Leather sectionals and media room recliners are cleaned and conditioned through leather couch cleaning.',
+      'scotchgard-protection':
+        'Light carpet and family sofas resist spills better with Scotchgard protection after cleaning.',
+      'curtain-cleaning':
+        'Tall great-room drapes are cleaned while they hang with curtain cleaning, from $135 per window for lined panels.',
+    },
+    whyHeading: 'Why Thousand Oaks Chooses IQORA',
+    whyCards: [
+      {
+        title: 'Same Prices, No Travel Fees',
+        text: 'Conejo Valley homes pay the same rates as Los Angeles, with no charge for the drive.',
+      },
+      {
+        title: 'Local Experts',
+        text: 'We know large Thousand Oaks homes, natural stone floors, and how to plan a big visit around your day.',
+      },
+      {
+        title: '7-Day Re-Treat Guarantee',
+        text: 'If a stain returns within 7 days of service, we come back and re-treat the area free of charge.',
+      },
+    ],
+    localHeading: 'Cleaning Homes in Thousand Oaks',
+    localParagraphs: [
+      [
+        {
+          text: 'Homes in Thousand Oaks tend to be spacious, and that means more to clean. Houses in North Ranch and Lynn Ranch have several carpeted bedrooms, wide staircases, and great rooms with two sectionals, while newer homes in Dos Vientos feature polished porcelain and tall windows with long drapes. Many homeowners clean the busiest rooms every year and formal rooms less often to manage cost.',
+        },
+      ],
+      [
+        {
+          text: 'A large home with five carpeted bedrooms, stairs, two sectionals, and three showers comes to $1,355, using the figures on our ',
+        },
+        {
+          linkText: 'carpet, upholstery, and tile cleaning rates',
+          href: '/cleaning-services-pricing',
+          textAfter:
+            '. There are no travel fees, and your total is confirmed before work begins.',
+        },
+      ],
+    ],
+    faqHeading: 'Thousand Oaks Cleaning Services FAQs',
+    faqs: [
+      {
+        q: 'What cleaning services do you offer in Thousand Oaks?',
+        a: 'In Thousand Oaks, we offer carpet, upholstery, tile and grout, area rug, mattress, leather couch, and curtain cleaning, plus Scotchgard protection. Every service is done in your home, and larger homes often book several in one visit.',
+      },
+      {
+        q: 'How much does it cost to clean a large Thousand Oaks home?',
+        a: 'Five carpeted bedrooms at $200, 16 stairs at $80, two U-shaped sectionals at $400, and three showers at $675 come to $1,355. Your exact price depends on what you choose, and it’s confirmed with you before any cleaning begins.',
+      },
+      {
+        q: 'Do you serve Westlake Village and Agoura Hills?',
+        a: 'We serve Thousand Oaks, including Newbury Park and the Thousand Oaks side of Westlake Village. For Agoura Hills and other nearby areas, send us your address and we’ll let you know whether we can come and the earliest time available.',
+      },
+      {
+        q: 'What if you’re running late?',
+        a: 'We’ll message you as soon as we know. Thousand Oaks is a longer drive from our base, so we plan extra time, but traffic on the 101 can still change things. If a delay doesn’t work for you, we’ll offer the next available time.',
+      },
+      {
+        q: 'Which areas of a large home usually need cleaning most?',
+        a: 'The family room, main stairs, and primary bedroom usually show the most wear, along with the kitchen tile. Formal rooms and guest bedrooms often need cleaning less often, so they can be done every other visit to manage cost.',
+      },
+      {
+        q: 'Can you clean a home while it’s listed for sale?',
+        a: 'Yes. We can schedule around showings and open houses, cleaning on a day with no visits so everything has time to dry. Let us know your agent’s schedule, and we’ll plan the visit so the home looks its best for the next showing.',
+      },
+      {
+        q: 'Can you work within a set budget?',
+        a: 'Yes. Tell us your budget and the rooms or pieces that matter most, and we’ll suggest what to clean now and what can wait. Because every price is fixed, you’ll know exactly what fits before we start, with no surprises later.',
+      },
+      {
+        q: 'What makes IQORA different from other cleaning companies?',
+        a: 'IQORA is owner-led by Gurbaj Singh, who has 5 years of experience. We test every surface first, publish our prices, confirm your total before starting, charge no travel fees, and back our work with a 7-day re-treat guarantee.',
+      },
+      {
+        q: 'Can you clean a large rug and the carpet under it in one visit?',
+        a: 'Yes. We move the rug aside, clean the carpet beneath it, and clean the rug separately so both dry properly. Once the carpet is dry, the rug goes back in place. Each is priced on its own, and we confirm the total first.',
+      },
+      {
+        q: 'How do I contact you after the cleaning if I have a question?',
+        a: 'Message us on WhatsApp or call us anytime during business hours. If a spot reappears within 7 days, send a photo and we’ll arrange a re-treat visit. We’re also happy to answer care questions long after your appointment.',
+      },
+    ],
+    servingHeading: 'Proudly Serving Thousand Oaks',
+    servingSegments: [
+      {
+        text: 'From Wildwood to Newbury Park, we clean homes across Thousand Oaks. Across the hills to the northeast, family homes are covered by our ',
+      },
+      {
+        linkText: 'cleaning services in Santa Clarita',
+        href: '/cleaning-services-in-santa-clarita',
+        textAfter: ', and down the 101, homes and apartments across the city are covered by our ',
+      },
+      {
+        linkText: 'cleaning services in Los Angeles',
+        href: '/cleaning-services-in-los-angeles',
+        textAfter: '.',
+      },
+    ],
+  },
+  anaheim: {
+    title: 'Cleaning Services in Anaheim, CA | Carpet & Sofa | IQORA',
+    description:
+      'IQORA cleans carpet, sofas, tile, rugs, mattresses, and curtains in Anaheim family homes and condos. Same prices as Los Angeles, with no travel fees at all.',
+    heroBadge: 'Local service area',
+    heroHeading: 'Professional Cleaning Services in Anaheim',
+    heroIntro:
+      'From family homes in Anaheim Hills to the historic Colony District and condos in the Platinum Triangle, Anaheim residents count on IQORA for carpet, upholstery, and tile cleaning at LA prices.',
+    servicesBadge: 'Available in Anaheim',
+    servicesHeading: 'Our Cleaning Services in Anaheim',
+    servicesIntro:
+      'Busy Orange County family homes need cleaning that handles kitchens, kids, and pets, and every service below is done in your home with the price confirmed before we start.',
+    serviceDescriptions: {
+      'carpet-cleaning':
+        'Bedrooms and family rooms are refreshed with carpet cleaning in Anaheim, from $40 per room.',
+      'upholstery-cleaning':
+        'Family sectionals near open kitchens lose cooking odors and food stains with upholstery cleaning in Anaheim.',
+      'tile-and-grout-cleaning':
+        '1990s beige tile and kids’ bathrooms look new again with tile and grout cleaning in Anaheim.',
+      'area-rug-cleaning':
+        'Several rugs can be done in one visit with area rug cleaning, each priced by size from $100.',
+      'mattress-cleaning':
+        'Guest beds for visiting family are freshened with mattress cleaning, from $89 for a single.',
+      'leather-couch-cleaning':
+        'Leather sofas and recliners are cleaned and conditioned through leather couch cleaning at $40 per seat.',
+      'scotchgard-protection':
+        'Sofas that see daily meals and snacks resist spills with Scotchgard protection at $30 per seat.',
+      'curtain-cleaning':
+        'Kitchen-adjacent drapes holding cooking smells are freshened with curtain cleaning, from $80 per window.',
+    },
+    whyHeading: 'Why Anaheim Chooses IQORA',
+    whyCards: [
+      {
+        title: 'Same Prices as LA',
+        text: 'Orange County homes pay exactly the same as Los Angeles, with no travel fees.',
+      },
+      {
+        title: 'Local Experts',
+        text: 'We know Anaheim’s family kitchens, 1990s tile, and the pets that share the sofa.',
+      },
+      {
+        title: '7-Day Re-Treat Guarantee',
+        text: 'If a stain returns within 7 days of service, we come back and re-treat the area free of charge.',
+      },
+    ],
+    localHeading: 'Cleaning Homes in Anaheim',
+    localParagraphs: [
+      [
+        {
+          text: 'Many Anaheim homes were built or remodeled in the 1980s and 1990s, with beige tile, open kitchens, and family rooms that see daily use. Homes in West and East Anaheim often have a sectional a few steps from the stove, while Anaheim Hills houses add more bedrooms and stairs. Historic homes in the Colony District and newer condos near the Platinum Triangle round out the mix.',
+        },
+      ],
+      [
+        {
+          text: 'A typical family home with three carpeted bedrooms, a sectional, and a kitchen floor comes to $920, using the figures on our ',
+        },
+        {
+          linkText: 'carpet, upholstery, and tile cleaning prices',
+          href: '/cleaning-services-pricing',
+          textAfter:
+            '. Your total is confirmed before work begins, with no travel fees.',
+        },
+      ],
+    ],
+    faqHeading: 'Anaheim Cleaning Services FAQs',
+    faqs: [
+      {
+        q: 'What cleaning services do you offer in Anaheim?',
+        a: 'In Anaheim, we offer carpet, upholstery, tile and grout, area rug, mattress, leather couch, and curtain cleaning, plus Scotchgard protection. Every service is done in your home, from Anaheim Hills houses to Platinum Triangle condos.',
+      },
+      {
+        q: 'How much does it cost to clean a typical Anaheim family home?',
+        a: 'Three carpeted bedrooms at the $120 minimum, a U-shaped sectional at $200, and a 120 sq ft kitchen floor at $600 come to $920. Your exact price depends on what you choose, and it’s confirmed with you before any cleaning begins.',
+      },
+      {
+        q: 'Which Orange County cities do you serve?',
+        a: 'In Orange County, we serve Anaheim, Santa Ana, Irvine, and Huntington Beach, all at the same prices as Los Angeles and with no travel fees. We also serve cities across LA County, Ventura County, and the Inland Empire.',
+      },
+      {
+        q: 'Do you serve Fullerton, Orange, and Garden Grove?',
+        a: 'Anaheim is part of our regular service area. For nearby cities like Fullerton, Orange, and Garden Grove, send us your address and we’ll let you know whether we can come and when the earliest appointment would be.',
+      },
+      {
+        q: 'How do I book a cleaning?',
+        a: 'Message us on WhatsApp, call us, or use the quote form on our website. Tell us what needs cleaning and send a few photos if you can. We’ll reply with a price and available times, and confirm everything again when we arrive.',
+      },
+      {
+        q: 'When is your busiest time of year?',
+        a: 'Spring and the weeks before Thanksgiving and the winter holidays fill up fastest, along with the end of the month when renters move out. If you need a specific date in those periods, booking a week or two ahead gives you the most choice.',
+      },
+      {
+        q: 'What should I do about a stain before you arrive?',
+        a: 'Blot up as much as you can with a clean, dry cloth, then leave it alone. Avoid household spot cleaners, which can set some stains or leave residue. If you’ve already tried something, tell us what it was so we can choose the right treatment.',
+      },
+      {
+        q: 'Can you clean several rugs in one visit?',
+        a: 'Yes. Each rug is priced by size, such as $100 for a 5×8 or $120 for an 8×10, or $60 when added to another service. Rugs are cleaned in your home and left to dry flat, and we confirm the total for all of them before we start.',
+      },
+      {
+        q: 'Do you need a lot of space to park?',
+        a: 'No. We use portable equipment rather than a truck-mounted system, so a regular parking space on the street or in your driveway is enough. If your community has visitor parking rules, let us know when you book so we can follow them.',
+      },
+      {
+        q: 'How long should I wait before vacuuming after cleaning?',
+        a: 'Wait until the carpet or fabric is fully dry, usually by the next day. Vacuuming damp fibers can pull them out of shape and leave marks. Once dry, a regular vacuum helps fluff the pile and keeps it looking fresh for longer.',
+      },
+    ],
+    servingHeading: 'Proudly Serving Anaheim',
+    servingSegments: [
+      {
+        text: 'From the Colony District to Anaheim Hills, we clean homes across the city. Just south, historic homes and rentals are covered by our ',
+      },
+      {
+        linkText: 'cleaning services in Santa Ana',
+        href: '/cleaning-services-in-santa-ana',
+        textAfter: ', and further south, newer homes and townhomes are covered by our ',
+      },
+      {
+        linkText: 'cleaning services in Irvine',
+        href: '/cleaning-services-in-irvine',
+        textAfter: '.',
+      },
+    ],
+  },
+  'santa-ana': {
+    title: 'Cleaning Services in Santa Ana, CA | Carpet & Sofa | IQORA',
+    description:
+      'IQORA cleans carpet, sofas, tile, rugs, mattresses, and curtains in Santa Ana historic homes, rentals, and condos. Published prices, confirmed before we start',
+    heroBadge: 'Local service area',
+    heroHeading: 'Professional Cleaning Services in Santa Ana',
+    heroIntro:
+      'From historic homes in Floral Park and French Park to rentals and South Coast Metro condos, Santa Ana residents count on IQORA for carpet, upholstery, and tile cleaning at published prices.',
+    servicesBadge: 'Available in Santa Ana',
+    servicesHeading: 'Our Cleaning Services in Santa Ana',
+    servicesIntro:
+      'Whether you own a historic home or rent an apartment, every service below follows our published prices and is confirmed with you before any work begins.',
+    serviceDescriptions: {
+      'carpet-cleaning':
+        'Older carpet and rental units are refreshed with carpet cleaning in Santa Ana, with up to three rooms at the $120 minimum.',
+      'upholstery-cleaning':
+        'Vintage armchairs and patterned sofas are color-tested first with upholstery cleaning in Santa Ana.',
+      'tile-and-grout-cleaning':
+        'Handmade tile and DIY grout fixes are handled carefully through tile and grout cleaning in Santa Ana.',
+      'area-rug-cleaning':
+        'Vintage wool rugs in historic homes are cleaned in place with area rug cleaning, from $100 for a 5×8.',
+      'mattress-cleaning':
+        'Beds in rental units and family homes are freshened with mattress cleaning, from $89 per mattress.',
+      'leather-couch-cleaning':
+        'Leather recliners and loveseats are cleaned and conditioned through leather couch cleaning.',
+      'scotchgard-protection':
+        'Freshly cleaned carpet and sofas stay cleaner longer with Scotchgard protection, applied in the same visit.',
+      'curtain-cleaning':
+        'Drapes in older homes are freshened while hanging with curtain cleaning, from $80 per window.',
+    },
+    whyHeading: 'Why Santa Ana Chooses IQORA',
+    whyCards: [
+      {
+        title: 'Published, Honest Prices',
+        text: 'Our full price list is online, and the price you see is the price you pay.',
+      },
+      {
+        title: 'Local Experts',
+        text: 'We know Santa Ana’s historic homes, handmade tile, and rentals that need quick turnovers.',
+      },
+      {
+        title: '7-Day Re-Treat Guarantee',
+        text: 'If a stain returns within 7 days of service, we come back and re-treat the area free of charge.',
+      },
+    ],
+    localHeading: 'Cleaning Homes in Santa Ana',
+    localParagraphs: [
+      [
+        {
+          text: 'Santa Ana’s historic districts are full of homes with character, from Floral Park’s Spanish Revival houses to French Park’s Victorians, many with handmade tile, vintage furniture, and older wool rugs. Across the rest of the city, renters and landlords book cleaning between leases, often with before-and-after photos for the inspection, while condos in South Coast Metro need quick, tidy visits.',
+        },
+      ],
+      [
+        {
+          text: 'A two-bedroom home with carpet, a loveseat, a bathroom floor, and a shower comes to $694, using the figures on our ',
+        },
+        {
+          linkText: 'published price list for carpet, upholstery, and tile cleaning',
+          href: '/cleaning-services-pricing',
+          textAfter: '. Your total is confirmed before work begins.',
+        },
+      ],
+    ],
+    faqHeading: 'Santa Ana Cleaning Services FAQs',
+    faqs: [
+      {
+        q: 'What cleaning services do you offer in Santa Ana?',
+        a: 'In Santa Ana, we offer carpet, upholstery, tile and grout, area rug, mattress, leather couch, and curtain cleaning, plus Scotchgard protection. Every service is done in your home, from historic houses in Floral Park to apartments and condos across the city.',
+      },
+      {
+        q: 'How much does it cost to clean a two-bedroom home in Santa Ana?',
+        a: 'Two carpeted bedrooms at the $120 minimum, a loveseat at $149, a 40 sq ft bathroom floor at $200, and a shower at $225 come to $694. Your exact price depends on what you choose, and it’s confirmed with you before any cleaning begins.',
+      },
+      {
+        q: 'What if I don’t agree with the price at the walkthrough?',
+        a: 'You’re never obligated to go ahead. We confirm the price before any work starts, and if it’s not right for you, you can choose fewer items or decline altogether, with no charge for the visit. Our prices are published, so there are no surprises.',
+      },
+      {
+        q: 'Why did my carpet look worse after another company cleaned it?',
+        a: 'That usually happens when soap residue is left in the fibers. Residue feels sticky, attracts dirt, and can make spots reappear within days. A thorough hot water rinse removes the old residue, which often fixes the problem.',
+      },
+      {
+        q: 'What isn’t covered by your re-treat guarantee?',
+        a: 'The 7-day guarantee covers spots we treated that reappear as carpet or fabric dries. It doesn’t cover new spills or accidents after our visit, or stains we told you in advance were permanent, such as bleach spots or sun fading.',
+      },
+      {
+        q: 'Are your prices published?',
+        a: 'Yes. Our full price list is on our website, from carpet per room to sofas per seat and tile per square foot. The price you see is the price you pay, and we confirm your total in person before any cleaning starts.',
+      },
+      {
+        q: 'What if my item isn’t on your price list?',
+        a: 'Send us a photo and a short description, and we’ll tell you whether we can clean it and what it costs. Items like chaise lounges or unusual furniture are priced individually, and the price is always confirmed before we begin.',
+      },
+      {
+        q: 'I rent my home. Do I need my landlord’s permission?',
+        a: 'Usually not for cleaning your own carpet, furniture, or bathroom. Cleaning is routine care, and many leases expect it before move-out. If your building has rules about service visits or parking, check those and let us know when you book.',
+      },
+      {
+        q: 'Can you take before-and-after photos for my landlord?',
+        a: 'Yes. If you’d like photos of the carpet, tile, or furniture before and after cleaning, just ask. We’ll take them during the visit and send them to you, so you have a record for your landlord or your move-out inspection.',
+      },
+      {
+        q: 'Do stain treatments cost extra?',
+        a: 'Standard pre-treatment for everyday spots and traffic areas is included in every cleaning. Pet urine enzyme treatment is an add-on at $36 per room, since it uses a separate process. We’ll tell you before starting if any add-on is needed.',
+      },
+    ],
+    servingHeading: 'Proudly Serving Santa Ana',
+    servingSegments: [
+      {
+        text: 'From Washington Square to Park Santiago, we clean homes across Santa Ana. Just north, family homes with open kitchens are covered by our ',
+      },
+      {
+        linkText: 'cleaning services in Anaheim',
+        href: '/cleaning-services-in-anaheim',
+        textAfter: ', and toward the coast, beach homes and condos are covered by our ',
+      },
+      {
+        linkText: 'cleaning services in Huntington Beach',
+        href: '/cleaning-services-in-huntington-beach',
+        textAfter: '.',
+      },
+    ],
+  },
+  irvine: {
+    title: 'Cleaning Services in Irvine, CA | Carpet & Sofa | IQORA',
+    description:
+      'IQORA cleans carpet, sofas, tile, rugs, mattresses, and curtains in Irvine homes and townhomes. Ideal for newer homes and home sales, with prices set upfront.',
+    heroBadge: 'Local service area',
+    heroHeading: 'Professional Cleaning Services in Irvine',
+    heroIntro:
+      'From Woodbridge and Northwood to newer homes in Portola Springs and Orchard Hills, Irvine homeowners count on IQORA to keep carpet, upholstery, and tile looking new.',
+    servicesBadge: 'Available in Irvine',
+    servicesHeading: 'Our Cleaning Services in Irvine',
+    servicesIntro:
+      'Irvine homes are often newer, with light carpet, light fabrics, and modern tile, and every service below helps keep them that way, with the price confirmed before we start.',
+    serviceDescriptions: {
+      'carpet-cleaning':
+        'Light carpet in newer homes stays bright with carpet cleaning in Irvine, using the hot water extraction many warranties require.',
+      'upholstery-cleaning':
+        'Light sofas with worn factory finishes are cleaned with upholstery cleaning in Irvine.',
+      'tile-and-grout-cleaning':
+        'Zellige backsplashes and matte porcelain get careful treatment through tile and grout cleaning in Irvine.',
+      'area-rug-cleaning':
+        'Rugs on porcelain and hardwood floors are cleaned in place with area rug cleaning, $120 for an 8×10.',
+      'mattress-cleaning':
+        'Primary and guest beds are freshened with mattress cleaning, from $99 for a queen.',
+      'leather-couch-cleaning':
+        'Modern leather sofas are cleaned and conditioned through leather couch cleaning at $40 per seat.',
+      'scotchgard-protection':
+        'Newer carpet and light sofas get renewed spill resistance with Scotchgard protection after each cleaning.',
+      'curtain-cleaning':
+        'Sheer and standard panels in bright rooms are freshened with curtain cleaning, from $80 per window.',
+    },
+    whyHeading: 'Why Irvine Chooses IQORA',
+    whyCards: [
+      {
+        title: 'Keeps Newer Homes New',
+        text: 'Regular cleaning keeps soil from wearing down newer carpet, fabric, and grout.',
+      },
+      {
+        title: 'Local Experts',
+        text: 'We know Irvine’s townhomes, light-colored finishes, and home-sale timelines.',
+      },
+      {
+        title: '7-Day Re-Treat Guarantee',
+        text: 'If a stain returns within 7 days of service, we come back and re-treat the area free of charge.',
+      },
+    ],
+    localHeading: 'Cleaning Homes in Irvine',
+    localParagraphs: [
+      [
+        {
+          text: 'Many Irvine homes are less than 20 years old, and owners want them to stay looking that way. Townhomes in Portola Springs and Quail Hill have carpeted stairs and light-colored bedrooms, while homes in Turtle Rock and Woodbridge are often refreshed before listing or a final walkthrough. Light sofas, matte porcelain floors, and unsealed builder grout all benefit from cleaning early, before soil wears them down.',
+        },
+      ],
+      [
+        {
+          text: 'A townhome with three carpeted rooms, stairs, a sofa, and two showers comes to $727, using the figures on our ',
+        },
+        {
+          linkText: 'carpet, upholstery, and tile cleaning rates',
+          href: '/cleaning-services-pricing',
+          textAfter:
+            '. Your total is confirmed before work begins, with no travel fees.',
+        },
+      ],
+    ],
+    faqHeading: 'Irvine Cleaning Services FAQs',
+    faqs: [
+      {
+        q: 'What cleaning services do you offer in Irvine?',
+        a: 'In Irvine, we offer carpet, upholstery, tile and grout, area rug, mattress, leather couch, and curtain cleaning, plus Scotchgard protection. Every service is done in your home or townhome, and they can all be combined in a single visit.',
+      },
+      {
+        q: 'How much does it cost to clean an Irvine townhome?',
+        a: 'Three carpeted rooms at the $120 minimum, 14 stairs at $70, a three-seat sofa at $87, and two showers at $450 come to $727. Your exact price depends on what you choose, and it’s confirmed with you before any cleaning begins.',
+      },
+      {
+        q: 'Is professional cleaning worth it in a newer home?',
+        a: 'Yes. Newer homes often have light carpet, unsealed builder grout, and light fabrics that show dirt quickly. Cleaning within the first few years keeps soil from wearing fibers and grout down, so the home keeps its new look for longer.',
+      },
+      {
+        q: 'Can you clean before the final walkthrough on a home sale?',
+        a: 'Yes. Sellers often book carpet, tile, and any staged furniture a few days before the buyer’s final walkthrough. Tell us your closing date, and we’ll schedule the visit so everything is clean and fully dry in time.',
+      },
+      {
+        q: 'Will professional cleaning keep my carpet warranty valid?',
+        a: 'Many carpet warranties require professional hot water extraction every 12 to 18 months. That’s the method we use. Check your warranty for its exact terms, and keep a record of each professional cleaning in case you need it later.',
+      },
+      {
+        q: 'Can I get Scotchgard without cleaning first?',
+        a: 'We apply protection only to freshly cleaned carpet and fabric. Applying it over dirt seals the soil in and stops the protector from bonding properly. That’s why it’s added at the end of a cleaning, in the same visit.',
+      },
+      {
+        q: 'How long does Scotchgard protection last?',
+        a: 'It wears gradually with foot traffic, vacuuming, and cleaning, so busy areas lose it first. Most homes reapply protection after each professional cleaning, usually every 12 to 18 months, to keep spills easy to blot away.',
+      },
+      {
+        q: 'What time does your first appointment start?',
+        a: 'Our first appointments start at 9 AM, Monday to Friday. Morning visits are popular because carpet and furniture have the rest of the day to dry. Message us early, and we’ll tell you whether a same-day morning slot is open.',
+      },
+      {
+        q: 'How do you choose the right cleaning method for each surface?',
+        a: 'We read care codes, identify the fiber or stone, and test a hidden area. That tells us the right temperature, moisture, and products. Wool, delicate fabrics, and natural stone each get gentler methods than synthetic carpet or porcelain.',
+      },
+      {
+        q: 'Can you speed up the visit if I’m short on time?',
+        a: 'We can plan the order so the most important rooms are finished first, and we’ll tell you honestly how long the full job needs. We won’t rush cleaning in a way that leaves residue or uneven results, but we can split the work into two visits.',
+      },
+    ],
+    servingHeading: 'Proudly Serving Irvine',
+    servingSegments: [
+      {
+        text: 'From Westpark to Orchard Hills, we clean homes in villages across Irvine. To the north, busy family homes are covered by our ',
+      },
+      {
+        linkText: 'cleaning services in Anaheim',
+        href: '/cleaning-services-in-anaheim',
+        textAfter:
+          ', and toward the coast, beach homes dealing with sand and salt are covered by our ',
+      },
+      {
+        linkText: 'cleaning services in Huntington Beach',
+        href: '/cleaning-services-in-huntington-beach',
+        textAfter: '.',
+      },
+    ],
+  },
+  'huntington-beach': {
+    title: 'Huntington Beach Cleaning Services | Carpet & Sofa | IQORA',
+    description:
+      'IQORA cleans carpet, sofas, tile, rugs, mattresses, and curtains in Huntington Beach homes and condos. Sand and salt handled, same prices as LA, no travel fees.',
+    heroBadge: 'Local service area',
+    heroHeading: 'Professional Cleaning Services in Huntington Beach',
+    heroIntro:
+      'From beach cottages Downtown to waterfront homes in Huntington Harbour and family houses in Seacliff, Huntington Beach residents count on IQORA to clear sand, salt, and grime from every surface.',
+    servicesBadge: 'Available in Huntington Beach',
+    servicesHeading: 'Our Cleaning Services in Huntington Beach',
+    servicesIntro:
+      'Beach homes collect sand, salt, and sunscreen on almost everything, and every service below is set up to remove them, done in your home at the same prices as Los Angeles.',
+    serviceDescriptions: {
+      'carpet-cleaning':
+        'Sand is vacuumed out before washing with carpet cleaning in Huntington Beach, so it doesn’t cut the fibers.',
+      'upholstery-cleaning':
+        'Surf wax, tar, and bike grease come off sofas with upholstery cleaning in Huntington Beach.',
+      'tile-and-grout-cleaning':
+        'Pebble showers and pool-door tile get deep cleaned with tile and grout cleaning in Huntington Beach.',
+      'area-rug-cleaning':
+        'Entry rugs that catch the most sand are cleaned in place with area rug cleaning, $60 when added to another service.',
+      'mattress-cleaning':
+        'Sand and sunscreen that reach the bed come out with mattress cleaning, from $89 per mattress.',
+      'leather-couch-cleaning':
+        'Leather dried out by salty air is cleaned and conditioned through leather couch cleaning.',
+      'scotchgard-protection':
+        'Carpet and sofas resist sand and spills better with Scotchgard protection after cleaning.',
+      'curtain-cleaning':
+        'Drapes that hold salty air and cooking odors are freshened with curtain cleaning while they hang.',
+    },
+    whyHeading: 'Why Huntington Beach Chooses IQORA',
+    whyCards: [
+      {
+        title: 'Built for Beach Homes',
+        text: 'We remove sand before cleaning and treat wax, tar, and salt with the right products.',
+      },
+      {
+        title: 'Local Experts',
+        text: 'We know beach homes with no carpet, sandy entries, and the care rugs and drapes need near the ocean.',
+      },
+      {
+        title: '7-Day Re-Treat Guarantee',
+        text: 'If a stain returns within 7 days of service, we come back and re-treat the area free of charge.',
+      },
+    ],
+    localHeading: 'Cleaning Homes in Huntington Beach',
+    localParagraphs: [
+      [
+        {
+          text: 'In Huntington Beach, sand goes everywhere. Beach cottages Downtown and family homes in Seacliff often have tile or hardwood throughout, with area rugs, sofas, and mattresses catching most of the sand and salt. Waterfront homes in Huntington Harbour add tall drapes and leather furniture that dry out in salty air, and busy hallways in family homes need extra protection against grit.',
+        },
+      ],
+      [
+        {
+          text: 'A beach home with three carpeted rooms, a sofa, two showers, and an entry rug comes to $717, using the figures on our ',
+        },
+        {
+          linkText: 'carpet, upholstery, and tile price list',
+          href: '/cleaning-services-pricing',
+          textAfter:
+            '. Your total is confirmed before work begins, with no travel fees.',
+        },
+      ],
+    ],
+    faqHeading: 'Huntington Beach Cleaning Services FAQs',
+    faqs: [
+      {
+        q: 'What cleaning services do you offer in Huntington Beach?',
+        a: 'In Huntington Beach, we offer carpet, upholstery, tile and grout, area rug, mattress, leather couch, and curtain cleaning, plus Scotchgard protection. Every service is done in your home, from beach cottages to waterfront homes in Huntington Harbour.',
+      },
+      {
+        q: 'How much does it cost to clean a Huntington Beach home?',
+        a: 'Three carpeted rooms at the $120 minimum, a three-seat sofa at $87, two showers at $450, and an entry rug at $60 come to $717. Your exact price depends on what you choose, and it’s confirmed with you before any cleaning begins.',
+      },
+      {
+        q: 'Do you clean homes that have no carpet?',
+        a: 'Yes. Many beach homes have tile or hardwood throughout, and there’s still plenty to clean, including area rugs, sofas, mattresses, curtains, and tile and grout. Carpet’s $120 minimum only applies when carpet is part of the visit.',
+      },
+      {
+        q: 'What should I do if my pet has an accident right after cleaning?',
+        a: 'Blot it up right away with a clean cloth, without rubbing or adding cleaners. Fresh accidents usually come out easily from freshly cleaned carpet. If a smell or mark remains, send us a photo, and we’ll let you know the best next step.',
+      },
+      {
+        q: 'How can I protect carpet in busy hallways?',
+        a: 'Use a washable runner in the busiest stretch, vacuum it often, and keep doormats at every entry to catch sand. Carpet protection after cleaning helps spills and tracked-in dirt sit on top of the fibers, where vacuuming removes it.',
+      },
+      {
+        q: 'Does regular cleaning help carpet last longer?',
+        a: 'Yes. Sand and grit act like sandpaper, cutting carpet fibers each time someone walks over them. Removing that grit with regular vacuuming and professional cleaning slows the wear, so carpet looks good and lasts years longer.',
+      },
+      {
+        q: 'How can I make my area rugs last longer?',
+        a: 'Rotate rugs every few months so wear and sun spread evenly, use a good rug pad, and vacuum both sides now and then to remove grit. Have them cleaned every year or two, and blot spills right away rather than rubbing them.',
+      },
+      {
+        q: 'Will cleaning shrink my area rug?',
+        a: 'Not with the right method. Some wool and cotton rugs can shrink if they’re soaked or dried slowly. We test first, use controlled moisture, and dry rugs flat, so they keep their shape. Rugs at risk are pointed out before we start.',
+      },
+      {
+        q: 'Can I wash my curtains in a washing machine?',
+        a: 'Some unlined cotton or polyester curtains can be machine washed, but many shrink, fade, or lose their shape, especially lined, blackout, or pleated panels. Check the care label first. If in doubt, cleaning them while hanging is safer.',
+      },
+      {
+        q: 'Can curtain cleaning remove smoke or cooking odors?',
+        a: 'Usually, yes. Curtains act like filters, trapping smoke, cooking oils, and dust from the air. Cleaning removes much of that buildup and the smell with it. Very heavy smoke odor in thick, lined drapes may fade more over the following days.',
+      },
+    ],
+    servingHeading: 'Proudly Serving Huntington Beach',
+    servingSegments: [
+      {
+        text: 'From Sunset Beach to Southeast Huntington Beach, we clean homes across the city. Up the coast, bungalows and beach condos are covered by our ',
+      },
+      {
+        linkText: 'cleaning services in Long Beach',
+        href: '/cleaning-services-in-long-beach',
+        textAfter:
+          ', and a short drive inland, newer homes and townhomes are covered by our ',
+      },
+      {
+        linkText: 'cleaning services in Irvine',
+        href: '/cleaning-services-in-irvine',
+        textAfter: '.',
+      },
+    ],
+  },
+  riverside: {
+    title: 'Cleaning Services in Riverside, CA | Carpet & Sofa | IQORA',
+    description:
+      'IQORA cleans carpet, sofas, tile, rugs, mattresses, and leather in Riverside homes across the Inland Empire. Same prices as LA, no travel fees, upfront totals.',
+    heroBadge: 'Local service area',
+    heroHeading: 'Professional Cleaning Services in Riverside',
+    heroIntro:
+      'From historic Wood Streets homes to family houses in Orangecrest and Mission Grove, Riverside residents count on IQORA for carpet, upholstery, leather, and tile cleaning at LA prices.',
+    servicesBadge: 'Available in Riverside',
+    servicesHeading: 'Our Cleaning Services in Riverside',
+    servicesIntro:
+      'Inland heat and dust are hard on carpet, fabric, and leather, and every service below is done in your home with methods suited to the climate and a price confirmed first.',
+    serviceDescriptions: {
+      'carpet-cleaning':
+        'Dust and summer odors are lifted from bedrooms and family rooms with carpet cleaning in Riverside.',
+      'upholstery-cleaning':
+        'Odors that return every hot summer are removed at the source with upholstery cleaning in Riverside.',
+      'tile-and-grout-cleaning':
+        'Dusty floors and Spanish-style tile are cleaned section by section with tile and grout cleaning in Riverside.',
+      'area-rug-cleaning':
+        'Wool and synthetic rugs are cleaned in your home with area rug cleaning, from $100 for a 5×8.',
+      'mattress-cleaning':
+        'Sweat from hot summer nights comes out of the bed with mattress cleaning, from $89 per mattress.',
+      'leather-couch-cleaning':
+        'Dry inland heat pulls oils from leather, which leather couch cleaning replaces with conditioning at $40 per seat.',
+      'scotchgard-protection':
+        'Family carpet and sofas resist spills and dust better with Scotchgard protection after cleaning.',
+      'curtain-cleaning':
+        'Wind-blown dust that settles into drapes is removed with curtain cleaning, from $80 per window.',
+    },
+    whyHeading: 'Why Riverside Chooses IQORA',
+    whyCards: [
+      {
+        title: 'Same Prices as LA',
+        text: 'Inland Empire homes pay the same rates as Los Angeles, with no travel fees for the drive.',
+      },
+      {
+        title: 'Local Experts',
+        text: 'We know Riverside’s heat, dust, historic homes, and how to clean leather in dry air.',
+      },
+      {
+        title: '7-Day Re-Treat Guarantee',
+        text: 'If a stain returns within 7 days of service, we come back and re-treat the area free of charge.',
+      },
+    ],
+    localHeading: 'Cleaning Homes in Riverside',
+    localParagraphs: [
+      [
+        {
+          text: 'Riverside’s climate shapes how its homes need cleaning. Dry winds bring fine dust into homes in Orangecrest and Mission Grove, summer heat brings out old odors in carpet and sofas, and leather furniture dries out faster than it would near the coast. Historic homes in the Wood Streets and around the Mission Inn add older carpet, vintage furniture, and original tile.',
+        },
+      ],
+      [
+        {
+          text: 'A family home with four carpeted bedrooms, a sofa, a leather loveseat, and a shower comes to $552, using the figures on our ',
+        },
+        {
+          linkText: 'price list for carpet, upholstery, and tile cleaning',
+          href: '/cleaning-services-pricing',
+          textAfter:
+            '. Your total is confirmed before work begins, with no travel fees.',
+        },
+      ],
+    ],
+    faqHeading: 'Riverside Cleaning Services FAQs',
+    faqs: [
+      {
+        q: 'What cleaning services do you offer in Riverside?',
+        a: 'In Riverside, we offer carpet, upholstery, tile and grout, area rug, mattress, leather couch, and curtain cleaning, plus Scotchgard protection. Every service is done in your home, from historic Wood Streets houses to family homes in Orangecrest.',
+      },
+      {
+        q: 'How much does it cost to clean a Riverside family home?',
+        a: 'Four carpeted bedrooms at $160, a three-seat sofa at $87, a leather loveseat at $80, and a shower at $225 come to $552. Your exact price depends on what you choose, and it’s confirmed with you before any cleaning begins.',
+      },
+      {
+        q: 'Which Inland Empire cities do you serve?',
+        a: 'In the Inland Empire, we serve Riverside, San Bernardino, and Ontario, along with nearby Pomona in LA County. All of them pay the same prices as Los Angeles, with no travel fees, and same-day or next-day visits are often available.',
+      },
+      {
+        q: 'Do you serve Corona and Moreno Valley?',
+        a: 'Riverside is part of our regular service area. For nearby cities like Corona and Moreno Valley, send us your address and we’ll let you know whether we can come and when the earliest appointment would be.',
+      },
+      {
+        q: 'Should I keep the AC on during cleaning?',
+        a: 'Yes. Running the AC or fans during and after cleaning keeps the air moving and helps carpet and upholstery dry faster. On very hot days, it also stops rooms from feeling humid while everything dries, which keeps the home comfortable.',
+      },
+      {
+        q: 'How can I protect leather furniture in dry Inland heat?',
+        a: 'Keep leather out of direct sun and away from vents, dust it regularly with a soft cloth, and condition it every six to twelve months. Our leather cleaning includes conditioning, which helps replace the oils that dry heat pulls out.',
+      },
+      {
+        q: 'Can you fix leather that’s already cracked?',
+        a: 'No. Cracks mean the leather surface has broken, and cleaning or conditioning can’t repair it. Conditioning does help stop small cracks from spreading. For visible cracks or peeling, a leather repair specialist can restore the finish.',
+      },
+      {
+        q: 'Can you clean faux leather?',
+        a: 'Yes, gently. Faux and bonded leather can peel or flake, especially in heat, and harsh cleaners speed that up. We clean with mild products and soft cloths. If the surface is already peeling, cleaning won’t fix it, and we’ll tell you.',
+      },
+      {
+        q: 'How can I tell if my carpet needs cleaning?',
+        a: 'Gray traffic paths, spots that keep coming back, a dull or matted look, and odors that linger after vacuuming are all signs. If it’s been more than a year and a half, or you have pets or kids, it’s probably time for a deep clean.',
+      },
+      {
+        q: 'How can I tell if my sofa needs cleaning?',
+        a: 'Darker arms and headrests, a shiny or greasy feel, visible spills, and a smell when you sit down are all signs. A sofa used every day usually needs cleaning every 12 to 18 months, or sooner with pets and young kids.',
+      },
+    ],
+    servingHeading: 'Proudly Serving Riverside',
+    servingSegments: [
+      {
+        text: 'From La Sierra to Canyon Crest, we clean homes across Riverside. Just northeast, family homes and older couches worth saving are covered by our ',
+      },
+      {
+        linkText: 'cleaning services in San Bernardino',
+        href: '/cleaning-services-in-san-bernardino',
+        textAfter:
+          ', and to the west, newer Ontario Ranch homes are covered by our ',
+      },
+      {
+        linkText: 'cleaning services in Ontario',
+        href: '/cleaning-services-in-ontario',
+        textAfter: '.',
+      },
+    ],
+  },
+  'san-bernardino': {
+    title: 'Cleaning Services in San Bernardino | Carpet & Sofa | IQORA',
+    description:
+      'IQORA cleans carpet, sofas, tile, rugs, mattresses, and curtains in San Bernardino homes. Same prices as LA, no travel fees, and you pay after the cleaning.',
+    heroBadge: 'Local service area',
+    heroHeading: 'Professional Cleaning Services in San Bernardino',
+    heroIntro:
+      'From Verdemont and Shandin Hills to Del Rosa and the University District, San Bernardino families count on IQORA for honest, fairly priced carpet, upholstery, and mattress cleaning.',
+    servicesBadge: 'Available in San Bernardino',
+    servicesHeading: 'Our Cleaning Services in San Bernardino',
+    servicesIntro:
+      'Every service below is done in your home at the same prices as Los Angeles, with no deposit to book and payment only after you’ve seen the results.',
+    serviceDescriptions: {
+      'carpet-cleaning':
+        'Older and newer carpet alike is tested and refreshed with carpet cleaning in San Bernardino.',
+      'upholstery-cleaning':
+        'Family sofas and recliners worth saving are brought back with upholstery cleaning in San Bernardino.',
+      'tile-and-grout-cleaning':
+        'Bathrooms, laundry rooms, and post-remodel floors come clean with tile and grout cleaning in San Bernardino.',
+      'area-rug-cleaning':
+        'Living room and bedroom rugs are cleaned in place with area rug cleaning, $60 when added to another service.',
+      'mattress-cleaning':
+        'Twin, bunk, and family beds are freshened with mattress cleaning, from $89 per mattress.',
+      'leather-couch-cleaning':
+        'Leather recliners dried out by inland heat are conditioned through leather couch cleaning.',
+      'scotchgard-protection':
+        'Busy family carpet stays cleaner between visits with Scotchgard protection at $27 per room.',
+      'curtain-cleaning':
+        'Dusty drapes are cleaned while hanging with curtain cleaning, from $80 per window.',
+    },
+    whyHeading: 'Why San Bernardino Chooses IQORA',
+    whyCards: [
+      {
+        title: 'Pay After the Cleaning',
+        text: 'No deposit to book, and you pay only after you’ve seen the finished work.',
+      },
+      {
+        title: 'Local Experts',
+        text: 'We know San Bernardino’s family homes, older carpet, and the beds and recliners that work hardest.',
+      },
+      {
+        title: '7-Day Re-Treat Guarantee',
+        text: 'If a stain returns within 7 days of service, we come back and re-treat the area free of charge.',
+      },
+    ],
+    localHeading: 'Cleaning Homes in San Bernardino',
+    localParagraphs: [
+      [
+        {
+          text: 'Many San Bernardino homes have furniture and carpet with years of life left under the stains. Family homes in Del Rosa and Verdemont often have a recliner or two, kids’ bunk beds, and carpet that’s older but still solid, while homes near the University District see student renters come and go. Our approach is simple: test first, tell you honestly what cleaning can do, and charge fair, published prices.',
+        },
+      ],
+      [
+        {
+          text: 'A home with three carpeted bedrooms, two recliners, and two mattresses comes to $474, using the figures on our ',
+        },
+        {
+          linkText: 'carpet, upholstery, and tile cleaning prices',
+          href: '/cleaning-services-pricing',
+          textAfter:
+            '. There are no travel fees, and you pay only after the work is done.',
+        },
+      ],
+    ],
+    faqHeading: 'San Bernardino Cleaning Services FAQs',
+    faqs: [
+      {
+        q: 'What cleaning services do you offer in San Bernardino?',
+        a: 'In San Bernardino, we offer carpet, upholstery, tile and grout, area rug, mattress, leather couch, and curtain cleaning, plus Scotchgard protection. Every service is done in your home, and you can book one or several together in a single visit.',
+      },
+      {
+        q: 'How much does it cost to clean a San Bernardino home?',
+        a: 'Three carpeted bedrooms at the $120 minimum, two recliners at $80 each, and a queen and a full mattress at $99 and $95 come to $474. Your exact price depends on what you choose, and it’s confirmed with you before any cleaning begins.',
+      },
+      {
+        q: 'Do you come to the Inland Empire regularly?',
+        a: 'Yes. We schedule Inland Empire visits regularly, so San Bernardino homes get the same prices and the same quality as Los Angeles, with no travel fees. Message us with your address, and we’ll confirm the earliest appointment available.',
+      },
+      {
+        q: 'Do you serve Fontana, Redlands, and Highland?',
+        a: 'San Bernardino is part of our regular service area. For nearby cities like Fontana, Redlands, and Highland, send us your address and we’ll let you know whether we can come and when the earliest appointment would be.',
+      },
+      {
+        q: 'Can you work quietly around someone who works night shifts?',
+        a: 'We’ll do our best. Tell us which bedroom needs to stay quiet, and we’ll clean that area last or skip it, keeping our equipment as far away as possible. Our machines do make noise, so a fan or earplugs can help during the visit.',
+      },
+      {
+        q: 'Do you clean twin and bunk bed mattresses?',
+        a: 'Yes. Twin and single mattresses, including bunk beds, are $89 each. We clean the top and sides of each mattress and let you know how long it needs to dry before bedding goes back on, usually a few hours.',
+      },
+      {
+        q: 'How often should a mattress be cleaned?',
+        a: 'Every six months to a year is a good rule, more often for allergy sufferers, kids who have accidents, or pets that sleep on the bed. A mattress collects sweat, skin cells, and dust every night, even when it looks clean.',
+      },
+      {
+        q: 'How can I keep my mattress clean between cleanings?',
+        a: 'Use a washable mattress protector, wash sheets weekly, and rotate the mattress every few months. Let it air out with the bedding pulled back now and then. Keeping pets off the bed also cuts down on hair, dander, and odors.',
+      },
+      {
+        q: 'What if a stain is permanent?',
+        a: 'We’ll tell you before we start. Some stains, like bleach spots, dye transfers, or burns, change the fiber’s color or structure, so cleaning can’t remove them. Often they still lighten, and a color repair specialist may be able to help.',
+      },
+      {
+        q: 'Can you clean very old carpet safely?',
+        a: 'Usually, yes. Older carpet can have a weaker backing or worn fibers, so we test first and use controlled moisture and gentle agitation. If the carpet is too fragile to clean safely, we’ll explain the risk and let you decide.',
+      },
+    ],
+    servingHeading: 'Proudly Serving San Bernardino',
+    servingSegments: [
+      {
+        text: 'From Arrowhead Farms to Downtown, we clean homes across San Bernardino. Just southwest, homes dealing with heat and dust are covered by our ',
+      },
+      {
+        linkText: 'cleaning services in Riverside',
+        href: '/cleaning-services-in-riverside',
+        textAfter:
+          ', and further west, historic homes and student rentals are covered by our ',
+      },
+      {
+        linkText: 'cleaning services in Pomona',
+        href: '/cleaning-services-in-pomona',
+        textAfter: '.',
+      },
+    ],
+  },
+  ontario: {
+    title: 'Cleaning Services in Ontario, CA | Carpet & Sofa | IQORA',
+    description:
+      'IQORA cleans carpet, sofas, tile, rugs, mattresses, and curtains in Ontario homes, from Ontario Ranch to Downtown. Same prices as LA, no travel fees at all',
+    heroBadge: 'Local service area',
+    heroHeading: 'Professional Cleaning Services in Ontario',
+    heroIntro:
+      'From new builds in Ontario Ranch and Creekside to older homes near Downtown and Euclid Avenue, Ontario residents count on IQORA for carpet, upholstery, and tile cleaning at LA prices.',
+    servicesBadge: 'Available in Ontario',
+    servicesHeading: 'Our Cleaning Services in Ontario',
+    servicesIntro:
+      'Ontario’s newer homes have a lot of carpet, tile, and family furniture to protect, and every service below is done in your home with the price confirmed before we begin.',
+    serviceDescriptions: {
+      'carpet-cleaning':
+        'Bedrooms and carpeted stairs in two-story homes are refreshed with carpet cleaning in Ontario, from $40 per room.',
+      'upholstery-cleaning':
+        'Family sectionals collecting dander and everyday stains are cleaned with upholstery cleaning in Ontario.',
+      'tile-and-grout-cleaning':
+        'Builder-grade grout is cleaned and sealed through tile and grout cleaning in Ontario.',
+      'area-rug-cleaning':
+        'Rugs are cleaned in your home, and stored ones can be prepped too, with area rug cleaning from $100 for a 5×8.',
+      'mattress-cleaning':
+        'Kids’ and primary beds are freshened with mattress cleaning, from $89 for a single.',
+      'leather-couch-cleaning':
+        'Leather sofas in sunny family rooms are cleaned and conditioned through leather couch cleaning.',
+      'scotchgard-protection':
+        'New carpet and sofas stay cleaner longer with Scotchgard protection after cleaning.',
+      'curtain-cleaning':
+        'Lined and blackout bedroom curtains are cleaned while hanging with curtain cleaning, at $135 per window.',
+    },
+    whyHeading: 'Why Ontario Chooses IQORA',
+    whyCards: [
+      {
+        title: 'Same Prices as LA',
+        text: 'Ontario homes pay exactly the same rates as Los Angeles, with no travel fees.',
+      },
+      {
+        title: 'Local Experts',
+        text: 'We know Ontario’s newer homes, builder-grade finishes, and inland dust.',
+      },
+      {
+        title: '7-Day Re-Treat Guarantee',
+        text: 'If a stain returns within 7 days of service, we come back and re-treat the area free of charge.',
+      },
+    ],
+    localHeading: 'Cleaning Homes in Ontario',
+    localParagraphs: [
+      [
+        {
+          text: 'Ontario has grown quickly, and many of its homes are only a few years old. Two-story houses in Ontario Ranch and Creekside come with carpeted bedrooms and stairs, large family sectionals, and light builder-grade grout that darkens fast. Older homes near Downtown and Euclid Avenue, along with 55+ communities across the city, need careful cleaning of carpet, furniture, and drapes.',
+        },
+      ],
+      [
+        {
+          text: 'An Ontario Ranch home with four carpeted bedrooms, stairs, a sectional, and a kitchen floor comes to $1,180, using the figures on our ',
+        },
+        {
+          linkText: 'price list for carpet, upholstery, and tile cleaning',
+          href: '/cleaning-services-pricing',
+          textAfter:
+            '. There are no travel fees, and your total is confirmed before work begins.',
+        },
+      ],
+    ],
+    faqHeading: 'Ontario Cleaning Services FAQs',
+    faqs: [
+      {
+        q: 'What cleaning services do you offer in Ontario?',
+        a: 'In Ontario, we offer carpet, upholstery, tile and grout, area rug, mattress, leather couch, and curtain cleaning, plus Scotchgard protection. Every service is done in your home, from new builds in Ontario Ranch to older houses near Downtown.',
+      },
+      {
+        q: 'How much does it cost to clean an Ontario Ranch home?',
+        a: 'Four carpeted bedrooms at $160, 14 stairs at $70, a U-shaped sectional at $200, and a 150 sq ft kitchen floor at $750 come to $1,180. Your exact price depends on what you choose, and it’s confirmed with you before any cleaning begins.',
+      },
+      {
+        q: 'How do I know if my address is in your service area?',
+        a: 'We serve 20 cities across LA County, Orange County, Ventura County, and the Inland Empire, including Ontario. The simplest way to check is to send us your address on WhatsApp or by phone, and we’ll confirm right away.',
+      },
+      {
+        q: 'Do you serve Rancho Cucamonga and Chino?',
+        a: 'Ontario is part of our regular service area. For nearby cities like Rancho Cucamonga, Chino, and Upland, send us your address and we’ll let you know whether we can come and when the earliest appointment would be.',
+      },
+      {
+        q: 'Do you clean homes in 55+ communities?',
+        a: 'Yes. We clean homes in senior communities across our service area. We’re happy to move light furniture, follow any community check-in rules, and explain each step. Family members can also book and pay on a resident’s behalf.',
+      },
+      {
+        q: 'Do you offer a lighter, cheaper refresh?',
+        a: 'No. Every visit is a full deep clean, because a quick surface pass leaves soil in the fibers and residue behind. To keep costs down, you can clean only the rooms that need it most, or spread services over several visits.',
+      },
+      {
+        q: 'Can you clean blackout or lined curtains?',
+        a: 'Yes. Lined and blackout curtains are cleaned while hanging, at $135 per window. We test the lining and fabric first, since some backings can stiffen or crack if over-wet, and use controlled moisture so they keep their shape.',
+      },
+      {
+        q: 'Should I clean carpet before new furniture is delivered?',
+        a: 'Yes, if you can. With the room empty, every part of the carpet is reachable, and there’s no need to work around new pieces. Book a day or two before delivery so the carpet is fully dry when the furniture arrives.',
+      },
+      {
+        q: 'How should I store rugs I’m not using?',
+        a: 'Clean the rug first and make sure it’s completely dry. Roll it with the pile facing inward rather than folding it, wrap it in breathable fabric instead of plastic, and store it somewhere dry and off the floor, away from pests.',
+      },
+      {
+        q: 'How can I keep curtains clean longer?',
+        a: 'Vacuum them gently with a brush attachment every few weeks, open windows to air them out, and keep them away from cooking smoke when possible. Curtains near kitchens or in homes with smokers usually need cleaning more often.',
+      },
+    ],
+    servingHeading: 'Proudly Serving Ontario',
+    servingSegments: [
+      {
+        text: 'From Edenglen to the neighborhoods around Ontario Airport, we clean homes across the city. Just west, historic homes and student rentals are covered by our ',
+      },
+      {
+        linkText: 'cleaning services in Pomona',
+        href: '/cleaning-services-in-pomona',
+        textAfter:
+          ', and to the southeast, homes dealing with heat and dust are covered by our ',
+      },
+      {
+        linkText: 'cleaning services in Riverside',
+        href: '/cleaning-services-in-riverside',
+        textAfter: '.',
+      },
+    ],
+  },
+};
 
 export const CARPET_CLEANING_PAGE = {
   title: 'Carpet Cleaning Services in Los Angeles & SoCal | IQORA',
@@ -3775,6 +6469,2757 @@ export const UPHOLSTERY_CLEANING_CITY_PAGES = {
       '7-day re-treat guarantee',
     ],
   },
+  'san-bernardino': {
+    title: 'Upholstery Cleaning in San Bernardino, CA | IQORA Cleaning',
+    description:
+      'Upholstery cleaning in San Bernardino from $29 per seat, for family sofas, recliners, and older couches worth saving. Same prices as LA and no travel fees',
+    heroBadge: 'Honest advice, fair prices',
+    breadcrumbServiceLabel: 'Upholstery Cleaning',
+    heroCtaMode: 'whatsapp-call',
+    trustStrip: [
+      'Pay after cleaning',
+      'No deposit',
+      'No travel fees',
+      '7-day re-treat guarantee',
+    ],
+    introBadge: 'San Bernardino upholstery cleaning',
+    introHeading: 'Upholstery Cleaning in San Bernardino',
+    intro:
+      'Many San Bernardino families face the same question: is the old sofa worth cleaning, or is it time for a new one? In homes across Del Rosa, Verdemont, and Shandin Hills, a sturdy couch and a favorite recliner often have years of life left under the stains, pet accidents, and berry spills. Cleaning usually costs a fraction of replacing them, and the frame and cushions tell you whether it’s worth it.',
+    introSecondarySegments: [
+      { text: 'IQORA’s ' },
+      {
+        linkText: 'sofa and upholstery cleaning',
+        href: 'https://iqoracleaningservices.com/upholstery-cleaning-services/',
+      },
+      {
+        textAfter:
+          ' starts with an honest look at each piece, then uses enzyme and stain-specific treatments to bring it back. We bring all our own portable equipment and products, prices match Los Angeles with no travel fees, and you pay only after you’ve seen the results.',
+      },
+    ],
+    ownerNote:
+      'Owner Gurbaj Singh has spent 5 years cleaning upholstery in Southern California homes, and he’ll always tell you honestly if a sofa is better replaced than cleaned.',
+    priceSummary: '$29 per seat',
+    imageAlt: 'Sofa and recliner cleaning in a San Bernardino home by IQORA Cleaning Services',
+    benefitsHeading: 'What’s Included in Every San Bernardino Upholstery Cleaning',
+    benefits: [
+      {
+        title: 'Honest Assessment',
+        text: 'We check the frame, cushions, and fabric and tell you whether cleaning is worth it before we start.',
+      },
+      {
+        title: 'Pet Accident Treatment',
+        text: 'Feces, urine, and vomit get enzyme pre-treatment that breaks down the residue and its odor.',
+      },
+      {
+        title: 'Dye Stain Treatment',
+        text: 'Berry juice, self-tanner, and other dye-based stains get targeted pre-treatment before extraction.',
+      },
+      {
+        title: 'Everything Brought to You',
+        text: 'Portable equipment, pre-treatments, spotters, and protective pads all come with us to every visit.',
+      },
+      {
+        title: 'Mattresses in the Same Visit',
+        text: 'The pet accidents that reach the sofa often reach the bed too, and mattress cleaning starts at $89 for a single when added to your upholstery appointment.',
+      },
+      {
+        title: '7-Day Re-Treat Guarantee',
+        text: 'If a treated spot reappears within 7 days, we come back to re-treat it free.',
+      },
+    ],
+    processHeading: 'How We Clean Upholstery in San Bernardino Homes',
+    process: [
+      {
+        title: 'Assessment and Price Confirmation',
+        text: 'We check each piece, explain what cleaning can achieve, and confirm your total before starting.',
+      },
+      {
+        title: 'Vacuuming and Pre-Treatment',
+        text: 'Debris and pet hair are removed, then stains and odor sources get matched pre-treatment.',
+      },
+      {
+        title: 'Extraction and Rinse',
+        text: 'Each piece is cleaned with controlled moisture and rinsed so no sticky residue remains.',
+      },
+      {
+        title: 'Review and Payment',
+        text: 'We walk through the results with you, and you pay only once you’re happy with the work.',
+      },
+    ],
+    pricingHeading: 'Upholstery Cleaning Prices in San Bernardino',
+    pricingIntro:
+      'A three-seat sofa with a recliner comes to $167, a loveseat is $149, and a recliner on its own is $120. Every price follows our ',
+    pricingLinkText: 'complete upholstery and carpet cleaning price list',
+    pricingLinkHref: 'https://iqoracleaningservices.com/cleaning-services-pricing/',
+    pricingOutro:
+      ', with payment by cash, card, Zelle, or Venmo after the cleaning is done.',
+    pricingChecklist: [
+      'Price confirmed before work starts',
+      'No deposit',
+      'No travel fees',
+    ],
+    pricingRows: UPHOLSTERY_CLEANING_PAGE.pricingRows,
+    areasHeading: 'Upholstery Cleaning Across San Bernardino and Nearby Cities',
+    hideCityCards: true,
+    hideRelated: true,
+    areasParagraphs: [
+      [
+        {
+          text: 'We clean sofas and chairs throughout San Bernardino, including Verdemont, Del Rosa, Shandin Hills, Arrowhead Farms, the University District, and Downtown San Bernardino. Family homes, apartments near CSUSB, and older houses all get the same service.',
+        },
+      ],
+      [
+        { text: 'Just southwest, summer heat that brings back old odors and citrus stains from backyard trees shape ' },
+        {
+          linkText: 'upholstery cleaning in Riverside',
+          href: 'https://iqoracleaningservices.com/upholstery-cleaning-services-in-riverside/',
+        },
+        { textAfter: '.' },
+      ],
+      [
+        { text: 'Further west, historic-home chairs and student sofas near Cal Poly keep ' },
+        {
+          linkText: 'upholstery cleaning in Pomona',
+          href: 'https://iqoracleaningservices.com/upholstery-cleaning-services-in-pomona/',
+        },
+        { textAfter: ' focused on careful fabric testing.' },
+      ],
+    ],
+    faqHeading: 'San Bernardino Upholstery Cleaning FAQs',
+    faqs: [
+      {
+        q: 'Which San Bernardino neighborhoods do you serve for upholstery cleaning?',
+        a: 'We clean sofas and upholstery throughout San Bernardino, including Verdemont, Del Rosa, Shandin Hills, Arrowhead Farms, the University District, and Downtown San Bernardino. Send us your address if you’re not sure we cover it.',
+      },
+      {
+        q: 'How much does it cost to clean a sofa and a recliner?',
+        a: 'A three-seat sofa is $87, and a recliner is $80 when it’s cleaned with other furniture, so the pair comes to $167. A recliner on its own is $120. Adding Scotchgard is $30 per seat, and your total is confirmed before any cleaning starts.',
+      },
+      {
+        q: 'Can you clean pet feces from a sofa?',
+        a: 'Yes. Remove solids carefully with a paper towel and avoid smearing or adding water. We use enzyme pre-treatment to break down the residue and odor, then extract it from the fabric. Stains from sick pets may need a second treatment to fully clear.',
+      },
+      {
+        q: 'Is it worth cleaning an old sofa, or should I replace it?',
+        a: 'If the frame is solid and the cushions still hold their shape, cleaning is usually worth it, often costing a fraction of a new sofa. If the frame is broken, the foam has collapsed, or the fabric is torn through, replacing it may make more sense.',
+      },
+      {
+        q: 'Can you remove spray tan or self-tanner stains from a sofa?',
+        a: 'Sometimes. Self-tanners contain dyes that react with fibers, leaving orange or brown marks. Fresh transfer often lifts well with pre-treatment and extraction. Older marks may lighten rather than vanish, so it helps to tell us when the stain happened.',
+      },
+      {
+        q: 'How long does it take to clean a sofa?',
+        a: 'A standard sofa usually takes about an hour, including inspection, pre-treatment, cleaning, and grooming. Large sectionals or several pieces take longer. Drying takes another 2 to 6 hours, and we’ll give you a time estimate when you book.',
+      },
+      {
+        q: 'How do I pay for upholstery cleaning?',
+        a: 'We accept cash, credit and debit cards, Zelle, and Venmo. Payment is due after the cleaning is finished and you’ve checked the results, so there’s no deposit to book. Your total is always confirmed with you before we start working.',
+      },
+      {
+        q: 'What’s your cancellation policy?',
+        a: 'You can cancel or reschedule for free with at least 24 hours’ notice. Cancellations with less than 24 hours’ notice have a $25 late fee. If something comes up, message us as soon as you can, and we’ll help you find a new time that works.',
+      },
+      {
+        q: 'Can you remove berry stains from a sofa?',
+        a: 'Usually, yes. Strawberries, blueberries, and blackberries contain strong natural dyes that can set into fabric. Fresh stains come out well with pre-treatment and extraction. Older berry stains may need a second treatment and sometimes lighten rather than vanish.',
+      },
+      {
+        q: 'Do you bring your own equipment and cleaning products?',
+        a: 'Yes. We bring our portable hot water extraction equipment, pre-treatments, spotters, and protective pads to every visit. All we need is a clear path to the furniture and access to the room. You don’t need to buy or prepare any products.',
+      },
+    ],
+    ctaTitle: 'Book Upholstery Cleaning in San Bernardino Today',
+    ctaIntro:
+      'Send us a photo of your sofa or recliner, and we’ll tell you honestly whether it’s worth cleaning and confirm your exact price before any work begins.',
+    ctaHideLink: true,
+    ctaActionsMode: 'whatsapp-call',
+    ctaTrustBadges: [
+      'Pay after cleaning',
+      'No travel fees',
+      '7-day re-treat guarantee',
+    ],
+  },
+  ontario: {
+    title: 'Upholstery Cleaning in Ontario, CA | Sofa Cleaning | IQORA',
+    description:
+      'Upholstery cleaning in Ontario from $29 per seat, for new-home sofas, sectionals, and family seating. Fabric-tested, low-moisture cleaning with no travel fees.',
+    heroBadge: 'New homes & family seating',
+    breadcrumbServiceLabel: 'Upholstery Cleaning',
+    heroCtaMode: 'whatsapp-call',
+    trustStrip: [
+      'Care codes followed',
+      'No travel fees',
+      'Same prices as LA',
+      '7-day re-treat guarantee',
+    ],
+    introBadge: 'Ontario upholstery cleaning',
+    introHeading: 'Upholstery Cleaning Services in Ontario',
+    intro:
+      'Ontario has grown fast, and many of its homes are filled with furniture that’s only a few years old. Family sectionals in Ontario Ranch and Creekside carry the marks of busy households, including pet dander, makeup, school glue, and the gray film that builds up when a sofa is used every day. Many owners have already tried rental machines or freshener sprays, and are looking for something that actually works.',
+    introSecondarySegments: [
+      { text: 'IQORA’s ' },
+      {
+        linkText: 'sofa and upholstery cleaning',
+        href: 'https://iqoracleaningservices.com/upholstery-cleaning-services/',
+      },
+      {
+        textAfter:
+          ' checks each fabric’s care code to choose between water-based and solvent cleaning, then uses controlled moisture that won’t soak cushions the way rental machines can. Ontario homes pay the same prices as Los Angeles, with no travel fees.',
+      },
+    ],
+    ownerNote:
+      'Owner Gurbaj Singh has spent 5 years cleaning upholstery in Southern California homes, including newer Inland Empire homes where families want their furniture to last.',
+    priceSummary: '$29 per seat',
+    imageAlt: 'Family sectional cleaning in an Ontario Ranch home by IQORA Cleaning Services',
+    benefitsHeading: 'What’s Included in Every Ontario Upholstery Cleaning',
+    benefits: [
+      {
+        title: 'Care Code Method Choice',
+        text: 'Each fabric’s care code decides whether it gets water-based or solvent cleaning.',
+      },
+      {
+        title: 'Dander and Allergen Reduction',
+        text: 'Deep extraction removes much of the pet dander and dust that vacuuming leaves in the cushions.',
+      },
+      {
+        title: 'Residue Rinse',
+        text: 'Leftover soap from rental machines and freshener sprays is rinsed out so fabric stops attracting dirt.',
+      },
+      {
+        title: 'Makeup and Glue Removal',
+        text: 'Foundation, school glue, and other everyday stains get pre-treatment matched to each one.',
+      },
+      {
+        title: 'Dust in the Drapes',
+        text: 'The same inland dust that dulls a sofa settles into window fabrics, and',
+        linkText: 'curtain cleaning',
+        linkHref: 'https://iqoracleaningservices.com/curtain-cleaning-services/',
+        linkSuffix: ' for standard windows is $120 each when booked with your upholstery.',
+      },
+      {
+        title: '7-Day Re-Treat Guarantee',
+        text: 'If a treated spot reappears within 7 days, we come back to re-treat it free.',
+      },
+    ],
+    processHeading: 'How We Clean Upholstery in Ontario Homes',
+    process: [
+      {
+        title: 'Care Code Check and Spot Test',
+        text: 'We read each care code, ask what’s been used on the fabric before, and test a hidden area.',
+      },
+      {
+        title: 'Vacuuming and Pre-Treatment',
+        text: 'Dust, dander, and crumbs are removed, then stains and old residue are pre-treated.',
+      },
+      {
+        title: 'Controlled Extraction',
+        text: 'Fabrics are cleaned with just enough moisture to lift soil, without soaking the cushions.',
+      },
+      {
+        title: 'Grooming and Care Tips',
+        text: 'We groom the fabric and share simple habits that keep it clean between professional visits.',
+      },
+    ],
+    pricingHeading: 'Upholstery Cleaning Prices in Ontario',
+    pricingIntro:
+      'A three-seat sofa and loveseat come to $236, or $386 with Scotchgard on all five seats, and a U-shaped sectional is $200. Ontario homes pay our standard ',
+    pricingLinkText: 'upholstery and carpet cleaning prices',
+    pricingLinkHref: 'https://iqoracleaningservices.com/cleaning-services-pricing/',
+    pricingOutro: ', with no travel fees, and your total is confirmed before any cleaning starts.',
+    pricingChecklist: [
+      'Price confirmed before work starts',
+      'No travel fees',
+      'No hourly charges',
+    ],
+    pricingRows: UPHOLSTERY_CLEANING_PAGE.pricingRows,
+    areasHeading: 'Upholstery Cleaning Across Ontario and Nearby Cities',
+    hideCityCards: true,
+    hideRelated: true,
+    areasParagraphs: [
+      [
+        {
+          text: 'We clean sofas and chairs throughout Ontario, including Ontario Ranch, Creekside, Edenglen, Downtown Ontario, the Euclid Avenue area, and the neighborhoods around Ontario Airport. New homes, townhomes, and older houses all get the same service.',
+        },
+      ],
+      [
+        { text: 'To the east, families deciding whether an older couch is worth saving often start with ' },
+        {
+          linkText: 'upholstery cleaning in San Bernardino',
+          href: 'https://iqoracleaningservices.com/upholstery-cleaning-services-in-san-bernardino/',
+        },
+        { textAfter: ', where every piece gets an honest assessment first.' },
+      ],
+      [
+        { text: 'Just west, jacquard chairs in historic homes and student sofas near campus make ' },
+        {
+          linkText: 'upholstery cleaning in Pomona',
+          href: 'https://iqoracleaningservices.com/upholstery-cleaning-services-in-pomona/',
+        },
+        { textAfter: ' a mix of careful testing and tough stains.' },
+      ],
+    ],
+    faqHeading: 'Ontario Upholstery Cleaning FAQs',
+    faqs: [
+      {
+        q: 'Which Ontario neighborhoods do you serve for upholstery cleaning?',
+        a: 'We clean sofas and upholstery throughout Ontario, including Ontario Ranch, Creekside, Edenglen, Downtown Ontario, the Euclid Avenue area, and the neighborhoods around Ontario Airport. Send us your address if you’re unsure we cover it.',
+      },
+      {
+        q: 'How much does it cost to clean a sofa and loveseat with Scotchgard?',
+        a: 'A three-seat sofa is $87 and a loveseat is $149, which comes to $236. Scotchgard is $30 per seat, so protecting all five seats adds $150, for a total of $386. Your exact total is confirmed with you before any cleaning begins.',
+      },
+      {
+        q: 'Should I vacuum my sofa before you arrive?',
+        a: 'You don’t need to. Vacuuming is part of every cleaning, and we use narrow tools to reach seams and crevices. It does help to remove blankets, pillows, toys, and anything stored under the cushions, so we can start working right away.',
+      },
+      {
+        q: 'What’s the difference between steam cleaning and dry cleaning upholstery?',
+        a: 'Steam cleaning, or hot water extraction, rinses soil out with water and works well for most fabrics. Dry cleaning uses solvents and is meant for fabrics that water can damage. We check each care code to decide which approach is safe for your sofa.',
+      },
+      {
+        q: 'How do I keep my sofa clean between professional cleanings?',
+        a: 'Vacuum it weekly, blot spills right away with a dry cloth, and rotate cushions every few weeks so wear stays even. A washable throw on the most-used seat helps too. Fabric protection after cleaning makes everyday spills easier to deal with.',
+      },
+      {
+        q: 'Can I use a fabric freshener spray on my sofa?',
+        a: 'Occasionally is fine, but frequent use can leave a residue that attracts dirt and dulls the fabric. Many sprays mask odors rather than removing them. If a sofa needs freshening often, the odor source is usually in the cushions and needs cleaning.',
+      },
+      {
+        q: 'Can I use a rental machine to clean my sofa?',
+        a: 'You can, but rental machines often put down more water than they pull back up. That can soak cushions, cause brown rings, and leave soap residue that attracts dirt. If you do use one, test a hidden spot first and avoid over-wetting the fabric.',
+      },
+      {
+        q: 'Will upholstery cleaning remove pet dander?',
+        a: 'It helps a lot. Pet dander settles deep into upholstery fibers and cushions, where regular vacuuming can’t fully reach. Hot water extraction removes much of it, though dander builds up again with pets in the home, so regular vacuuming still matters.',
+      },
+      {
+        q: 'Can you remove dried glue from a sofa?',
+        a: 'Usually, yes. Water-based school glue softens with moisture and lifts out with pre-treatment and extraction. Super glue and hot glue are much harder and may need a solvent or careful removal, so let us know which kind of glue it was before we start.',
+      },
+      {
+        q: 'Can you remove makeup foundation from a sofa?',
+        a: 'Usually, yes. Liquid foundation contains oils and pigments, often left on cushions and pillows. We use a solvent-safe pre-treatment for the oils, then extract the pigment. Fresh marks come out well, while older ones may need a second treatment.',
+      },
+    ],
+    ctaTitle: 'Book Upholstery Cleaning in Ontario Today',
+    ctaIntro:
+      'Send us a photo of your sofa or sectional and tell us what’s been tried on it, and we’ll confirm your exact price before any work begins.',
+    ctaHideLink: true,
+    ctaActionsMode: 'whatsapp-call',
+    ctaTrustBadges: [
+      'Same prices as LA',
+      'No travel fees',
+      '7-day re-treat guarantee',
+    ],
+  },
+  pomona: {
+    title: 'Upholstery Cleaning in Pomona, CA | Sofa Cleaning | IQORA',
+    description:
+      'Upholstery cleaning in Pomona from $29 per seat, for historic-home chairs, student sofas, and family sectionals. Fabric-tested, with prices confirmed upfront',
+    heroBadge: 'Historic homes & student sofas',
+    breadcrumbServiceLabel: 'Upholstery Cleaning',
+    heroCtaMode: 'whatsapp-call',
+    trustStrip: [
+      'Every fabric tested',
+      'No travel fees',
+      'Prices confirmed upfront',
+      '7-day re-treat guarantee',
+    ],
+    introBadge: 'Pomona upholstery cleaning',
+    introHeading: 'Upholstery Cleaning Services in Pomona',
+    intro:
+      'Pomona’s furniture covers a wide range. Victorian and Craftsman homes in Lincoln Park and Wilton Heights often hold inherited chairs in jacquard and tapestry weaves, and sofas that have slowly yellowed with age. Student rentals near Cal Poly Pomona put secondhand couches through a hard school year, while family homes in Phillips Ranch and Westmont have sectionals marked by pasta sauce, gum, and the occasional DIY stain removal that didn’t quite work.',
+    introSecondarySegments: [
+      { text: 'IQORA’s ' },
+      {
+        linkText: 'fabric-tested upholstery cleaning',
+        href: 'https://iqoracleaningservices.com/upholstery-cleaning-services/',
+      },
+      {
+        textAfter:
+          ' checks each weave and color in a hidden spot, rinses out old cleaner residue before treating stains, and tells you honestly what will and won’t come out. Pomona homes pay no travel fees, and morning appointments usually mean the sofa is dry by evening.',
+      },
+    ],
+    ownerNote:
+      'Owner Gurbaj Singh has spent 5 years cleaning upholstery in Southern California homes, from historic Lincoln Park houses to student apartments near campus.',
+    priceSummary: '$29 per seat',
+    imageAlt: 'Tapestry armchair cleaning in a historic Pomona home by IQORA Cleaning Services',
+    benefitsHeading: 'What’s Included in Every Pomona Upholstery Cleaning',
+    benefits: [
+      {
+        title: 'Weave and Color Testing',
+        text: 'Jacquard, tapestry, and multi-color fabrics are tested color by color in a hidden area before cleaning.',
+      },
+      {
+        title: 'Residue Rinse',
+        text: 'Soap and household cleaner residue from earlier stain attempts is rinsed out first, so treatments work as they should.',
+      },
+      {
+        title: 'Food and Gum Removal',
+        text: 'Tomato sauce, salsa, and gum each get a pre-treatment matched to the stain, without stretching the fibers.',
+      },
+      {
+        title: 'Yellowing Assessment',
+        text: 'We tell you honestly whether yellowing comes from oils that will clean out or from sun and age that won’t.',
+      },
+      {
+        title: 'Protection After Cleaning',
+        text: 'For a sectional that sees daily meals and snacks,',
+        linkText: 'Scotchgard fabric protection',
+        linkHref: 'https://iqoracleaningservices.com/scotchgard-protection-services/',
+        linkSuffix: ' at $30 per seat gives you a few extra minutes to blot spills before they soak in.',
+      },
+      {
+        title: '7-Day Re-Treat Guarantee',
+        text: 'If a treated spot reappears within 7 days, we come back to re-treat it free.',
+      },
+    ],
+    processHeading: 'How We Clean Upholstery in Pomona Homes',
+    process: [
+      {
+        title: 'Inspection and Stain History',
+        text: 'We check the care code and ask what caused each stain and whether anything was already used on it.',
+      },
+      {
+        title: 'Spot Test and Pre-Treatment',
+        text: 'Each color is tested in a hidden area, then stains are pre-treated with products that won’t react with old residue.',
+      },
+      {
+        title: 'Controlled Extraction',
+        text: 'The fabric is cleaned and rinsed with controlled moisture, keeping wood frames on older chairs dry.',
+      },
+      {
+        title: 'Grooming and Drying',
+        text: 'The weave is groomed so patterns stay crisp, and we let you know when the furniture is ready to use.',
+      },
+    ],
+    pricingHeading: 'Upholstery Cleaning Prices in Pomona',
+    pricingIntro:
+      'Two three-seat sofas come to $174, a sofa with a loveseat is $236, and upholstered dining chairs are $25 each. Those prices come from our ',
+    pricingLinkText: 'complete upholstery and carpet cleaning price list',
+    pricingLinkHref: 'https://iqoracleaningservices.com/cleaning-services-pricing/',
+    pricingOutro: ', and your total is confirmed with you before any cleaning starts.',
+    pricingChecklist: [
+      'Price confirmed before work starts',
+      'No travel fees',
+      'No hourly charges',
+    ],
+    pricingRows: UPHOLSTERY_CLEANING_PAGE.pricingRows,
+    areasHeading: 'Upholstery Cleaning Across Pomona and Nearby Cities',
+    hideCityCards: true,
+    hideRelated: true,
+    areasParagraphs: [
+      [
+        {
+          text: 'Within Pomona, we clean sofas and chairs in Lincoln Park, Wilton Heights, Phillips Ranch, Ganesha Hills, Westmont, and the Downtown Arts Colony. Historic houses, hillside homes, and student apartments all get the same fabric-first approach.',
+        },
+      ],
+      [
+        { text: 'Just east, newer homes in Ontario Ranch and family sectionals across the city make ' },
+        {
+          linkText: 'upholstery cleaning in Ontario',
+          href: 'https://iqoracleaningservices.com/upholstery-cleaning-services-in-ontario/',
+        },
+        { textAfter: ' about everyday stains, dust, and kids’ messes.' },
+      ],
+      [
+        { text: 'To the west, Pasadena’s Craftsman homes share Pomona’s antique chairs and older fabrics, and ' },
+        {
+          linkText: 'upholstery cleaning in Pasadena',
+          href: 'https://iqoracleaningservices.com/upholstery-cleaning-services-in-pasadena/',
+        },
+        { textAfter: ' protects wood finishes and delicate fillings as part of every visit.' },
+      ],
+    ],
+    faqHeading: 'Pomona Upholstery Cleaning FAQs',
+    faqs: [
+      {
+        q: 'Which Pomona neighborhoods do you serve for upholstery cleaning?',
+        a: 'We clean sofas and upholstery throughout Pomona, including Lincoln Park, Wilton Heights, Phillips Ranch, Ganesha Hills, Westmont, and the Downtown Arts Colony. Send us your address if you’re not sure we cover your street.',
+      },
+      {
+        q: 'Can you clean a sofa before I move out of a student rental?',
+        a: 'Yes. Sofas in student rentals near Cal Poly Pomona often collect food spills, body oils, and odors over a school year. Cleaning before move-out freshens the fabric, and booking a few days ahead of your inspection leaves time for drying.',
+      },
+      {
+        q: 'Can you remove tomato sauce or salsa stains from a sofa?',
+        a: 'Usually, yes. Tomato-based sauces leave red-orange pigment and oil, so we pre-treat for both before extraction. Fresh stains come out well. Scrape off any solids, blot with cool water, and avoid heat, which can set the color into the fabric.',
+      },
+      {
+        q: 'How much does it cost to clean two sofas?',
+        a: 'Sofas are priced at $29 per seat, so two three-seat sofas come to $174. A three-seat sofa and a loveseat would be $236 instead. Adding Scotchgard protection is $30 per seat, and your exact total is confirmed before any cleaning begins.',
+      },
+      {
+        q: 'Can you remove chewing gum from a sofa?',
+        a: 'Usually, yes. We harden the gum, lift as much as possible without pulling the fibers, then use a solvent-safe spotter to dissolve what’s left. Avoid tugging at it yourself, which can stretch or snag the fabric and push the gum deeper.',
+      },
+      {
+        q: 'Can you clean jacquard or tapestry upholstery?',
+        a: 'Yes. Jacquard and tapestry weaves often combine several fibers and colors, so some threads can bleed or shrink differently. We test each color in a hidden area, use low moisture, and groom the weave carefully so the pattern stays crisp.',
+      },
+      {
+        q: 'Can cleaning brighten a sofa that has yellowed with age?',
+        a: 'Sometimes. Yellowing from body oils, smoke, or old cleaning residue often improves a lot with cleaning. Yellowing caused by sun damage or fibers aging can’t be reversed. We’ll look at the fabric and give you an honest idea of what to expect.',
+      },
+      {
+        q: 'Can you remove hair dye stains from a sofa?',
+        a: 'Sometimes. Hair dye is designed to bond permanently with fibers, so it’s one of the hardest stains to remove. We pre-treat it carefully, and fresh marks may lighten noticeably. Older dye stains often fade rather than fully come out.',
+      },
+      {
+        q: 'Can you remove a stain I already tried to clean myself?',
+        a: 'Often, yes. Household cleaners can leave soapy residue or lighten the fabric, which makes a stain harder to treat. Let us know which product you used, so we can rinse out the residue first and choose a treatment that won’t react with it.',
+      },
+      {
+        q: 'If you clean my sofa in the morning, will it be dry by evening?',
+        a: 'In most cases, yes. Our visits run from 9 AM to 5 PM, and most sofas dry in 2 to 6 hours. A morning appointment usually means the sofa is ready by early evening, especially in warm Inland weather or with a fan or AC running.',
+      },
+    ],
+    ctaTitle: 'Book Upholstery Cleaning in Pomona Today',
+    ctaIntro:
+      'Send us a photo of your sofa or chairs and tell us what’s been tried on the stains, and we’ll confirm your exact price before any work begins.',
+    ctaHideLink: true,
+    ctaActionsMode: 'whatsapp-call',
+    ctaTrustBadges: [
+      'Every fabric tested',
+      'No travel fees',
+      '7-day re-treat guarantee',
+    ],
+  },
+  anaheim: {
+    title: 'Upholstery Cleaning in Anaheim, CA | Sofa Cleaning | IQORA',
+    description:
+      'Upholstery cleaning in Anaheim from $29 per seat, for family sectionals, dining chairs, and busy Orange County homes. Food spills, cooking odors, and paw prints handled gently.',
+    heroBadge: 'Orange County family homes',
+    breadcrumbServiceLabel: 'Upholstery Cleaning',
+    heroCtaMode: 'whatsapp-call',
+    trustStrip: [
+      'Same prices as LA',
+      'No travel fees',
+      'Odor treatment',
+      '7-day re-treat guarantee',
+    ],
+    introBadge: 'Anaheim upholstery cleaning',
+    introHeading: 'Upholstery Cleaning in Anaheim',
+    intro:
+      'Anaheim living rooms are busy places. In West Anaheim and East Anaheim, a family sectional often sits a few steps from an open kitchen, picking up cooking smells, soda spills, and ice cream from movie nights. Dogs coming in from the yard leave muddy paw prints, while family homes in Anaheim Hills and historic houses in the Colony District often keep upholstered dining chairs that see daily meals and holiday gatherings.',
+    introSecondarySegments: [
+      { text: 'IQORA’s ' },
+      {
+        linkText: 'sofa and upholstery cleaning',
+        href: 'https://iqoracleaningservices.com/upholstery-cleaning-services/',
+      },
+      {
+        textAfter:
+          ' pre-treats food, sugar, and soil by type, removes the oily film that holds cooking odors, and uses controlled moisture so fabrics don’t shrink on their cushions. Anaheim homes pay the same prices as Los Angeles, with no travel fees.',
+      },
+    ],
+    ownerNote:
+      'Owner Gurbaj Singh has spent 5 years cleaning upholstery in Southern California homes, and Orange County family rooms with a sectional and a dog are a familiar part of his work.',
+    priceSummary: '$29 per seat',
+    imageAlt: 'Family sectional cleaning in an Anaheim home by IQORA Cleaning Services',
+    benefitsHeading: 'What’s Included in Every Anaheim Upholstery Cleaning',
+    benefits: [
+      {
+        title: 'Food and Sugar Stain Removal',
+        text: 'Ice cream, soda, and food spills get enzyme and sugar-dissolving pre-treatment so they don’t stay sticky.',
+      },
+      {
+        title: 'Cooking Odor Removal',
+        text: 'The oily film from frying and spices is broken down and rinsed out, taking the lingering smell with it.',
+      },
+      {
+        title: 'Paw Print and Soil Treatment',
+        text: 'Dried mud is vacuumed off first, then soil and red clay are pre-treated and extracted.',
+      },
+      {
+        title: 'Shrink-Safe Cleaning',
+        text: 'Natural fabrics are tested and cleaned with controlled moisture so covers keep their fit.',
+      },
+      {
+        title: 'Guest Beds for Visiting Family',
+        text: 'When relatives come to stay,',
+        linkText: 'mattress cleaning',
+        linkHref: 'https://iqoracleaningservices.com/mattress-cleaning-services/',
+        linkSuffix: ' freshens the guest bed in the same visit, from $89 for a single to $119 for a king.',
+      },
+      {
+        title: '7-Day Re-Treat Guarantee',
+        text: 'If a treated spot reappears within 7 days, we come back to re-treat it free.',
+      },
+    ],
+    processHeading: 'How We Clean Upholstery in Anaheim Homes',
+    process: [
+      {
+        title: 'Walkthrough and Spot Test',
+        text: 'We check care codes, ask what caused each stain, and test the fabric in a hidden area.',
+      },
+      {
+        title: 'Vacuuming and Pre-Treatment',
+        text: 'Dried mud, crumbs, and pet hair are removed, then stains and odor sources are pre-treated.',
+      },
+      {
+        title: 'Extraction and Rinse',
+        text: 'Each piece is cleaned with controlled moisture and rinsed thoroughly, so sugar and residue don’t stay behind.',
+      },
+      {
+        title: 'Grooming and Ready Time',
+        text: 'We groom the fabric for even drying and tell you when the sofa is ready for family and pets again.',
+      },
+    ],
+    pricingHeading: 'Upholstery Cleaning Prices in Anaheim',
+    pricingIntro:
+      'A U-shaped sectional with four upholstered dining chairs comes to $300, a three-seat sofa is $87, and a loveseat is $149. Anaheim pays the same ',
+    pricingLinkText: 'upholstery and carpet cleaning prices',
+    pricingLinkHref: 'https://iqoracleaningservices.com/cleaning-services-pricing/',
+    pricingOutro: ' as Los Angeles, and your total is confirmed before any cleaning starts.',
+    pricingChecklist: [
+      'Price confirmed before work starts',
+      'No travel fees',
+      'No hourly charges',
+    ],
+    pricingRows: UPHOLSTERY_CLEANING_PAGE.pricingRows,
+    areasHeading: 'Upholstery Cleaning Across Anaheim and Nearby Cities',
+    hideCityCards: true,
+    hideRelated: true,
+    areasParagraphs: [
+      [
+        {
+          text: 'Within Anaheim, we clean sofas and chairs in Anaheim Hills, the Colony District, West Anaheim, East Anaheim, the Platinum Triangle, and the area around the Anaheim Resort. Family homes, townhomes, and apartments all get the same service.',
+        },
+      ],
+      [
+        { text: 'Just south, historic homes in French Park and Floral Park share Anaheim’s patterned fabrics and well-used family sofas, which shape ' },
+        {
+          linkText: 'upholstery cleaning in Santa Ana',
+          href: 'https://iqoracleaningservices.com/upholstery-cleaning-services-in-santa-ana/',
+        },
+        { textAfter: '.' },
+      ],
+      [
+        { text: 'Further south, newer homes with light-colored and performance fabrics make ' },
+        {
+          linkText: 'upholstery cleaning in Irvine',
+          href: 'https://iqoracleaningservices.com/upholstery-cleaning-services-in-irvine/',
+        },
+        { textAfter: ' more about keeping newer furniture looking its best.' },
+      ],
+    ],
+    faqHeading: 'Anaheim Upholstery Cleaning FAQs',
+    faqs: [
+      {
+        q: 'Which Anaheim neighborhoods do you serve for upholstery cleaning?',
+        a: 'We clean sofas and upholstery throughout Anaheim, including Anaheim Hills, the Colony District, West Anaheim, East Anaheim, the Platinum Triangle, and the area around the Anaheim Resort. Send us your address if you’re unsure.',
+      },
+      {
+        q: 'Can you remove melted ice cream from a sofa?',
+        a: 'Usually, yes. Ice cream combines milk proteins, fat, and sugar, and can sour if it’s left to dry. Scoop up what you can and blot with cool water. We use enzyme pre-treatment for the dairy and rinse out the sugar so the spot doesn’t turn sticky.',
+      },
+      {
+        q: 'How much does it cost to clean a sectional and four dining chairs?',
+        a: 'A U-shaped sectional is $200, and upholstered dining chairs are $25 each, so the set comes to $300. Adding Scotchgard protection is $30 per seat. Your exact total is confirmed with you before any cleaning starts, never by the hour.',
+      },
+      {
+        q: 'Can you remove cooking smells from a sofa?',
+        a: 'Usually, yes. Frying and spices release oily vapor that settles into upholstery, especially near open kitchens. Cleaning removes that oily film along with the smell. Running a range hood while cooking helps keep the smell from building up again.',
+      },
+      {
+        q: 'Can you remove a sticky soda spill from a sofa?',
+        a: 'Yes. Soda leaves sugar behind that turns sticky and attracts dirt, and colas can leave a brown tint. Blot with cool water as soon as possible. We pre-treat the sugar and any dye, then rinse thoroughly so the spot doesn’t stay sticky.',
+      },
+      {
+        q: 'Can you remove nail polish from a sofa?',
+        a: 'Sometimes. Nail polish dries hard and bonds to fibers, and acetone can dissolve some fabrics. Don’t use remover on the sofa yourself. We test a hidden area, then use a fabric-safe solvent. Small, fresh spots usually lighten or come out.',
+      },
+      {
+        q: 'Will my sofa shrink after cleaning?',
+        a: 'Not with the right method. Shrinking happens when natural fabrics like cotton or linen are over-wet or dried too slowly. We check the care code, test first, and use controlled moisture, so the fabric keeps its fit on the cushions and frame.',
+      },
+      {
+        q: 'Can you remove the chemical smell from a new sofa?',
+        a: 'Partly. New furniture often releases odors from foam, glues, and fabric finishes, which fade over weeks as the materials air out. Cleaning the fabric can help, but most of the smell comes from inside. Fresh airflow is often the best fix.',
+      },
+      {
+        q: 'How should I prepare my sofa before you arrive?',
+        a: 'Remove blankets, throw pillows, toys, and anything stored under the cushions, and clear a small path around the sofa. Keep pets in another room during the visit. If you’ve used any cleaners on stains, let us know which ones when we arrive.',
+      },
+      {
+        q: 'Can you remove muddy paw prints from a sofa?',
+        a: 'Yes. Let the mud dry completely, then vacuum off as much as possible, since wet mud smears deeper. We pre-treat the remaining soil and extract it. Red clay soil can tint light fabric, so it may need a second pass to fully remove.',
+      },
+    ],
+    ctaTitle: 'Book Upholstery Cleaning in Anaheim Today',
+    ctaIntro:
+      'Send us a photo of your sofa or chairs and tell us about any spills or odors, and we’ll confirm your exact price before any work begins.',
+    ctaHideLink: true,
+    ctaActionsMode: 'whatsapp-call',
+    ctaTrustBadges: [
+      'Same prices as LA',
+      'No travel fees',
+      '7-day re-treat guarantee',
+    ],
+  },
+  'huntington-beach': {
+    title: 'Upholstery Cleaning in Huntington Beach | IQORA Cleaning',
+    description:
+      'Upholstery cleaning in Huntington Beach from $29 per seat, for beach-house sofas and sectionals. Surf wax, tar, and bike grease removed with careful testing.',
+    heroBadge: 'Beach-house sofas',
+    breadcrumbServiceLabel: 'Upholstery Cleaning',
+    heroCtaMode: 'whatsapp-call',
+    trustStrip: [
+      'Wax and tar removal',
+      'No travel fees',
+      'Same-day appointments',
+      '7-day re-treat guarantee',
+    ],
+    introBadge: 'Huntington Beach upholstery cleaning',
+    introHeading: 'Upholstery Cleaning Services in Huntington Beach',
+    intro:
+      'In Huntington Beach, the beach comes home with you. Surf wax melts into sofa cushions on warm afternoons, tar from the sand rides in on feet and towels, and bike chain grease ends up on the arm of the couch after a ride along the coast. Homes in Downtown, Seacliff, and Huntington Harbour also face salty, sandy air that settles into fabric and slowly wears it down.',
+    introSecondarySegments: [
+      { text: 'IQORA’s ' },
+      {
+        linkText: 'sofa and upholstery cleaning',
+        href: 'https://iqoracleaningservices.com/upholstery-cleaning-services/',
+      },
+      {
+        textAfter:
+          ' uses solvent-safe spotters on wax, tar, and grease, then rinses out the salt and fine sand that ocean air leaves behind. Beach-house sofas made with outdoor-grade fabric are cleaned too, along with the arm caps that collect sunscreen and body oils.',
+      },
+    ],
+    ownerNote:
+      'Owner Gurbaj Singh has spent 5 years cleaning upholstery in Southern California homes, including beach houses where surf wax and sand are part of everyday life.',
+    priceSummary: '$29 per seat',
+    imageAlt: 'Beach house sofa cleaning in Huntington Beach by IQORA Cleaning Services',
+    benefitsHeading: 'What’s Included in Every Huntington Beach Upholstery Cleaning',
+    benefits: [
+      {
+        title: 'Wax, Tar, and Grease Removal',
+        text: 'Surf wax, beach tar, and bike grease get solvent-safe treatment before extraction, without heat.',
+      },
+      {
+        title: 'Salt and Sand Rinse',
+        text: 'Fine sand and salt from sea air are vacuumed and rinsed out before they wear down the fibers.',
+      },
+      {
+        title: 'Outdoor-Grade Fabric Care',
+        text: 'Indoor sofas made with solution-dyed acrylic are cleaned like any indoor upholstery, inside your home.',
+      },
+      {
+        title: 'Arm Caps Included',
+        text: 'Arm caps and armrest covers are cleaned with the sofa at no extra charge, so everything matches.',
+      },
+      {
+        title: 'Sandy Area Rugs',
+        text: 'Rugs near sliding doors catch the most sand in a beach home, and',
+        linkText: 'area rug cleaning',
+        linkHref: 'https://iqoracleaningservices.com/area-rug-cleaning-services/',
+        linkSuffix: ' is $60 when the rug is cleaned in the same visit as your sofa.',
+      },
+      {
+        title: '7-Day Re-Treat Guarantee',
+        text: 'If a treated spot reappears within 7 days, we come back to re-treat it free.',
+      },
+    ],
+    processHeading: 'How We Clean Upholstery in Huntington Beach Homes',
+    process: [
+      {
+        title: 'Inspection and Spot Test',
+        text: 'We check care codes, note wax, tar, and grease spots, and test each fabric in a hidden area.',
+      },
+      {
+        title: 'Deep Vacuuming',
+        text: 'Cushions are lifted and seams vacuumed to remove sand before any moisture touches the fabric.',
+      },
+      {
+        title: 'Spotting and Extraction',
+        text: 'Wax, tar, and grease are dissolved with solvent-safe spotters, then the fabric is cleaned and rinsed.',
+      },
+      {
+        title: 'Grooming and Drying',
+        text: 'We groom the fabric for even drying and give you tips for drying it on cool, damp coastal days.',
+      },
+    ],
+    pricingHeading: 'Upholstery Cleaning Prices in Huntington Beach',
+    pricingIntro:
+      'A U-shaped sectional is $200, and adding Scotchgard to a six-seat sectional brings the total to $380, while a three-seat sofa is $87. Huntington Beach homes pay the same ',
+    pricingLinkText: 'upholstery and carpet cleaning prices',
+    pricingLinkHref: 'https://iqoracleaningservices.com/cleaning-services-pricing/',
+    pricingOutro: ' as Los Angeles, and your total is confirmed before any cleaning starts.',
+    pricingChecklist: [
+      'Price confirmed before work starts',
+      'No travel fees',
+      'No hourly charges',
+    ],
+    pricingRows: UPHOLSTERY_CLEANING_PAGE.pricingRows,
+    areasHeading: 'Upholstery Cleaning Across Huntington Beach and Nearby Cities',
+    hideCityCards: true,
+    hideRelated: true,
+    areasParagraphs: [
+      [
+        {
+          text: 'We clean sofas and chairs throughout Huntington Beach, including Huntington Harbour, Downtown, Seacliff, Sunset Beach, Southeast Huntington Beach, Central Park, and the Bolsa Chica area. Beach cottages, waterfront homes, and condos all get the same service.',
+        },
+      ],
+      [
+        { text: 'Up the coast, bungalow sofas and recliners that turn gray from fine soil keep ' },
+        {
+          linkText: 'upholstery cleaning in Long Beach',
+          href: 'https://iqoracleaningservices.com/upholstery-cleaning-services-in-long-beach/',
+        },
+        { textAfter: ' focused on bringing back each fabric’s real color.' },
+      ],
+      [
+        { text: 'A short drive inland, newer sofas with light fabrics and worn factory finishes shape ' },
+        {
+          linkText: 'upholstery cleaning in Irvine',
+          href: 'https://iqoracleaningservices.com/upholstery-cleaning-services-in-irvine/',
+        },
+        { textAfter: '.' },
+      ],
+    ],
+    faqHeading: 'Huntington Beach Upholstery Cleaning FAQs',
+    faqs: [
+      {
+        q: 'Which Huntington Beach neighborhoods do you serve for upholstery cleaning?',
+        a: 'We clean sofas and upholstery throughout Huntington Beach, including Huntington Harbour, Downtown, Seacliff, Sunset Beach, Southeast Huntington Beach, Central Park, and the Bolsa Chica area. Send us your address if you’re unsure.',
+      },
+      {
+        q: 'Can you remove surf wax from a sofa?',
+        a: 'Usually, yes. Surf wax melts into fabric on warm days and holds sand and dirt. We gently lift what’s on the surface, then use a solvent-safe spotter to break down the waxy residue before extraction. Avoid heat or ironing, which spreads it deeper.',
+      },
+      {
+        q: 'Can you remove beach tar from upholstery?',
+        a: 'Often, yes. Tar from the beach sticks to feet and towels, then ends up on sofa cushions. We loosen it with a solvent-safe product, lift it gently, and clean the area. Small spots usually come out fully, while larger smears may need extra work.',
+      },
+      {
+        q: 'How much does it cost to clean a sectional and add Scotchgard?',
+        a: 'A U-shaped sectional is $200, and Scotchgard protection is $30 per seat. For a six-seat sectional, protection adds $180, bringing the total to $380. We count the seats together with you and confirm your exact price before we start.',
+      },
+      {
+        q: 'Can you clean an indoor sofa made with outdoor-grade fabric?',
+        a: 'Yes. Solution-dyed acrylic fabrics, often used in beach homes, resist fading and water stains and clean well. They still collect oily soil and sand, so we pre-treat, extract, and rinse them like any indoor sofa, with the cushions staying inside.',
+      },
+      {
+        q: 'Can you remove barbecue sauce stains from a sofa?',
+        a: 'Usually, yes. Barbecue sauce combines tomato, sugar, oil, and sometimes smoke coloring, so we pre-treat for each before extraction. Fresh stains come out well. Scrape off the excess, blot with cool water, and avoid heat, which can set the color.',
+      },
+      {
+        q: 'Does ocean air make upholstery wear out faster?',
+        a: 'It can. Salt and fine sand carried on sea air settle into fabric, and sitting grinds them against the fibers, slowly wearing them down. Regular vacuuming and a professional cleaning every 12 to 18 months help remove that buildup before it causes damage.',
+      },
+      {
+        q: 'Do you clean sofa arm caps and armrest covers?',
+        a: 'Yes. Arm caps and armrest covers collect body oils, food, and sunscreen faster than the rest of the sofa. We clean them along with the sofa at no extra charge, so they match the arms underneath instead of looking darker or lighter afterward.',
+      },
+      {
+        q: 'Can you remove bike chain grease from a sofa?',
+        a: 'Usually, yes. Chain grease is oily and full of black metal particles, so we lift what we can, then use a degreasing pre-treatment before extraction. Avoid rubbing, which spreads the black residue, and let us know how long it’s been there.',
+      },
+      {
+        q: 'Can you clean my sofa before guests arrive this weekend?',
+        a: 'Usually, yes. We work Monday to Friday, 9 AM to 5 PM, so booking a Thursday or Friday visit gives the sofa time to dry before weekend guests. Same-day appointments are often available, so message us as early in the week as you can.',
+      },
+    ],
+    ctaTitle: 'Book Upholstery Cleaning in Huntington Beach Today',
+    ctaIntro:
+      'Send us a photo of your sofa and tell us about any wax, tar, or grease spots, and we’ll confirm your exact price before any work begins.',
+    ctaHideLink: true,
+    ctaActionsMode: 'whatsapp-call',
+    ctaTrustBadges: [
+      'Same prices as LA',
+      'No travel fees',
+      '7-day re-treat guarantee',
+    ],
+  },
+  'long-beach': {
+    title: 'Long Beach Upholstery Cleaning Services | IQORA Cleaning',
+    description:
+      'Upholstery cleaning in Long Beach from $29 per seat, for bungalow sofas, recliners, and canvas slipcovers. Gray, dingy fabric brightened, with prices upfront.',
+    heroBadge: 'Bungalows to beach condos',
+    breadcrumbServiceLabel: 'Upholstery Cleaning',
+    heroCtaMode: 'whatsapp-call',
+    trustStrip: [
+      'Dingy fabric brightened',
+      'Prices set upfront',
+      'Same-day appointments',
+      '7-day re-treat guarantee',
+    ],
+    introBadge: 'Long Beach upholstery cleaning',
+    introHeading: 'Upholstery Cleaning Services in Long Beach',
+    intro:
+      'Long Beach furniture lives in very different homes. Craftsman bungalows in California Heights and Bixby Knolls are often furnished with canvas-covered sofas and well-loved recliners. Beach cottages in Belmont Shore and Naples deal with sand and salty air, and apartments in Alamitos Beach and Wrigley put a single sofa through daily use. A common complaint links them all: the sofa has turned gray, even though it gets vacuumed every week.',
+    introSecondarySegments: [
+      { text: 'IQORA’s ' },
+      {
+        linkText: 'sofa and upholstery cleaning',
+        href: 'https://iqoracleaningservices.com/upholstery-cleaning-services/',
+      },
+      {
+        textAfter:
+          ' pre-treats the film of fine soil and body oils that vacuuming leaves behind, then rinses it out with controlled moisture, so the fabric’s real color comes back. Every piece is priced before we start, and same-day or next-day appointments are often available from Los Altos to Bluff Park.',
+      },
+    ],
+    ownerNote:
+      'Owner Gurbaj Singh has spent 5 years cleaning upholstery in Southern California homes, from beach cottages in Naples to family homes in Los Altos.',
+    priceSummary: '$29 per seat',
+    imageAlt: 'Sofa and recliner cleaning in a Long Beach bungalow by IQORA Cleaning Services',
+    benefitsHeading: 'What’s Included in Every Long Beach Upholstery Cleaning',
+    benefits: [
+      {
+        title: 'Deep Soil and Oil Removal',
+        text: 'Pre-treatment breaks down the gray film of fine soil and body oils that vacuuming can’t reach.',
+      },
+      {
+        title: 'Canvas and Cotton Care',
+        text: 'Heavy cotton and canvas get controlled moisture and an acid rinse to prevent shrinking and browning.',
+      },
+      {
+        title: 'Food, Drink, and Makeup Stains',
+        text: 'Beer, chocolate, lipstick, and blood each get a pre-treatment matched to the stain before extraction.',
+      },
+      {
+        title: 'Tight-Back Sofa Cleaning',
+        text: 'Attached back cushions and tufted areas are cleaned in place, with moisture kept low so the filling dries fast.',
+      },
+      {
+        title: 'Leather Recliners Too',
+        text: 'Many family rooms pair a fabric sofa with a leather recliner, and',
+        linkText: 'leather couch cleaning',
+        linkHref: 'https://iqoracleaningservices.com/leather-couch-cleaning-services/',
+        linkSuffix: ' cleans and conditions it at $40 per seat in the same visit.',
+      },
+      {
+        title: '7-Day Re-Treat Guarantee',
+        text: 'If a treated spot reappears within 7 days, we come back to re-treat it free.',
+      },
+    ],
+    processHeading: 'How We Clean Upholstery in Long Beach Homes',
+    process: [
+      {
+        title: 'Walkthrough and Fabric Check',
+        text: 'We check each piece’s care code, note stains and worn areas, and confirm your total before starting.',
+      },
+      {
+        title: 'Vacuuming and Pre-Treatment',
+        text: 'Sand, crumbs, and dust are vacuumed out, then soil and stains are pre-treated with the right products.',
+      },
+      {
+        title: 'Controlled Extraction',
+        text: 'The fabric is cleaned and rinsed with enough moisture to lift grime, but not enough to soak the cushions.',
+      },
+      {
+        title: 'Grooming and Final Look',
+        text: 'We groom the fabric for even drying and walk through the results with you before we leave.',
+      },
+    ],
+    pricingHeading: 'Upholstery Cleaning Prices in Long Beach',
+    pricingIntro:
+      'A loveseat with two recliners comes to $309, since recliners are $80 each alongside other furniture, and a three-seat sofa is $87. Every price is taken from our ',
+    pricingLinkText: 'published upholstery and carpet cleaning rates',
+    pricingLinkHref: 'https://iqoracleaningservices.com/cleaning-services-pricing/',
+    pricingOutro: ', with your total confirmed before any cleaning starts.',
+    pricingChecklist: [
+      'Price confirmed before work starts',
+      'No hourly charges',
+      'Same-day or next-day appointments',
+    ],
+    pricingRows: UPHOLSTERY_CLEANING_PAGE.pricingRows,
+    areasHeading: 'Upholstery Cleaning Across Long Beach and Nearby Cities',
+    hideCityCards: true,
+    hideRelated: true,
+    areasParagraphs: [
+      [
+        {
+          text: 'Within Long Beach, we clean sofas and chairs in Belmont Shore, Naples, Bixby Knolls, California Heights, Los Altos, Alamitos Beach, Bluff Park, and Wrigley. Street parking near the beach can be tight, so we plan extra time for it and never charge for travel.',
+        },
+      ],
+      [
+        { text: 'Just west, single-story family homes with sectionals, recliners, and dogs make ' },
+        {
+          linkText: 'upholstery cleaning in Torrance',
+          href: 'https://iqoracleaningservices.com/upholstery-cleaning-services-in-torrance/',
+        },
+        { textAfter: ' mostly about pet hair, food spills, and odors.' },
+      ],
+      [
+        { text: 'Down the coast, surf gear, sandy towels, and damp ocean air shape how ' },
+        {
+          linkText: 'upholstery cleaning in Huntington Beach',
+          href: 'https://iqoracleaningservices.com/upholstery-cleaning-services-in-huntington-beach/',
+        },
+        { textAfter: ' handles sofas near the sand.' },
+      ],
+    ],
+    faqHeading: 'Long Beach Upholstery Cleaning FAQs',
+    faqs: [
+      {
+        q: 'Which Long Beach neighborhoods do you serve for upholstery cleaning?',
+        a: 'We clean sofas and upholstery throughout Long Beach, including Belmont Shore, Naples, Bixby Knolls, California Heights, Los Altos, Alamitos Beach, Bluff Park, and Wrigley. Send us your address if you’re not sure we cover your street.',
+      },
+      {
+        q: 'Why does my sofa look gray even after vacuuming?',
+        a: 'Vacuuming removes loose dust, but fine soil, body oils, and airborne grime bond to the fibers and dull the color over time. Hot water extraction with pre-treatment breaks that film down and rinses it out, which is why sofas often look a shade lighter afterward.',
+      },
+      {
+        q: 'Can you clean a canvas or cotton duck sofa?',
+        a: 'Yes. Heavy cotton canvas is durable but can shrink or brown if it’s over-wet. We check the care code, test a hidden area, and clean with controlled moisture and an acid rinse, then groom the fabric so it dries evenly without rings.',
+      },
+      {
+        q: 'Can you remove beer stains from a sofa?',
+        a: 'Usually, yes. Beer leaves a sticky, light-brown stain and a sour smell as it dries, and darker beers can tint light fabric. Fresh spills come out well with pre-treatment and extraction. Blot a spill right away and avoid rubbing it deeper.',
+      },
+      {
+        q: 'How much does it cost to clean two recliners and a loveseat?',
+        a: 'A loveseat is $149, and recliners are $80 each when cleaned with other furniture, so the set comes to $309. A single recliner on its own is $120, and Scotchgard protection is $30 per seat. Your exact total is confirmed before any cleaning starts.',
+      },
+      {
+        q: 'Can you remove lipstick from a sofa?',
+        a: 'Usually, yes. Lipstick combines oils, waxes, and dyes, so it needs a solvent-safe pre-treatment rather than water alone. Avoid rubbing, which spreads the color. Most lipstick marks come out, though deep reds on light fabric may lighten rather than vanish.',
+      },
+      {
+        q: 'Can you clean a sofa with attached back cushions?',
+        a: 'Yes. Attached or tight-back cushions can’t be removed, so we clean them in place, working into the seams and tufted areas carefully. We keep moisture controlled so the filling inside doesn’t stay damp, and groom the fabric for even drying.',
+      },
+      {
+        q: 'Can you remove chocolate stains from a sofa?',
+        a: 'Usually, yes. Chocolate leaves both a brown dye and a greasy residue, so we gently lift any solid pieces, then pre-treat for the oils before extraction. Avoid hot water or heat at home, which can set the stain deeper into the fabric.',
+      },
+      {
+        q: 'Where will you park for an appointment in Belmont Shore?',
+        a: 'Street parking in Belmont Shore and Naples can be tight, so we plan extra time to find a spot near your home. If your street has permit parking or meters, let us know when booking, and a guest pass or driveway space helps if you have one.',
+      },
+      {
+        q: 'Can you remove blood stains from upholstery?',
+        a: 'Often, yes. Blood is a protein stain, so it should only be blotted with cold water, since heat sets it. We use enzyme pre-treatment to break it down before extraction. Fresh spots come out best, while older dried stains may lighten rather than vanish.',
+      },
+    ],
+    ctaTitle: 'Book Upholstery Cleaning in Long Beach Today',
+    ctaIntro:
+      'Send us a photo of your sofa or recliner and tell us about any stains, and we’ll confirm your exact price before any work begins.',
+    ctaHideLink: true,
+    ctaActionsMode: 'whatsapp-call',
+    ctaTrustBadges: [
+      'Prices set upfront',
+      'No travel fees',
+      '7-day re-treat guarantee',
+    ],
+  },
+  torrance: {
+    title: 'Upholstery Cleaning in Torrance, CA | Sofa Cleaning | IQORA',
+    description:
+      'Upholstery cleaning in Torrance from $29 per seat, for family sofas, recliners, and dining chairs. Pet hair, spills, and odors handled, with prices set upfront',
+    heroBadge: 'South Bay family homes',
+    breadcrumbServiceLabel: 'Upholstery Cleaning',
+    heroCtaMode: 'whatsapp-call',
+    trustStrip: [
+      'Pet odor treatment',
+      'Prices set upfront',
+      'Same-day appointments',
+      '7-day re-treat guarantee',
+    ],
+    introBadge: 'Torrance upholstery cleaning',
+    introHeading: 'Upholstery Cleaning Services in Torrance',
+    intro:
+      'Torrance is a city of family homes, and family furniture works hard. Sectionals in the ranch houses of Southwood and West Torrance hold movie nights, dog naps, and after-school snacks, while a favorite recliner slowly collects sweat and body oils in the headrest. Upholstered dining chairs around a big family table see their share of spills too, and homes near the Hollywood Riviera add a little beach sand to the mix.',
+    introSecondarySegments: [
+      { text: 'IQORA’s ' },
+      {
+        linkText: 'family-friendly sofa and upholstery cleaning',
+        href: 'https://iqoracleaningservices.com/upholstery-cleaning-services/',
+      },
+      {
+        textAfter:
+          ' works through pet hair, food, vomit, and odors with treatments matched to each stain, and the price for every piece is set before we start. Same-day or next-day appointments are often available from Old Torrance to Walteria.',
+      },
+    ],
+    ownerNote:
+      'Owner Gurbaj Singh has spent 5 years cleaning upholstery in Southern California homes, and South Bay family rooms with a sectional, a recliner, and a dog are a regular part of his week.',
+    priceSummary: '$29 per seat',
+    imageAlt: 'Family sectional and recliner cleaning in a Torrance home by IQORA Cleaning Services',
+    benefitsHeading: 'What’s Included in Every Torrance Upholstery Cleaning',
+    benefits: [
+      {
+        title: 'Pet Hair Removal',
+        text: 'Woven-in dog and cat hair is loosened with a rubber brush and vacuumed out before any cleaning begins.',
+      },
+      {
+        title: 'Recliner Freshening',
+        text: 'Headrests, arms, and seats get pre-treatment for sweat and body oils, so the whole chair smells fresh again.',
+      },
+      {
+        title: 'Food, Juice, and Vomit Treatment',
+        text: 'Enzyme and dye-specific pre-treatments break down kids’ and pets’ messes before extraction.',
+      },
+      {
+        title: 'Dining Chair Cleaning',
+        text: 'Upholstered dining chairs are cleaned seat and back at $25 each, with wood frames kept dry.',
+      },
+      {
+        title: 'Rugs in the Family Room',
+        text: 'The rug under the coffee table takes the same spills as the sectional, and',
+        linkText: 'area rug cleaning',
+        linkHref: 'https://iqoracleaningservices.com/area-rug-cleaning-services/',
+        linkSuffix: ' is $60 when it’s added to an upholstery visit.',
+      },
+      {
+        title: '7-Day Re-Treat Guarantee',
+        text: 'If a treated spot reappears within 7 days, we come back to re-treat it free.',
+      },
+    ],
+    processHeading: 'How We Clean Upholstery in Torrance Homes',
+    process: [
+      {
+        title: 'Walkthrough and Price Confirmation',
+        text: 'We look at every piece, note stains, tears, and pet damage, and confirm your total before starting.',
+      },
+      {
+        title: 'Hair and Debris Removal',
+        text: 'Pet hair, crumbs, and sand are brushed and vacuumed from cushions, seams, and the deck below.',
+      },
+      {
+        title: 'Pre-Treatment and Extraction',
+        text: 'Each stain is pre-treated with the right product, then the fabric is cleaned with controlled moisture.',
+      },
+      {
+        title: 'Grooming and Care Tips',
+        text: 'We groom the fabric for even drying and show you how to rotate cushions so they wear evenly.',
+      },
+    ],
+    pricingHeading: 'Upholstery Cleaning Prices in Torrance',
+    pricingIntro:
+      'A three-seat sofa with six upholstered dining chairs comes to $237, and a U-shaped sectional is $200. A recliner is $120 on its own or $80 with other furniture. Each figure comes from our ',
+    pricingLinkText: 'published upholstery and carpet cleaning prices',
+    pricingLinkHref: 'https://iqoracleaningservices.com/cleaning-services-pricing/',
+    pricingOutro: ', confirmed with you before any cleaning starts.',
+    pricingChecklist: [
+      'Price confirmed before work starts',
+      'No hourly charges',
+      'Same-day or next-day appointments',
+    ],
+    pricingRows: UPHOLSTERY_CLEANING_PAGE.pricingRows,
+    areasHeading: 'Upholstery Cleaning Across Torrance and Nearby Cities',
+    hideCityCards: true,
+    hideRelated: true,
+    areasParagraphs: [
+      [
+        {
+          text: 'Within Torrance, we clean sofas and chairs in Old Torrance, North Torrance, West Torrance, Walteria, Southwood, Seaside, the Hollywood Riviera, and El Prado. Single-story ranch homes, townhomes, and condos near Del Amo all get the same family-friendly service.',
+        },
+      ],
+      [
+        { text: 'A short drive east, older bungalows and duplexes with well-used family furniture keep ' },
+        {
+          linkText: 'upholstery cleaning in Long Beach',
+          href: 'https://iqoracleaningservices.com/upholstery-cleaning-services-in-long-beach/',
+        },
+        { textAfter: ' focused on stains, odors, and fabrics that have seen years of daily life.' },
+      ],
+      [
+        { text: 'Further north, velvet and microfiber sofas in homes with young kids make ' },
+        {
+          linkText: 'upholstery cleaning in Culver City',
+          href: 'https://iqoracleaningservices.com/upholstery-cleaning-services-in-culver-city/',
+        },
+        { textAfter: ' a lot about coffee, marker, and potty training accidents.' },
+      ],
+    ],
+    faqHeading: 'Torrance Upholstery Cleaning FAQs',
+    faqs: [
+      {
+        q: 'Which Torrance neighborhoods do you serve for upholstery cleaning?',
+        a: 'We clean sofas and upholstery throughout Torrance, including Old Torrance, North Torrance, West Torrance, Walteria, Southwood, Seaside, the Hollywood Riviera, and El Prado. Send us your address if you’re not sure we cover your street.',
+      },
+      {
+        q: 'How much does it cost to clean a sofa and six dining chairs?',
+        a: 'A three-seat sofa is $87 and upholstered dining chairs are $25 each, so a sofa with six chairs comes to $237. Adding Scotchgard protection is $30 per seat. Your total is confirmed before we start, and nothing is charged by the hour.',
+      },
+      {
+        q: 'Can you remove pet hair woven into sofa fabric?',
+        a: 'Mostly, yes. Short, stiff dog and cat hairs can weave into textured fabric and resist a regular vacuum. We loosen them with a rubber brush and vacuum before cleaning, and extraction lifts more. Regular brushing at home keeps it from building up.',
+      },
+      {
+        q: 'Can you clean vomit from a sofa?',
+        a: 'Yes. Vomit from kids or pets contains acids and proteins that can stain and smell. Scoop up what you can, blot gently, and avoid household cleaners. We use enzyme pre-treatment to break down the residue and odor, then rinse it out of the fabric.',
+      },
+      {
+        q: 'Can you remove sweat and body odor from a recliner?',
+        a: 'Usually, yes. Recliners are often one person’s favorite seat, so sweat and body oils build up in the headrest, arms, and seat. Pre-treatment breaks down the oils behind the smell, and cleaning freshens the whole chair rather than just the stained spots.',
+      },
+      {
+        q: 'Should I rotate my sofa cushions after cleaning?',
+        a: 'Yes. Flipping and rotating loose cushions every few weeks spreads out the wear, so one favorite seat doesn’t sag or darken faster than the others. It’s also worth fluffing the cushions while they finish drying so they keep their shape.',
+      },
+      {
+        q: 'How often should a family sofa be cleaned?',
+        a: 'For a sofa used daily by kids or pets, every 12 to 18 months keeps body oils and dirt from building up and wearing the fabric. Sofas in quieter homes can usually go 18 to 24 months. Spills and accidents are best treated as soon as they happen.',
+      },
+      {
+        q: 'Can you clean a sofa with a tear or a loose seam?',
+        a: 'Usually, yes. We clean carefully around the damaged area so it doesn’t get worse, and we’ll point it out before we start. Cleaning won’t repair a tear or seam, so for larger damage, it may be worth having an upholsterer fix it first.',
+      },
+      {
+        q: 'Can you remove juice and popsicle stains from a sofa?',
+        a: 'Usually, yes. Red and purple juices and popsicles contain dyes that can set into fabric. Fresh stains come out well with pre-treatment and extraction. Older dye stains may need a second treatment and sometimes lighten rather than fully disappear.',
+      },
+      {
+        q: 'Can you clean a sofa stained by a leaking window or AC unit?',
+        a: 'Often, yes. Water from a leak can leave brown rings as it dries, pulling dirt and color to the edges. We treat and clean the whole panel evenly so the ring blends in. If the cushion stayed wet for days, we’ll check for mildew first.',
+      },
+    ],
+    ctaTitle: 'Book Upholstery Cleaning in Torrance Today',
+    ctaIntro:
+      'Tell us which sofas, recliners, and chairs need cleaning, or send a photo, and we’ll confirm your exact price before any work begins.',
+    ctaHideLink: true,
+    ctaActionsMode: 'whatsapp-call',
+    ctaTrustBadges: [
+      'Pet odor treatment',
+      'No travel fees',
+      '7-day re-treat guarantee',
+    ],
+  },
+  'santa-monica': {
+    title: 'Upholstery Cleaning in Santa Monica, CA | IQORA Cleaning',
+    description:
+      'Upholstery cleaning in Santa Monica from $29 per seat, for linen sofas, beach sand, and musty coastal cushions. Fabric-tested, low-moisture, same-day visits.',
+    heroBadge: 'Coastal homes & condos',
+    breadcrumbServiceLabel: 'Upholstery Cleaning',
+    heroCtaMode: 'whatsapp-call',
+    trustStrip: [
+      'Sand removed first',
+      'Low-moisture cleaning',
+      'Same-day appointments',
+      '7-day re-treat guarantee',
+    ],
+    introBadge: 'Santa Monica upholstery cleaning',
+    introHeading: 'Upholstery Cleaning in Santa Monica',
+    intro:
+      'Living close to the beach is hard on furniture. Sand from towels and swimsuits works into the seams of sofa cushions, salt water dries into white rings on the arms, and damp marine air keeps upholstery slightly humid in condos across Ocean Park and Mid-City. Linen and light cotton sofas, which suit Santa Monica’s relaxed style, also show sunscreen marks and sun fading faster than heavier fabrics.',
+    introSecondarySegments: [
+      { text: 'IQORA’s ' },
+      {
+        linkText: 'low-moisture sofa and upholstery cleaning',
+        href: 'https://iqoracleaningservices.com/upholstery-cleaning-services/',
+      },
+      {
+        textAfter:
+          ' removes the sand before any water touches the fabric, tests linen and delicate weaves in a hidden spot, and leaves cushions only slightly damp, so they dry well even on gray, cool days. Same-day appointments are often available from Sunset Park to North of Montana.',
+      },
+    ],
+    ownerNote:
+      'Owner Gurbaj Singh has spent 5 years cleaning upholstery in Southern California homes, including beach condos where sand and salt reach every cushion.',
+    priceSummary: '$29 per seat',
+    imageAlt: 'Linen sofa cleaning in a Santa Monica beach condo by IQORA Cleaning Services',
+    benefitsHeading: 'What’s Included in Every Santa Monica Upholstery Cleaning',
+    benefits: [
+      {
+        title: 'Sand and Grit Removal',
+        text: 'Seams, crevices, and the deck under the cushions are vacuumed thoroughly, so no sand is left to grind against the fabric.',
+      },
+      {
+        title: 'Linen and Cotton Care',
+        text: 'Natural fabrics are spot-tested and cleaned with low moisture and an acid rinse to prevent browning and water marks.',
+      },
+      {
+        title: 'Salt and Sunscreen Treatment',
+        text: 'White salt rings rinse out with warm water, and oily sunscreen marks get a solvent-safe pre-treatment before extraction.',
+      },
+      {
+        title: 'Musty Odor Removal',
+        text: 'Trapped body oils and dust that turn stale in humid coastal air are rinsed out of the fabric, taking the smell with them.',
+      },
+      {
+        title: 'Guest Beds and Mattresses',
+        text: 'Sand travels from beach bags to the bedroom too, and',
+        linkText: 'mattress cleaning',
+        linkHref: 'https://iqoracleaningservices.com/mattress-cleaning-services/',
+        linkSuffix: ' for a queen bed is $99 when it’s added to the same visit as your sofa.',
+      },
+      {
+        title: '7-Day Re-Treat Guarantee',
+        text: 'If a treated spot reappears within 7 days, we come back to re-treat it free.',
+      },
+    ],
+    processHeading: 'How We Clean Upholstery in Santa Monica Homes',
+    process: [
+      {
+        title: 'Inspection and Spot Test',
+        text: 'We check each fabric’s care code, note salt marks, sunscreen, and mildew, and test natural fabrics in a hidden area.',
+      },
+      {
+        title: 'Deep Vacuuming',
+        text: 'Cushions are lifted and every seam is vacuumed to pull out sand, grit, and crumbs before cleaning starts.',
+      },
+      {
+        title: 'Pre-Treatment and Low-Moisture Cleaning',
+        text: 'Stains are pre-treated, then the fabric is cleaned with controlled moisture suited to coastal drying conditions.',
+      },
+      {
+        title: 'Grooming and Drying Advice',
+        text: 'We groom the fabric for even drying and tell you how to speed it up with a fan, the AC, or open windows on a dry afternoon.',
+      },
+    ],
+    pricingHeading: 'Upholstery Cleaning Prices in Santa Monica',
+    pricingIntro:
+      'A U-shaped sectional with an ottoman comes to $230, a three-seat sofa is $87, and a loveseat is $149. Each piece is priced from our ',
+    pricingLinkText: 'standard upholstery and carpet cleaning price list',
+    pricingLinkHref: 'https://iqoracleaningservices.com/cleaning-services-pricing/',
+    pricingOutro: ', and your total is confirmed before any cleaning starts.',
+    pricingChecklist: [
+      'Price confirmed before work starts',
+      'No hourly charges',
+      'Same-day appointments often available',
+    ],
+    pricingRows: UPHOLSTERY_CLEANING_PAGE.pricingRows,
+    areasHeading: 'Upholstery Cleaning Across Santa Monica and Nearby Cities',
+    hideCityCards: true,
+    hideRelated: true,
+    areasParagraphs: [
+      [
+        {
+          text: 'Within Santa Monica, we clean sofas and chairs in Ocean Park, Sunset Park, Mid-City, Wilshire Montana, North of Montana, the Pico neighborhood, and Downtown Santa Monica. Condos with tight parking and apartments without elevators are no problem, since our portable equipment is carried in by hand.',
+        },
+      ],
+      [
+        { text: 'A few miles inland, velvet sofas, microfiber sectionals, and busy family furniture make ' },
+        {
+          linkText: 'upholstery cleaning in Culver City',
+          href: 'https://iqoracleaningservices.com/upholstery-cleaning-services-in-culver-city/',
+        },
+        { textAfter: ' about everyday spills, coffee, and kids’ accidents.' },
+      ],
+      [
+        { text: 'Toward the hills, mohair, silk, and custom pieces in formal living rooms call for fabric-by-fabric testing, which is central to ' },
+        {
+          linkText: 'upholstery cleaning in Beverly Hills',
+          href: 'https://iqoracleaningservices.com/upholstery-cleaning-services-in-beverly-hills/',
+        },
+        { textAfter: '.' },
+      ],
+    ],
+    faqHeading: 'Santa Monica Upholstery Cleaning FAQs',
+    faqs: [
+      {
+        q: 'Which Santa Monica neighborhoods do you serve for upholstery cleaning?',
+        a: 'We clean sofas and upholstery throughout Santa Monica, including Ocean Park, Sunset Park, Mid-City, Wilshire Montana, North of Montana, the Pico neighborhood, and Downtown Santa Monica. Send us your address if you’re not sure we cover it.',
+      },
+      {
+        q: 'Can you remove beach sand from sofa cushions?',
+        a: 'Yes. Sand works into seams and under cushions, where it grinds against the fabric every time someone sits. We vacuum seams, crevices, and the deck under the cushions before cleaning, so the sand is gone before any moisture touches the fabric.',
+      },
+      {
+        q: 'Can you clean a linen sofa?',
+        a: 'Yes, with care. Linen can shrink, brown, or water-mark if it’s over-wet or dried slowly. We check the care code, test a hidden area, and use low moisture with an acid rinse to prevent browning, then groom the fabric so it dries evenly.',
+      },
+      {
+        q: 'Why does my sofa smell musty in a home near the ocean?',
+        a: 'Damp marine air keeps cushions slightly humid, especially in rooms with little sun or airflow, and trapped body oils and dust then start to smell stale. Cleaning removes that residue, and opening windows on dry afternoons helps keep it away.',
+      },
+      {
+        q: 'How much does it cost to clean a sectional and an ottoman?',
+        a: 'A U-shaped sectional is $200 and an ottoman is $30, so the pair comes to $230. Adding Scotchgard protection is $30 per seat. Your exact total is confirmed before any cleaning begins, and nothing is ever charged by the hour.',
+      },
+      {
+        q: 'Can you remove sunscreen stains from a sofa?',
+        a: 'Usually, yes. Sunscreen leaves oily, yellowish marks on sofa arms and cushions, and some formulas react with fabric over time. We pre-treat with a solvent-safe spotter before extraction. Older stains that have already yellowed may lighten rather than fully disappear.',
+      },
+      {
+        q: 'Can you remove mildew spots from a sofa?',
+        a: 'Sometimes. Cleaning removes surface mildew and its musty smell, but the dark spots can stain fibers permanently if they’ve been there for a while. If mildew has grown into the cushion foam, we’ll tell you honestly, since replacing the foam may be the better fix.',
+      },
+      {
+        q: 'Can you remove white salt marks from upholstery?',
+        a: 'Usually, yes. Wet swimsuits and towels leave white rings on sofa fabric when the salt water dries. Salt dissolves easily in warm water, so these marks normally rinse out completely with extraction, sometimes with a light pre-treatment first.',
+      },
+      {
+        q: 'Will cleaning bring back color on a sun-faded sofa?',
+        a: 'No. Sun fading is permanent color loss, so cleaning can’t restore it. Cleaning does remove the dull layer of dust and body oils that makes faded fabric look worse. Window film or rotating the sofa’s position helps slow further fading in sunny rooms.',
+      },
+      {
+        q: 'How long does a sofa take to dry in a coastal home?',
+        a: 'Most sofas dry in 2 to 6 hours, though cool, damp days near the beach can push that toward the longer end. Running a fan, the AC, or opening windows on a dry afternoon speeds drying, and we use low moisture so cushions don’t stay damp.',
+      },
+    ],
+    ctaTitle: 'Book Upholstery Cleaning in Santa Monica Today',
+    ctaIntro:
+      'Send us a photo of your sofa and tell us about any sand, salt marks, or musty smells, and we’ll confirm your exact price before any work begins.',
+    ctaHideLink: true,
+    ctaActionsMode: 'whatsapp-call',
+    ctaTrustBadges: [
+      'Same-day appointments',
+      'No travel fees',
+      '7-day re-treat guarantee',
+    ],
+  },
+  'los-angeles': {
+    title: 'Upholstery Cleaning Services in Los Angeles | IQORA Cleaning',
+    description:
+      'Sofa and upholstery cleaning in Los Angeles from $29 per seat. Fabric-safe cleaning for sectionals, loveseats, and recliners, with prices confirmed upfront.',
+    heroBadge: 'Our home base',
+    breadcrumbServiceLabel: 'Upholstery Cleaning',
+    heroCtaMode: 'whatsapp-call',
+    trustStrip: [
+      'Fabric code checked first',
+      '2–6 hr typical drying',
+      'Same-day appointments',
+      '7-day re-treat guarantee',
+    ],
+    introBadge: 'Los Angeles upholstery cleaning',
+    introHeading: 'Upholstery Cleaning Services in Los Angeles',
+    intro:
+      'In a city where many people live in apartments, the sofa does a lot of work. It’s the dining table on busy nights, the guest bed when friends stay over, the home office during the day, and the favorite napping spot for the dog. Over time, fabric soaks up body oils, food, and dust that a vacuum and a quick wipe can’t reach, and the darkening on the arms and seat cushions gets harder to ignore.',
+    introSecondarySegments: [
+      { text: 'IQORA cleans sofas, sectionals, loveseats, recliners, and dining chairs in homes across Los Angeles, checking each fabric’s cleaning code before using any product. Our ' },
+      {
+        linkText: 'fabric-safe upholstery cleaning process',
+        href: 'https://iqoracleaningservices.com/upholstery-cleaning-services/',
+      },
+      {
+        textAfter:
+          ' uses controlled moisture, so cushions dry in a few hours instead of staying damp overnight. Being based in Los Angeles also means same-day appointments are often available across the city.',
+      },
+    ],
+    ownerNote:
+      'Owner Gurbaj Singh has spent 5 years cleaning upholstery in Los Angeles homes, from secondhand apartment couches to boucle sofas and sleeper sectionals.',
+    priceSummary: '$29 per seat',
+    imageAlt: 'Fabric sofa cleaning in a Los Angeles apartment by IQORA Cleaning Services',
+    benefitsBadge: 'What you get',
+    benefitsHeading: 'What’s Included in Every Los Angeles Upholstery Cleaning',
+    benefits: [
+      {
+        title: 'Fabric Code Check',
+        text: 'Every piece’s care tag is read before cleaning, so the method matches what boucle, linen, microfiber, or performance fabric can safely handle.',
+      },
+      {
+        title: 'Crevice and Seam Vacuuming',
+        text: 'Crumbs, dust, and pet hair are vacuumed from every seam and crevice first, since that’s where much of a sofa’s dirt is hiding.',
+      },
+      {
+        title: 'Body Oil and Spill Pre-Treatment',
+        text: 'Darkened arms, headrests, and seat cushions get pre-treatment that breaks down oils and spills before the main cleaning.',
+      },
+      {
+        title: 'Leather Pieces Handled Separately',
+        text: 'A leather recliner or sofa in the same room can’t be cleaned like fabric, so it’s cleaned and conditioned through our',
+        linkText: 'leather couch cleaning',
+        linkHref: 'https://iqoracleaningservices.com/leather-couch-cleaning-services/',
+        linkSuffix: ' service in the same visit.',
+      },
+      {
+        title: 'Controlled-Moisture Extraction',
+        text: 'Just enough moisture lifts the soil, and thorough extraction removes it, so fabrics dry evenly without water rings.',
+      },
+      {
+        title: '7-Day Re-Treat Guarantee',
+        text: 'If a treated spot reappears within 7 days, we come back to re-treat it free.',
+      },
+    ],
+    processBadge: 'Our process',
+    processHeading: 'How We Clean Upholstery in Los Angeles Homes',
+    process: [
+      {
+        title: 'Fabric Check and Inspection',
+        text: 'We read each care tag, note stains, worn areas, and loose threads, and test a hidden spot on delicate or older fabrics.',
+      },
+      {
+        title: 'Vacuuming and Pre-Treatment',
+        text: 'Seams and crevices are vacuumed, then arms, headrests, and spills are pre-treated with products matched to the fabric.',
+      },
+      {
+        title: 'Gentle Extraction',
+        text: 'We clean with controlled moisture using an upholstery tool, lifting soil without soaking the cushions or padding.',
+      },
+      {
+        title: 'Grooming and Drying',
+        text: 'We brush the fabric so it dries evenly, then explain how to speed drying before the sofa goes back into daily use.',
+      },
+    ],
+    pricingHeading: 'Upholstery Cleaning Prices in Los Angeles',
+    pricingIntro:
+      'A three-seat sofa and loveseat come to $236, a U-shaped sectional is $200, and dining chairs are $25 each. Every total follows our ',
+    pricingLinkText: 'posted upholstery and carpet cleaning prices',
+    pricingLinkHref: 'https://iqoracleaningservices.com/cleaning-services-pricing/',
+    pricingOutro: '.',
+    pricingChecklist: [
+      'Price confirmed before work starts',
+      'No hourly charges',
+      'Same-day appointments often available',
+    ],
+    pricingRows: UPHOLSTERY_CLEANING_PAGE.pricingRows,
+    areasBadge: 'Service areas',
+    areasHeading: 'Upholstery Cleaning Across Los Angeles and Nearby Cities',
+    hideCityCards: true,
+    hideRelated: true,
+    areasParagraphs: [
+      [
+        {
+          text: 'We clean sofas and chairs throughout the city, from Hollywood, Los Feliz, and Silver Lake to Koreatown, Westwood, Venice, Eagle Rock, Highland Park, and San Pedro. Apartment sofas in older buildings are cleaned right where they sit, so there’s no need to move heavy furniture down narrow stairs.',
+        },
+      ],
+      [
+        { text: 'Just west of the city, many renters in compact apartments rely on a single sofa for everything, and ' },
+        {
+          linkText: 'upholstery cleaning in West Hollywood',
+          href: 'https://iqoracleaningservices.com/upholstery-cleaning-services-in-west-hollywood/',
+        },
+        { textAfter: ' often focuses on pet hair and move-out freshening.' },
+      ],
+      [
+        { text: 'To the southwest, family homes with playrooms and busy living rooms keep ' },
+        {
+          linkText: 'upholstery cleaning in Culver City',
+          href: 'https://iqoracleaningservices.com/upholstery-cleaning-services-in-culver-city/',
+        },
+        { textAfter: ' centered on juice spills, crumbs, and kid-friendly products.' },
+      ],
+    ],
+    faqBadge: 'Common questions',
+    faqHeading: 'Los Angeles Upholstery Cleaning FAQs',
+    faqs: [
+      {
+        q: 'Which Los Angeles neighborhoods do you serve for upholstery cleaning?',
+        a: 'We clean sofas and upholstery throughout the city, including Hollywood, Los Feliz, Silver Lake, Echo Park, Koreatown, Mid-City, Westwood, Venice, Eagle Rock, Highland Park, Downtown, and San Pedro. Send us your address if you’re not sure we cover it.',
+      },
+      {
+        q: 'How much does it cost to clean a sofa and loveseat in Los Angeles?',
+        a: 'A three-seat fabric sofa costs $87 at $29 per seat, and a loveseat is $149, so the pair comes to $236. Adding Scotchgard protection to both is $30 per seat. Every price is confirmed with you before we start, with no hourly charges.',
+      },
+      {
+        q: 'Should I clean a secondhand couch before using it?',
+        a: 'Yes. A used couch from a marketplace or thrift store carries the previous owner’s body oils, spills, and dust. Check the seams and cushions for any signs of bed bugs before bringing it inside, then have it cleaned so it’s fresh before your family uses it.',
+      },
+      {
+        q: 'Do you clean sofas in furnished rentals between guests?',
+        a: 'Yes. Hosts and landlords with furnished apartments often book sofa and chair cleaning between guests or tenants, since upholstery holds odors and spills that a quick wipe can’t reach. Same-day appointments help when turnovers are tight.',
+      },
+      {
+        q: 'Can you clean boucle upholstery?',
+        a: 'Yes, with care. Boucle’s looped texture traps dust and crumbs deep in the loops and can fuzz or snag if scrubbed hard. We vacuum it thoroughly, use gentle, low-moisture cleaning, and groom the loops afterward so the fabric keeps its texture.',
+      },
+      {
+        q: 'Can you clean performance fabric sofas?',
+        a: 'Yes. Performance fabrics are made to resist stains, but they still collect body oils, dust, and odors over time. They clean up well with water-based methods, and cleaning removes the oily film that slowly makes even stain-resistant fabric look dull.',
+      },
+      {
+        q: 'Can you clean a sleeper sofa and its mattress?',
+        a: 'Yes. The sofa is cleaned like any other, priced per seat, and the pull-out mattress can be cleaned in the same visit at our mattress rates by size. Sleeper mattresses often get forgotten, so cleaning both refreshes the guest bed at the same time.',
+      },
+      {
+        q: 'Can you clean tufted sofas with buttons?',
+        a: 'Yes. Tufted and button-back sofas trap dust and crumbs in every fold around the buttons. We vacuum each tuft first, then clean carefully around the buttons so we don’t loosen their threads or over-wet the padding underneath.',
+      },
+      {
+        q: 'Do I need to move my sofa before you arrive?',
+        a: 'No. We clean sofas and chairs right where they sit. Just clear off pillows, blankets, and anything stored on or under the furniture, and let us know if you want us to clean the back of a sofa that’s against a wall so we can plan the space.',
+      },
+      {
+        q: 'Can you remove red wine from a fabric sofa?',
+        a: 'Often, yes. Blot red wine right away with a clean white cloth and cold water, without rubbing. A targeted dye treatment then lifts most of the color. Fresh spills usually come out well, while wine that dried for days may leave a faint mark.',
+      },
+    ],
+    ctaTitle: 'Book Upholstery Cleaning in Los Angeles Today',
+    ctaIntro:
+      'Send us a photo of your sofa or tell us how many seats and pieces need cleaning, and we’ll confirm your exact price before any work begins.',
+    ctaHideLink: true,
+    ctaActionsMode: 'whatsapp-call',
+    ctaTrustBadges: [
+      'Same-day appointments',
+      'No travel fees',
+      '7-day re-treat guarantee',
+    ],
+  },
+  pasadena: {
+    title: 'Upholstery Cleaning in Pasadena, CA | Sofa Cleaning | IQORA',
+    description:
+      'Upholstery cleaning in Pasadena from $29 per seat, for Craftsman furniture, antique chairs, and family sofas. Gentle, fabric-tested cleaning with no surprises',
+    heroBadge: 'Historic homes welcome',
+    breadcrumbServiceLabel: 'Upholstery Cleaning',
+    heroCtaMode: 'whatsapp-call',
+    trustStrip: [
+      'Antique-safe testing',
+      'Wood finishes protected',
+      'Same-day appointments',
+      '7-day re-treat guarantee',
+    ],
+    introBadge: 'Pasadena upholstery cleaning',
+    introHeading: 'Upholstery Cleaning in Pasadena',
+    intro:
+      'Upholstery cleaning in Pasadena often means caring for furniture with history. Craftsman bungalows in Bungalow Heaven and Madison Heights are commonly furnished with Mission-style settles and armchairs, their fabric cushions resting on original wood frames. Antique chairs with traditional stuffing, sofas with nailhead trim, and down-filled cushions are all common here, and each reacts differently to moisture and cleaning products.',
+    introSecondarySegments: [
+      { text: 'IQORA’s ' },
+      {
+        linkText: 'fabric-tested sofa and upholstery cleaning',
+        href: 'https://iqoracleaningservices.com/upholstery-cleaning-services/',
+      },
+      {
+        textAfter:
+          ' starts with the care code and a hidden-spot test on every piece, then uses low moisture that keeps wood finishes, metal trim, and delicate fillings safe. Family sofas in Hastings Ranch and Linda Vista get the same careful approach, and same-day or next-day appointments are often available across Pasadena.',
+      },
+    ],
+    ownerNote:
+      'Owner Gurbaj Singh has spent 5 years cleaning upholstery in Southern California homes, including historic Pasadena houses where the furniture is often as old as the home itself.',
+    priceSummary: '$29 per seat',
+    imageAlt: 'Upholstery cleaning on a Craftsman armchair in a Pasadena home by IQORA Cleaning Services',
+    benefitsHeading: 'What’s Included in Every Pasadena Upholstery Cleaning',
+    benefits: [
+      {
+        title: 'Fabric and Filling Check',
+        text: 'We check the fabric, the care code, and what’s inside the cushions, since horsehair, down, and foam each need a different amount of moisture.',
+      },
+      {
+        title: 'Wood Finish Protection',
+        text: 'Cushions on Mission and Craftsman frames are cleaned without letting water or solution touch the original wood finish.',
+      },
+      {
+        title: 'Nailhead and Trim Care',
+        text: 'Moisture is kept away from nailheads and metal trim and edges are dried by hand, so no rust marks reach the fabric.',
+      },
+      {
+        title: 'Water Ring Correction',
+        text: 'Rings and brown edges left by earlier cleanings are evened out with browning treatment and controlled cleaning across the panel.',
+      },
+      {
+        title: 'Rugs Beneath the Furniture',
+        text: 'Many Craftsman living rooms pair upholstered pieces with a wool rug over hardwood, and',
+        linkText: 'area rug cleaning',
+        linkHref: 'https://iqoracleaningservices.com/area-rug-cleaning-services/',
+        linkSuffix: ' drops to $60 when the rug is cleaned in the same visit.',
+      },
+      {
+        title: '7-Day Re-Treat Guarantee',
+        text: 'If a treated spot reappears within 7 days, we come back to re-treat it free.',
+      },
+    ],
+    processHeading: 'How We Clean Upholstery in Pasadena Homes',
+    process: [
+      {
+        title: 'Inspection and Spot Test',
+        text: 'We check fabrics, fillings, trim, and wood frames, then test a hidden area on antique and older pieces.',
+      },
+      {
+        title: 'Floor and Finish Protection',
+        text: 'Protective pads go under our equipment and furniture legs, keeping original hardwood floors and wood finishes dry.',
+      },
+      {
+        title: 'Low-Moisture Cleaning',
+        text: 'Each piece is cleaned with just enough moisture to lift soil, keeping down, horsehair, and older padding mostly dry.',
+      },
+      {
+        title: 'Hand Drying and Grooming',
+        text: 'Trim and edges are dried by hand, the fabric is brushed for even drying, and down cushions are fluffed so they don’t clump.',
+      },
+    ],
+    pricingHeading: 'Upholstery Cleaning Prices in Pasadena',
+    pricingIntro:
+      'A loveseat is $149 and upholstered dining chairs are $25 each, so a loveseat with four dining chairs comes to $249, and a three-seat sofa is $87. Every piece is priced from our ',
+    pricingLinkText: 'published upholstery and carpet cleaning rates',
+    pricingLinkHref: 'https://iqoracleaningservices.com/cleaning-services-pricing/',
+    pricingOutro: ', with the total confirmed before any cleaning begins.',
+    pricingChecklist: [
+      'Price confirmed before work starts',
+      'No hourly charges',
+      'Same-day or next-day appointments',
+    ],
+    pricingRows: UPHOLSTERY_CLEANING_PAGE.pricingRows,
+    areasHeading: 'Upholstery Cleaning Across Pasadena and Nearby Cities',
+    hideCityCards: true,
+    hideRelated: true,
+    areasParagraphs: [
+      [
+        {
+          text: 'Within Pasadena, we clean sofas and chairs in Bungalow Heaven, Madison Heights, Old Pasadena, Playhouse Village, Linda Vista, San Rafael, Hastings Ranch, and Lower Arroyo. Lofts in Old Pasadena and family homes in the foothills are cleaned the same day or next day in most cases.',
+        },
+      ],
+      [
+        { text: 'Just west, older homes in Rossmoyne and Adams Hill share Pasadena’s love of inherited chairs and formal dining sets, and ' },
+        {
+          linkText: 'upholstery cleaning in Glendale',
+          href: 'https://iqoracleaningservices.com/upholstery-cleaning-services-in-glendale/',
+        },
+        { textAfter: ' handles them with the same spot testing.' },
+      ],
+      [
+        { text: 'Further west, apartment sofas that serve as guest beds and home offices make ' },
+        {
+          linkText: 'upholstery cleaning in Los Angeles',
+          href: 'https://iqoracleaningservices.com/upholstery-cleaning-services-in-los-angeles/',
+        },
+        { textAfter: ' more about body oils, spills, and secondhand couches.' },
+      ],
+    ],
+    faqHeading: 'Pasadena Upholstery Cleaning FAQs',
+    faqs: [
+      {
+        q: 'Which Pasadena neighborhoods do you serve for upholstery cleaning?',
+        a: 'We clean sofas and upholstery throughout Pasadena, including Bungalow Heaven, Madison Heights, Old Pasadena, Playhouse Village, Linda Vista, San Rafael, Hastings Ranch, and Lower Arroyo. Send us your address if you’re not sure we cover your street.',
+      },
+      {
+        q: 'How much does it cost to clean a loveseat and four dining chairs?',
+        a: 'A loveseat is $149 and upholstered dining chairs are $25 each, so a loveseat with four chairs comes to $249. Adding Scotchgard protection is $30 per seat. Your total is confirmed with you before we start, and nothing is ever charged by the hour.',
+      },
+      {
+        q: 'Can you clean Mission and Craftsman furniture with loose cushions?',
+        a: 'Yes. Mission-style settles and armchairs often have loose fabric cushions resting on wood frames. We clean the cushions with controlled moisture and keep water and cleaning solution off the wood, so original finishes aren’t marked or dulled.',
+      },
+      {
+        q: 'Can you fix water rings left by a previous cleaning?',
+        a: 'Often, yes. Rings and brown edges usually form when upholstery was over-wet or dried unevenly, pulling soil and color to the edge of the damp area. A browning treatment and even, controlled cleaning across the whole panel usually blend them away.',
+      },
+      {
+        q: 'Can you clean antique furniture with horsehair or traditional stuffing?',
+        a: 'Sometimes. Antique pieces stuffed with horsehair, cotton, or tow can be damaged by too much moisture. We inspect the fabric and stuffing, test a hidden area, and use very low moisture. If cleaning puts a piece at real risk, we’ll tell you and not clean it.',
+      },
+      {
+        q: 'Can you clean sofas with down-filled cushions?',
+        a: 'Yes, with care. Down and feather cushions absorb moisture quickly and can smell or clump if they stay damp. We clean the fabric with low moisture so the filling stays mostly dry, and recommend fluffing and rotating the cushions while they finish drying.',
+      },
+      {
+        q: 'Can you clean furniture with nailhead trim?',
+        a: 'Yes. Nailhead trim can rust or leave dark marks on fabric if it gets wet. We clean carefully around the nailheads, keep moisture away from the metal, and dry the edges by hand, so the trim and the fabric next to it stay clean and unmarked.',
+      },
+      {
+        q: 'Can you clean a sofa that’s been stored in a garage?',
+        a: 'Usually, yes. Furniture stored in a garage or storage unit collects dust, stale odors, and sometimes cobwebs. We vacuum and clean it thoroughly. If there are signs of rodents or visible mold, those need to be dealt with first, and we’ll tell you honestly.',
+      },
+      {
+        q: 'Will cleaning my sofa damage the hardwood floor underneath it?',
+        a: 'No. Before cleaning, we place protective pads under our equipment and the sofa’s legs where needed, and we keep moisture on the fabric rather than letting it drip onto the floor. Original hardwood in older Pasadena homes stays dry and protected.',
+      },
+      {
+        q: 'Can I sit on my sofa while it’s still slightly damp?',
+        a: 'It’s best to wait until it’s fully dry, usually 2 to 6 hours. If you must sit sooner, lay a clean, light-colored sheet over the seat, and avoid dark denim, since damp fabric can pick up dye or leave marks where the cushions are pressed down.',
+      },
+    ],
+    ctaTitle: 'Book Upholstery Cleaning in Pasadena Today',
+    ctaIntro:
+      'Tell us which sofas, chairs, or antique pieces need cleaning, or send a photo, and we’ll confirm your exact price before any work begins.',
+    ctaHideLink: true,
+    ctaActionsMode: 'whatsapp-call',
+    ctaTrustBadges: [
+      'Antique-safe testing',
+      'No travel fees',
+      '7-day re-treat guarantee',
+    ],
+  },
+  'thousand-oaks': {
+    title: 'Upholstery Cleaning in Thousand Oaks, CA | IQORA Cleaning',
+    description:
+      'Upholstery cleaning in Thousand Oaks from $29 per seat, for great-room sectionals, wingback chairs, and counter stools. Fabric-tested, with no travel fees.',
+    heroBadge: 'Conejo Valley homes',
+    breadcrumbServiceLabel: 'Upholstery Cleaning',
+    heroCtaMode: 'whatsapp-call',
+    trustStrip: [
+      'Every fabric tested',
+      'No travel fees',
+      'Prices set upfront',
+      '7-day re-treat guarantee',
+    ],
+    introBadge: 'Thousand Oaks upholstery cleaning',
+    introHeading: 'Upholstery Cleaning in Thousand Oaks',
+    intro:
+      'Homes in Thousand Oaks tend to have plenty of upholstery. Open great rooms in Dos Vientos and North Ranch often hold two sectionals, formal living rooms in Lynn Ranch keep a sofa with matching wingback chairs, and kitchen islands are lined with upholstered counter stools. With oak trees and open windows, light fabrics also pick up pollen in spring, along with the everyday spills of busy family homes.',
+    introSecondarySegments: [
+      { text: 'IQORA’s ' },
+      {
+        linkText: 'sofa and upholstery cleaning',
+        href: 'https://iqoracleaningservices.com/upholstery-cleaning-services/',
+      },
+      {
+        textAfter:
+          ' identifies each fabric, from olefin and cotton blends to delicate formal weaves, and matches the cleaning method to it. Prices are the same as in Los Angeles, with no travel fees for the drive to the Conejo Valley.',
+      },
+    ],
+    ownerNote:
+      'Owner Gurbaj Singh has spent 5 years cleaning upholstery in Southern California homes, including large Conejo Valley houses where a single visit can cover several rooms of furniture.',
+    priceSummary: '$29 per seat',
+    imageAlt: 'Sectional sofa cleaning in a Thousand Oaks great room by IQORA Cleaning Services',
+    benefitsHeading: 'What’s Included in Every Thousand Oaks Upholstery Cleaning',
+    benefits: [
+      {
+        title: 'Fabric Identification',
+        text: 'Olefin, cotton, linen, and blended fabrics are identified and tested, since each needs its own cleaning approach.',
+      },
+      {
+        title: 'Pollen and Dust Removal',
+        text: 'Pollen is vacuumed gently, never rubbed, and any remaining yellow marks are pre-treated before extraction.',
+      },
+      {
+        title: 'Formal Seating Care',
+        text: 'Wingback chairs and formal sofas are cleaned with low moisture and groomed so the fabric dries smooth.',
+      },
+      {
+        title: 'Kitchen Stool Cleaning',
+        text: 'Counter and bar stools are pre-treated for food and grease, with wood and metal frames kept dry.',
+      },
+      {
+        title: 'Wool Rugs in Formal Rooms',
+        text: 'Formal living rooms often pair upholstered pieces with a wool rug, and',
+        linkText: 'area rug cleaning',
+        linkHref: 'https://iqoracleaningservices.com/area-rug-cleaning-services/',
+        linkSuffix: ' is $60 when it’s done in the same visit as your furniture.',
+      },
+      {
+        title: '7-Day Re-Treat Guarantee',
+        text: 'If a treated spot reappears within 7 days, we come back to re-treat it free.',
+      },
+    ],
+    processHeading: 'How We Clean Upholstery in Thousand Oaks Homes',
+    process: [
+      {
+        title: 'Walkthrough and Price Confirmation',
+        text: 'We go room by room through every piece, test the fabrics, and confirm your total before starting.',
+      },
+      {
+        title: 'Vacuuming and Pre-Treatment',
+        text: 'Pollen, dust, and crumbs are removed, then stains are pre-treated with products matched to each fabric.',
+      },
+      {
+        title: 'Controlled Extraction',
+        text: 'Each piece is cleaned with the right moisture and temperature for its fabric, then rinsed thoroughly.',
+      },
+      {
+        title: 'Grooming and Final Check',
+        text: 'We groom the fabric for even drying and check every piece with you before we leave.',
+      },
+    ],
+    pricingHeading: 'Upholstery Cleaning Prices in Thousand Oaks',
+    pricingIntro:
+      'Two U-shaped sectionals come to $400, a sofa with two wingback chairs is $145, and upholstered counter stools are $25 each. These prices follow our ',
+    pricingLinkText: 'standard upholstery and carpet cleaning rates',
+    pricingLinkHref: 'https://iqoracleaningservices.com/cleaning-services-pricing/',
+    pricingOutro: ', with no travel fees added, and your total is confirmed before any cleaning starts.',
+    pricingChecklist: [
+      'Price confirmed before work starts',
+      'No travel fees',
+      'No hourly charges',
+    ],
+    pricingRows: UPHOLSTERY_CLEANING_PAGE.pricingRows,
+    areasHeading: 'Upholstery Cleaning Across Thousand Oaks and Nearby Cities',
+    hideCityCards: true,
+    hideRelated: true,
+    areasParagraphs: [
+      [
+        {
+          text: 'We clean sofas and chairs throughout Thousand Oaks, including Newbury Park, Dos Vientos, Lynn Ranch, Wildwood, North Ranch, and the Thousand Oaks side of Westlake Village. Large family homes and townhomes get the same careful service.',
+        },
+      ],
+      [
+        { text: 'Across the hills to the northeast, family sectionals, nursery gliders, and valley dust make ' },
+        {
+          linkText: 'upholstery cleaning in Santa Clarita',
+          href: 'https://iqoracleaningservices.com/upholstery-cleaning-services-in-santa-clarita/',
+        },
+        { textAfter: ' about kids’ stains and fast-drying warm weather.' },
+      ],
+      [
+        { text: 'Down the 101, apartment sofas, secondhand couches, and guest-bed sofas keep ' },
+        {
+          linkText: 'upholstery cleaning in Los Angeles',
+          href: 'https://iqoracleaningservices.com/upholstery-cleaning-services-in-los-angeles/',
+        },
+        { textAfter: ' focused on body oils and everyday wear.' },
+      ],
+    ],
+    faqHeading: 'Thousand Oaks Upholstery Cleaning FAQs',
+    faqs: [
+      {
+        q: 'Which Thousand Oaks neighborhoods do you serve for upholstery cleaning?',
+        a: 'We clean sofas and upholstery throughout Thousand Oaks, including Newbury Park, Dos Vientos, Lynn Ranch, Wildwood, North Ranch, and the Thousand Oaks side of Westlake Village. Send us your address if you’re not sure we cover it.',
+      },
+      {
+        q: 'How much does it cost to clean two sectionals?',
+        a: 'A U-shaped sectional is $200, so two come to $400. Smaller L-shaped sectionals are priced at $29 per seat, which often works out lower. Adding Scotchgard is $30 per seat, and your exact total is confirmed before any cleaning begins.',
+      },
+      {
+        q: 'How much does it cost to clean a sofa and two wingback chairs?',
+        a: 'A three-seat sofa is $87, and wingback chairs are priced at $29 per seat, so the set comes to $145. Adding Scotchgard protection is $30 per seat. Your exact total is confirmed with you before any cleaning starts, never by the hour.',
+      },
+      {
+        q: 'Can you remove pollen stains from upholstery?',
+        a: 'Usually, yes. Pollen from oaks, flowers, and open windows can leave yellow or orange marks on light fabric. Vacuum it gently first and never rub, since rubbing pushes the pigment in. Pre-treatment and extraction usually lift what’s left.',
+      },
+      {
+        q: 'Can you clean an olefin sofa?',
+        a: 'Yes. Olefin, or polypropylene, resists water stains but attracts oily soil, so arms and seats can look dingy. We use a degreasing pre-treatment and keep heat moderate, since olefin can be sensitive to high temperatures, then rinse it thoroughly.',
+      },
+      {
+        q: 'Do I need to be home during the upholstery cleaning?',
+        a: 'Someone should be there at the start to walk through the pieces and confirm the price, and at the end to check the results. In between, you’re welcome to work or run errands. A family member or housekeeper can also let us in.',
+      },
+      {
+        q: 'Will cleaning make flat sofa cushions fluffy again?',
+        a: 'Not really. Flat cushions are usually caused by foam or fiber filling breaking down over time, which cleaning can’t reverse. Cleaning and fluffing can help fiber-filled cushions a little, but for foam that’s gone flat, an upholsterer can replace it.',
+      },
+      {
+        q: 'Can you clean upholstered counter stools?',
+        a: 'Yes. Upholstered counter and bar stools are priced like dining chairs, at $25 each. Kitchen stools collect food, grease, and drink spills, so we pre-treat the seats and backs before cleaning and keep wood or metal frames dry.',
+      },
+      {
+        q: 'Should I clean my sofa before or after painting a room?',
+        a: 'After. Painting raises dust from sanding and can lead to paint drips, so it’s best to cover the sofa while the work is done and book cleaning once the room is finished. That way, the fabric stays clean and any paint specks can be treated together.',
+      },
+      {
+        q: 'Can you remove candle wax from a sofa?',
+        a: 'Usually, yes. We gently lift the hardened wax, then use a solvent-safe spotter to break down the oily residue and any dye from colored candles. Avoid using a hot iron on upholstery yourself, since heat can melt the wax deeper into the cushion.',
+      },
+    ],
+    ctaTitle: 'Book Upholstery Cleaning in Thousand Oaks Today',
+    ctaIntro:
+      'Tell us which rooms and pieces need cleaning, or send a few photos, and we’ll confirm your exact price before any work begins.',
+    ctaHideLink: true,
+    ctaActionsMode: 'whatsapp-call',
+    ctaTrustBadges: [
+      'Every fabric tested',
+      'No travel fees',
+      '7-day re-treat guarantee',
+    ],
+  },
+  'beverly-hills': {
+    title: 'Upholstery Cleaning in Beverly Hills, CA | IQORA Cleaning',
+    description:
+      'Careful upholstery cleaning in Beverly Hills from $29 per seat, for mohair, linen, designer sofas, and theater seating. Every fabric tested before cleaning.',
+    heroBadge: 'Fiber-tested, finish-safe',
+    breadcrumbServiceLabel: 'Upholstery Cleaning',
+    heroCtaMode: 'whatsapp-call',
+    trustStrip: [
+      'Every fabric tested',
+      'Mixed-material pieces',
+      'Same-day appointments',
+      '7-day re-treat guarantee',
+    ],
+    introBadge: 'Beverly Hills upholstery cleaning',
+    introHeading: 'Upholstery Cleaning Services in Beverly Hills',
+    intro:
+      'Upholstery in Beverly Hills homes is rarely simple. Formal living rooms in the Flats often have mohair and linen sofas that are used a few times a year, custom pieces reupholstered without a care tag, and accent chairs finished with fringe and decorative trim. Media rooms in Trousdale Estates add power recliners with built-in motors, and many designer pieces combine leather arms with fabric cushions in a single frame.',
+    introSecondarySegments: [
+      { text: 'Every one of those needs its own approach, which is why IQORA’s ' },
+      {
+        linkText: 'careful upholstery cleaning',
+        href: 'https://iqoracleaningservices.com/upholstery-cleaning-services/',
+      },
+      {
+        textAfter:
+          ' begins with identifying the fabric and testing a hidden area on each piece before any product touches the visible surface. Pricing stays simple at $29 per seat, the same as every city we serve, however large or formal the home.',
+      },
+    ],
+    ownerNote:
+      'Owner Gurbaj Singh has spent 5 years cleaning upholstery in Southern California homes, from apartments south of Wilshire to formal living rooms filled with designer and custom pieces.',
+    priceSummary: '$29 per seat',
+    imageAlt: 'Mohair sofa cleaning in a Beverly Hills living room by IQORA Cleaning Services',
+    benefitsHeading: 'What’s Included in Every Beverly Hills Upholstery Cleaning',
+    benefits: [
+      {
+        title: 'Fabric Identification and Testing',
+        text: 'Mohair, silk, linen, and custom fabrics are identified and tested in a hidden area before cleaning begins.',
+      },
+      {
+        title: 'Pile-Safe Cleaning',
+        text: 'Mohair and velvet are cleaned with low moisture and brushed in the pile’s natural direction, so they keep their sheen.',
+      },
+      {
+        title: 'Trim and Fringe by Hand',
+        text: 'Fringe, cording, and decorative trim are tested for color bleed and cleaned by hand, separately from the main fabric.',
+      },
+      {
+        title: 'Leather and Fabric, Each Done Right',
+        text: 'On pieces that combine both, fabric cleaners stay off the leather, which is cleaned and conditioned through our',
+        linkText: 'leather couch cleaning service',
+        linkHref: 'https://iqoracleaningservices.com/leather-couch-cleaning-services/',
+        linkSuffix: ' at $40 per seat.',
+      },
+      {
+        title: 'Electronics-Safe Theater Seating',
+        text: 'Power recliners are cleaned with low moisture kept well away from motors, wiring, and charging ports.',
+      },
+      {
+        title: '7-Day Re-Treat Guarantee',
+        text: 'If a treated spot reappears within 7 days, we come back to re-treat it free.',
+      },
+    ],
+    pricingHeading: 'Upholstery Cleaning Prices in Beverly Hills',
+    pricingIntro:
+      'A U-shaped sectional is $200 and loveseats are $149 each, so a large living room with a sectional and two loveseats comes to $498. Beverly Hills homes pay exactly the same ',
+    pricingLinkText: 'upholstery and carpet cleaning rates',
+    pricingLinkHref: 'https://iqoracleaningservices.com/cleaning-services-pricing/',
+    pricingOutro: ' as every other city we serve, and your total is confirmed before we start.',
+    pricingChecklist: [
+      'Price confirmed before work starts',
+      'No hourly charges',
+      'Same-day appointments often available',
+    ],
+    pricingRows: UPHOLSTERY_CLEANING_PAGE.pricingRows,
+    areasHeading: 'Upholstery Cleaning Across Beverly Hills and Nearby Cities',
+    hideCityCards: true,
+    hideRelated: true,
+    areasParagraphs: [
+      [
+        {
+          text: 'Within Beverly Hills, we clean sofas and chairs in the Flats, Trousdale Estates, the Beverly Hills Post Office area, South of Wilshire, and the neighborhoods around Roxbury Park. Apartments south of Wilshire and large estates receive the same fabric-first care.',
+        },
+      ],
+      [
+        { text: 'Just east, designer showroom pieces and pet-friendly apartments make ' },
+        {
+          linkText: 'upholstery cleaning in West Hollywood',
+          href: 'https://iqoracleaningservices.com/upholstery-cleaning-services-in-west-hollywood/',
+        },
+        { textAfter: ' about following care labels and removing pet odors at the source.' },
+      ],
+      [
+        { text: 'Toward the coast, sand from beach towels and damp sea air settle into sofa fabric, which shapes how ' },
+        {
+          linkText: 'upholstery cleaning in Santa Monica',
+          href: 'https://iqoracleaningservices.com/upholstery-cleaning-services-in-santa-monica/',
+        },
+        { textAfter: ' is done.' },
+      ],
+    ],
+    faqHeading: 'Beverly Hills Upholstery Cleaning FAQs',
+    faqs: [
+      {
+        q: 'Which Beverly Hills neighborhoods do you serve for upholstery cleaning?',
+        a: 'We clean sofas and upholstery throughout Beverly Hills, including the Flats, Trousdale Estates, the Beverly Hills Post Office area, South of Wilshire, and the neighborhoods around Roxbury Park. Send us your address if you’re not sure we cover it.',
+      },
+      {
+        q: 'Can you clean mohair upholstery?',
+        a: 'Yes. Mohair is a durable, luxurious pile fabric, but it can crush, felt, or lose its sheen if it’s over-wet or scrubbed. We use low moisture and gentle agitation, then brush the pile in its natural direction so it dries soft and even.',
+      },
+      {
+        q: 'Can you clean silk upholstery?',
+        a: 'Sometimes. Silk weakens and loses its sheen when wet, and many silk fabrics are labeled for solvent or specialist cleaning only. We check the care code and test a hidden area. If water-based cleaning would put the silk at risk, we’ll tell you before we start.',
+      },
+      {
+        q: 'Does furniture in a rarely used formal room still need cleaning?',
+        a: 'Yes, though less often. Even unused sofas collect dust, airborne oils, and sun exposure that slowly dull the fabric. Formal living room pieces usually do well with a cleaning every 18 to 24 months, which also keeps dust from settling deep into the fibers.',
+      },
+      {
+        q: 'How much does it cost to clean a large living room?',
+        a: 'A U-shaped sectional is $200, and two loveseats are $149 each, so the room comes to $498. Adding Scotchgard protection is $30 per seat. Pricing stays simple however large the home is, and we confirm your exact total before any cleaning begins.',
+      },
+      {
+        q: 'Can you clean upholstery with fringe or decorative trim?',
+        a: 'Yes. Fringe, cording, and decorative trim can tangle or bleed color if cleaned like the main fabric. We clean trim by hand with gentle products, test it for color bleed first, and groom it straight as it dries, so it keeps its shape and color.',
+      },
+      {
+        q: 'Can you clean a custom sofa with no care tag?',
+        a: 'Yes. Custom and reupholstered pieces often have no care tag. We identify the fabric as best we can, test a hidden area, and treat it as delicate until we know how it reacts. If the fabric can’t be identified safely, we’ll explain the risk before cleaning.',
+      },
+      {
+        q: 'Can you clean furniture that mixes leather and fabric?',
+        a: 'Yes. Many designer pieces combine leather arms or trim with fabric cushions. Each material is cleaned with its own method, and we keep water-based fabric cleaners away from the leather, so both surfaces come out clean without marks or dry spots.',
+      },
+      {
+        q: 'Can you clean power recliners in a home theater?',
+        a: 'Yes. Power recliners and theater seats often have motors, wiring, and charging ports built in. We clean the fabric with low moisture and keep it well away from the electronics, so the seating is clean without any risk to the motors or controls.',
+      },
+      {
+        q: 'Do you clean outdoor and poolside cushions?',
+        a: 'No. We focus on indoor upholstery, carpet, and rugs. Outdoor cushions with removable covers are usually best washed following the care tag. If your home has indoor sunroom or patio-room furniture with standard upholstery, we’re happy to clean that.',
+      },
+    ],
+    ctaTitle: 'Book Upholstery Cleaning in Beverly Hills Today',
+    ctaIntro:
+      'Tell us which rooms and pieces need cleaning, or have your house manager send photos, and we’ll confirm your exact price before any work begins.',
+    ctaHideLink: true,
+    ctaActionsMode: 'whatsapp-call',
+    ctaTrustBadges: [
+      'Every fabric tested',
+      'No travel fees',
+      '7-day re-treat guarantee',
+    ],
+  },
+  'west-hollywood': {
+    title: 'West Hollywood Upholstery Cleaning Services | IQORA Cleaning',
+    description:
+      'Sofa and upholstery cleaning in West Hollywood from $29 per seat, for apartment sofas, designer pieces, and pet-friendly homes. Fabric-safe, same-day visits',
+    heroBadge: 'Apartments & designer pieces',
+    breadcrumbServiceLabel: 'Upholstery Cleaning',
+    heroCtaMode: 'whatsapp-call',
+    trustStrip: [
+      'Care labels followed',
+      'Pet odor treatment',
+      'Same-day appointments',
+      '7-day re-treat guarantee',
+    ],
+    introBadge: 'West Hollywood upholstery cleaning',
+    introHeading: 'Upholstery Cleaning Services in West Hollywood',
+    intro:
+      'In West Hollywood, the sofa is often the centerpiece of a small apartment and a big investment. Many residents furnish their homes from the showrooms along the Design District, with modular sofas, white and cream fabrics, and pieces that come with their own care instructions. Add one of the area’s many dogs or cats, and that sofa ends up holding drool, fur, and odors alongside everyday spills and glitter from nights out.',
+    introSecondarySegments: [
+      { text: 'IQORA’s ' },
+      {
+        linkText: 'sofa and upholstery cleaning',
+        href: 'https://iqoracleaningservices.com/upholstery-cleaning-services/',
+      },
+      {
+        textAfter:
+          ' follows each maker’s care label, tests delicate fabrics first, and uses enzyme treatment on pet odors at their source. Our equipment is carried up by hand, so walk-up and courtyard apartments are no problem, and same-day appointments are often available across West Hollywood.',
+      },
+    ],
+    ownerNote:
+      'Owner Gurbaj Singh has spent 5 years cleaning upholstery in apartment homes across Los Angeles, from designer sofas to the couch the dog has quietly claimed.',
+    priceSummary: '$29 per seat',
+    imageAlt: 'Designer sofa cleaning in a West Hollywood apartment by IQORA Cleaning Services',
+    benefitsHeading: 'What’s Included in Every West Hollywood Upholstery Cleaning',
+    benefits: [
+      {
+        title: 'Care Labels Followed',
+        text: 'Designer and showroom pieces are cleaned according to the maker’s care label and instructions, with a hidden-spot test first.',
+      },
+      {
+        title: 'Pet Odor and Drool Treatment',
+        text: 'Dog drool, cat spray, and urine get enzyme pre-treatment that breaks down the proteins and uric acid behind the smell.',
+      },
+      {
+        title: 'Glitter and Fur Removal',
+        text: 'Fur and glitter are vacuumed from cushions, seams, and crevices with narrow tools before any cleaning begins.',
+      },
+      {
+        title: 'Light Fabric Care',
+        text: 'White and cream fabrics get thorough rinsing so no residue is left behind to yellow or attract dirt.',
+      },
+      {
+        title: 'Protection for Light Sofas',
+        text: 'A freshly cleaned white or cream sofa stays brighter for longer with',
+        linkText: 'Scotchgard protection',
+        linkHref: 'https://iqoracleaningservices.com/scotchgard-protection-services/',
+        linkSuffix: ', applied in the same visit at $30 per seat.',
+      },
+      {
+        title: '7-Day Re-Treat Guarantee',
+        text: 'If a treated spot reappears within 7 days, we come back to re-treat it free.',
+      },
+    ],
+    processHeading: 'How We Clean Upholstery in West Hollywood Homes',
+    process: [
+      {
+        title: 'Care Label Check and Spot Test',
+        text: 'We read care labels and maker instructions, then test delicate or unusual fabrics in a hidden area.',
+      },
+      {
+        title: 'Fur, Glitter, and Debris Removal',
+        text: 'Seams, crevices, and cushions are vacuumed thoroughly to remove fur, glitter, and crumbs.',
+      },
+      {
+        title: 'Pre-Treatment and Extraction',
+        text: 'Pet spots, drool, and spills are pre-treated, then the fabric is cleaned with controlled moisture.',
+      },
+      {
+        title: 'Grooming and Drying',
+        text: 'We brush the fabric for even drying and explain how long before the sofa, and your pets, can return to it.',
+      },
+    ],
+    pricingHeading: 'Upholstery Cleaning Prices in West Hollywood',
+    pricingIntro:
+      'In a studio, a loveseat at $149 and an ottoman at $30 come to $179, while a three-seat sofa is $87 and each modular section is $29. These figures come straight from our ',
+    pricingLinkText: 'posted upholstery and carpet cleaning prices',
+    pricingLinkHref: 'https://iqoracleaningservices.com/cleaning-services-pricing/',
+    pricingOutro: ', and your total is confirmed before any cleaning starts.',
+    pricingChecklist: [
+      'Price confirmed before work starts',
+      'No hourly charges',
+      'Same-day appointments often available',
+    ],
+    pricingRows: UPHOLSTERY_CLEANING_PAGE.pricingRows,
+    areasHeading: 'Upholstery Cleaning Across West Hollywood and Nearby Cities',
+    hideCityCards: true,
+    hideRelated: true,
+    areasParagraphs: [
+      [
+        {
+          text: 'Within West Hollywood, we clean sofas and chairs in the Norma Triangle, West Hollywood West, West Hollywood North, the Rainbow District, the Sunset Strip area, and the Design District. Walk-up apartments are cleaned at no extra charge, since our equipment is carried in by hand.',
+        },
+      ],
+      [
+        { text: 'Just west, larger homes with mohair, silk, and designer pieces need fabric-by-fabric testing, which is central to ' },
+        {
+          linkText: 'upholstery cleaning in Beverly Hills',
+          href: 'https://iqoracleaningservices.com/upholstery-cleaning-services-in-beverly-hills/',
+        },
+        { textAfter: '.' },
+      ],
+      [
+        { text: 'To the east, apartment sofas that double as guest beds and home offices keep ' },
+        {
+          linkText: 'upholstery cleaning in Los Angeles',
+          href: 'https://iqoracleaningservices.com/upholstery-cleaning-services-in-los-angeles/',
+        },
+        { textAfter: ' focused on body oils, spills, and secondhand couches.' },
+      ],
+    ],
+    faqHeading: 'West Hollywood Upholstery Cleaning FAQs',
+    faqs: [
+      {
+        q: 'Which West Hollywood neighborhoods do you serve for upholstery cleaning?',
+        a: 'We clean sofas and upholstery throughout West Hollywood, including the Norma Triangle, West Hollywood West, West Hollywood North, the Rainbow District, the Sunset Strip area, and the Design District. Send us your address if you’re unsure.',
+      },
+      {
+        q: 'How much does it cost to clean a loveseat and ottoman in a studio?',
+        a: 'In a studio or small apartment, a loveseat at $149 and an ottoman at $30 come to $179. A three-seat sofa instead of a loveseat would be $87. Adding Scotchgard protection is $30 per seat, and your exact total is confirmed before we start.',
+      },
+      {
+        q: 'Can you clean designer furniture with special care instructions?',
+        a: 'Yes. Designer and showroom pieces often come with their own care instructions or unusual fabric blends. We follow the maker’s care label and instructions, test a hidden area, and match our method to them. If a piece is labeled for specialist cleaning only, we’ll tell you.',
+      },
+      {
+        q: 'Can you remove dog drool stains from a sofa?',
+        a: 'Usually, yes. Dog drool leaves dull, sticky patches on sofa arms and cushions that attract dirt and hold odor. Enzyme pre-treatment breaks down the proteins in saliva before extraction. Fresh spots come out well, while older patches may need a second pass.',
+      },
+      {
+        q: 'Can you clean a white fabric sofa?',
+        a: 'Yes. White fabric shows body oils, dust, and spills faster than any other color, so it gets careful pre-treatment and thorough rinsing to avoid leaving residue that can yellow. Fabric protection right after cleaning helps a white sofa stay bright longer.',
+      },
+      {
+        q: 'Can you remove glitter from a sofa?',
+        a: 'Mostly, yes. Glitter clings to fabric fibers and hides in seams. We vacuum the cushions and crevices with narrow tools before cleaning, and extraction lifts much of the rest. Very fine glitter in textured fabrics can take a little extra effort to fully remove.',
+      },
+      {
+        q: 'Can you clean a modular sofa?',
+        a: 'Yes. Modular sofas are cleaned section by section, and each seat section is priced like a sofa seat at $29. We clean the sides where sections join, since crumbs and dust collect there, and let you know before starting what the total will be.',
+      },
+      {
+        q: 'Can you remove smoke smell from a sofa?',
+        a: 'It helps a lot. Smoke from cigarettes, incense, or candles settles into upholstery fibers and cushions over time. Cleaning removes much of that residue and the smell with it. Long-term heavy smoke can soak into the foam, so it may take more than one cleaning.',
+      },
+      {
+        q: 'Can you remove cat spray odor from upholstery?',
+        a: 'Often, yes. Cat spray is more concentrated than regular urine, so the odor is strong and cats tend to return to the same spot. Enzyme treatment breaks down the uric acid behind the smell. Spray that soaked deep into the cushion foam may need repeat treatment.',
+      },
+      {
+        q: 'Can cleaning remove pilling from a sofa?',
+        a: 'No. Pilling, the small fuzz balls on fabric, comes from fibers rubbing and breaking over time, so it’s wear rather than dirt. Cleaning won’t remove pills. A fabric shaver used gently can tidy them, and we can clean the sofa afterward so it looks fresh.',
+      },
+    ],
+    ctaTitle: 'Book Upholstery Cleaning in West Hollywood Today',
+    ctaIntro:
+      'Send us a photo of your sofa and tell us about any pets or care labels, and we’ll confirm your exact price before any work begins.',
+    ctaHideLink: true,
+    ctaActionsMode: 'whatsapp-call',
+    ctaTrustBadges: [
+      'Same-day appointments',
+      'No travel fees',
+      '7-day re-treat guarantee',
+    ],
+  },
+  'culver-city': {
+    title: 'Upholstery Cleaning in Culver City, CA | IQORA Cleaning',
+    description:
+      'Upholstery cleaning in Culver City from $29 per seat, for velvet, microfiber, and busy family sofas. Coffee, marker, and potty accident stains handled gently.',
+    heroBadge: 'Family & home office sofas',
+    breadcrumbServiceLabel: 'Upholstery Cleaning',
+    heroCtaMode: 'whatsapp-call',
+    trustStrip: [
+      'Kid and pet safe',
+      'Care codes followed',
+      'Same-day appointments',
+      '7-day re-treat guarantee',
+    ],
+    introBadge: 'Culver City upholstery cleaning',
+    introHeading: 'Upholstery Cleaning Services in Culver City',
+    intro:
+      'Many Culver City homes ask a lot of one sofa. In the family houses of Carlson Park and Sunkist Park, the couch is a play area, a snack table, and a spot for potty training mishaps. In condos around Downtown Culver City and Fox Hills, it often doubles as a home office seat where morning coffee gets spilled between video calls. Velvet and microfiber sofas are popular here, and both need the right method to avoid water marks and crushed pile.',
+    introSecondarySegments: [
+      { text: 'IQORA’s ' },
+      {
+        linkText: 'sofa and upholstery cleaning',
+        href: 'https://iqoracleaningservices.com/upholstery-cleaning-services/',
+      },
+      {
+        textAfter:
+          ' checks each fabric’s care code, uses enzyme treatment on urine and food residue, and rinses thoroughly so little residue is left behind where kids and pets sit. Most sofas are dry and ready to use again within 2 to 6 hours, and same-day appointments are often available across Culver City.',
+      },
+    ],
+    ownerNote:
+      'Owner Gurbaj Singh has spent 5 years cleaning upholstery in Southern California homes, and family sofas with kids’ stains are some of the most common pieces he cleans.',
+    priceSummary: '$29 per seat',
+    imageAlt: 'Family sofa cleaning in a Culver City home by IQORA Cleaning Services',
+    benefitsHeading: 'What’s Included in Every Culver City Upholstery Cleaning',
+    benefits: [
+      {
+        title: 'Care Code Check',
+        text: 'Velvet, microfiber, and blended fabrics are checked for their care code and tested in a hidden area first.',
+      },
+      {
+        title: 'Kid Stain Treatment',
+        text: 'Washable marker, juice, food, and potty accidents get targeted pre-treatment matched to each stain.',
+      },
+      {
+        title: 'Coffee and Spill Removal',
+        text: 'Coffee, tea, and drink spills are treated to lift both the stain and the brown edge that older spills leave behind.',
+      },
+      {
+        title: 'Arm and Headrest Brightening',
+        text: 'Dark, shiny patches from body oils and hair products get a degreasing pre-treatment before extraction.',
+      },
+      {
+        title: 'Protection for Busy Sofas',
+        text: 'In homes where spills happen weekly,',
+        linkText: 'Scotchgard fabric protection',
+        linkHref: 'https://iqoracleaningservices.com/scotchgard-protection-services/',
+        linkSuffix: ' at $30 per seat helps new spills bead up long enough to blot them away.',
+      },
+      {
+        title: '7-Day Re-Treat Guarantee',
+        text: 'If a treated spot reappears within 7 days, we come back to re-treat it free.',
+      },
+    ],
+    processHeading: 'How We Clean Upholstery in Culver City Homes',
+    process: [
+      {
+        title: 'Inspection and Spot Test',
+        text: 'We check the care code, ask what caused each stain and how old it is, and test the fabric in a hidden spot.',
+      },
+      {
+        title: 'Vacuuming and Pre-Treatment',
+        text: 'Crumbs and dust are vacuumed out, then each stain is pre-treated with a product matched to it.',
+      },
+      {
+        title: 'Extraction and Rinse',
+        text: 'The fabric is cleaned with controlled moisture and rinsed thoroughly, so no sticky residue is left to attract new dirt.',
+      },
+      {
+        title: 'Grooming and Ready Time',
+        text: 'Velvet and microfiber are brushed for a soft finish, and we tell you when the sofa is safe for kids and pets again.',
+      },
+    ],
+    pricingHeading: 'Upholstery Cleaning Prices in Culver City',
+    pricingIntro:
+      'A three-seat sofa is $87, a loveseat is $149, and a recliner is $80 when cleaned alongside other furniture, so the set comes to $316. Those prices match our ',
+    pricingLinkText: 'full list of upholstery and carpet cleaning prices',
+    pricingLinkHref: 'https://iqoracleaningservices.com/cleaning-services-pricing/',
+    pricingOutro: ', and your total is confirmed before any cleaning starts.',
+    pricingChecklist: [
+      'Price confirmed before work starts',
+      'No hourly charges',
+      'Same-day appointments often available',
+    ],
+    pricingRows: UPHOLSTERY_CLEANING_PAGE.pricingRows,
+    areasHeading: 'Upholstery Cleaning Across Culver City and Nearby Cities',
+    hideCityCards: true,
+    hideRelated: true,
+    areasParagraphs: [
+      [
+        {
+          text: 'Within Culver City, we clean sofas and chairs in Downtown Culver City, Carlson Park, Blair Hills, Culver Crest, Fox Hills, Sunkist Park, Lindberg Park, and Culver West. Hillside homes in Blair Hills and Culver Crest and condos near the Expo Line get the same careful service.',
+        },
+      ],
+      [
+        { text: 'Toward the coast, beach sand, salt marks, and musty cushions from damp marine air make ' },
+        {
+          linkText: 'upholstery cleaning in Santa Monica',
+          href: 'https://iqoracleaningservices.com/upholstery-cleaning-services-in-santa-monica/',
+        },
+        { textAfter: ' a little different from cleaning inland.' },
+      ],
+      [
+        { text: 'Across the wider city, apartment sofas that serve as guest beds and secondhand couches that need a fresh start keep ' },
+        {
+          linkText: 'upholstery cleaning in Los Angeles',
+          href: 'https://iqoracleaningservices.com/upholstery-cleaning-services-in-los-angeles/',
+        },
+        { textAfter: ' focused on body oils and everyday wear.' },
+      ],
+    ],
+    faqHeading: 'Culver City Upholstery Cleaning FAQs',
+    faqs: [
+      {
+        q: 'Which Culver City neighborhoods do you serve for upholstery cleaning?',
+        a: 'We clean sofas and upholstery throughout Culver City, including Downtown Culver City, Carlson Park, Blair Hills, Culver Crest, Fox Hills, Sunkist Park, Lindberg Park, and Culver West. Send us your address if you’re not sure we cover it.',
+      },
+      {
+        q: 'Can you clean a velvet sofa?',
+        a: 'Yes. Velvet’s short pile can crush, mark, or show water spots if it’s cleaned the wrong way. We test a hidden area, use low moisture, and brush the pile in one direction as it dries, so the velvet keeps its soft, even sheen and color.',
+      },
+      {
+        q: 'Can you clean a microfiber sofa?',
+        a: 'Yes. Many microfiber sofas are solvent-code fabrics that water-mark easily, while others clean well with water. We check the care code and test first, then use the right method and brush the fibers afterward so they dry soft rather than stiff.',
+      },
+      {
+        q: 'Can you remove coffee stains from a sofa?',
+        a: 'Usually, yes. Fresh coffee spills come out well, while older stains, especially with milk or sugar, can leave a brown edge that takes extra treatment. Blot a fresh spill with a dry cloth, avoid rubbing, and let us know how old the stain is.',
+      },
+      {
+        q: 'Can you clean dark marks on sofa arms and headrests?',
+        a: 'Yes. The dark, shiny patches on sofa arms and headrests come from body oils, hair products, and skin contact building up over time. A degreasing pre-treatment breaks down the oils before extraction, and these areas usually brighten noticeably.',
+      },
+      {
+        q: 'How much does it cost to clean a sofa, loveseat, and recliner?',
+        a: 'A three-seat sofa is $87, a loveseat is $149, and a recliner is $80 when it’s cleaned with other furniture, so the set comes to $316. A recliner on its own is $120. Your exact total is confirmed with you before any cleaning starts.',
+      },
+      {
+        q: 'Can you clean a sofa after a potty training accident?',
+        a: 'Yes. Urine soaks into the cushion quickly, so blot it right away and don’t add water. We use enzyme treatment to break down the urine and its odor, then extract it. If it soaked deep into the foam, a second treatment may be needed.',
+      },
+      {
+        q: 'Can you remove washable marker from a sofa?',
+        a: 'Usually, yes. Washable marker is designed to release with water, so it often comes out completely with pre-treatment and extraction. Permanent marker is much harder. Let us know which kind it was, and avoid scrubbing, which can spread the color.',
+      },
+      {
+        q: 'Should I take off my cushion covers and wash them myself?',
+        a: 'It’s usually better not to. Many zippered covers shrink or fade in a washing machine, and a washed cover rarely matches the rest of the sofa afterward. Zippers are often there to help with manufacturing, not washing, so check the care tag first.',
+      },
+      {
+        q: 'Is your upholstery cleaning safe for kids and pets?',
+        a: 'Yes. We use products made for home upholstery and rinse thoroughly so little residue stays in the fabric. Keep children and pets off the sofa until it’s dry, usually 2 to 6 hours, and we’ll let you know when it’s ready to use again.',
+      },
+    ],
+    ctaTitle: 'Book Upholstery Cleaning in Culver City Today',
+    ctaIntro:
+      'Send us a photo of your sofa and tell us what caused the stains, and we’ll confirm your exact price before any work begins.',
+    ctaHideLink: true,
+    ctaActionsMode: 'whatsapp-call',
+    ctaTrustBadges: [
+      'Kid and pet safe',
+      'No travel fees',
+      '7-day re-treat guarantee',
+    ],
+  },
+  'glendale': {
+    title: 'Upholstery Cleaning Services in Glendale | IQORA Cleaning',
+    description:
+      'Sofa and upholstery cleaning in Glendale from $29 per seat, for apartment sofas, dining chairs, and older homes. Fabric code checked before every cleaning.',
+    heroBadge: 'A short drive from our base',
+    breadcrumbServiceLabel: 'Upholstery Cleaning',
+    heroCtaMode: 'whatsapp-call',
+    trustStrip: [
+      'Fabric code checked first',
+      'Dining chair sets',
+      'Same-day appointments',
+      '7-day re-treat guarantee',
+    ],
+    introBadge: 'Glendale upholstery cleaning',
+    introHeading: 'Upholstery Cleaning Services in Glendale',
+    intro:
+      'Glendale’s upholstery is as varied as its homes. Downtown apartments often have a compact sofa and a storage ottoman doing double duty in a small living room. Older homes in Rossmoyne and Adams Hill tend to have formal dining rooms with full sets of upholstered chairs, plus armchairs and accent pieces that have been in the family for years, often in wool, chenille, or older fabrics that need a careful touch.',
+    introSecondarySegments: [
+      { text: 'IQORA’s ' },
+      {
+        linkText: 'upholstery cleaning for sofas, sectionals, and chairs',
+        href: 'https://iqoracleaningservices.com/upholstery-cleaning-services/',
+      },
+      {
+        textAfter:
+          ' starts with the fabric code on every piece, so chenille, wool, and older fabrics get the low-moisture, fabric-matched care they need. Glendale is a short drive from our base, so same-day appointments are often available.',
+      },
+    ],
+    ownerNote:
+      'Owner Gurbaj Singh has spent 5 years cleaning upholstery in Southern California homes, from apartment sofas to full sets of dining chairs passed down through families.',
+    priceSummary: '$29 per seat',
+    imageAlt: 'Upholstered dining chair cleaning in a Glendale home by IQORA Cleaning Services',
+    benefitsHeading: 'What’s Included in Every Glendale Upholstery Cleaning',
+    benefits: [
+      {
+        title: 'Fabric Code and Spot Test',
+        text: 'Care tags are checked on every piece, and older or inherited fabrics are tested in a hidden spot before cleaning.',
+      },
+      {
+        title: 'Pile-Safe Cleaning',
+        text: 'Chenille, velvet, and other raised-pile fabrics are cleaned with low moisture and brushed in one direction so they dry soft.',
+      },
+      {
+        title: 'Dining Chair Sets',
+        text: 'Upholstered seats and backs are cleaned at $25 per chair, with wood frames protected throughout.',
+      },
+      {
+        title: 'Dust Mite Removal',
+        text: 'Sofas collect the same dust mites and skin cells as beds, which is why many allergy-prone households pair their sofa with',
+        linkText: 'mattress cleaning',
+        linkHref: 'https://iqoracleaningservices.com/mattress-cleaning-services/',
+        linkSuffix: ' in a single visit.',
+      },
+      {
+        title: 'Careful Work Around Damage',
+        text: 'Pet scratches and pulled threads are cleaned around gently, so loose loops don’t catch and get worse.',
+      },
+      {
+        title: '7-Day Re-Treat Guarantee',
+        text: 'If a treated spot reappears within 7 days, we come back to re-treat it free.',
+      },
+    ],
+    processHeading: 'How We Clean Upholstery in Glendale Homes',
+    process: [
+      {
+        title: 'Fabric Check and Testing',
+        text: 'We read each care tag and test older, inherited, or delicate fabrics in a hidden area before cleaning.',
+      },
+      {
+        title: 'Vacuuming and Pre-Treatment',
+        text: 'Dust and debris are vacuumed from seams and crevices, then spills, ink, and worn areas are pre-treated.',
+      },
+      {
+        title: 'Gentle Extraction',
+        text: 'Each piece is cleaned with controlled moisture, protecting wood frames, raised pile, and older seams.',
+      },
+      {
+        title: 'Brushing and Drying',
+        text: 'We brush the fabric so the pile dries evenly and explain how long each piece needs before you sit on it.',
+      },
+    ],
+    pricingHeading: 'Upholstery Cleaning Prices in Glendale',
+    pricingIntro:
+      'Upholstered dining chairs are $25 each, so a set of six is $150 and a set of eight is $200. Sofas, loveseats, and sectionals follow our ',
+    pricingLinkText: 'upholstery and carpet cleaning prices',
+    pricingLinkHref: 'https://iqoracleaningservices.com/cleaning-services-pricing/',
+    pricingOutro: ', and your total is confirmed before any cleaning starts.',
+    pricingChecklist: [
+      'Price confirmed before work starts',
+      'No hourly charges',
+      'Same-day appointments often available',
+    ],
+    pricingRows: UPHOLSTERY_CLEANING_PAGE.pricingRows,
+    areasHeading: 'Upholstery Cleaning Across Glendale and Nearby Cities',
+    hideCityCards: true,
+    hideRelated: true,
+    areasParagraphs: [
+      [
+        {
+          text: 'Within Glendale, we clean sofas and chairs Downtown and in Adams Hill, Rossmoyne, Verdugo Woodlands, Montrose, Sparr Heights, Kenneth Village, and Glenoaks Canyon. Downtown apartment sofas are cleaned right where they sit, with no need to move furniture through tight hallways.',
+        },
+      ],
+      [
+        { text: 'A short drive east, many historic Craftsman homes pair hardwood floors with upholstered armchairs and window seats, and ' },
+        {
+          linkText: 'upholstery cleaning in Pasadena',
+          href: 'https://iqoracleaningservices.com/upholstery-cleaning-services-in-pasadena/',
+        },
+        { textAfter: ' often means caring for vintage fabrics like these.' },
+      ],
+      [
+        { text: 'To the west, family rooms built around big sectionals and recliners keep ' },
+        {
+          linkText: 'upholstery cleaning in Burbank',
+          href: 'https://iqoracleaningservices.com/upholstery-cleaning-services-in-burbank/',
+        },
+        { textAfter: ' focused on crumbs, grease, and recliner wear.' },
+      ],
+    ],
+    faqHeading: 'Glendale Upholstery Cleaning FAQs',
+    faqs: [
+      {
+        q: 'Which Glendale neighborhoods do you serve for upholstery cleaning?',
+        a: 'We clean sofas and upholstery throughout Glendale, including Downtown, Adams Hill, Rossmoyne, Verdugo Woodlands, Montrose, Sparr Heights, Kenneth Village, and Glenoaks Canyon. If you’re not sure we cover your street, send us your address.',
+      },
+      {
+        q: 'How much does it cost to clean a set of dining chairs?',
+        a: 'Upholstered dining chairs are $25 each, so a set of six costs $150 and a set of eight costs $200. We clean the seat and any upholstered back, and protect the wood frames while we work. Your total is confirmed before we start cleaning.',
+      },
+      {
+        q: 'Do you clean sofa slipcovers?',
+        a: 'It depends on the slipcover. Removable slipcovers labeled machine washable are usually best washed following the care tag. Fitted slipcovers that can’t come off are cleaned in place like regular upholstery. We check the tag and advise you before cleaning.',
+      },
+      {
+        q: 'Can you clean chenille upholstery?',
+        a: 'Yes. Chenille has a soft, raised pile that can crush or lose its texture if it’s over-wet or scrubbed. We use low moisture and gentle agitation, then brush the pile in one direction so it dries soft and even instead of matted or patchy.',
+      },
+      {
+        q: 'Can you clean wool upholstery?',
+        a: 'Yes. Wool upholstery is durable but sensitive to heat and harsh cleaners, which can cause shrinking or a rough feel. We clean it with lower temperatures and wool-safe products, and control moisture carefully so the fabric dries soft and keeps its shape.',
+      },
+      {
+        q: 'Can you remove ink from a fabric sofa?',
+        a: 'Sometimes. Ink from pens or markers is designed to stain, so results depend on the ink and fabric. Don’t rub it or use rubbing alcohol at home, since that can spread it or damage the fabric. A targeted treatment often lightens ink a lot, even if it won’t fully disappear.',
+      },
+      {
+        q: 'Can you clean a storage ottoman?',
+        a: 'Yes. Storage ottomans are cleaned on the top, sides, and any upholstered lid, at $30 each. Please empty the storage area before we arrive, since we’ll need to open the lid and clean around the hinges without anything inside getting damp.',
+      },
+      {
+        q: 'Does sofa cleaning remove dust mites?',
+        a: 'It removes a large share of them. Sofas collect dead skin, dust, and dust mite debris much like mattresses do. Vacuuming and cleaning lift most of that buildup out, which helps people with dust allergies. Regular vacuuming afterward keeps it from building back up.',
+      },
+      {
+        q: 'Can cleaning fix cat scratches on a sofa?',
+        a: 'No. Scratches and pulled threads are physical damage, so cleaning won’t repair them. We clean carefully around snagged areas so loose loops don’t catch and get worse. Trimming loose threads with small scissors, not pulling them, keeps scratched areas neater.',
+      },
+      {
+        q: 'Can you clean upholstered chairs from an older Glendale home?',
+        a: 'Yes. Older homes in Rossmoyne and Adams Hill often have upholstered armchairs and accent chairs passed down for years. We check the fabric and test a hidden area first, since older dyes and fabrics can react differently than modern upholstery.',
+      },
+    ],
+    ctaTitle: 'Book Upholstery Cleaning in Glendale Today',
+    ctaIntro:
+      'Tell us which sofas, chairs, or dining sets need cleaning, or send a photo, and we’ll confirm your exact price before any work begins.',
+    ctaHideLink: true,
+    ctaActionsMode: 'whatsapp-call',
+    ctaTrustBadges: [
+      'Same-day appointments',
+      'No travel fees',
+      '7-day re-treat guarantee',
+    ],
+  },
+  'burbank': {
+    title: 'Upholstery Cleaning Services in Burbank, CA | IQORA Cleaning',
+    description:
+      'Upholstery and sofa cleaning in Burbank from $29 per seat, for mid-century sofas, family sectionals, and recliners. Fabric-safe methods and same-day visits',
+    heroBadge: 'Next door to our base',
+    breadcrumbServiceLabel: 'Upholstery Cleaning',
+    heroCtaMode: 'whatsapp-call',
+    trustStrip: [
+      'Vintage-safe testing',
+      'Recliners & sectionals',
+      'Same-day appointments',
+      '7-day re-treat guarantee',
+    ],
+    introBadge: 'Burbank upholstery cleaning',
+    introHeading: 'Upholstery Cleaning Services in Burbank',
+    intro:
+      'Burbank living rooms tend to fall into two camps. Some are filled with mid-century sofas and armchairs that suit the city’s 1940s and 1950s ranch homes, sometimes original pieces with decades of history in the fabric. Others are built around a big family sectional with a recliner or two, where weekend movie nights, takeout dinners, and the kids’ crumbs all end up between the cushions.',
+    introSecondarySegments: [
+      { text: 'Both need different handling. Vintage fabric needs a spot test and gentle cleaning, while a busy sectional needs crevice vacuuming and grease-breaking pre-treatment. IQORA’s ' },
+      {
+        linkText: 'professional upholstery cleaning',
+        href: 'https://iqoracleaningservices.com/upholstery-cleaning-services/',
+      },
+      {
+        textAfter:
+          ' adjusts to each piece, and since Burbank sits right next to our base, same-day appointments are often available.',
+      },
+    ],
+    ownerNote:
+      'Owner Gurbaj Singh has spent 5 years cleaning upholstery in Burbank-area homes, from vintage armchairs to family sectionals that take every bit of daily use.',
+    priceSummary: '$29 per seat',
+    imageAlt: 'Sectional sofa cleaning in a Burbank family room by IQORA Cleaning Services',
+    benefitsHeading: 'What’s Included in Every Burbank Upholstery Cleaning',
+    benefits: [
+      {
+        title: 'Spot Testing for Vintage Fabric',
+        text: 'Older and vintage upholstery is tested in a hidden area first, so fragile fabric and old dyes are never put at risk.',
+      },
+      {
+        title: 'Deep Crevice Vacuuming',
+        text: 'Crumbs, coins, and pet hair are pulled from between cushions and along the frame before any cleaning begins.',
+      },
+      {
+        title: 'Recliner Wear Areas',
+        text: 'Arms, headrests, and footrests get extra pre-treatment, with moisture kept well away from the reclining mechanism.',
+      },
+      {
+        title: 'Grease and Food Spill Treatment',
+        text: 'Takeout grease and food spills get a degreasing pre-treatment matched to the fabric before extraction.',
+      },
+      {
+        title: 'Protection for the Busiest Pieces',
+        text: 'A family sectional that sees daily snacks and spills stays cleaner longer with',
+        linkText: 'Scotchgard fabric protection',
+        linkHref: 'https://iqoracleaningservices.com/scotchgard-protection-services/',
+        linkSuffix: ', applied right after cleaning at $30 per seat.',
+      },
+      {
+        title: '7-Day Re-Treat Guarantee',
+        text: 'If a treated spot reappears within 7 days, we come back to re-treat it free.',
+      },
+    ],
+    processHeading: 'How We Clean Upholstery in Burbank Homes',
+    process: [
+      {
+        title: 'Fabric Check and Spot Test',
+        text: 'We read care tags, check the age and condition of each piece, and test vintage fabrics before cleaning the visible surface.',
+      },
+      {
+        title: 'Crevice Vacuuming and Pre-Treatment',
+        text: 'Crevices and seams are vacuumed out, then arms, footrests, and food spills are pre-treated.',
+      },
+      {
+        title: 'Gentle Extraction',
+        text: 'We clean with controlled moisture, keeping it away from recliner mechanisms and fragile seams.',
+      },
+      {
+        title: 'Grooming and Drying',
+        text: 'We brush the fabric for even drying. In Burbank’s dry summer months, most furniture is ready to use within a few hours.',
+      },
+    ],
+    pricingHeading: 'Upholstery Cleaning Prices in Burbank',
+    pricingIntro:
+      'A U-shaped sectional is a flat $200, and two recliners cleaned in the same visit are $80 each instead of $120, bringing a typical family room to $360. That recliner discount is one of the bundle savings listed alongside every other service in our ',
+    pricingLinkText: 'complete upholstery and carpet cleaning prices',
+    pricingLinkHref: 'https://iqoracleaningservices.com/cleaning-services-pricing/',
+    pricingOutro: '.',
+    pricingChecklist: [
+      'Price confirmed before work starts',
+      'No hourly charges',
+      'Same-day appointments often available',
+    ],
+    pricingRows: UPHOLSTERY_CLEANING_PAGE.pricingRows,
+    areasHeading: 'Upholstery Cleaning Across Burbank and Nearby Cities',
+    hideCityCards: true,
+    hideRelated: true,
+    areasParagraphs: [
+      [
+        {
+          text: 'Within Burbank, we clean sofas and chairs in Magnolia Park, the Rancho Equestrian District, the Media District, Downtown Burbank, the Burbank Hills, and the neighborhoods near Toluca Lake. Rancho homes often need horse hair and arena dust lifted from the fabric along with everyday soil.',
+        },
+      ],
+      [
+        { text: 'Over the hill to the south, apartment sofas that double as guest beds and home offices keep ' },
+        {
+          linkText: 'upholstery cleaning in Los Angeles',
+          href: 'https://iqoracleaningservices.com/upholstery-cleaning-services-in-los-angeles/',
+        },
+        { textAfter: ' focused on body oils, spills, and secondhand couches.' },
+      ],
+      [
+        { text: 'Just east, older homes in the foothills often have inherited armchairs and dining sets, and ' },
+        {
+          linkText: 'upholstery cleaning in Glendale',
+          href: 'https://iqoracleaningservices.com/upholstery-cleaning-services-in-glendale/',
+        },
+        { textAfter: ' starts every one of them with a careful fabric test.' },
+      ],
+    ],
+    faqHeading: 'Burbank Upholstery Cleaning FAQs',
+    faqs: [
+      {
+        q: 'Which Burbank neighborhoods do you serve for upholstery cleaning?',
+        a: 'We clean sofas and upholstery across Burbank, including Magnolia Park, the Rancho Equestrian District, the Media District, Downtown Burbank, the Burbank Hills, and the neighborhoods near Toluca Lake. Send us your address if you’re unsure.',
+      },
+      {
+        q: 'Can you clean a vintage mid-century sofa?',
+        a: 'Yes, with extra care. Older sofas may have original fabric, fragile seams, or dyes that bleed, so we check the fabric and test a hidden spot first. If a piece is too fragile to clean safely, we’ll tell you before starting rather than risk damage.',
+      },
+      {
+        q: 'How much does it cost to clean a family sectional with recliners?',
+        a: 'A U-shaped sectional is $200, and two recliners added in the same visit are $80 each, bringing the total to $360. An ottoman adds $30. Booked on its own, a recliner is $120, so pairing recliners with the sectional saves $80. We confirm every price first.',
+      },
+      {
+        q: 'Can you clean the footrest and handle areas of a recliner?',
+        a: 'Yes. Recliners get the heaviest wear on the arms, headrest, and footrest, where hands and feet leave oils and dirt. We give those areas extra pre-treatment and clean carefully around the mechanism, so no moisture reaches the moving parts.',
+      },
+      {
+        q: 'Can you clean a chaise lounge?',
+        a: 'Yes. Chaise lounges, whether freestanding or part of a sectional, are cleaned the same way as the rest of the sofa. A chaise attached to a sectional is included in the sectional price, while a standalone chaise is quoted when you book.',
+      },
+      {
+        q: 'Can you clean a futon?',
+        a: 'Yes. We clean the futon mattress cover and frame upholstery in place. Thick futon mattresses take longer to dry, so we use controlled moisture and recommend standing the futon upright or running a fan afterward to help air flow through it.',
+      },
+      {
+        q: 'Can you clean crumbs and debris between sofa cushions?',
+        a: 'Yes. Crumbs, coins, pet hair, and dust collect in the crevices between cushions and the frame, where they grind into the fabric. We vacuum every crevice and seam with narrow tools before cleaning, which is often where most of the dirt is hiding.',
+      },
+      {
+        q: 'Can you remove grease stains from takeout food on a sofa?',
+        a: 'Usually, yes. Pizza, fries, and other takeout leave oily spots that darken as they attract dust. A degreasing pre-treatment matched to the fabric breaks down the oil before cleaning. Fresh grease lifts best, so blot spills right away without rubbing.',
+      },
+      {
+        q: 'Can you clean upholstered banquettes and built-in bench seats?',
+        a: 'Yes. Built-in dining banquettes and window benches with upholstered cushions are cleaned in place, since the seating can’t be moved. We protect nearby woodwork and floors, and quote the price by seat or section when you book.',
+      },
+      {
+        q: 'Can you remove horse hair and barn dust from upholstery?',
+        a: 'Yes. In the Rancho Equestrian District, riding clothes bring horse hair, hay, and arena dust onto sofas and chairs. We vacuum it out thoroughly before cleaning, then lift the fine dust from deep in the fabric so the furniture feels clean again.',
+      },
+    ],
+    ctaTitle: 'Book Upholstery Cleaning in Burbank Today',
+    ctaIntro:
+      'Tell us which sofas, sectionals, or recliners need cleaning, or send a photo, and we’ll confirm your exact price before any work begins.',
+    ctaHideLink: true,
+    ctaActionsMode: 'whatsapp-call',
+    ctaTrustBadges: [
+      'Same-day appointments',
+      'No travel fees',
+      '7-day re-treat guarantee',
+    ],
+  },
 };
 
 export const TILE_AND_GROUT_CLEANING_PAGE = {
@@ -3894,6 +9339,7 @@ export const TILE_AND_GROUT_CLEANING_PAGE = {
   ],
 };
 
+/** City-specific overrides for tile and grout cleaning service pages. */
 export const TILE_AND_GROUT_CLEANING_CITY_PAGES = {
   'beverly-hills': {
     title: 'Tile and Grout Cleaning in Beverly Hills | IQORA Cleaning',
@@ -8281,6 +13727,7 @@ export const getSpecialty = (id) => SPECIALTY_SERVICES.find((s) => s.id === id);
 export const getCity = (slug) => CITIES.find((c) => c.slug === slug);
 export const getParentCity = () => CITIES.find((c) => c.isParent);
 export const getAreaPath = (citySlug) => `${AREA_ROUTE_PREFIX}${citySlug}`;
+export const getAreaCityPage = (citySlug) => AREA_CITY_PAGES[citySlug] || null;
 export const getBlogPost = (slug) => BLOG_POSTS.find((p) => p.slug === slug);
 
 export const EXTRA_STATIC_ROUTES = [

@@ -2,6 +2,7 @@ import React, { useEffect, useState } from 'react';
 import { ArrowRight, Phone } from 'lucide-react';
 import FaqAccordion from '../components/shared/FaqAccordion';
 import { BRAND } from '../data/siteData';
+import { BASE_URL } from '../config';
 import faqSchema from '../data/faqPageSchema.json?raw';
 
 const PAGE_TITLE = 'Carpet & Upholstery Cleaning FAQs | IQORA Cleaning Services';
