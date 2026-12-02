@@ -13730,10 +13730,33 @@ export const getAreaPath = (citySlug) => `${AREA_ROUTE_PREFIX}${citySlug}`;
 export const getAreaCityPage = (citySlug) => AREA_CITY_PAGES[citySlug] || null;
 export const getBlogPost = (slug) => BLOG_POSTS.find((p) => p.slug === slug);
 
+export const EXTRA_STATIC_ROUTES = [
+  '/our-team',
+  '/privacy-policy',
+  '/terms-of-service',
+  '/satisfaction-guarantee',
+  '/cancellation-policy',
+  '/accessibility-statement',
+  ...Object.values(SERVICE_MAIN_ROUTE_PATHS),
+];
+
 export const PRERENDER_ROUTES = [
   ...Object.values(MAIN_PAGE_ROUTES),
+  ...EXTRA_STATIC_ROUTES,
   ...SERVICES.flatMap((service) => CITIES.map((city) => getServiceCityPath(service.id, city.slug))),
   ...Object.keys(SPECIALTY_ROUTE_PATHS).map((specialtyId) => getSpecialtyPath(specialtyId)),
   ...CITIES.map((city) => getAreaPath(city.slug)),
   ...BLOG_POSTS.map((post) => `/blog/${post.slug}`),
 ];
+
+export const KNOWN_ROUTES = [...new Set(PRERENDER_ROUTES)];
+
+export const isKnownRoute = (pathname = '/') => {
+  let path = String(pathname || '/').split('?')[0].split('#')[0];
+
+  if (path !== '/' && path.endsWith('/')) {
+    path = path.slice(0, -1);
+  }
+
+  return KNOWN_ROUTES.includes(path || '/');
+};
