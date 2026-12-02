@@ -1,7 +1,6 @@
 import React, { useEffect } from 'react';
 import { ArrowRight, CheckCircle2, Phone, Sparkles } from 'lucide-react';
 import WhatsAppIcon from '../components/shared/WhatsAppIcon';
-import FaqAccordion from '../components/shared/FaqAccordion';
 import { BASE_URL } from '../config';
 import aboutPageSchema from '../data/aboutPageSchema.json';
 
@@ -573,19 +572,26 @@ export default function PricingPage({ onNavigate, onOpenQuote }) {
         </div>
       </section>
 
-      <section className="bg-white py-16 dark:bg-dark-surface lg:py-20" data-reveal>
-        <div className="mx-auto max-w-3xl px-4 sm:px-6 lg:px-8">
-          <div className="mb-12 text-center">
+      <section className="bg-slate-50 py-16 dark:bg-dark-bg lg:py-20" data-reveal>
+        <div className="mx-auto max-w-4xl px-4 sm:px-6 lg:px-8">
+          <div className="mx-auto mb-10 max-w-3xl text-center">
             <SectionBadge>Frequently asked questions</SectionBadge>
             <h2 className="mb-4 text-3xl font-heading font-extrabold tracking-tight text-slate-900 dark:text-white lg:text-4xl">
               Carpet and Upholstery Cleaning Price Questions
             </h2>
-            <p className="mt-4 text-sm leading-relaxed text-slate-600 dark:text-slate-300">
+            <p className="text-sm leading-relaxed text-slate-600 dark:text-slate-300">
               These answers cover the pricing questions homeowners ask most. Questions about drying, preparation, and aftercare are answered in the{' '}
               <a href="/faq" className="font-semibold text-primary underline underline-offset-2">full IQORA cleaning FAQ</a>.
             </p>
           </div>
-          <FaqAccordion faqs={faqs.map(({ question, answer }) => ({ q: question, a: answer }))} />
+          <div className="space-y-5">
+            {faqs.map(({ question, answer }) => (
+              <article key={question} className="rounded-xl border border-slate-100 bg-white p-5 shadow-sm dark:border-slate-800 dark:bg-dark-card">
+                <h3 className="mb-2 font-heading text-base font-extrabold text-slate-900 dark:text-white">{question}</h3>
+                <p className="text-sm leading-relaxed text-slate-600 dark:text-slate-300">{answer}</p>
+              </article>
+            ))}
+          </div>
         </div>
       </section>
 

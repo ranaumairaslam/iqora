@@ -1,163 +1,184 @@
-import React, { useEffect } from 'react';
-import { MapPin, ArrowRight, Phone } from 'lucide-react';
+import React from 'react';
+import { MapPin, ArrowRight, Phone, Star } from 'lucide-react';
 import Hero from '../components/Hero';
 import CTABand from '../components/shared/CTABand';
-import FaqAccordion from '../components/shared/FaqAccordion';
-import { SERVICES, BRAND, AREAS_WE_SERVE_PAGE, getServiceCityPath } from '../data/siteData';
+import { SERVICES, CITIES, BRAND, getServiceCityPath, getAreaPath } from '../data/siteData';
 import areaSchema from '../data/areasPageSchema.json?raw';
 
-const SERVICE_BUTTON_LABELS = {
-  'carpet-cleaning': 'Carpet Cleaning',
-  'upholstery-cleaning': 'Upholstery Cleaning',
-  'tile-and-grout-cleaning': 'Tile & Grout Cleaning',
-};
-
 export default function AreasWeServePage({ onNavigate, onOpenQuote }) {
-  const page = AREAS_WE_SERVE_PAGE;
-
-  useEffect(() => {
-    const previousTitle = document.title;
-    document.title = page.title;
-    let descriptionMeta = document.querySelector('meta[name="description"]');
-    if (!descriptionMeta) {
-      descriptionMeta = document.createElement('meta');
-      descriptionMeta.setAttribute('name', 'description');
-      document.head.appendChild(descriptionMeta);
-    }
-    const previousDescription = descriptionMeta.getAttribute('content');
-    descriptionMeta.setAttribute('content', page.description);
-    return () => {
-      document.title = previousTitle;
-      if (previousDescription != null) {
-        descriptionMeta.setAttribute('content', previousDescription);
-      }
-    };
-  }, [page.title, page.description]);
-
   return (
     <div>
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: areaSchema }} />
       <Hero
-        badge={page.heroBadge}
-        title={page.heroHeading}
+        badge="Service Area"
+        title="Areas We Serve"
         currentPage="Areas We Serve"
-        subtitle={page.heroIntro}
+        subtitle="Find your city below for carpet, upholstery, and tile and grout cleaning, with the same prices in every city and no travel fees."
         onOpenQuote={onOpenQuote}
         onNavigate={onNavigate}
         crumbs={[{ label: 'Areas We Serve' }]}
-        ctaMode="quote-whatsapp"
       />
 
-      <section className="py-16 lg:py-20 bg-slate-50 dark:bg-dark-bg">
+      {/* City Cards */}
+      <section className="py-16 lg:py-20 bg-slate-50 dark:bg-dark-bg" data-reveal>
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-          <div className="text-center max-w-3xl mx-auto mb-12">
-            <div className="badge-tag mb-4">{page.citiesBadge}</div>
+
+          <div className="text-center max-w-2xl mx-auto mb-12">
+            <div className="badge-tag mb-4">
+              Find Your City
+            </div>
+
             <h2 className="text-3xl lg:text-4xl font-heading font-extrabold text-slate-900 dark:text-white tracking-tight mb-4">
-              {page.citiesHeading}
+              Our {CITIES.length} service areas
             </h2>
-            <p className="text-slate-600 dark:text-slate-300 text-sm leading-relaxed">{page.citiesIntro}</p>
+
+            <p className="text-slate-600 dark:text-slate-300 text-sm leading-relaxed">
+              Every area has its own guide page plus a dedicated page for
+              each of our three main services. Pick your area for local
+              details and pricing.
+            </p>
           </div>
 
-          <div className="space-y-12">
-            {page.regions.map((region) => (
-              <div key={region.label}>
-                <p className="mb-5 text-xs font-bold uppercase tracking-[0.18em] text-primary">
-                  {region.label}
-                </p>
-                <div className="grid md:grid-cols-2 gap-6">
-                  {region.cities.map((city) => (
-                    <div
-                      key={city.slug}
-                      id={`city-${city.slug}`}
-                      className="bg-white dark:bg-dark-card rounded-2xl border border-slate-100 dark:border-slate-800 shadow-card p-6 sm:p-8 scroll-mt-32"
-                    >
-                      <div className="flex items-start justify-between gap-4 mb-3">
-                        <div className="flex items-center gap-3">
-                          <div className="w-11 h-11 rounded-xl bg-primary-light dark:bg-primary/15 flex items-center justify-center shrink-0">
-                            <MapPin size={22} className="text-primary" />
-                          </div>
-                          <div>
-                            <h3 className="font-heading font-extrabold text-lg text-slate-900 dark:text-white">
-                              {city.name}
-                            </h3>
-                            {city.badge && (
-                              <span className="text-[11px] font-bold text-primary uppercase tracking-wide">
-                                {city.badge}
-                              </span>
-                            )}
-                          </div>
-                        </div>
-                      </div>
+          <div className="grid md:grid-cols-2 gap-6">
 
-                      <p className="text-sm text-slate-600 dark:text-slate-300 leading-relaxed mb-5">
-                        {city.description}
-                      </p>
+            {CITIES.map((city) => (
+              <div
+                key={city.slug}
+                id={`city-${city.slug}`}
+                className="bg-white dark:bg-dark-card rounded-2xl border border-slate-100 dark:border-slate-800 shadow-card p-6 sm:p-8 scroll-mt-32"
+              >
 
-                      <div className="flex flex-wrap gap-2.5">
-                        {SERVICES.map((service) => {
-                          const Icon = service.icon;
-                          const servicePath = getServiceCityPath(service.id, city.slug);
-                          const labelPrefix = SERVICE_BUTTON_LABELS[service.id] || service.name;
-                          return (
-                            <button
-                              key={service.id}
-                              type="button"
-                              onClick={() => onNavigate(servicePath)}
-                              className="inline-flex items-center gap-2 px-4 py-2.5 rounded-xl bg-slate-50 dark:bg-dark-bg border border-slate-100 dark:border-slate-800 text-xs font-bold text-slate-700 dark:text-slate-200 hover:border-primary hover:text-primary transition-all duration-300"
-                            >
-                              <Icon size={14} className="text-primary" />
-                              {`${labelPrefix} in ${city.name}`}
-                              <ArrowRight size={13} />
-                            </button>
-                          );
-                        })}
-                      </div>
+                {/* City Header */}
+                <div className="flex items-start justify-between gap-4 mb-3">
+
+                  <div className="flex items-center gap-3">
+
+                    <div className="w-11 h-11 rounded-xl bg-primary-light dark:bg-primary/15 flex items-center justify-center shrink-0">
+                      <MapPin
+                        size={22}
+                        className="text-primary"
+                      />
                     </div>
-                  ))}
+
+                    <div>
+                      <h3 className="font-heading font-extrabold text-lg text-slate-900 dark:text-white">
+                        <button
+                          type="button"
+                          onClick={() => onNavigate(getAreaPath(city.slug))}
+                          className="text-left hover:text-primary transition-colors"
+                          aria-label={`View the ${city.name} area page`}
+                        >
+                          {city.name}
+                        </button>
+                      </h3>
+
+                      {city.isParent && (
+                        <span className="text-[11px] font-bold text-primary uppercase tracking-wide">
+                          Home Base
+                        </span>
+                      )}
+                    </div>
+
+                  </div>
+
+                </div>
+
+                {/* City Description */}
+                <p className="text-sm text-slate-600 dark:text-slate-300 leading-relaxed mb-5">
+                  {city.note}
+                </p>
+
+                {/* Service Links */}
+                <div className="flex flex-wrap gap-2.5">
+
+                  {SERVICES.map((service) => {
+                    const Icon = service.icon;
+
+                    const servicePath = getServiceCityPath(
+                      service.id,
+                      city.slug
+                    );
+
+                    return (
+                      <button
+                        key={service.id}
+                        type="button"
+                        onClick={() => onNavigate(servicePath)}
+                        className="inline-flex items-center gap-2 px-4 py-2.5 rounded-xl bg-slate-50 dark:bg-dark-bg border border-slate-100 dark:border-slate-800 text-xs font-bold text-slate-700 dark:text-slate-200 hover:border-primary hover:text-primary transition-all duration-300"
+                      >
+                        <Icon
+                          size={14}
+                          className="text-primary"
+                        />
+
+                        {service.name}
+
+                        <ArrowRight size={13} />
+                      </button>
+                    );
+                  })}
+
                 </div>
               </div>
             ))}
+
           </div>
         </div>
       </section>
 
+      {/* Not Listed */}
       <section className="py-14 bg-white dark:bg-dark-surface border-y border-slate-100 dark:border-slate-800" data-reveal>
+
         <div className="max-w-3xl mx-auto px-4 sm:px-6 lg:px-8 text-center">
-          <h2 className="font-heading font-extrabold text-2xl sm:text-3xl text-slate-900 dark:text-white mb-3">
-            {page.coverageHeading}
-          </h2>
-          <p className="text-sm text-slate-600 dark:text-slate-300 mb-6 leading-relaxed">
-            {page.coverageIntro}
+
+          {/* Stars */}
+          <div className="flex items-center justify-center gap-2 mb-3">
+
+            {[...Array(5)].map((_, i) => (
+              <Star
+                key={i}
+                size={18}
+                className="text-primary fill-primary"
+              />
+            ))}
+
+          </div>
+
+          <h3 className="font-heading font-extrabold text-2xl text-slate-900 dark:text-white mb-3">
+            {BRAND.rating} stars from {BRAND.reviewCount}+ neighbors across Southern California
+          </h3>
+
+          <p className="text-sm text-slate-600 dark:text-slate-300 mb-6">
+            Right on the edge of our area? Give us a call — we can often
+            accommodate nearby addresses.
           </p>
+
           <div className="flex flex-col sm:flex-row items-center justify-center gap-4">
-            <a href={BRAND.phoneHref} className="btn-primary-tw w-full sm:w-auto">
+
+            {/* Phone */}
+            <a
+              href={BRAND.phoneHref}
+              className="btn-primary-tw w-full sm:w-auto"
+            >
               <Phone size={16} />
               <span>{BRAND.phone}</span>
             </a>
+
+            {/* Reviews */}
+            <button
+              type="button"
+              onClick={() => onNavigate('/our-reviews')}
+              className="btn-outline-tw w-full sm:w-auto"
+            >
+              <span>Read Our Reviews</span>
+            </button>
+
           </div>
         </div>
       </section>
 
-      <section className="py-16 lg:py-20 bg-slate-50 dark:bg-dark-bg" data-reveal>
-        <div className="max-w-3xl mx-auto px-4 sm:px-6 lg:px-8">
-          <div className="mb-10 text-center space-y-3">
-            <div className="badge-tag mx-auto">FAQ</div>
-            <h2 className="text-3xl sm:text-4xl font-heading font-extrabold text-slate-900 dark:text-white leading-tight">
-              Service Area FAQs
-            </h2>
-          </div>
-          <FaqAccordion faqs={page.faqs} />
-        </div>
-      </section>
-
-      <CTABand
-        onOpenQuote={onOpenQuote}
-        title={page.ctaTitle}
-        text={page.ctaIntro}
-        buttonLabel="Get My Free Quote"
-        trustBadgeTexts={page.ctaTrustBadges}
-        actionsMode="quote-whatsapp-call"
-      />
+      {/* CTA */}
+      <CTABand onOpenQuote={onOpenQuote} />
     </div>
   );
 }

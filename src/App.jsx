@@ -29,7 +29,6 @@ import TermsOfServicePage from "./pages/TermsOfServicePage";
 import SatisfactionGuaranteePage from "./pages/SatisfactionGuaranteePage";
 import CancellationPolicyPage from "./pages/CancellationPolicyPage";
 import AccessibilityStatementPage from "./pages/AccessibilityStatementPage";
-import NotFoundPage from './pages/NotFoundPage';
 
 import {
   getService,
@@ -44,7 +43,6 @@ import {
   AREA_ROUTE_PREFIX,
   MAIN_PAGE_ROUTES,
 } from './data/siteData';
-import { setCanonicalUrl } from './utils/seo';
 
 export default function App() {
   const [theme, setTheme] = useState(() => {
@@ -66,10 +64,6 @@ export default function App() {
   const [currentPage, setCurrentPage] = useState(getCurrentPath());
 
   useRevealAnimations(currentPage);
-
-  useEffect(() => {
-    setCanonicalUrl(currentPage);
-  }, [currentPage]);
 
   useEffect(() => {
     const root = document.documentElement;
@@ -318,7 +312,7 @@ if (currentPage === '/accessibility-statement') {
       const city = getCity('los-angeles');
 
       if (service && city) {
-        return <ServicePage service={service} city={city} useLandingContent {...pageProps} />;
+        return <ServicePage service={service} city={city} {...pageProps} />;
       }
     }
 
@@ -327,7 +321,7 @@ if (currentPage === '/accessibility-statement') {
       const post = getBlogPost(slug);
 
       if (!post) {
-        return <NotFoundPage {...pageProps} />;
+        return <HomePage {...pageProps} />;
       }
 
       return <BlogPostPage post={post} {...pageProps} />;
@@ -345,15 +339,6 @@ if (currentPage === '/accessibility-statement') {
       );
     }
 
-    // Known service-city URL shape with an unknown city → 404
-    if (
-      currentPage.startsWith('/carpet-cleaning-services-in-') ||
-      currentPage.startsWith('/upholstery-cleaning-services-in-') ||
-      currentPage.startsWith('/tile-and-grout-cleaning-services-in-')
-    ) {
-      return <NotFoundPage {...pageProps} />;
-    }
-
     if (currentPage.startsWith(AREA_ROUTE_PREFIX)) {
       const citySlug = currentPage.replace(AREA_ROUTE_PREFIX, '');
       const city = getCity(citySlug);
@@ -361,8 +346,6 @@ if (currentPage === '/accessibility-statement') {
       if (city) {
         return <AreaPage city={city} {...pageProps} />;
       }
-
-      return <NotFoundPage {...pageProps} />;
     }
 
     if (specialtyRoutes[currentPage]) {
@@ -379,7 +362,7 @@ if (currentPage === '/accessibility-statement') {
       }
     }
 
-    return <NotFoundPage {...pageProps} />;
+    return <HomePage {...pageProps} />;
   };
 if (currentPage === '/admin/login') {
   return <AdminLogin />;

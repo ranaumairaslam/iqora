@@ -5,10 +5,9 @@
   "type": "module",
   "scripts": {
     "dev": "vite --port 3000 ",
-    "build": "node scripts/generate-vercel-routes.mjs && vite build && node scripts/prerender.mjs",
+    "build": "vite build",
     "preview": "vite preview",
-    "prerender": "node scripts/prerender.mjs",
-    "generate:vercel-routes": "node scripts/generate-vercel-routes.mjs"
+    "prerender": "node scripts/prerender.mjs"
   },
   "dependencies": {
     "@emailjs/browser": "^4.4.1",
