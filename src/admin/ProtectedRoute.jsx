@@ -1,8 +1,6 @@
 import { useEffect } from 'react';
 
 export default function ProtectedRoute({ children }) {
-  // Get the token from the local storage
-  
   const token = localStorage.getItem('iqora_admin_token');
 
   useEffect(() => {

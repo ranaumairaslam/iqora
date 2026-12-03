@@ -1,14 +1,11 @@
 import React, { useEffect } from 'react';
-import { ArrowRight, ExternalLink, MapPin, Phone, Star } from 'lucide-react';
-import FaqAccordion from '../components/shared/FaqAccordion';
+import { ArrowRight, MapPin, Phone } from 'lucide-react';
 import { BRAND, CITIES, REVIEWS, getMainPagePath, getServiceMainPath, getSpecialtyPath } from '../data/siteData';
 import { BASE_URL } from '../config';
 
 const PAGE_TITLE = 'IQORA Reviews | Carpet & Upholstery Cleaning Los Angeles';
 const PAGE_DESCRIPTION = 'Read customer reviews of IQORA Cleaning Services for carpet, upholstery, tile, rug, and mattress cleaning across Los Angeles, Orange County, and Inland Empire.';
 const WHATSAPP_HREF = 'https://wa.me/15598240198?text=Hello%20IQORA%20Cleaning%20Services%2C%20I%20would%20like%20to%20get%20a%20cleaning%20quote.';
-const GOOGLE_REVIEW_HREF = 'https://g.page/r/CR2hHZn1f4oxECE/review';
-const GOOGLE_REVIEW_QR = '/assets/iora_google_review_qr.png';
 
 const REVIEW_FAQS = [
   { question: 'Are these reviews from real customers?', answer: 'Every review on this page comes from a real IQORA customer and is shown with their first name, city, and the service they booked. We copy reviews from Google and direct customer feedback without rewriting them, so what you read is what they said.' },
@@ -159,63 +156,6 @@ export default function ReviewsPage({ onNavigate, onOpenQuote }) {
         </div>
       </section>
 
-      <section className="border-b border-slate-100 bg-white py-16 dark:border-slate-800 dark:bg-dark-surface lg:py-20" data-reveal>
-        <div className="mx-auto max-w-6xl px-4 sm:px-6 lg:px-8">
-          <div className="overflow-hidden rounded-3xl border border-slate-100 bg-gradient-to-br from-slate-50 via-white to-primary-light/40 shadow-lg dark:border-slate-800 dark:from-dark-card dark:via-dark-card dark:to-primary/10">
-            <div className="grid items-center gap-10 p-8 sm:p-10 lg:grid-cols-[1.2fr_auto] lg:gap-12 lg:p-12">
-              <div className="space-y-5 text-center lg:text-left">
-                <div className="badge-tag mx-auto lg:mx-0">
-                  <Star size={14} className="fill-amber-400 text-amber-400" />
-                  <span>Share your experience</span>
-                </div>
-                <h2 className="text-3xl font-heading font-extrabold tracking-tight text-slate-900 dark:text-white sm:text-4xl">
-                  Leave IQORA a Google Review
-                </h2>
-                <p className="mx-auto max-w-xl text-sm leading-relaxed text-slate-600 dark:text-slate-300 sm:text-base lg:mx-0">
-                  Helped by a recent cleaning? A short Google review helps nearby homeowners choose with confidence. Tap the button to open our Google Business Profile, or scan the QR code with your phone.
-                </p>
-                <div className="flex flex-col items-center gap-3 sm:flex-row sm:justify-center lg:justify-start">
-                  <a
-                    href={GOOGLE_REVIEW_HREF}
-                    target="_blank"
-                    rel="noopener noreferrer"
-                    className="group inline-flex w-full items-center justify-center gap-2.5 rounded-xl bg-[#4285F4] px-7 py-3.5 text-sm font-bold text-white shadow-lg shadow-blue-500/25 transition-all duration-300 hover:-translate-y-0.5 hover:bg-[#3367D6] hover:shadow-xl hover:shadow-blue-500/30 sm:w-auto"
-                  >
-                    <Star size={16} className="fill-white text-white" />
-                    <span>Leave a Google Review</span>
-                    <ExternalLink
-                      size={15}
-                      className="opacity-80 transition-transform duration-300 group-hover:translate-x-0.5"
-                    />
-                  </a>
-                </div>
-              </div>
-
-              <div className="mx-auto w-full max-w-[220px]">
-                <a
-                  href={GOOGLE_REVIEW_HREF}
-                  target="_blank"
-                  rel="noopener noreferrer"
-                  className="block rounded-2xl border border-slate-200 bg-white p-4 shadow-md transition-transform duration-300 hover:-translate-y-1 hover:shadow-xl dark:border-slate-700 dark:bg-dark-bg"
-                  aria-label="Scan QR code to leave a Google review"
-                >
-                  <img
-                    src={GOOGLE_REVIEW_QR}
-                    alt="QR code to leave a Google review for IQORA Cleaning Services"
-                    className="h-auto w-full rounded-xl"
-                    width={188}
-                    height={188}
-                  />
-                  <p className="mt-3 text-center text-xs font-bold uppercase tracking-[0.12em] text-slate-500 dark:text-slate-400">
-                    Scan to review
-                  </p>
-                </a>
-              </div>
-            </div>
-          </div>
-        </div>
-      </section>
-
       <section className="bg-slate-50 py-16 dark:bg-dark-bg lg:py-20" data-reveal>
         <div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
           <div className="mb-10 max-w-3xl space-y-3">
@@ -244,7 +184,7 @@ export default function ReviewsPage({ onNavigate, onOpenQuote }) {
         </div>
       </section>
 
-      <section className="bg-slate-50 py-16 dark:bg-dark-bg lg:py-20" data-reveal>
+      <section className="border-y border-slate-100 bg-white py-16 dark:border-slate-800 dark:bg-dark-surface" data-reveal>
         <div className="mx-auto max-w-4xl px-4 text-center sm:px-6 lg:px-8">
           <h2 className="mb-4 text-3xl font-heading font-extrabold text-slate-900 dark:text-white sm:text-4xl">See the Work Behind the Reviews</h2>
           <p className="mb-7 text-sm leading-relaxed text-slate-600 dark:text-slate-400 sm:text-base">
@@ -257,20 +197,17 @@ export default function ReviewsPage({ onNavigate, onOpenQuote }) {
         </div>
       </section>
 
-      <section className="py-16 lg:py-20 bg-white dark:bg-dark-surface" data-reveal>
-        <div className="max-w-3xl mx-auto px-4 sm:px-6 lg:px-8">
-          <div className="text-center mb-12">
-            <div className="badge-tag mb-4">Reviews FAQ</div>
-            <h2 className="text-3xl lg:text-4xl font-heading font-extrabold text-slate-900 dark:text-white tracking-tight">
-              Reviews FAQs
-            </h2>
+      <section className="bg-slate-50 py-16 dark:bg-dark-bg lg:py-20" data-reveal>
+        <div className="mx-auto max-w-4xl px-4 sm:px-6 lg:px-8">
+          <div className="mb-8"><div className="badge-tag">Reviews FAQ</div></div>
+          <div className="space-y-7">
+            {REVIEW_FAQS.map(({ question, answer }) => (
+              <div key={question} className="space-y-2">
+                <h3 className="text-xl font-heading font-bold text-slate-900 dark:text-white">{question}</h3>
+                <p className="text-sm leading-relaxed text-slate-600 dark:text-slate-400">{answer}</p>
+              </div>
+            ))}
           </div>
-          <FaqAccordion
-            faqs={REVIEW_FAQS.map(({ question, answer }) => ({
-              q: question,
-              a: answer,
-            }))}
-          />
         </div>
       </section>
 
