@@ -10,6 +10,8 @@ const rootDir = path.dirname(fileURLToPath(import.meta.url));
 const distDir = path.resolve(rootDir, '../dist');
 const port = 4173;
 const baseUrl = `http://127.0.0.1:${port}`;
+const NAV_TIMEOUT_MS = 60000;
+const SELECTOR_TIMEOUT_MS = 45000;
 
 const findBrowser = () => {
   const candidates = [
@@ -24,23 +26,56 @@ const findBrowser = () => {
 
 const startPreviewServer = () => {
   const viteBin = path.resolve(rootDir, '../node_modules/vite/bin/vite.js');
-  const server = spawn(process.execPath, [viteBin, 'preview', '--host', '127.0.0.1', '--port', String(port)], {
-    cwd: path.resolve(rootDir, '..'),
-    stdio: ['ignore', 'pipe', 'pipe'],
-    windowsHide: true,
-  });
+  const server = spawn(
+    process.execPath,
+    [viteBin, 'preview', '--host', '127.0.0.1', '--port', String(port), '--strictPort'],
+    {
+      cwd: path.resolve(rootDir, '..'),
+      stdio: ['ignore', 'pipe', 'pipe'],
+      windowsHide: true,
+    }
+  );
 
+  let stderr = '';
+  server.stderr.on('data', (chunk) => {
+    stderr += chunk.toString();
+  });
+  server.stdout.on('data', () => {});
+
+  server.getStderr = () => stderr;
   return server;
 };
 
-const waitForServer = async () => {
-  for (let attempt = 0; attempt < 60; attempt += 1) {
-    try {
-      await fetch(baseUrl);
-      return;
-    } catch {
-      await new Promise((resolve) => setTimeout(resolve, 250));
+const stopServer = (server) => {
+  if (!server || server.killed) return;
+
+  if (process.platform === 'win32' && server.pid) {
+    spawn('taskkill', ['/pid', String(server.pid), '/f', '/t'], {
+      stdio: 'ignore',
+      windowsHide: true,
+    });
+    return;
+  }
+
+  server.kill('SIGTERM');
+};
+
+const waitForServer = async (server) => {
+  for (let attempt = 0; attempt < 80; attempt += 1) {
+    if (server.exitCode != null) {
+      throw new Error(
+        `Vite preview exited early (code ${server.exitCode}). ${server.getStderr() || ''}`.trim()
+      );
     }
+
+    try {
+      const response = await fetch(baseUrl);
+      if (response.ok || response.status === 404) return;
+    } catch {
+      // keep waiting
+    }
+
+    await new Promise((resolve) => setTimeout(resolve, 250));
   }
 
   throw new Error(`Vite preview did not start at ${baseUrl}`);
@@ -51,28 +86,112 @@ const outputPathForRoute = (route) => {
   return path.join(distDir, route.replace(/^\/+|\/+$/g, ''), 'index.html');
 };
 
+const waitForRenderablePage = async (page, route) => {
+  await page.waitForFunction(
+    () => {
+      const root = document.getElementById('root');
+      return Boolean(root && root.childElementCount > 0);
+    },
+    { timeout: SELECTOR_TIMEOUT_MS }
+  );
+
+  try {
+    await page.waitForSelector('h1', { timeout: SELECTOR_TIMEOUT_MS });
+  } catch (error) {
+    const details = await page.evaluate(() => ({
+      title: document.title,
+      rootChildren: document.getElementById('root')?.childElementCount || 0,
+      bodyText: (document.body?.innerText || '').slice(0, 280),
+      headingTags: [...document.querySelectorAll('h1,h2,h3')].map((el) => el.tagName + ':' + el.textContent.trim().slice(0, 80)),
+    }));
+
+    throw new Error(
+      `Prerender failed on ${route}: no <h1> found.\n` +
+        `title=${details.title}\n` +
+        `rootChildren=${details.rootChildren}\n` +
+        `headings=${JSON.stringify(details.headingTags)}\n` +
+        `body=${details.bodyText}\n` +
+        `${error.message}`
+    );
+  }
+};
+
 const prerender = async () => {
+  if (!existsSync(path.join(distDir, 'index.html'))) {
+    throw new Error('dist/index.html is missing. Run vite build before prerender.');
+  }
+
   const server = startPreviewServer();
   let browser;
 
   try {
-    await waitForServer();
+    await waitForServer(server);
     const executablePath = findBrowser();
     browser = await puppeteer.launch({
       headless: true,
       ...(executablePath ? { executablePath } : {}),
-      args: ['--no-sandbox', '--disable-setuid-sandbox'],
+      args: ['--no-sandbox', '--disable-setuid-sandbox', '--disable-dev-shm-usage'],
     });
 
     const page = await browser.newPage();
+    page.setDefaultNavigationTimeout(NAV_TIMEOUT_MS);
+    page.setDefaultTimeout(SELECTOR_TIMEOUT_MS);
+
+    const pageErrors = [];
+    page.on('pageerror', (error) => {
+      pageErrors.push(error.message);
+    });
+
+    // Analytics keep sockets open; don't wait for full network idle.
+    await page.setRequestInterception(true);
+    page.on('request', (request) => {
+      const url = request.url();
+      const blocked =
+        url.includes('googletagmanager.com') ||
+        url.includes('google-analytics.com') ||
+        url.includes('facebook.net') ||
+        url.includes('facebook.com/tr') ||
+        url.includes('connect.facebook.net');
+
+      if (blocked) {
+        request.abort();
+        return;
+      }
+
+      request.continue();
+    });
+
     for (const route of PRERENDER_ROUTES) {
-      await page.goto(`${baseUrl}${route}`, { waitUntil: 'networkidle0' });
-      await page.waitForSelector('h1');
+      const target = `${baseUrl}${route}`;
+      process.stdout.write(`Prerender ${route} ... `);
+      pageErrors.length = 0;
+
+      const response = await page.goto(target, {
+        waitUntil: 'domcontentloaded',
+      });
+
+      if (!response) {
+        throw new Error(`No response for ${route}`);
+      }
+
+      try {
+        await waitForRenderablePage(page, route);
+      } catch (error) {
+        if (pageErrors.length) {
+          throw new Error(`${error.message}\npageerrors=${pageErrors.join(' | ')}`);
+        }
+        throw error;
+      }
+
+      // Give React a beat to finish title/meta effects.
+      await new Promise((resolve) => setTimeout(resolve, 150));
+
       const html = await page.content();
       const outputPath = outputPathForRoute(route);
       await mkdir(path.dirname(outputPath), { recursive: true });
       const documentHtml = html.replace(/^<!doctype html>\s*/i, '');
       await writeFile(outputPath, `<!doctype html>\n${documentHtml}`, 'utf8');
+      console.log('ok');
     }
 
     const homepage = await readFile(path.join(distDir, 'index.html'), 'utf8');
@@ -82,8 +201,8 @@ const prerender = async () => {
 
     console.log(`Prerendered ${PRERENDER_ROUTES.length} routes into dist.`);
   } finally {
-    if (browser) await browser.close();
-    server.kill();
+    if (browser) await browser.close().catch(() => {});
+    stopServer(server);
   }
 };
 

@@ -238,16 +238,16 @@ export default function PortfolioPage({ onNavigate, onOpenQuote }) {
       </section>
 
       <section className="bg-white py-16 dark:bg-dark-surface lg:py-20" data-reveal>
-        <div className="mx-auto max-w-4xl px-4 sm:px-6 lg:px-8">
-          <div className="mb-8"><div className="badge-tag">Portfolio FAQ</div></div>
-          <div className="space-y-7">
-            {REVIEW_FAQS.map(({ question, answer }) => (
-              <div key={question} className="space-y-2">
-                <h3 className="text-xl font-heading font-bold text-slate-900 dark:text-white">{question}</h3>
-                <p className="text-sm leading-relaxed text-slate-600 dark:text-slate-400">{answer}</p>
-              </div>
-            ))}
+        <div className="mx-auto max-w-3xl px-4 sm:px-6 lg:px-8">
+          <div className="mb-12 text-center">
+            <div className="badge-tag mb-4">Portfolio FAQ</div>
+            <h2 className="text-3xl font-heading font-extrabold tracking-tight text-slate-900 dark:text-white lg:text-4xl">
+              Portfolio FAQs
+            </h2>
           </div>
+          <FaqAccordion
+            faqs={REVIEW_FAQS.map(({ question, answer }) => ({ q: question, a: answer }))}
+          />
         </div>
       </section>
 
