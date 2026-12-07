@@ -41,7 +41,7 @@ export default function FounderSection({ onOpenQuote }) {
           <div className="w-full lg:w-1/2">
             <div className="relative rounded-3xl overflow-hidden shadow-2xl h-[400px] sm:h-[500px] border border-slate-200 dark:border-slate-800">
               <img 
-                src="/assets/Gurbaz%20Singh.png" 
+                src="https://images.unsplash.com/photo-1560250097-0b93528c311a?q=80&w=1200&auto=format&fit=crop" 
                 alt="Gurbaj Singh, founder of IQORA Cleaning Services"
                 className="w-full h-full object-cover"
               />
