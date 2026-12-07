@@ -1,9 +1,430 @@
 {
   "cleanUrls": true,
   "trailingSlash": false,
+  "build": {
+    "env": {
+      "PUPPETEER_SKIP_DOWNLOAD": "true"
+    }
+  },
   "routes": [
     {
       "handle": "filesystem"
+    },
+    {
+      "src": "^/about-us/?$",
+      "dest": "/index.html"
+    },
+    {
+      "src": "^/cleaning-services/?$",
+      "dest": "/index.html"
+    },
+    {
+      "src": "^/areas-we-serve/?$",
+      "dest": "/index.html"
+    },
+    {
+      "src": "^/cleaning-services-pricing/?$",
+      "dest": "/index.html"
+    },
+    {
+      "src": "^/our-reviews/?$",
+      "dest": "/index.html"
+    },
+    {
+      "src": "^/portfolio/?$",
+      "dest": "/index.html"
+    },
+    {
+      "src": "^/faq/?$",
+      "dest": "/index.html"
+    },
+    {
+      "src": "^/contact-us/?$",
+      "dest": "/index.html"
+    },
+    {
+      "src": "^/blog/?$",
+      "dest": "/index.html"
+    },
+    {
+      "src": "^/our-team/?$",
+      "dest": "/index.html"
+    },
+    {
+      "src": "^/privacy-policy/?$",
+      "dest": "/index.html"
+    },
+    {
+      "src": "^/terms-of-service/?$",
+      "dest": "/index.html"
+    },
+    {
+      "src": "^/satisfaction-guarantee/?$",
+      "dest": "/index.html"
+    },
+    {
+      "src": "^/cancellation-policy/?$",
+      "dest": "/index.html"
+    },
+    {
+      "src": "^/accessibility-statement/?$",
+      "dest": "/index.html"
+    },
+    {
+      "src": "^/carpet-cleaning/?$",
+      "dest": "/index.html"
+    },
+    {
+      "src": "^/upholstery-cleaning/?$",
+      "dest": "/index.html"
+    },
+    {
+      "src": "^/tile-and-grout-cleaning/?$",
+      "dest": "/index.html"
+    },
+    {
+      "src": "^/carpet-cleaning-services-in-santa-ana/?$",
+      "dest": "/index.html"
+    },
+    {
+      "src": "^/carpet-cleaning-services-in-irvine/?$",
+      "dest": "/index.html"
+    },
+    {
+      "src": "^/carpet-cleaning-services-in-riverside/?$",
+      "dest": "/index.html"
+    },
+    {
+      "src": "^/carpet-cleaning-services-in-san-bernardino/?$",
+      "dest": "/index.html"
+    },
+    {
+      "src": "^/carpet-cleaning-services-in-ontario/?$",
+      "dest": "/index.html"
+    },
+    {
+      "src": "^/carpet-cleaning-services-in-pomona/?$",
+      "dest": "/index.html"
+    },
+    {
+      "src": "^/carpet-cleaning-services-in-anaheim/?$",
+      "dest": "/index.html"
+    },
+    {
+      "src": "^/carpet-cleaning-services-in-huntington-beach/?$",
+      "dest": "/index.html"
+    },
+    {
+      "src": "^/carpet-cleaning-services-in-long-beach/?$",
+      "dest": "/index.html"
+    },
+    {
+      "src": "^/carpet-cleaning-services-in-torrance/?$",
+      "dest": "/index.html"
+    },
+    {
+      "src": "^/carpet-cleaning-services-in-santa-monica/?$",
+      "dest": "/index.html"
+    },
+    {
+      "src": "^/carpet-cleaning-services-in-los-angeles/?$",
+      "dest": "/index.html"
+    },
+    {
+      "src": "^/carpet-cleaning-services-in-pasadena/?$",
+      "dest": "/index.html"
+    },
+    {
+      "src": "^/carpet-cleaning-services-in-santa-clarita/?$",
+      "dest": "/index.html"
+    },
+    {
+      "src": "^/carpet-cleaning-services-in-thousand-oaks/?$",
+      "dest": "/index.html"
+    },
+    {
+      "src": "^/carpet-cleaning-services-in-beverly-hills/?$",
+      "dest": "/index.html"
+    },
+    {
+      "src": "^/carpet-cleaning-services-in-west-hollywood/?$",
+      "dest": "/index.html"
+    },
+    {
+      "src": "^/carpet-cleaning-services-in-culver-city/?$",
+      "dest": "/index.html"
+    },
+    {
+      "src": "^/carpet-cleaning-services-in-glendale/?$",
+      "dest": "/index.html"
+    },
+    {
+      "src": "^/carpet-cleaning-services-in-burbank/?$",
+      "dest": "/index.html"
+    },
+    {
+      "src": "^/upholstery-cleaning-services-in-santa-ana/?$",
+      "dest": "/index.html"
+    },
+    {
+      "src": "^/upholstery-cleaning-services-in-irvine/?$",
+      "dest": "/index.html"
+    },
+    {
+      "src": "^/upholstery-cleaning-services-in-riverside/?$",
+      "dest": "/index.html"
+    },
+    {
+      "src": "^/upholstery-cleaning-services-in-san-bernardino/?$",
+      "dest": "/index.html"
+    },
+    {
+      "src": "^/upholstery-cleaning-services-in-ontario/?$",
+      "dest": "/index.html"
+    },
+    {
+      "src": "^/upholstery-cleaning-services-in-pomona/?$",
+      "dest": "/index.html"
+    },
+    {
+      "src": "^/upholstery-cleaning-services-in-anaheim/?$",
+      "dest": "/index.html"
+    },
+    {
+      "src": "^/upholstery-cleaning-services-in-huntington-beach/?$",
+      "dest": "/index.html"
+    },
+    {
+      "src": "^/upholstery-cleaning-services-in-long-beach/?$",
+      "dest": "/index.html"
+    },
+    {
+      "src": "^/upholstery-cleaning-services-in-torrance/?$",
+      "dest": "/index.html"
+    },
+    {
+      "src": "^/upholstery-cleaning-services-in-santa-monica/?$",
+      "dest": "/index.html"
+    },
+    {
+      "src": "^/upholstery-cleaning-services-in-los-angeles/?$",
+      "dest": "/index.html"
+    },
+    {
+      "src": "^/upholstery-cleaning-services-in-pasadena/?$",
+      "dest": "/index.html"
+    },
+    {
+      "src": "^/upholstery-cleaning-services-in-santa-clarita/?$",
+      "dest": "/index.html"
+    },
+    {
+      "src": "^/upholstery-cleaning-services-in-thousand-oaks/?$",
+      "dest": "/index.html"
+    },
+    {
+      "src": "^/upholstery-cleaning-services-in-beverly-hills/?$",
+      "dest": "/index.html"
+    },
+    {
+      "src": "^/upholstery-cleaning-services-in-west-hollywood/?$",
+      "dest": "/index.html"
+    },
+    {
+      "src": "^/upholstery-cleaning-services-in-culver-city/?$",
+      "dest": "/index.html"
+    },
+    {
+      "src": "^/upholstery-cleaning-services-in-glendale/?$",
+      "dest": "/index.html"
+    },
+    {
+      "src": "^/upholstery-cleaning-services-in-burbank/?$",
+      "dest": "/index.html"
+    },
+    {
+      "src": "^/tile-and-grout-cleaning-services-in-santa-ana/?$",
+      "dest": "/index.html"
+    },
+    {
+      "src": "^/tile-and-grout-cleaning-services-in-irvine/?$",
+      "dest": "/index.html"
+    },
+    {
+      "src": "^/tile-and-grout-cleaning-services-in-riverside/?$",
+      "dest": "/index.html"
+    },
+    {
+      "src": "^/tile-and-grout-cleaning-services-in-san-bernardino/?$",
+      "dest": "/index.html"
+    },
+    {
+      "src": "^/tile-and-grout-cleaning-services-in-ontario/?$",
+      "dest": "/index.html"
+    },
+    {
+      "src": "^/tile-and-grout-cleaning-services-in-pomona/?$",
+      "dest": "/index.html"
+    },
+    {
+      "src": "^/tile-and-grout-cleaning-services-in-anaheim/?$",
+      "dest": "/index.html"
+    },
+    {
+      "src": "^/tile-and-grout-cleaning-services-in-huntington-beach/?$",
+      "dest": "/index.html"
+    },
+    {
+      "src": "^/tile-and-grout-cleaning-services-in-long-beach/?$",
+      "dest": "/index.html"
+    },
+    {
+      "src": "^/tile-and-grout-cleaning-services-in-torrance/?$",
+      "dest": "/index.html"
+    },
+    {
+      "src": "^/tile-and-grout-cleaning-services-in-santa-monica/?$",
+      "dest": "/index.html"
+    },
+    {
+      "src": "^/tile-and-grout-cleaning-services-in-los-angeles/?$",
+      "dest": "/index.html"
+    },
+    {
+      "src": "^/tile-and-grout-cleaning-services-in-pasadena/?$",
+      "dest": "/index.html"
+    },
+    {
+      "src": "^/tile-and-grout-cleaning-services-in-santa-clarita/?$",
+      "dest": "/index.html"
+    },
+    {
+      "src": "^/tile-and-grout-cleaning-services-in-thousand-oaks/?$",
+      "dest": "/index.html"
+    },
+    {
+      "src": "^/tile-and-grout-cleaning-services-in-beverly-hills/?$",
+      "dest": "/index.html"
+    },
+    {
+      "src": "^/tile-and-grout-cleaning-services-in-west-hollywood/?$",
+      "dest": "/index.html"
+    },
+    {
+      "src": "^/tile-and-grout-cleaning-services-in-culver-city/?$",
+      "dest": "/index.html"
+    },
+    {
+      "src": "^/tile-and-grout-cleaning-services-in-glendale/?$",
+      "dest": "/index.html"
+    },
+    {
+      "src": "^/tile-and-grout-cleaning-services-in-burbank/?$",
+      "dest": "/index.html"
+    },
+    {
+      "src": "^/area-rug-cleaning-services/?$",
+      "dest": "/index.html"
+    },
+    {
+      "src": "^/mattress-cleaning-services/?$",
+      "dest": "/index.html"
+    },
+    {
+      "src": "^/leather-couch-cleaning-services/?$",
+      "dest": "/index.html"
+    },
+    {
+      "src": "^/scotchgard-protection-services/?$",
+      "dest": "/index.html"
+    },
+    {
+      "src": "^/curtain-cleaning-services/?$",
+      "dest": "/index.html"
+    },
+    {
+      "src": "^/cleaning-services-in-santa-ana/?$",
+      "dest": "/index.html"
+    },
+    {
+      "src": "^/cleaning-services-in-irvine/?$",
+      "dest": "/index.html"
+    },
+    {
+      "src": "^/cleaning-services-in-riverside/?$",
+      "dest": "/index.html"
+    },
+    {
+      "src": "^/cleaning-services-in-san-bernardino/?$",
+      "dest": "/index.html"
+    },
+    {
+      "src": "^/cleaning-services-in-ontario/?$",
+      "dest": "/index.html"
+    },
+    {
+      "src": "^/cleaning-services-in-pomona/?$",
+      "dest": "/index.html"
+    },
+    {
+      "src": "^/cleaning-services-in-anaheim/?$",
+      "dest": "/index.html"
+    },
+    {
+      "src": "^/cleaning-services-in-huntington-beach/?$",
+      "dest": "/index.html"
+    },
+    {
+      "src": "^/cleaning-services-in-long-beach/?$",
+      "dest": "/index.html"
+    },
+    {
+      "src": "^/cleaning-services-in-torrance/?$",
+      "dest": "/index.html"
+    },
+    {
+      "src": "^/cleaning-services-in-santa-monica/?$",
+      "dest": "/index.html"
+    },
+    {
+      "src": "^/cleaning-services-in-los-angeles/?$",
+      "dest": "/index.html"
+    },
+    {
+      "src": "^/cleaning-services-in-pasadena/?$",
+      "dest": "/index.html"
+    },
+    {
+      "src": "^/cleaning-services-in-santa-clarita/?$",
+      "dest": "/index.html"
+    },
+    {
+      "src": "^/cleaning-services-in-thousand-oaks/?$",
+      "dest": "/index.html"
+    },
+    {
+      "src": "^/cleaning-services-in-beverly-hills/?$",
+      "dest": "/index.html"
+    },
+    {
+      "src": "^/cleaning-services-in-west-hollywood/?$",
+      "dest": "/index.html"
+    },
+    {
+      "src": "^/cleaning-services-in-culver-city/?$",
+      "dest": "/index.html"
+    },
+    {
+      "src": "^/cleaning-services-in-glendale/?$",
+      "dest": "/index.html"
+    },
+    {
+      "src": "^/cleaning-services-in-burbank/?$",
+      "dest": "/index.html"
+    },
+    {
+      "src": "^/blog/how-much-does-carpet-cleaning-cost-in-north-hollywood/?$",
+      "dest": "/index.html"
     },
     {
       "src": "/.*",
