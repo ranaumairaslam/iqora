@@ -12,10 +12,17 @@ const baseUrl = `http://127.0.0.1:${port}`;
 const NAV_TIMEOUT_MS = 60000;
 const SELECTOR_TIMEOUT_MS = 45000;
 
-// Vercel build images don't ship Chrome system libs (libnspr4, etc).
-if (process.env.VERCEL) {
+// Vercel/CI images don't ship Chrome system libs (libnspr4, etc).
+const shouldSkipPrerender =
+  process.env.VERCEL === '1' ||
+  process.env.VERCEL === 'true' ||
+  process.env.SKIP_PRERENDER === '1' ||
+  process.env.CI === '1' ||
+  process.env.CI === 'true';
+
+if (shouldSkipPrerender) {
   console.log(
-    'Skipping puppeteer prerender on Vercel. Known routes fall back to index.html via vercel.json.'
+    'Skipping puppeteer prerender in CI/Vercel. Known routes fall back to index.html via vercel.json.'
   );
   process.exit(0);
 }

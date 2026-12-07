@@ -5,7 +5,8 @@
   "type": "module",
   "scripts": {
     "dev": "vite --port 3000 ",
-    "build": "node scripts/generate-vercel-routes.mjs && vite build && node scripts/prerender.mjs",
+    "build": "node scripts/generate-vercel-routes.mjs && vite build",
+    "build:full": "npm run build && node scripts/prerender.mjs",
     "preview": "vite preview",
     "prerender": "node scripts/prerender.mjs",
     "generate:vercel-routes": "node scripts/generate-vercel-routes.mjs"
