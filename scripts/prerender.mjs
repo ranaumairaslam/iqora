@@ -3,7 +3,6 @@ import { existsSync } from 'node:fs';
 import { mkdir, readFile, writeFile } from 'node:fs/promises';
 import path from 'node:path';
 import { fileURLToPath } from 'node:url';
-import puppeteer from 'puppeteer';
 import { PRERENDER_ROUTES } from '../src/data/siteData.js';
 
 const rootDir = path.dirname(fileURLToPath(import.meta.url));
@@ -12,6 +11,14 @@ const port = 4173;
 const baseUrl = `http://127.0.0.1:${port}`;
 const NAV_TIMEOUT_MS = 60000;
 const SELECTOR_TIMEOUT_MS = 45000;
+
+// Vercel build images don't ship Chrome system libs (libnspr4, etc).
+if (process.env.VERCEL) {
+  console.log(
+    'Skipping puppeteer prerender on Vercel. Known routes fall back to index.html via vercel.json.'
+  );
+  process.exit(0);
+}
 
 const findBrowser = () => {
   const candidates = [
@@ -126,6 +133,7 @@ const prerender = async () => {
 
   try {
     await waitForServer(server);
+    const { default: puppeteer } = await import('puppeteer');
     const executablePath = findBrowser();
     browser = await puppeteer.launch({
       headless: true,
